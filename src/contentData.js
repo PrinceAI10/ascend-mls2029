@@ -36709,7 +36709,7 @@ Crucial insight: the oxygen-haemoglobin dissociation curve is the graph that sho
     { q: "Quiet expiration is usually:", o: ["Active process", "Passive process", "Forced process", "Voluntary process"], a: 1, w: "Quiet expiration is usually a passive process." },
 
     // ===== Note 6: volumes and capacities (Q26-30) ===== grid: D A C D B
-    { q: "Tidal volume is the volume of air that is moved during quiet breathing, and it is about:", o: ["3000 millilitres", "1200 millilitres", "1200 millilitres", "500 millilitres"], a: 3, w: "Tidal volume is about 500 millilitres." },
+    { q: "Tidal volume is the volume of air that is moved during quiet breathing, and it is about:", o: ["3000 millilitres", "1200 millilitres", "1500 millilitres", "500 millilitres"], a: 3, w: "Tidal volume is about 500 millilitres." },
     { q: "Inspiratory reserve volume is the volume of air that can be inhaled forcibly after normal inspiration, and it is about:", o: ["3000 millilitres", "500 millilitres", "1200 millilitres", "6000 millilitres"], a: 0, w: "Inspiratory reserve volume is about 3000 millilitres." },
     { q: "Residual volume is the volume of air that remains in the lungs after forced expiration, and it cannot be measured by:", o: ["Helium dilution", "Body plethysmography", "Spirometry", "Nitrogen washout"], a: 2, w: "Residual volume cannot be measured by spirometry." },
     { q: "Vital capacity is the maximum volume of air that can be exhaled after maximum inspiration, and it is the sum of tidal volume, inspiratory reserve volume and:", o: ["Residual volume", "Functional residual capacity", "Total lung capacity", "Expiratory reserve volume"], a: 3, w: "Vital capacity includes expiratory reserve volume." },

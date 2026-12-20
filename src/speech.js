@@ -68,16 +68,37 @@ function getVoices() {
       resolve(voicesCache);
       return;
     }
-    const onChange = () => {
-      const v = window.speechSynthesis.getVoices();
-      if (v && v.length) {
-        voicesCache = v;
-        window.speechSynthesis.removeEventListener("voiceschanged", onChange);
-        resolve(v);
-      }
+    let timer;
+    let settled = false;
+
+    const finish = (voices) => {
+      if (settled) return;
+      settled = true;
+
+      window.speechSynthesis.removeEventListener(
+        "voiceschanged",
+        onChange
+      );
+
+      window.clearTimeout(timer);
+
+      if (voices.length) voicesCache = voices;
+      resolve(voices);
     };
-    window.speechSynthesis.addEventListener("voiceschanged", onChange);
-    setTimeout(() => resolve(window.speechSynthesis.getVoices() || []), 1200);
+
+    const onChange = () => {
+      const voices = window.speechSynthesis.getVoices() || [];
+      if (voices.length) finish(voices);
+    };
+
+    window.speechSynthesis.addEventListener(
+      "voiceschanged",
+      onChange
+    );
+
+    timer = window.setTimeout(() => {
+      finish(window.speechSynthesis.getVoices() || []);
+    }, 1200);
   });
 }
 
