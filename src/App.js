@@ -683,12 +683,673 @@ mark.lesson-hl-yellow{background:rgba(245,214,80,.45)}
 .qbox{width:58px;background:var(--bg-3);border:1px solid var(--line);border-radius:8px;
   padding:7px 8px;color:var(--text);font-size:13px;font-family:var(--mono);text-align:center}
 
+/* ============================================================
+   ASCEND SEASONAL EXPERIENCE — 2026 / 2027
+   Uses existing ASCEND gold, navy, blue and neutral colors.
+   ============================================================ */
+
+.ascend-seasonal-dialog {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  height: 100dvh;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  padding: 24px;
+  border: 0;
+  overflow: auto;
+  isolation: isolate;
+  color: #EAF0FA;
+  background:
+    radial-gradient(
+      ellipse at 50% 15%,
+      #1A365D,
+      transparent 65%
+    ),
+    linear-gradient(160deg, #0D1F3C, #0A0F1A);
+}
+
+.ascend-seasonal-dialog[open] {
+  display: grid;
+  place-items: center;
+  animation: ascendSeasonReveal .65s ease both;
+}
+
+.ascend-seasonal-dialog::backdrop {
+  background: #0A0F1A;
+}
+
+.ascend-seasonal-stage {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 680px;
+  text-align: center;
+  animation: ascendSeasonRise .85s ease both;
+}
+
+.ascend-seasonal-brand {
+  color: #F5B93F;
+  font-size: 13px;
+  letter-spacing: .32em;
+  font-weight: 800;
+  margin-bottom: 26px;
+}
+
+.ascend-seasonal-title {
+  margin: 20px 0 12px;
+  color: #FFD583;
+  font-size: clamp(34px, 7vw, 72px);
+  font-weight: 800;
+  letter-spacing: -.045em;
+  line-height: 1.05;
+  text-shadow: 0 0 32px rgba(245,185,63,.24);
+}
+
+.ascend-seasonal-message {
+  color: #EAF0FA;
+  max-width: 540px;
+  margin: 0 auto;
+  font-size: clamp(15px, 2.5vw, 19px);
+  line-height: 1.7;
+}
+
+.ascend-seasonal-declaration {
+  color: #FFD583;
+  font-size: clamp(19px, 4vw, 30px);
+  font-weight: 750;
+  line-height: 1.5;
+  margin: 24px auto;
+  max-width: 560px;
+}
+
+.ascend-seasonal-team {
+  color: #9DAFC9;
+  font-size: 13px;
+  margin-top: 20px;
+}
+
+.ascend-seasonal-continue {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 46px;
+  margin-top: 26px;
+  padding: 12px 28px;
+  border: 1px solid #F5B93F;
+  border-radius: 12px;
+  background: #F5B93F;
+  color: #1B1405;
+  font: inherit;
+  font-weight: 750;
+  cursor: pointer;
+  transition: transform .2s ease, filter .2s ease;
+}
+
+.ascend-seasonal-continue:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.08);
+}
+
+.ascend-seasonal-continue:focus-visible {
+  outline: 3px solid #5FA8FF;
+  outline-offset: 5px;
+}
+
+/* Falling snow and golden New Year particles */
+
+.ascend-seasonal-particles {
+  --particle-color: #EAF0FA;
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 1;
+}
+
+.ascend-seasonal-particles i {
+  position: absolute;
+  left: var(--x);
+  top: -20px;
+  width: var(--size);
+  height: var(--size);
+  border-radius: 50%;
+  background: var(--particle-color);
+  opacity: .7;
+  animation:
+    ascendSeasonFall var(--duration)
+    linear var(--delay) infinite;
+}
+
+.ascend-seasonal-ambient {
+  --particle-color: #5FA8FF;
+  position: fixed;
+  z-index: 10;
+  opacity: .35;
+}
+
+.ascend-seasonal-particles.is-newyear {
+  --particle-color: #F5B93F;
+}
+
+.ascend-seasonal-particles.is-newyear i {
+  border-radius: 1px;
+}
+
+@keyframes ascendSeasonFall {
+  from {
+    transform: translate3d(0, -20px, 0) rotate(0deg);
+  }
+  to {
+    transform:
+      translate3d(var(--drift), 110vh, 0)
+      rotate(360deg);
+  }
+}
+
+@keyframes ascendSeasonReveal {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes ascendSeasonRise {
+  from {
+    opacity: 0;
+    transform: translateY(24px) scale(.96);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* Original CSS Santa — ASCEND blue and gold outfit */
+
+.ascend-santa {
+  position: relative;
+  width: 120px;
+  height: 130px;
+  margin: 0 auto;
+  animation: ascendSantaFloat 3.8s ease-in-out infinite;
+}
+
+.ascend-santa-coat {
+  position: absolute;
+  top: 78px;
+  left: 22px;
+  width: 76px;
+  height: 50px;
+  border-radius: 28px 28px 15px 15px;
+  background: linear-gradient(135deg, #5FA8FF, #1D4ED8);
+}
+
+.ascend-santa-coat::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 10px;
+  height: 8px;
+  background: #F5B93F;
+}
+
+.ascend-santa-face {
+  position: absolute;
+  top: 39px;
+  left: 32px;
+  width: 56px;
+  height: 52px;
+  border-radius: 50%;
+  background: #FFD583;
+}
+
+.ascend-santa-face::before {
+  content: "";
+  position: absolute;
+  top: 21px;
+  left: 14px;
+  width: 5px;
+  height: 7px;
+  background: #0D1F3C;
+  border-radius: 50%;
+  box-shadow: 23px 0 #0D1F3C;
+}
+
+.ascend-santa-face::after {
+  content: "";
+  position: absolute;
+  left: 24px;
+  top: 29px;
+  width: 9px;
+  height: 7px;
+  border-radius: 50%;
+  background: #F5B93F;
+}
+
+.ascend-santa-beard {
+  position: absolute;
+  top: 73px;
+  left: 25px;
+  width: 70px;
+  height: 43px;
+  border-radius: 35% 35% 50% 50%;
+  background: #FFFFFF;
+}
+
+.ascend-santa-hat {
+  position: absolute;
+  top: 3px;
+  left: 22px;
+  width: 79px;
+  height: 48px;
+  background: linear-gradient(135deg, #5FA8FF, #1D4ED8);
+  clip-path: polygon(
+    0 100%, 15% 55%, 46% 10%,
+    74% 0, 100% 36%, 78% 50%, 90% 100%
+  );
+}
+
+.ascend-santa-brim {
+  position: absolute;
+  top: 41px;
+  left: 20px;
+  width: 80px;
+  height: 12px;
+  border-radius: 8px;
+  background: #F5B93F;
+}
+
+.ascend-santa-pom {
+  position: absolute;
+  top: 3px;
+  left: 91px;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #FFFFFF;
+}
+
+@keyframes ascendSantaFloat {
+  0%, 100% { transform: translateY(0) rotate(-3deg); }
+  50% { transform: translateY(-9px) rotate(3deg); }
+}
+
+/* New Year reveal */
+
+.ascend-seasonal-year {
+  font-size: clamp(80px, 20vw, 160px);
+  font-weight: 900;
+  line-height: 1;
+  letter-spacing: -.06em;
+  color: #F5B93F;
+  animation: ascendYearGlow 3s ease-in-out infinite;
+}
+
+@keyframes ascendYearGlow {
+  0%, 100% {
+    text-shadow: 0 0 20px rgba(245,185,63,.15);
+  }
+  50% {
+    text-shadow: 0 0 48px rgba(245,185,63,.45);
+  }
+}
+
+/* Examination countdown */
+
+.ascend-exam-countdown {
+  margin-top: 16px;
+  padding: clamp(16px, 3vw, 24px);
+}
+
+.ascend-exam-units {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
+  margin-top: 18px;
+}
+
+.ascend-exam-unit {
+  min-width: 0;
+  padding: 14px 4px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--bg-2);
+  text-align: center;
+}
+
+.ascend-exam-number {
+  font-size: clamp(22px, 5vw, 36px);
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+  color: var(--amber);
+  line-height: 1;
+}
+
+.ascend-exam-label {
+  margin-top: 7px;
+  font-size: clamp(9px, 2vw, 11px);
+  color: var(--text-2);
+  text-transform: uppercase;
+  letter-spacing: .06em;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ascend-seasonal-dialog[open],
+  .ascend-seasonal-stage,
+  .ascend-santa,
+  .ascend-seasonal-year {
+    animation: none;
+  }
+
+  .ascend-seasonal-particles {
+    display: none;
+  }
+}
+
 /* Loading spinner animation */
 @keyframes spin {
   0% { transform: rotate(0deg); }
   100% { transform: rotate(360deg); }
 }
 `;
+/* ============================================================
+   ascend seasonal experience
+   dates use ghana time (utc).
+   no external apis or animation packages.
+   ============================================================ */
+
+const ascend_season_dates = {
+  christmasstart: date.utc(2026, 11, 20),
+  newyearstart: date.utc(2027, 0, 6),
+  newyearend: date.utc(2027, 0, 16)
+};
+
+const ascend_season_storage_key =
+  "ascend_seasonal_seen_v1";
+
+const ascend_declarations = [
+  "i will show up, even on the difficult days.",
+
+  "i learn with understanding, not fear.",
+
+  "i am disciplined, focused and consistent.",
+
+  "i choose progress over perfection.",
+
+  "every mistake is an opportunity to grow.",
+
+  "i have the courage to tackle difficult topics.",
+
+  "i am capable of mastering what challenges me.",
+
+  "i will prepare intentionally and trust my hard work.",
+
+  "i will uplift others as we rise together.",
+
+  "i enter my examinations calm, prepared and determined."
+];
+
+function ascendseasonphase(now = date.now()) {
+  const {
+    christmasstart,
+    newyearstart,
+    newyearend
+  } = ascend_season_dates;
+
+  const key = new date(now)
+    .toisostring()
+    .slice(0, 10);
+
+  if (now >= christmasstart && now < newyearstart) {
+    return {
+      kind: "christmas",
+      key
+    };
+  }
+
+  if (now >= newyearstart && now < newyearend) {
+    const day = math.floor(
+      (now - newyearstart) / 86400000
+    );
+
+    return {
+      kind: "newyear",
+      key,
+      day: day + 1,
+      declaration: ascend_declarations[day]
+    };
+  }
+
+  return null;
+}
+
+function seasonalparticles({
+  kind,
+  ambient = false
+}) {
+  const count = ambient ? 14 : 36;
+
+  return (
+    <div
+      aria-hidden="true"
+      classname={
+        "ascend-seasonal-particles" +
+        (ambient ? " ascend-seasonal-ambient" : "") +
+        (kind === "newyear" ? " is-newyear" : "")
+      }
+    >
+      {array.from({ length: count }, (_, i) => (
+        <i
+          key={i}
+          style={{
+            "--x": `${(i * 37 + 11) % 100}%`,
+            "--size": `${3 + (i % 5)}px`,
+            "--duration": `${9 + (i % 9)}s`,
+            "--delay": `${-(i * 1.37)}s`,
+            "--drift": `${((i * 17) % 100) - 50}px`
+          }}
+        />
+      ))}
+    </div>
+  );
+}
+
+function ascendchristmassanta() {
+  return (
+    <div
+      classname="ascend-santa"
+      aria-hidden="true"
+    >
+      <span classname="ascend-santa-coat" />
+      <span classname="ascend-santa-face" />
+      <span classname="ascend-santa-beard" />
+      <span classname="ascend-santa-hat" />
+      <span classname="ascend-santa-brim" />
+      <span classname="ascend-santa-pom" />
+    </div>
+  );
+}
+
+function seasonalexperience({ enabled = true }) {
+  const [now, setnow] = usestate(date.now);
+
+  const [seen, setseen] = usestate(() => {
+    try {
+      return localstorage.getitem(
+        ascend_season_storage_key
+      );
+    } catch {
+      return null;
+    }
+  });
+
+  const dialogref = useref(null);
+
+  // re-evaluate dates while ascend remains open.
+  // also refresh immediately when a suspended pwa resumes.
+  useeffect(() => {
+    if (!enabled) return undefined;
+
+    const sync = () => setnow(date.now());
+
+    sync();
+
+    const interval = window.setinterval(sync, 30000);
+
+    document.addeventlistener(
+      "visibilitychange",
+      sync
+    );
+
+    return () => {
+      window.clearinterval(interval);
+
+      document.removeeventlistener(
+        "visibilitychange",
+        sync
+      );
+    };
+  }, [enabled]);
+
+  const phase = ascendseasonphase(now);
+  const phasekey = phase ? phase.key : null;
+
+  const shouldshow = boolean(
+    enabled && phasekey && seen !== phasekey
+  );
+
+  const dismiss = usecallback(() => {
+    if (!phasekey) return;
+
+    try {
+      localstorage.setitem(
+        ascend_season_storage_key,
+        phasekey
+      );
+    } catch {
+      // the experience still works if storage is blocked.
+    }
+
+    setseen(phasekey);
+  }, [phasekey]);
+
+  useeffect(() => {
+    if (!shouldshow) return undefined;
+
+    const dialog = dialogref.current;
+
+    if (!dialog) return undefined;
+
+    if (!dialog.open) {
+      if (typeof dialog.showmodal === "function") {
+        dialog.showmodal();
+      } else {
+        dialog.setattribute("open", "");
+      }
+    }
+
+    // never hold the student on the seasonal screen.
+    const timer = window.settimeout(dismiss, 10000);
+
+    return () => {
+      window.cleartimeout(timer);
+
+      if (dialog.open) {
+        if (typeof dialog.close === "function") {
+          dialog.close();
+        } else {
+          dialog.removeattribute("open");
+        }
+      }
+    };
+  }, [shouldshow, dismiss]);
+
+  if (!enabled || !phase) return null;
+
+  const ischristmas = phase.kind === "christmas";
+
+  return (
+    <>
+      <seasonalparticles
+        kind={phase.kind}
+        ambient
+      />
+
+      {shouldshow && (
+        <dialog
+          ref={dialogref}
+          classname="ascend-seasonal-dialog"
+          aria-labelledby="ascend-seasonal-title"
+          aria-describedby="ascend-seasonal-message"
+          oncancel={(event) => {
+            event.preventdefault();
+            dismiss();
+          }}
+        >
+          <seasonalparticles kind={phase.kind} />
+
+          <div classname="ascend-seasonal-stage">
+            <div classname="ascend-seasonal-brand">
+              ascend
+            </div>
+
+            {ischristmas ? (
+              <ascendchristmassanta />
+            ) : (
+              <div
+                classname="ascend-seasonal-year"
+                aria-hidden="true"
+              >
+                2027
+              </div>
+            )}
+
+            <h1
+              id="ascend-seasonal-title"
+              classname="ascend-seasonal-title"
+            >
+              {ischristmas
+                ? "merry christmas!"
+                : "happy new year!"}
+            </h1>
+
+            <p
+              id="ascend-seasonal-message"
+              classname="ascend-seasonal-message"
+            >
+              {ischristmas
+                ? "may this christmas bring you peace, joy, renewed strength and beautiful moments with the people you love."
+                : "may 2027 be a year of wisdom, discipline, academic excellence and remarkable growth."}
+            </p>
+
+            {!ischristmas && (
+              <div classname="ascend-seasonal-declaration">
+                “{phase.declaration}”
+              </div>
+            )}
+
+            <p classname="ascend-seasonal-team">
+              with love, from the ascend team.
+              <br />
+              prince · ansah · jeffery · dacosta
+            </p>
+
+            <button
+              type="button"
+              classname="ascend-seasonal-continue"
+              onclick={dismiss}
+            >
+              keep rising
+            </button>
+          </div>
+        </dialog>
+      )}
+    </>
+  );
+}
+
 /* ------------------------------- icons ---------------------------------- */
 const I = ({ d, s = 20, fill = "none", w = 1.9, style }) => (
   <svg width={s} height={s} viewBox="0 0 24 24" fill={fill} stroke="currentColor"
@@ -2218,6 +2879,158 @@ function to24h(t) {
   if (/pm/i.test(ap) && h !== 12) h += 12;
   if (/am/i.test(ap) && h === 12) h = 0;
   return `${String(h).padStart(2, "0")}:${min}`;
+}
+
+/* ============================================================
+   FIRST SEMESTER EXAMINATION COUNTDOWN — 2027
+   ============================================================ */
+
+// Midnight at the beginning of January 25 in Ghana.
+const ASCEND_EXAM_START = Date.UTC(2027, 0, 25);
+
+// Remove the generic countdown at the semester rollover.
+// This is the existing "Students Depart" date in App.js.
+const ASCEND_EXAM_COUNTDOWN_END = Date.UTC(2027, 1, 13);
+
+function SemesterExamCountdown() {
+  const [now, setNow] = useState(Date.now);
+
+  const started = now >= ASCEND_EXAM_START;
+
+  useEffect(() => {
+    const sync = () => setNow(Date.now());
+
+    const timer = window.setInterval(
+      sync,
+      started ? 60000 : 1000
+    );
+
+    document.addEventListener(
+      "visibilitychange",
+      sync
+    );
+
+    return () => {
+      window.clearInterval(timer);
+
+      document.removeEventListener(
+        "visibilitychange",
+        sync
+      );
+    };
+  }, [started]);
+
+  // Once examinations begin, use the existing timetable
+  // whenever an updated upcoming exam is available.
+  if (started && nextUpcomingExam()) {
+    return <NextExamCard />;
+  }
+
+  if (now >= ASCEND_EXAM_COUNTDOWN_END) {
+    return null;
+  }
+
+  const totalSeconds = Math.max(
+    0,
+    Math.ceil((ASCEND_EXAM_START - now) / 1000)
+  );
+
+  const units = [
+    {
+      label: "Days",
+      value: Math.floor(totalSeconds / 86400)
+    },
+    {
+      label: "Hours",
+      value: Math.floor(totalSeconds / 3600) % 24
+    },
+    {
+      label: "Minutes",
+      value: Math.floor(totalSeconds / 60) % 60
+    },
+    {
+      label: "Seconds",
+      value: totalSeconds % 60
+    }
+  ];
+
+  return (
+    <section
+      className="card card-feature ascend-exam-countdown"
+      aria-label="First semester examination countdown"
+    >
+      <div
+        className="eyebrow"
+        style={{ color: "var(--amber)" }}
+      >
+        {started
+          ? "EXAMINATION SEASON"
+          : "ROAD TO EXAMINATIONS"}
+      </div>
+
+      <h2
+        style={{
+          fontSize: "clamp(17px, 3vw, 22px)",
+          fontWeight: 800,
+          marginTop: 6,
+          color: "var(--text)"
+        }}
+      >
+        {started
+          ? "Your examination season has begun."
+          : "First Semester Examinations"}
+      </h2>
+
+      <p
+        style={{
+          color: "var(--text-2)",
+          fontSize: 13,
+          marginTop: 5,
+          lineHeight: 1.6
+        }}
+      >
+        {started
+          ? "Trust your preparation. Stay focused and finish strong."
+          : "Monday, 25 January 2027"}
+      </p>
+
+      {!started && (
+        <div
+          className="ascend-exam-units"
+          role="timer"
+          aria-live="off"
+        >
+          {units.map(({ label, value }) => (
+            <div
+              className="ascend-exam-unit"
+              key={label}
+            >
+              <div className="ascend-exam-number">
+                {String(value).padStart(2, "0")}
+              </div>
+
+              <div className="ascend-exam-label">
+                {label}
+              </div>
+            </div>
+          ))}
+        </div>
+      )}
+
+      <p
+        style={{
+          color: "var(--text-2)",
+          fontSize: 13,
+          lineHeight: 1.6,
+          marginTop: 15
+        }}
+      >
+        {started
+          ? "You have come too far to doubt yourself now."
+          : "Every study session counts. Prepare today for the results you want tomorrow."}
+      </p>
+    </section>
+  );
 }
 
 function NextExamCard() {
@@ -12202,7 +13015,9 @@ function HomeView({ app }) {
   </div>
 </div>
 
-      {streakEvent && (
+      <SemesterExamCountdown />
+
+{streakEvent && (
         <div className="card" style={{
           marginTop: 16, display: "flex", alignItems: "center", gap: 12,
           borderLeft: `3px solid ${streakEvent.type === "comeback" ? "var(--amber)" : "var(--live)"}`,
@@ -12318,7 +13133,7 @@ function HomeView({ app }) {
       })()}
       </div>
 
-      <div className="home-rise" style={{ animationDelay: "0.30s" }}><NextExamCard /></div>
+      {/* Examination countdown now appears below the welcome hero. */}
 
       <div className="home-rise" style={{ animationDelay: "0.35s" }}><StudyCalendar progress={app.progress} /></div>
 
@@ -16196,7 +17011,15 @@ export default function App() {
     </div>
   );
 
-  if (!auth) return <div className={rootCls}><style>{CSS}</style><AuthScreen onAuthed={handleAuthed} /></div>;
+  if (!auth) return (
+  <div className={rootCls}>
+    <style>{CSS}</style>
+
+    <SeasonalExperience />
+
+    <AuthScreen onAuthed={handleAuthed} />
+  </div>
+);
 
   // Blocking gate: any account without a level+semester set (existing
   // accounts from before this field existed, or anyone who somehow got
@@ -16337,7 +17160,21 @@ export default function App() {
       <style>{`@keyframes rankUpPop{0%{transform:scale(.75);opacity:0}60%{transform:scale(1.04);opacity:1}100%{transform:scale(1)}}`}</style>
       <style>{`@keyframes updateToastIn{0%{transform:translateY(-16px);opacity:0}100%{transform:translateY(0);opacity:1}}`}</style>
       <style>{`@keyframes ascendBounceDown { 0%,100% { transform: translateY(0); } 50% { transform: translateY(6px); } } @keyframes ascendBounceUp { 0%,100% { transform: translateY(0) rotate(180deg); } 50% { transform: translateY(-6px) rotate(180deg); } }`}</style>
-      {resumeOverlay}
+      <SeasonalExperience
+  enabled={
+    route.view === "home" &&
+    !resuming &&
+    !showWelcomeTour &&
+    !avatarPickerOpen &&
+    !showRate &&
+    !rankUpNotif &&
+    !achNotif &&
+    !menuOpen &&
+    !notifOpen
+  }
+/>
+
+{resumeOverlay}
       {rankUpOverlay}
       {achOverlay}
       {updateToast && (
