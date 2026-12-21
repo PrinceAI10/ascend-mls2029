@@ -4,6 +4,7 @@
 import React, { useState, useEffect, useRef, useCallback, useMemo } from "react";
 import { createPortal } from "react-dom";
 import SeasonalExperience from "./SeasonalExperience";
+import dashboardStyles from "./dashboardStyles";
 import { supabase } from "./supabaseClient";
 import { createProgressSync, newAttemptId, readingAwardId, xpNumber } from "./progressSync";
 // NOTE: tesseract.js (~10MB incl. wasm/OCR language model) is intentionally
@@ -6106,18 +6107,30 @@ function TopicView({ app, rootCls }) {
 
 /* ------------------------------- course --------------------------------- */
 function CourseView({ app }) {
+  const [query, setQuery] = useState("");
+  const [filter, setFilter] = useState("all");
   const c = courseById(app.courseId);
-  const topics = TOPICS[c.id] || [];
+  if (!c) return <div className="view study-ui"><button className="back" onClick={() => app.go("courses")}>All courses</button><p className="study-empty">This course is not available.</p></div>;
+  const stats = studyCourseStats(c, app.progress);
+  const q = query.trim().toLowerCase();
+  const topics = stats.topics.filter((t) => (!q || t.title.toLowerCase().includes(q) || String(t.lesson?.title || "").toLowerCase().includes(q)) && (filter === "all" || (filter === "ready" && t.lesson && !t.completed) || (filter === "done" && t.lesson && t.completed) || (filter === "preview" && !t.lesson)));
   return (
-    <div className="view">
+    <div className="view study-ui">
       <button className="back" onClick={() => app.go("courses")}><Ic.chevR p={15} style={{ transform: "rotate(180deg)" }} /> All courses</button>
-      <h1 style={{ fontSize: "clamp(22px,4vw,30px)", margin: "10px 0 4px" }}>{c.name}</h1>
-      <div className="ct-code">{c.code}</div>
-      <p style={{ color: "var(--text-2)", maxWidth: "54ch", marginTop: 10 }}>Work top to bottom - each topic builds on the one before it. Nothing is locked.</p>
-      <div className="ascent" style={{ marginTop: 24 }}>
-        {topics.map((title, idx) => {
+      <section className="card study-welcome study-topic-head">
+        <div><span className="study-course-code mono">{c.code}</span><h1 style={{ marginTop: 6 }}>{c.name}</h1><p style={{ marginTop: 5 }}>Work through your syllabus at your own pace. No topics are locked.</p></div>
+        <div className="study-topic-stats"><div><strong>{stats.done}/{stats.live}</strong><span className="study-meta">Ready topics completed</span></div><div><strong>{stats.topics.length}</strong><span className="study-meta">Syllabus topics</span></div><div><strong>{stats.questions.toLocaleString()}</strong><span className="study-meta">Available MCQs</span></div></div>
+        <StudyMeter label={c.name + " progress"} percent={stats.percent} />
+        {stats.next && <div className="study-actions"><button className="btn btn-a" onClick={() => app.go("topic", { courseId: c.id, topicId: stats.next.idx })}>{stats.done === stats.live ? "Review a lesson" : "Start next lesson"} <Ic.chevR p={17} /></button><span className="study-meta">{stats.next.title}</span></div>}
+      </section>
+      <StudySearch query={query} setQuery={setQuery} label="Search topics in this course" placeholder="Find a topic in this course..." />
+      <StudyFilters label="Filter topics" value={filter} onChange={setFilter} items={[["all","All topics"],["ready","Ready to study"],["done","Completed"],["preview","Preview"]]} />
+      <div className="study-section-head"><h2>Topic outline</h2><span className="study-meta">{topics.length} of {stats.topics.length}</span></div>
+      {!topics.length && <p className="study-empty">No matching topics. Try a different filter or clear the search.</p>}
+      <div className="ascent" style={{ marginTop: 0 }}>
+        {topics.map(({ title, idx }) => {
           const tc = contentFor(c.id, idx);
-          const done = !!app.progress.completed?.[`${c.id}:${idx}`];
+          const done = !!tc && !!app.progress.completed?.[`${c.id}:${idx}`];
           const state = done ? "done" : tc ? "active" : "pending";
           const isPractical = PRACTICAL_COURSE_IDS.has(c.id);
           return (
@@ -6126,7 +6139,7 @@ function CourseView({ app }) {
               <button className="card hover" style={{ width: "100%", textAlign: "left", opacity: tc ? 1 : .82, marginBottom: isPractical ? 8 : 0 }} onClick={() => app.go("topic", { courseId: c.id, topicId: idx })}>
                 <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: 12 }}>
                   <div>
-                    <div className="mono" style={{ fontSize: 11, color: done ? "var(--good)" : tc ? "var(--amber)" : "var(--text-3)" }}>TOPIC {String(idx + 1).padStart(2, "0")} · {done ? "DONE" : tc ? "READY" : "PREVIEW"}</div>
+                    <div className="mono" style={{ fontSize: 11, color: done ? "var(--good)" : tc ? "var(--amber)" : "var(--text-3)" }}>Topic {idx + 1} · {done ? "Completed" : tc ? "Ready" : "Preview"}</div>
                     <div style={{ fontWeight: 650, fontSize: 15.5, marginTop: 3, display: "flex", alignItems: "center", gap: 7, flexWrap: "wrap" }}>
                       {title}
                       {tc && tc.bonus && (
@@ -6135,7 +6148,7 @@ function CourseView({ app }) {
                         </span>
                       )}
                     </div>
-                    <div style={{ color: "var(--text-3)", fontSize: 12.5, marginTop: 4 }}>{tc ? `Lesson · AI tutor · ${(tc.theory || []).length} theory Q · ${(tc.mcqs || []).length} MCQ` : "New lessons arrive weekly - tap for a preview."}</div>
+                    <div style={{ color: "var(--text-3)", fontSize: 12.5, marginTop: 4 }}>{tc ? `Lesson · AI tutor · ${(tc.theory || []).length} theory Q · ${(tc.mcqs || []).length} MCQ` : "Preview the topic outline. Full lesson not yet available."}</div>
                   </div>
                   <Ic.chevR p={20} />
                 </div>
@@ -6240,137 +6253,87 @@ function CourseView({ app }) {
   );
 }
 
-/* ------------------------------- courses -------------------------------- */
+// Read-only display statistics: never grant XP or mark a topic as completed.
+// Count authored curriculum topics, not unrelated AI-generated completion IDs.
+function studyCourseStats(course, progress) {
+  const topics = (TOPICS[course.id] || []).map((title, idx) => ({
+    title, idx, lesson: contentFor(course.id, idx),
+    completed: !!progress.completed?.[`${course.id}:${idx}`],
+  }));
+  const live = topics.filter((t) => t.lesson);
+  const done = live.filter((t) => t.completed).length;
+  return { course, topics, live: live.length, done,
+    questions: live.reduce((sum, t) => sum + (t.lesson.mcqs || []).length, 0),
+    percent: live.length ? Math.round(done / live.length * 100) : 0,
+    next: live.find((t) => !t.completed) || live[0] || null,
+  };
+}
+function StudyMeter({ percent, label }) {
+  const n = Math.max(0, Math.min(100, Number(percent) || 0));
+  return <div className="study-meter" role="progressbar" aria-label={label} aria-valuemin={0} aria-valuemax={100} aria-valuenow={n}><span style={{ width: n + "%" }} /></div>;
+}
+function StudySearch({ query, setQuery, placeholder, label }) {
+  return <div className="study-search"><Ic.search p={19} /><input type="search" className="auth-input" aria-label={label} value={query} placeholder={placeholder} onChange={(e) => setQuery(e.target.value)} /></div>;
+}
+function StudyFilters({ items, value, onChange, label }) {
+  return <div role="group" aria-label={label} className="study-filter-row">{items.map(([id, title]) => <button type="button" className="study-filter" key={id} aria-pressed={id === value} onClick={() => onChange(id)}>{title}</button>)}</div>;
+}
+function StudyCourseCard({ stats, app }) {
+  const { course, live, done, questions, percent, topics } = stats;
+  return <button type="button" className="card hover study-course-card" onClick={() => app.go("course", { courseId: course.id })}>
+    <div className="study-course-top"><span className="study-course-code mono">{course.code}</span><span className="study-meta">{topics.length} topics</span></div>
+    <h3>{course.name}</h3>
+    {live ? <>
+      <div className="study-course-progress"><span>{done}/{live} ready topics done</span><b>{percent}%</b></div>
+      <StudyMeter percent={percent} label={course.name + " completed"} />
+      <div className="study-course-foot"><span>{questions.toLocaleString()} MCQs · {live} ready</span><Ic.chevR p={19} /></div>
+    </> : <div className="study-course-foot"><span>Course outline · lessons coming</span><Ic.chevR p={19} /></div>}
+  </button>;
+}
+function StudyCourseResult({ course, idx, title, app, saved }) {
+  return <button type="button" className="card hover study-result" onClick={() => app.go("topic", { courseId: course.id, topicId: idx })}>
+    <span>{saved && <Ic.star p={14} />} {title}<span className="study-meta" style={{ display: "block", marginTop: 3 }}>{course.code} · {course.name}</span></span><Ic.chevR p={17} />
+  </button>;
+}
+
 function CoursesView({ app }) {
   const [query, setQuery] = useState("");
-  // Build a searchable index of every LIVE topic - scoped to courses
-  // actually visible at the student's current level/semester, same rule as
-  // everywhere else. All authored content right now happens to be Level
-  // 100 Sem 2, so this doesn't change today's results, but it stops this
-  // search from surfacing another level's notes once those get authored
-  // too - it should behave exactly like PASSCO/YouTube/everything else.
-  const visibleIds = new Set(visibleCoursesFor(app.progress).map((c) => c.id));
-  const allLive = [];
-  Object.keys(CONTENT).forEach((k) => {
-    const [cid, tid] = k.split(":");
-    if (!visibleIds.has(cid)) return;
-    const t = CONTENT[k];
-    allLive.push({ cid, tid: parseInt(tid, 10), title: t.title, course: courseById(cid) });
-  });
-  const q = query.trim().toLowerCase();
-  const results = q ? allLive.filter((x) => x.title.toLowerCase().includes(q) || (x.course && x.course.name.toLowerCase().includes(q)) || (x.course && x.course.code.toLowerCase().includes(q))) : [];
-  const bookmarks = (app.progress.bookmarks || []).map((k) => {
-    const [cid, tid] = k.split(":");
-    const t = contentFor(cid, parseInt(tid, 10));
-    return t ? { cid, tid: parseInt(tid, 10), title: t.title, course: courseById(cid) } : null;
-  }).filter(Boolean);
-
-  // Gate by level AND semester, both picked at signup (not the calendar -
-  // the student told us directly). A student sees ONLY their exact
-  // effective (level, semester) combo's courses - nothing from other
-  // levels or the other semester, own or otherwise. effectiveLevelSemester
-  // clamps anyone who picked further than what's been built (Level 200
-  // Sem 2+, or 300/400) down to Level 200 Sem 1 - the most advanced
-  // materials that actually exist - instead of showing them nothing.
-  // (No "no level set" fallback anymore either - LevelSemesterGate on the
-  // App root blocks Home from ever rendering until level+semester are set,
-  // so app.progress.level is always populated by the time this runs.)
+  const [filter, setFilter] = useState("all");
+  const visibleCourses = visibleCoursesFor(app.progress);
   const eff = effectiveLevelSemester(app.progress.level || 100, app.progress.semester || 1);
-  const visibleCourses = COURSES.filter((c) => (c.level || 100) === eff.level && (c.semester || 1) === eff.semester);
-
-  return (
-    <div className="view">
-      <div className="eyebrow">This semester</div>
-      <h1 style={{ fontSize: "clamp(22px,4vw,28px)", margin: "6px 0 4px" }}>{numberWord(visibleCourses.length)} course{visibleCourses.length === 1 ? "" : "s"}, one climb</h1>
-
-      {/* Compact level/semester bar - tap to open the switcher popup
-          (rendered at the App root - see openLevelPicker). Styled distinctly
-          (amber border + icon + "Switch" label) so it clearly reads as a
-          tappable control, not just another info card. Lives here instead
-          of a full card on Home, per feedback that Home was getting too
-          long. */}
-      <button
-        onClick={() => app.openLevelPicker()}
-        className="hover"
-        style={{ display: "flex", alignItems: "center", justifyContent: "space-between", width: "100%", textAlign: "left", padding: "10px 14px", marginTop: 12, marginBottom: 2, background: "var(--amber-dim)", border: "1px solid var(--amber)", borderRadius: "var(--r-sm)", cursor: "pointer" }}
-      >
-        <span style={{ display: "flex", alignItems: "center", gap: 8, fontSize: 13.5, color: "var(--text)" }}>
-          <Ic.book p={15} style={{ color: "var(--amber)", flexShrink: 0 }} />
-          Level <b>{eff.level}</b>, Semester <b>{eff.semester}</b>
-        </span>
-        <span className="mono" style={{ fontSize: 11, color: "var(--amber-2)", fontWeight: 700, display: "flex", alignItems: "center", gap: 3 }}>
-          SWITCH <Ic.chevR p={12} />
-        </span>
-      </button>
-
-      <input className="auth-input" style={{ marginTop: 14 }} value={query} placeholder="Search any topic - e.g. homeostasis, amino acids..." onChange={(e) => setQuery(e.target.value)} />
-      {q && (
-        <div className="card" style={{ marginTop: 10 }}>
-          {results.length === 0 ? (
-            <p style={{ color: "var(--text-2)", fontSize: 14, margin: 0 }}>No live topics match "{query}" yet. More arrive as they are built.</p>
-          ) : (
-            <div style={{ display: "flex", flexDirection: "column", gap: 8 }}>
-              {results.map((x) => (
-                <button key={x.cid + ":" + x.tid} className="card hover" style={{ textAlign: "left", padding: 12, display: "flex", justifyContent: "space-between", alignItems: "center", gap: 12 }} onClick={() => app.go("topic", { courseId: x.cid, topicId: x.tid })}>
-                  <span style={{ fontWeight: 650, fontSize: 14.5 }}>{x.title}</span>
-                  <span className="mono" style={{ fontSize: 11, color: "var(--text-3)", flexShrink: 0 }}>{x.course ? x.course.code : ""}</span>
-                </button>
-              ))}
-            </div>
-          )}
-        </div>
-      )}
-
-      {!q && bookmarks.length > 0 && (
-        <div className="card" style={{ marginTop: 14 }}>
-          <div className="eyebrow" style={{ marginBottom: 10 }}>Saved topics</div>
-          <div style={{ display: "flex", flexDirection: "column", gap: 8 }}>
-            {bookmarks.map((x) => (
-              <button key={x.cid + ":" + x.tid} className="card hover" style={{ textAlign: "left", padding: 12, display: "flex", justifyContent: "space-between", alignItems: "center", gap: 12 }} onClick={() => app.go("topic", { courseId: x.cid, topicId: x.tid })}>
-                <span style={{ fontWeight: 650, fontSize: 14.5, display: "flex", alignItems: "center", gap: 8 }}><Ic.star p={14} /> {x.title}</span>
-                <span className="mono" style={{ fontSize: 11, color: "var(--text-3)", flexShrink: 0 }}>{x.course ? x.course.code : ""}</span>
-              </button>
-            ))}
-          </div>
-        </div>
-      )}
-
-      <div className="card" style={{ marginTop: 16, marginBottom: 18 }}>
-        <div style={{ fontWeight: 650, fontSize: 14.5, marginBottom: 10 }}>Course code key</div>
-        <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(200px, 1fr))", gap: 8 }}>
-          {visibleCourses.map((c) => (
-            <div key={c.id} style={{ display: "flex", alignItems: "center", gap: 12, fontSize: 14 }}>
-              <span className="mono" style={{ color: "var(--amber-2)", fontWeight: 600, minWidth: 76 }}>{c.code}</span>
-              <span style={{ color: "var(--text)" }}>{c.name}</span>
-            </div>
-          ))}
-        </div>
-      </div>
-      <div className="grid g2">
-        {visibleCourses.map((c) => {
-          const count = (TOPICS[c.id] || []).length;
-          const live = builtInCourse(c.id);
-          const done = Object.keys(app.progress.completed || {}).filter((k) => k.startsWith(c.id + ":")).length;
-          // ring reflects progress through the topics that actually exist, not all 87
-          const prog = live ? Math.min(done / live, 1) : 0;
-          return (
-            <button className="card hover" key={c.id} style={{ textAlign: "left" }} onClick={() => app.go("course", { courseId: c.id })}>
-              <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start", marginBottom: 8 }}>
-                <span className="day-tag">{live ? `${Math.round(prog * 100)}%` : "SOON"}</span>
-                <Ring value={prog} size={38} stroke={4} />
-              </div>
-              <h3 style={{ fontSize: 16.5, margin: "0 0 3px" }}>{c.name}</h3>
-              <div className="ct-code">{c.code} · {count} topics</div>
-              <div style={{ fontSize: 12, color: "var(--text-3)", marginTop: 4 }}>
-  {live > 0 ? `${live * 18} min read` : "Coming soon"}
-</div>
-              <div style={{ marginTop: 12, fontSize: 12.5, color: live ? "var(--good)" : "var(--text-3)", fontWeight: 600 }} className="mono">{live ? `${live} TOPIC${live > 1 ? "S" : ""} LIVE` : "LESSONS ARRIVE WEEKLY"}</div>
-            </button>
-          );
-        })}
-      </div>
-    </div>
-  );
+  const stats = visibleCourses.map((c) => studyCourseStats(c, app.progress));
+  const q = query.trim().toLowerCase();
+  const match = (value) => String(value || "").toLowerCase().includes(q);
+  const results = q ? stats.flatMap((s) => s.topics.filter((t) => t.lesson && (match(t.lesson.title || t.title) || match(s.course.name) || match(s.course.code))).map((t) => ({ course: s.course, idx: t.idx, title: t.lesson.title || t.title }))) : [];
+  const bookmarks = (app.progress.bookmarks || []).map((k) => {
+    const [cid, tid] = String(k).split(":");
+    const idx = parseInt(tid, 10), lesson = contentFor(cid, idx), course = courseById(cid);
+    return lesson && course ? { course, idx, title: lesson.title } : null;
+  }).filter(Boolean);
+  const filtered = stats.filter((s) => {
+    if (q && !(match(s.course.name) || match(s.course.code) || s.topics.some((t) => match(t.title)))) return false;
+    if (filter === "active") return s.done > 0 && s.done < s.live;
+    if (filter === "done") return s.live > 0 && s.done === s.live;
+    if (filter === "new") return s.live > 0 && s.done === 0;
+    if (filter === "preview") return s.live === 0;
+    return true;
+  });
+  const totalLive = stats.reduce((n, s) => n + s.live, 0), totalDone = stats.reduce((n, s) => n + s.done, 0);
+  return <div className="view study-ui">
+    <header className="study-header"><div><h1>My courses</h1><p>{visibleCourses.length} courses · {totalDone} of {totalLive} ready topics completed</p></div>
+      <button type="button" className="study-switch" onClick={() => app.openLevelPicker()}><Ic.book p={17} /> Level {eff.level} · Semester {eff.semester} <Ic.chevR p={16} /></button>
+    </header>
+    <section className="card study-topic-head"><div className="study-section-head"><h2>Semester progress</h2><b className="study-course-code">{totalLive ? Math.round(totalDone / totalLive * 100) : 0}%</b></div><StudyMeter label="Semester progress" percent={totalLive ? totalDone / totalLive * 100 : 0} /><p className="study-meta">Progress reflects lessons currently available in your selected semester.</p></section>
+    <StudySearch query={query} setQuery={setQuery} label="Search courses and available topics" placeholder="Search course code, subject or topic..." />
+    {q && <section className="study-section"><div className="study-section-head"><h2>Matching lessons</h2><span className="study-meta">{results.length} found</span></div>
+      {results.length ? <div className="study-results">{results.map((x) => <StudyCourseResult key={x.course.id + ":" + x.idx} {...x} app={app} />)}</div> : <p className="study-empty">No matching ready lessons. Try a subject name or browse the course outlines below.</p>}
+    </section>}
+    {!q && !!bookmarks.length && <details className="card study-detail"><summary><span><Ic.star p={16} /> Saved topics ({bookmarks.length}) · all semesters</span><Ic.chevR p={17} /></summary><div className="study-results">{bookmarks.map((x) => <StudyCourseResult key={x.course.id + ":" + x.idx} {...x} app={app} saved />)}</div></details>}
+    <section className="study-section"><div className="study-section-head"><h2>Course library</h2><span className="study-meta">{filtered.length} of {stats.length}</span></div>
+      <StudyFilters label="Filter courses" value={filter} onChange={setFilter} items={[["all","All"],["active","In progress"],["new","Not started"],["done","Completed"],["preview","Coming soon"]]} />
+      {filtered.length ? <div className="study-course-grid">{filtered.map((s) => <StudyCourseCard stats={s} key={s.course.id} app={app} />)}</div> : <p className="study-empty">No courses match this filter. Choose All or try another search.</p>}
+    </section>
+  </div>;
 }
 
 /* ------------------------------- daily ---------------------------------- */
@@ -6644,7 +6607,7 @@ function SpotlightTour({ onDone, menuOpen, setMenuOpen }) {
     { selector: '[data-tour="nav-askai"]', title: "Ask ASCEND AI anything", body: "Stuck on a concept? Open Ask ASCEND AI to chat about any course - no topic needed, and your conversation is kept for you." },
     { selector: '[data-tour="nav-tools"]', title: "Study Tools, on demand", body: "Generate flashcards, mind maps, and flow diagrams for any topic here - type one in, or paste your own notes." },
     { selector: '[data-tour="nav-papers"]', title: "Drill real past questions", body: "Passco holds real past exam papers, broken into sets. Practice mode reveals answers instantly; Exam mode times you and reviews at the end." },
-    { selector: '[data-tour="quick-actions"]', title: "Jump back in fast", body: "These four buttons on Home get you straight to Continue studying, the Daily question, Passco, or Ranks." },
+    { selector: '[data-tour="quick-actions"]', title: "Jump back in fast", body: "These study tools open Passco, last-minute revision, your resources, and the leaderboard. Continue studying and the daily challenge are just above them." },
     { selector: "__install__", title: "Install ASCEND on your device", body: "Add ASCEND to your home screen so it opens like an app - faster, full-screen, and it still works when you're offline." }
   // Already running as the installed app (opened from the home screen icon)
   // - nothing to offer, so drop the step entirely.
@@ -12370,63 +12333,34 @@ function AskAIView({ app }) {
 }
 
 function HomeView({ app }) {
-  const jsDay = new Date().getDay();
-  // Which of the student's currently-visible courses is "today's" course,
-  // for both the Daily CBT and the weekday-question fallback below. Used to
-  // rotate through DAILY_COURSE_IDS - a course id list scoped to visible
-  // courses - not simply DAILY[jsDay].courseId, which was a fixed weekday
-  // map hardcoded to Level 100 Sem 2 course ids regardless of what level/
-  // semester is actually selected.
   const visList = visibleCoursesFor(app.progress);
-  // rotationDayIndex() (not jsDay) so lists longer than 7 courses - Level
-  // 100 Sem 1 (8) and Level 200 Sem 1 (11) - actually rotate through every
-  // course instead of only ever reaching the first 7. Must match DailyView's
-  // rotation exactly, or Home and the Daily tab would show two different
-  // "today" courses.
-  const dailyCourseId = visList.length ? visList[rotationDayIndex() % visList.length].id : DAILY[jsDay].courseId;
-  const todayCourse = courseById(dailyCourseId) || courseById(DAILY[jsDay].courseId);
+  const eff = effectiveLevelSemester(app.progress.level || 100, app.progress.semester || 1);
+  const stats = visList.map((c) => studyCourseStats(c, app.progress));
+  const totalLive = stats.reduce((n, s) => n + s.live, 0), totalDone = stats.reduce((n, s) => n + s.done, 0);
+  const dailyCourseId = visList.length ? visList[rotationDayIndex() % visList.length].id : DAILY[new Date().getDay()].courseId;
+  const todayCourse = courseById(dailyCourseId);
   const tk = todayKey();
-  const doneToday = app.progress.dailyDone?.[tk];
-  const r = rankOf(app.progress.xp);
-  // Scoped to visible courses only - was Object.keys(CONTENT) globally,
-  // meaning the "Jump back in" card could suggest continuing a course from
-  // a completely different level/semester than the one currently selected.
-  // All authored notes happen to be Level 100 Sem 2 today, so a student on
-  // any other level now correctly gets no suggestion here (falls through to
-  // resumeTopic below) instead of a wrong one.
+  const doneToday = !!app.progress.dailyDone?.[tk];
+  const r = rankOf(app.progress.xp || 0);
+  const rankPercent = r.next ? Math.max(0, Math.min(100, ((app.progress.xp || 0) - r.min) / (r.next.min - r.min) * 100)) : 100;
   const visibleIds = new Set(visList.map((c) => c.id));
-  const builtKeys = Object.keys(CONTENT).filter((k) => visibleIds.has(k.split(":")[0]));
-  const nextKey = builtKeys.find((k) => !app.progress.completed?.[k]) || builtKeys[builtKeys.length - 1] || null;
-  const nt = nextKey ? CONTENT[nextKey] : null;
-  const ntCourse = nt ? courseById(nt.courseId) : null;
-  // "Jump back in" should resume the LAST topic the student actually opened,
-  // not the next unstarted one. Fall back to the next topic if they haven't
-  // opened any topic yet this session.
-  const resumeTopic = (app.lastTopic && contentFor(app.lastTopic.courseId, app.lastTopic.topicId)) || nt;
-  const resumeCourse = resumeTopic ? courseById(resumeTopic.courseId) : null;
+  const nextStats = stats.find((s) => s.done < s.live) || stats.find((s) => s.live);
+  const last = app.lastTopic;
+  const resumeLesson = last && visibleIds.has(last.courseId) ? contentFor(last.courseId, last.topicId) : null;
+  const resume = resumeLesson ? { course: courseById(last.courseId), idx: last.topicId, title: resumeLesson.title, lesson: resumeLesson } :
+    nextStats?.next ? { course: nextStats.course, ...nextStats.next } : null;
+  const goResume = () => resume ? app.go("topic", { courseId: resume.course.id, topicId: resume.idx }) : app.go("courses");
 
-  // Today's ring: how far into today's 5-question daily set the student is.
-  // Read live from the same localStorage key the daily CBT itself writes
-  // to, so the ring fills in real time as they answer - and stays at 0/5
-  // instead of guessing if they haven't opened today's set yet. This is the
-  // "one unfinished thing" that's meant to keep pulling them back, the way
-  // Apple's Activity rings do - one clear number, not ten metrics.
   const dailyProgress = (() => {
     if (doneToday) return { answered: 5, total: 5 };
     try {
-      const saved = JSON.parse(localStorage.getItem("ascend_daily_cbt:" + app.accountId + ":" + todayKey()) || "null");
-      if (saved && saved.tk === tk && Array.isArray(saved.answers)) {
-        const answered = saved.answers.filter((a) => a !== null).length;
-        return { answered, total: saved.answers.length || 5 };
+      const saved = JSON.parse(localStorage.getItem("ascend_daily_cbt:" + app.accountId + ":" + tk) || "null");
+      if (saved && saved.tk === tk && Array.isArray(saved.answers) && saved.answers.length) {
+        return { answered: saved.answers.filter((a) => a !== null && a !== undefined).length, total: saved.answers.length };
       }
     } catch {}
     return { answered: 0, total: 5 };
   })();
-  const ringValue = dailyProgress.total ? dailyProgress.answered / dailyProgress.total : 0;
-
-  // One-off streak event banner (freeze used / freeze earned / comeback
-  // bonus), set by recordDaily right after today's daily set is submitted.
-  // Read once and cleared, same pattern as the xpChange toast elsewhere.
   const [streakEvent, setStreakEvent] = useState(null);
   useEffect(() => {
     try {
@@ -12438,80 +12372,41 @@ function HomeView({ app }) {
     } catch {}
   }, []);
   const freezesAvailable = app.progress.streakFreezes || 0;
-
+  const name = String(app.progress.name || "").trim().split(/\s+/)[0] || "student";
+  const mq = motivationForToday();
+  const featured = stats.filter((s) => s.live > 0).sort((a, b) => (a.percent === 100) - (b.percent === 100) || b.done - a.done).slice(0, 4);
+  const shownCourses = featured.length ? featured : stats.slice(0, 4);
+  const actions = [
+    { name: "Passco", detail: "Past questions", icon: Ic.file, route: "papers" },
+    { name: "LAMLA", detail: "Last-minute revision", icon: Ic.clock, route: "lamla" },
+    { name: "Resources", detail: "Study your own notes", icon: Ic.book, route: "resources" },
+    { name: "Ranks", detail: "Leaderboard", icon: Ic.trophy, route: "ranks" },
+  ];
   return (
-    <div className="view home-view">
-      <div className="hero" style={{ 
-  position: "relative", 
-  overflow: "hidden", 
-  border: "1px solid var(--line)", 
-  borderRadius: "clamp(14px, 2vw, 20px)", 
-  padding: "clamp(24px, 4vw, 34px) clamp(20px, 3vw, 30px)",
-  minHeight: "clamp(150px, 25vh, 220px)"
-}}>
-  <svg className="ridge" viewBox="0 0 600 220" preserveAspectRatio="none" aria-hidden style={{ 
-    position: "absolute", 
-    inset: 0, 
-    width: "100%", 
-    height: "100%", 
-    pointerEvents: "none", 
-    opacity: "clamp(0.3, 0.6, 0.8)"
-  }}>
-    <defs>
-      <radialGradient id="glow" cx="82%" cy="12%" r="55%">
-        <stop offset="0%" stopColor="rgba(245,185,63,.20)" />
-        <stop offset="100%" stopColor="rgba(245,185,63,0)" />
-      </radialGradient>
-      <radialGradient id="glowBlue" cx="8%" cy="95%" r="45%">
-        <stop offset="0%" stopColor="rgba(90,169,255,.10)" />
-        <stop offset="100%" stopColor="rgba(90,169,255,0)" />
-      </radialGradient>
-      <linearGradient id="rl" x1="0" y1="0" x2="1" y2="0">
-        <stop offset="0%" stopColor="rgba(157,175,201,.12)" />
-        <stop offset="100%" stopColor="rgba(245,185,63,.5)" />
-      </linearGradient>
-    </defs>
-    <rect width="600" height="220" fill="url(#glow)" />
-    <rect width="600" height="220" fill="url(#glowBlue)" />
-    <polyline points="0,210 80,185 150,195 230,150 310,160 380,105 460,75 600,25" fill="none" stroke="url(#rl)" strokeWidth="clamp(1.8, 2.5, 3)" />
-    <circle cx="600" cy="25" r="clamp(3, 4.5, 6)" fill="var(--amber)" />
-  </svg>
-  <div style={{ position: "relative", zIndex: 1 }}>
-    <div className="eyebrow" style={{ 
-      color: "var(--amber)", 
-      fontSize: "clamp(9px, 1.2vw, 11px)",
-      letterSpacing: "0.2em",
-      fontWeight: 600,
-      textTransform: "uppercase"
-    }}>ASCEND</div>
-    <h1 className="hero-h hero-headline-anim" style={{ 
-      fontSize: "clamp(22px, 4.6vw, 38px)", 
-      maxWidth: "clamp(12ch, 16ch, 20ch)", 
-      fontWeight: 800, 
-      letterSpacing: "-0.03em",
-      margin: "clamp(4px, 1vh, 10px) 0",
-      color: "var(--text)",
-      lineHeight: 1.1
-    }}>Understand the <span className="hl hero-headline-glow" style={{ color: "var(--amber)" }}>mechanism</span>, and recall takes care of itself.</h1>
-    <p className="hero-p" style={{ 
-      color: "var(--text-2)", 
-      maxWidth: "clamp(35ch, 52ch, 60ch)", 
-      marginTop: "clamp(6px, 1.5vh, 14px)", 
-      fontSize: "clamp(13.5px, 1.3vw, 16px)", 
-      lineHeight: 1.6,
-      fontWeight: 400
-    }}>Built by Prince, Ansah, Jeffery and Dacosta so every student rises together.</p>
-  </div>
-</div>
-
-      <SemesterExamCountdown />
-
-{streakEvent && (
+    <div className="view home-view study-ui">
+      <header className="study-header">
+        <div><h1>Welcome, {name}.</h1><p>Your study dashboard</p></div>
+        <button type="button" className="study-switch" onClick={() => app.openLevelPicker()}><Ic.book p={17} /> Level {eff.level} · Semester {eff.semester}<Ic.chevR p={15} /></button>
+      </header>
+      <div className="study-top-grid">
+        <section className="card study-welcome">
+          <div><div className="study-label">YOUR NEXT STEP</div><h2>{resume ? (resumeLesson ? "Pick up where you left off." : "Keep moving forward.") : "Start your study journey."}</h2><p>{resume ? "One focused lesson today brings you closer to your goal." : "Explore the course outlines and available study materials."}</p></div>
+          {resume && <div className="study-resume"><span className="study-course-code">{resume.course.code} · {resume.course.name}</span><strong>{resume.title || resume.lesson.title}</strong><span className="study-meta">Lesson · AI tutor · {(resume.lesson.mcqs || []).length} MCQs</span></div>}
+          <div className="study-actions"><button className="btn btn-a" onClick={goResume}>{resume ? "Continue studying" : "Browse courses"} <Ic.chevR p={17} /></button>{resume && <button className="btn btn-g" onClick={() => app.go("courses")}>All courses</button>}</div>
+        </section>
+        <SemesterExamCountdown />
+      </div>
+      <div className="study-metrics">
+        <button className="card hover study-metric" data-tour="cal-streak" onClick={() => app.go("daily")}><span className="study-metric-label"><Ic.flame p={16} /> Study streak</span><span className="study-metric-value"><AnimatedCounter value={app.progress.streak || 0} /> days</span><span className="study-meta">{doneToday ? "Logged today" : "Keep it going"}{app.progress.lifetimeStreak > 0 ? " · Lifetime " + app.progress.lifetimeStreak : ""}</span></button>
+        <button className="card hover study-metric" data-tour="xp" onClick={() => app.go("ranks")}><span className="study-metric-label"><Ic.trophy p={16} /> Total XP</span><span className="study-metric-value"><AnimatedCounter value={app.progress.xp || 0} /></span><StudyMeter label="Rank progress" percent={rankPercent} /><span className="study-meta">{r.name}</span></button>
+        <button className="card hover study-metric" onClick={() => app.go("courses")}><span className="study-metric-label"><Ic.book p={16} /> Ready topics</span><span className="study-metric-value">{totalDone}/{totalLive}</span><StudyMeter label="Semester completion" percent={totalLive ? totalDone / totalLive * 100 : 0} /><span className="study-meta">{visList.length} courses · completed</span></button>
+      </div>
+      {streakEvent && (
         <div className="card" style={{
-          marginTop: 16, display: "flex", alignItems: "center", gap: 12,
+          display: "flex", alignItems: "center", gap: 12,
           borderLeft: `3px solid ${streakEvent.type === "comeback" ? "var(--amber)" : "var(--live)"}`,
         }}>
-          <div style={{ flexShrink: 0, width: 34, height: 34, borderRadius: 10, background: streakEvent.type === "comeback" ? "var(--amber-dim)" : "rgba(46,155,255,.15)", color: streakEvent.type === "comeback" ? "var(--amber)" : "var(--live)", display: "flex", alignItems: "center", justifyContent: "center" }}>
+          <div style={{ flexShrink: 0, width: 34, height: 34, borderRadius: 10, background: streakEvent.type === "comeback" ? "var(--amber-dim)" : "var(--live-dim)", color: streakEvent.type === "comeback" ? "var(--amber)" : "var(--live)", display: "flex", alignItems: "center", justifyContent: "center" }}>
             {streakEvent.type === "comeback" ? <Ic.flame p={18} /> : <Ic.snow p={18} />}
           </div>
           <div>
@@ -12536,236 +12431,46 @@ function HomeView({ app }) {
           </div>
         </div>
       )}
-
-      <div className="card" style={{ marginTop: 16, display: "flex", alignItems: "center", gap: 16 }}>
-        <div style={{ position: "relative", flexShrink: 0 }}>
-          <Ring value={ringValue} size={58} stroke={6} color={doneToday ? "#3B82F6" : "var(--amber)"} />
-          <div style={{ position: "absolute", inset: 0, display: "flex", alignItems: "center", justifyContent: "center" }}>
-            {doneToday ? <Ic.check p={20} style={{ color: "#3B82F6" }} /> : <span className="mono" style={{ fontSize: 13, fontWeight: 700 }}>{dailyProgress.answered}/{dailyProgress.total}</span>}
+      <section className="study-section">
+        <div className="study-section-head"><h2>Today's study plan</h2></div>
+        <div className="card study-daily">
+          <div className="study-ring"><Ring value={dailyProgress.answered / dailyProgress.total} size={60} stroke={6} color={doneToday ? "var(--live)" : "var(--amber)"} /><span>{doneToday ? <Ic.check p={21} style={{ color: "var(--live)" }} /> : dailyProgress.answered + "/" + dailyProgress.total}</span></div>
+          <div><h3 style={{ fontSize: 16 }}>{doneToday ? "Daily challenge complete" : "Daily challenge"}</h3>
+            <p className="study-meta" style={{ marginTop: 4 }}>{todayCourse?.name || "Daily CBT"} · {doneToday ? "Come back tomorrow." : dailyProgress.total - dailyProgress.answered + " questions left"}</p>
+            {!!freezesAvailable && <p className="study-meta" style={{ marginTop: 5, color: "var(--live)" }}><Ic.snow p={13} /> {freezesAvailable} streak freeze{freezesAvailable === 1 ? "" : "s"} banked</p>}
           </div>
+          <button className={"btn " + (doneToday ? "btn-g" : "btn-a")} onClick={() => app.go("daily")}>{doneToday ? "View daily" : dailyProgress.answered ? "Continue" : "Start CBT"}</button>
         </div>
-        <div style={{ flex: 1, minWidth: 0 }}>
-          <div style={{ fontWeight: 700, fontSize: 15 }}>{doneToday ? "Today's goal complete" : "Today's goal"}</div>
-          <div style={{ color: "var(--text-2)", fontSize: 13, marginTop: 2 }}>
-            {doneToday
-              ? "Come back tomorrow to keep the ring going."
-              : `${dailyProgress.total - dailyProgress.answered} question${dailyProgress.total - dailyProgress.answered === 1 ? "" : "s"} left in today's set.`}
-          </div>
-          {freezesAvailable > 0 && (
-            <div style={{ display: "flex", alignItems: "center", gap: 5, marginTop: 6, color: "var(--live)", fontSize: 12, fontWeight: 600 }}>
-              <Ic.snow p={13} />
-              <span>{freezesAvailable} streak freeze{freezesAvailable === 1 ? "" : "s"} banked</span>
-            </div>
-          )}
+        <div className="study-two study-widgets"><ReviewDueCard app={app} /><WeakTopicCard app={app} /></div>
+      </section>
+      <section className="study-section" data-tour="quick-actions">
+        <div className="study-section-head"><h2>Study tools</h2></div>
+        <div className="study-quick-grid">{actions.map(({name,detail,icon:Icon,route}) => <button type="button" className="card hover study-quick" key={route} onClick={() => app.go(route)}><span className="study-icon"><Icon p={20} /></span><span><strong>{name}</strong><small>{detail}</small></span></button>)}</div>
+      </section>
+      <section className="study-section">
+        <div className="study-section-head"><div><h2>Your courses</h2><p>Track progress through available lessons.</p></div><button className="study-link" onClick={() => app.go("courses")}>View all <Ic.chevR p={15} /></button></div>
+        {shownCourses.length ? <div className="study-course-grid">{shownCourses.map((s) => <StudyCourseCard stats={s} app={app} key={s.course.id} />)}</div> : <p className="study-empty">No courses available for this semester.</p>}
+      </section>
+      <section className="study-section">
+        <div className="study-section-head"><h2>Activity & community</h2></div>
+        <div className="study-widgets"><CommunityPulseCard app={app} /></div>
+        <div className="study-two study-widgets"><DuoStreakCard app={app} /><WeeklyRecapCard app={app} /></div>
+        <HallOfFameStrip app={app} />
+        <details className="card study-detail"><summary>Study calendar <Ic.chevR p={18} /></summary><div><StudyCalendar progress={app.progress} /></div></details>
+        <div className="card" style={{ borderLeft: "3px solid var(--amber)" }}><span className="study-course-code">Daily fuel</span><p style={{ marginTop: 5, fontWeight: 600 }}>"{mq.q}"</p><p className="study-meta" style={{ marginTop: 5 }}>— {mq.a}</p></div>
+      </section>
+      <details className="card study-detail">
+        <summary>Account settings <Ic.chevR p={18} /></summary>
+        <div className="study-section">
+          <div className="study-section-head"><div><strong>{app.progress.name}</strong><p>Username shown on your leaderboard profile.</p></div><button className="btn btn-g" onClick={() => app.setName && app.setName()}>Change name</button></div>
+          {app.supaUid && <AccountPasswordPanel key={app.supaUid} uid={app.supaUid} />}
         </div>
-        {!doneToday && (
-          <button className="btn btn-a" style={{ flexShrink: 0, padding: "9px 16px", fontSize: 13.5 }} onClick={() => app.go("daily")}>
-            {dailyProgress.answered > 0 ? "Continue" : "Start"}
-          </button>
-        )}
-      </div>
-
-      <div className="grid g4 home-rise" data-tour="quick-actions" style={{ marginTop: 16, display: "grid", gridTemplateColumns: "repeat(4, minmax(0, 1fr))", gap: 10, animationDelay: "0.05s" }}>
-        {/* FIX: the shared .card class sets overflow:hidden (needed elsewhere
-            to clip other card content), and these buttons had no minHeight -
-            at Normal text size a one-line label like "Continue" fits inside
-            the box's natural height so this never showed up. At the Small
-            and Large text sizes (the "T" toggle) longer labels like "Daily
-            question" wrap onto a 2nd line, but the box's height was still
-            only ever sized for the shortest label in the row (grid stretches
-            all 4 to match each other) - so overflow:hidden silently cropped
-            the wrapped second line instead of visibly overflowing. Giving
-            every button a fixed minHeight tall enough for icon + 2 lines of
-            label, and switching to overflow:visible, means the label always
-            has room regardless of which text size is active. */}
-        <button aria-label="Continue where you left off" className="card hover" style={{ textAlign: "center", padding: "14px 6px", minWidth: 0, minHeight: 92, overflow: "visible", display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", color: "var(--teal)" }} onClick={() => resumeTopic && resumeCourse ? app.go("topic", { courseId: resumeTopic.courseId, topicId: resumeTopic.topicIndex }) : app.go("courses")}>
-          <Ic.target p={20} />
-          <div style={{ fontSize: 12, fontWeight: 600, marginTop: 6, overflowWrap: "break-word", color: "var(--text)" }}>Continue</div>
-        </button>
-        <button aria-label="Daily question" className="card hover" style={{ textAlign: "center", padding: "14px 6px", minWidth: 0, minHeight: 92, overflow: "visible", display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", color: "var(--violet)" }} onClick={() => app.go("daily")}>
-          <Ic.flame p={20} />
-          <div style={{ fontSize: 12, fontWeight: 600, marginTop: 6, overflowWrap: "break-word", color: "var(--text)" }}>Daily question</div>
-        </button>
-        <button aria-label="Passco past questions" className="card hover" style={{ textAlign: "center", padding: "14px 6px", minWidth: 0, minHeight: 92, overflow: "visible", display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", color: "var(--violet)" }} onClick={() => app.go("papers")}>
-          <Ic.file p={20} />
-          <div style={{ fontSize: 12, fontWeight: 600, marginTop: 6, overflowWrap: "break-word", color: "var(--text)" }}>Passco</div>
-        </button>
-        <button aria-label="Ranks and leaderboard" className="card hover" style={{ textAlign: "center", padding: "14px 6px", minWidth: 0, minHeight: 92, overflow: "visible", display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", color: "var(--rose)" }} onClick={() => app.go("ranks")}>
-          <Ic.trophy p={20} />
-          <div style={{ fontSize: 12, fontWeight: 600, marginTop: 6, overflowWrap: "break-word", color: "var(--text)" }}>Ranks</div>
-        </button>
-      </div>
-
-      <div className="home-rise" style={{ animationDelay: "0.10s" }}><CommunityPulseCard app={app} /></div>
-
-      <div className="home-rise" style={{ animationDelay: "0.12s" }}><ReviewDueCard app={app} /></div>
-
-      <div className="home-rise" style={{ animationDelay: "0.14s" }}><WeakTopicCard app={app} /></div>
-
-      <div className="home-rise" style={{ animationDelay: "0.15s" }}><DuoStreakCard app={app} /></div>
-
-      <div className="home-rise" style={{ animationDelay: "0.20s" }}><WeeklyRecapCard app={app} /></div>
-
-      <div className="home-rise" style={{ animationDelay: "0.25s" }}>
-      {(() => {
-        const mq = motivationForToday();
-        return (
-          <div className="card" style={{ marginTop: 16, borderLeft: "3px solid var(--amber)", display: "flex", gap: 12, alignItems: "flex-start" }}>
-            <div style={{ flexShrink: 0, width: 34, height: 34, borderRadius: 10, background: "var(--amber-dim)", color: "var(--amber)", display: "flex", alignItems: "center", justifyContent: "center", marginTop: 2 }}><Ic.flame p={18} /></div>
-            <div>
-              <div className="eyebrow" style={{ color: "var(--amber)", marginBottom: 5 }}>Daily fuel</div>
-              <div style={{ fontSize: 15, lineHeight: 1.6, fontWeight: 550 }}>"{mq.q}"</div>
-              <div style={{ color: "var(--text-3)", fontSize: 12.5, marginTop: 6 }}>— {mq.a}</div>
-            </div>
-          </div>
-        );
-      })()}
-      </div>
-
-      {/* Examination countdown now appears below the welcome hero. */}
-
-      <div className="home-rise" style={{ animationDelay: "0.35s" }}><StudyCalendar progress={app.progress} /></div>
-
-      <div className="grid g3" style={{ marginTop: 16 }}>
-        <div className="card">
-          <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between" }}>
-            <span className="chip streakchip"><Ic.flame p={16} style={app.progress.streak > 0 ? { animation: "badgePulse 2.1s ease-in-out infinite" } : undefined} /><span className="val"><AnimatedCounter value={app.progress.streak} /></span></span>
-            <span className="eyebrow">Streak</span>
-          </div>
-          <div style={{ marginTop: 12, fontSize: 14, color: "var(--text-2)" }}>{doneToday ? "Logged today." : "Answer today's question."}</div>
-          {app.progress.lifetimeStreak > 0 && (
-            <div className="mono" style={{ marginTop: 6, fontSize: 11.5, color: "var(--text-3)" }}>Lifetime: {app.progress.lifetimeStreak}</div>
-          )}
-        </div>
-        <div className="card">
-          <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between" }}>
-            <span className="mono" style={{ fontWeight: 700, fontSize: 20, color: r.c }}><AnimatedCounter value={app.progress.xp} /></span>
-            <span className="eyebrow">XP · {r.name}</span>
-          </div>
-          <div className="bar" style={{ marginTop: 14 }}><i style={{ width: (r.next ? Math.min((app.progress.xp - r.min) / (r.next.min - r.min), 1) : 1) * 100 + "%", background: r.c }} /></div>
-        </div>
-        <div className="card">
-          <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between" }}>
-            <Ic.book p={20} /><span className="eyebrow">Courses</span>
-          </div>
-          <div style={{ marginTop: 12, fontSize: 14, color: "var(--text-2)" }}>{numberWord(visibleCoursesFor(app.progress).length)} course{visibleCoursesFor(app.progress).length === 1 ? "" : "s"} · {totalBuiltFor(app.progress)} topics live</div>
-        </div>
-      </div>
-      <HallOfFameStrip app={app} />
-      <button className="card card-feature hover" style={{ width: "100%", textAlign: "left", marginTop: 16 }} onClick={() => app.go("daily")}>
-        <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: 14 }}>
-          <div>
-            <div className="eyebrow" style={{ color: "var(--amber)" }}>Today · {todayCourse.day}</div>
-            <div style={{ fontWeight: 700, fontSize: 17, margin: "6px 0 2px" }}>{doneToday ? "Streak logged" : `${todayCourse.name} daily question`}</div>
-            <div style={{ color: "var(--text-2)", fontSize: 14 }}>{doneToday ? "See the weekly rotation." : "One question. Do not break the chain."}</div>
-          </div>
-          <div style={{ width: 44, height: 44, borderRadius: 12, background: "var(--amber-dim)", color: "var(--amber)", display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0 }}><Ic.flame p={22} /></div>
-        </div>
-      </button>
-      <div className="grid g2" style={{ marginTop: 12 }}>
-        <button className="card hover" style={{ textAlign: "left" }} onClick={() => app.go("lamla")}>
-          <div className="eyebrow" style={{ color: "var(--amber)" }}>LAMLA · last-minute rescue</div>
-          <div style={{ fontWeight: 700, fontSize: 16, margin: "6px 0 2px" }}>Exam in a few hours?</div>
-          <div style={{ color: "var(--text-2)", fontSize: 14 }}>Get a cram sheet of what is most likely on the paper.</div>
-        </button>
-        <button className="card hover" style={{ textAlign: "left" }} onClick={() => app.go("resources")}>
-          <div className="eyebrow" style={{ color: "var(--amber)" }}>Resources</div>
-          <div style={{ fontWeight: 700, fontSize: 16, margin: "6px 0 2px" }}>Bring your own notes</div>
-          <div style={{ color: "var(--text-2)", fontSize: 14 }}>Turn any study material into a Socratic lesson.</div>
-        </button>
-      </div>
-      <div className="eyebrow" style={{ margin: "26px 0 12px" }}>Jump back in</div>
-      {resumeTopic && resumeCourse ? (
-        <button className="card hover" style={{ width: "100%", textAlign: "left" }} onClick={() => app.go("topic", { courseId: resumeTopic.courseId, topicId: resumeTopic.topicIndex })}>
-          <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: 14 }}>
-            <div>
-              <div className="mono" style={{ fontSize: 11, color: "var(--amber)" }}>{resumeCourse.name.toUpperCase()} · TOPIC {String(resumeTopic.topicIndex + 1).padStart(2, "0")}</div>
-              <div style={{ fontWeight: 650, fontSize: 16, margin: "4px 0 2px" }}>{resumeTopic.title}</div>
-              <div style={{ color: "var(--text-3)", fontSize: 13 }}>Lesson · AI tutor · {(resumeTopic.mcqs || []).length} MCQs</div>
-            </div>
-            <Ic.chevR p={22} />
-          </div>
-        </button>
-      ) : (
-        <div className="card">
-          <div style={{ fontWeight: 650, fontSize: 16 }}>Content is on the way</div>
-          <div style={{ color: "var(--text-3)", fontSize: 13, marginTop: 4 }}>Topics are being built one by one. Browse the full course maps under Courses.</div>
-        </div>
-      )}
-      {/* CHANGE USERNAME - Matches website color scheme */}
-<div className="card" style={{ 
-  marginTop: 16, 
-  display: "flex", 
-  justifyContent: "space-between", 
-  alignItems: "center", 
-  gap: 16, 
-  flexWrap: "wrap",
-  background: "var(--bg-2)",
-  border: "1px solid var(--line)",
-  borderRadius: "var(--r)",
-  padding: "20px"
-}}>
-  <div>
-    <div style={{ display: "flex", alignItems: "center", gap: 8 }}>
-      <span style={{ fontWeight: 600, fontSize: 15, color: "var(--text)" }}>Username: <span style={{ color: "var(--amber)", fontWeight: 700 }}>{app.progress.name}</span></span>
+      </details>
+      <footer className="study-footer">Built by Prince, Ansah, Jeffery and Dacosta.<br />Built for students. No gatekeeping.<br /><button className="study-link" onClick={() => { if (window.confirm("View student feedback? (Admin only)")) app.go("viewfeedback"); }}>View feedback</button></footer>
     </div>
-    <div style={{ color: "var(--text-3)", fontSize: 13, marginTop: 2 }}>
-      This is how others see you on the leaderboard.
-    </div>
-  </div>
-  <button 
-    className="btn btn-a" 
-    style={{
-      background: "var(--amber)",
-      color: "#1B1405",
-      fontWeight: 650,
-      padding: "10px 18px",
-      borderRadius: "11px",
-      border: "none",
-      cursor: "pointer",
-      transition: "filter 0.15s, transform 0.12s"
-    }}
-    onMouseEnter={(e) => { e.target.style.filter = "brightness(1.06)"; }}
-    onMouseLeave={(e) => { e.target.style.filter = "brightness(1)"; }}
-    onClick={() => {
-      app.setName && app.setName();
-    }}
-  >
-    Change name
-  </button>
-</div>
-
-{app.supaUid && <AccountPasswordPanel key={app.supaUid} uid={app.supaUid} />}
-
-<div className="card card-feature" style={{ marginTop: 26, textAlign: "center" }}>
-  <div className="eyebrow" style={{ color: "var(--amber)", marginBottom: 10 }}>Built by the ASCEND team</div>
-  <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "center", gap: 8 }}>
-    {["Prince", "Ansah", "Jeffery", "Dacosta"].map((n) => (
-      <span key={n} style={{ display: "inline-flex", alignItems: "center", gap: 8, background: "var(--bg-3)", border: "1px solid var(--line)", borderRadius: 999, padding: "8px 14px", fontSize: 14, fontWeight: 600 }}>
-        <span style={{ width: 24, height: 24, borderRadius: "50%", background: "var(--amber-dim)", color: "var(--amber-2)", display: "inline-flex", alignItems: "center", justifyContent: "center", fontSize: 12, fontWeight: 750 }}>{n[0]}</span>
-        {n}
-      </span>
-    ))}
-  </div>
-  <div style={{ color: "var(--text-3)", fontSize: 12.5, marginTop: 12, lineHeight: 1.6 }}>Built for students. No gatekeeping.</div>
-  
-  {/* Admin-only feedback link */}
-  <div style={{ marginTop: 10, opacity: 0.3 }}>
-    <button 
-      style={{ background: "none", border: "none", color: "var(--text-3)", fontSize: 10, cursor: "pointer", textDecoration: "underline" }}
-      onClick={() => { 
-        if (window.confirm('View student feedback? (Admin only)')) { 
-          app.go("viewfeedback"); 
-        } 
-      }}
-    >
-      view feedback
-    </button>
-  </div>
-</div>
-</div>
   );
 }
+
 /* ------------------------------- auth ----------------------------------- */
 // Any username starting with "test" or "demo" is treated as a throwaway
 // testing account and NEVER gets published to the real class leaderboard
@@ -15908,7 +15613,7 @@ export default function App() {
 
   if (!loaded) return (
     <div className={rootCls}>
-      <style>{CSS}</style>
+      <style>{CSS + dashboardStyles}</style>
       <div style={{ display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", gap: 20, minHeight: "100vh" }}>
         <Wordmark hero />
         <div className="loader-orbit" />
@@ -15919,7 +15624,7 @@ export default function App() {
 
   if (!auth) return (
   <div className={rootCls}>
-    <style>{CSS}</style>
+    <style>{CSS + dashboardStyles}</style>
 
     <SeasonalExperience />
 
@@ -16068,7 +15773,7 @@ export default function App() {
 
   return (
     <div className={rootCls}>
-      <style>{CSS}</style>
+      <style>{CSS + dashboardStyles}</style>
       <style>{`@keyframes rankUpPop{0%{transform:scale(.75);opacity:0}60%{transform:scale(1.04);opacity:1}100%{transform:scale(1)}}`}</style>
       <style>{`@keyframes updateToastIn{0%{transform:translateY(-16px);opacity:0}100%{transform:translateY(0);opacity:1}}`}</style>
       <style>{`@keyframes ascendBounceDown { 0%,100% { transform: translateY(0); } 50% { transform: translateY(6px); } } @keyframes ascendBounceUp { 0%,100% { transform: translateY(0) rotate(180deg); } 50% { transform: translateY(-6px) rotate(180deg); } }`}</style>
