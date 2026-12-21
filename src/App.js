@@ -1687,6 +1687,8 @@ const TOPICS = {
     "Pentose Phosphate Pathway", "Gluconeogenesis", "Glycogenesis", "Glycogenolysis"
   ],
   bio: [
+    "Elemental Composition of Living Cells", "Atomic Structure and Periodic Properties",
+    "Chemical Bonding I: Formation, Types, and Hybridization",
     "Isomerism", "Hemiacetals, Hemiketals, Acetals, Ketals", "Carbohydrates", "Amino Acids",
     "Proteins", "Enzymes", "Enzyme Inhibition", "Lipids", "Nucleic Acids"
   ],
@@ -16236,4 +16238,4 @@ export default function App() {
       )}
     </div>
   );
-} 
+}
