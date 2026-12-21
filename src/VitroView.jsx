@@ -3740,6 +3740,8 @@ function VitroTubeBench({ script, courseId, app, onComplete, onLeave }) {
   // phase: rack → picked → labelling → filling → sealing →
   //        loading → spinning → interpret → results
   const [phase, setPhase] = useState("rack");
+  const completedAttemptRef = useRef(false);
+  const [xpReward,setXpReward] = useState(null);
   const [pickedTube, setPickedTube] = useState(null);
   const [wrongFeedback, setWrongFeedback] = useState(null);
   const [analyserRan, setAnalyserRan] = useState(false);
@@ -4122,13 +4124,15 @@ function VitroTubeBench({ script, courseId, app, onComplete, onLeave }) {
   };
 
   const goToResults = () => {
+    if (completedAttemptRef.current) return;
+    completedAttemptRef.current = true;
     setPhase("results");
     // Report the finished attempt upward, once. The parent folds
     // it into progress and persists. This is the only place
     // VitroTubeBench talks to the outside world — everything
     // else is internal state.
     if (typeof onComplete === "function") {
-      onComplete(script.id, competency);
+      setXpReward(Number(onComplete(script.id, competency)) || 0);
     }
   };
 
@@ -4142,6 +4146,8 @@ function VitroTubeBench({ script, courseId, app, onComplete, onLeave }) {
   };
 
   const resetBench = () => {
+    completedAttemptRef.current = false;
+    setXpReward(null);
     setPhase("rack");
     setPickedTube(null);
     setWrongFeedback(null);
@@ -5123,6 +5129,7 @@ function VitroTubeBench({ script, courseId, app, onComplete, onLeave }) {
               }}
             >
               Each competency is assessed independently.
+              {xpReward !== null && <div role="status" style={{marginTop:8,color:"var(--amber-2)",fontWeight:650}}>{xpReward > 0 ? `+${xpReward} XP reward for newly demonstrated competencies` : "No new competency XP this attempt."}</div>}
             </div>
 
             {(() => {
@@ -5545,7 +5552,7 @@ function VitroPracticalPlaceholder({ practicalTitle, courseId, app }) {
               app &&
               typeof app.recordVitroAttempt === "function"
             ) {
-              app.recordVitroAttempt(scriptId, competencyMap);
+              return app.recordVitroAttempt(scriptId, competencyMap);
             }
           }}
           onLeave={() => setLeaving(true)}

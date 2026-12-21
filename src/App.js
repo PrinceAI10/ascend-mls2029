@@ -5,6 +5,7 @@ import React, { useState, useEffect, useRef, useCallback, useMemo } from "react"
 import { createPortal } from "react-dom";
 import SeasonalExperience from "./SeasonalExperience";
 import { supabase } from "./supabaseClient";
+import { createProgressSync, newAttemptId, readingAwardId, xpNumber } from "./progressSync";
 // NOTE: tesseract.js (~10MB incl. wasm/OCR language model) is intentionally
 // NOT imported here. It used to be a static top-level import, which meant
 // every single app load downloaded and parsed the full OCR engine even
@@ -3283,79 +3284,13 @@ const store = {
    network or Supabase is unavailable, it returns a safe default and the app
    keeps working on local data rather than crashing.
 ============================================================================ */
+const progressSync = createProgressSync(supabase);
 const db = {
   // the id of the signed-in user, or null
   async uid() {
     try {
       const { data } = await supabase.auth.getUser();
       return data && data.user ? data.user.id : null;
-    } catch { return null; }
-  },
-
-  // Publish a username/password (local) user's standing to the cloud leaderboard.
-  // They have no Supabase auth account, so we give them a stable synthetic id
-  // derived from their username. This lets EVERYONE - Google or username - appear
-  // on the same class-wide leaderboard that everyone reads.
-  async publishLocalUser(username, xp, streak) {
-    try {
-      const clean = String(username).toLowerCase().replace(/[^a-z0-9]/g, "");
-      const synthId = "local-" + clean;
-      await supabase.from("profiles").upsert({
-        id: synthId,
-        name: username,
-        username: username,
-        email: synthId + "@ascend.local",
-        xp: xp || 0,
-        streak: streak || 0,
-        updated_at: new Date().toISOString(),
-      });
-    } catch {}
-  },
-
-  // ============================================================
-  // Cloud copy of username/password ("local") accounts.
-  //
-  // WHY THIS EXISTS: local accounts used to live ONLY in the browser's
-  // localStorage/cookies. That meant a cleared cache, a shared/lab computer,
-  // private browsing, or simply switching devices made the account (and its
-  // progress) disappear completely - login and "forgot password" would both
-  // fail to find it, so the student's only option looked like "create a new
-  // account". Mirroring the account record here means login and password
-  // reset can always find it, on any device, as long as they signed up (or
-  // logged in) at least once after this was added.
-  //
-  // Table: local_accounts (id = lowercase username, name, email, salt, hash,
-  // algo, created_at, updated_at). RLS is permissive (anon can read/write),
-  // matching the same trust model this app already uses for "profiles" -
-  // password verification has always happened client-side against a locally
-  // held salted hash, so this doesn't lower security below what already
-  // existed, it just stops the account from being device-locked.
-  async upsertLocalAccount(acct) {
-    try {
-      const id = String(acct.username).toLowerCase();
-      await supabase.from("local_accounts").upsert({
-        id,
-        name: acct.username,
-        email: acct.email || null,
-        salt: acct.salt || null,
-        hash: acct.hash || null,
-        algo: acct.algo || null,
-        updated_at: new Date().toISOString(),
-      });
-    } catch {}
-  },
-  async fetchLocalAccountByUsername(usernameLower) {
-    try {
-      const { data } = await supabase.from("local_accounts").select("*").eq("id", usernameLower).maybeSingle();
-      if (!data) return null;
-      return { username: data.name, email: data.email, salt: data.salt, hash: data.hash, algo: data.algo };
-    } catch { return null; }
-  },
-  async fetchLocalAccountByEmail(email) {
-    try {
-      const { data } = await supabase.from("local_accounts").select("*").ilike("email", email).maybeSingle();
-      if (!data) return null;
-      return { username: data.name, email: data.email, salt: data.salt, hash: data.hash, algo: data.algo };
     } catch { return null; }
   },
 
@@ -3373,128 +3308,16 @@ const db = {
     } catch { return null; }
   },
 
-  // save this user's progress JSON, and mirror name/xp/streak into their profile.
-  //
-  // SAFETY NET (added after a bug wiped real students' streaks on a bad
-  // connection): before writing, read what's already stored and refuse to
-  // let a save destroy real progress -
-  //   - dailyDone / completed / scores / bookmarks are UNIONED with what's
-  //     already saved, never replaced. Once a day/topic is marked done it can
-  //     never become "undone" by a save, no matter what bug produced this call.
-  //   - xp only ever goes up in this app, so it's floored at the existing value.
-  //   - streak is allowed to go down ONLY when the incoming payload actually
-  //     contains today's date in dailyDone - i.e. only when this save is a
-  //     genuine "answered today's question" event, which is the one place
-  //     streak legitimately resets after a missed day. Any other save that
-  //     tries to lower streak (e.g. a stale/blank reload) is blocked and the
-  //     existing streak is kept instead.
-  // This makes it very hard for any future bug, on any device, to erase a
-  // student's real streak - worst case a save is a no-op instead of a wipe.
-  async saveProgress(uid, progress) {
-    try {
-      let toSave = progress;
-      try {
-        const { data: existingRow } = await supabase.from("progress").select("data").eq("id", uid).maybeSingle();
-        const existing = existingRow ? existingRow.data : null;
-        if (existing) {
-          const tk = localDateKey(new Date());
-          const incomingHasToday = !!(progress.dailyDone && progress.dailyDone[tk]);
-          const mergedDailyDone = { ...(existing.dailyDone || {}), ...(progress.dailyDone || {}) };
-          const mergedFrozenDays = { ...(existing.frozenDays || {}), ...(progress.frozenDays || {}) };
-          // Derive streak from the MERGED calendar itself rather than trusting
-          // whatever number the client computed. The client's number can be
-          // wrong/stale if its local `progress.dailyDone` hadn't fully synced
-          // yet when the streak was calculated (e.g. mid-reconnect right after
-          // going offline) - the calendar merge above is what's actually safe,
-          // so let it be the one source of truth for streak too, not just for
-          // dailyDone itself.
-          const calendarThroughKey = mergedDailyDone[tk] ? tk : localDateKey(new Date(Date.now() - 86400000));
-          const calendarStreak = countConsecutiveStreak(mergedDailyDone, calendarThroughKey, mergedFrozenDays);
-          toSave = {
-            ...progress,
-            xp: Math.max(progress.xp || 0, existing.xp || 0),
-            // progress.forceStreak marks a genuine system-triggered reset
-            // (currently just closeSemesterIfNeeded zeroing the streak for a
-            // new semester) - without this, the floor below would always
-            // win (it takes whichever of incoming/existing is HIGHER), so
-            // the reset would get silently overwritten right back up to the
-            // old semester's number on the very next cloud sync, and the
-            // student's streak would look like it "stopped counting" at the
-            // old value forever. A forced reset still never goes negative.
-            streak: progress.forceStreak
-              ? Math.max(0, progress.streak || 0)
-              : incomingHasToday
-              ? Math.max(calendarStreak, existing.streak || 0)
-              : Math.max(progress.streak || 0, existing.streak || 0),
-            dailyDone: mergedDailyDone,
-            frozenDays: mergedFrozenDays,
-            // Streak freezes are a spendable resource, not additive across
-            // devices - trust whichever save is more recent (the incoming
-            // one), just never let a stale/blank payload wipe them to 0.
-            streakFreezes: progress.streakFreezes != null ? progress.streakFreezes : (existing.streakFreezes || 0),
-            completed: { ...(existing.completed || {}), ...(progress.completed || {}) },
-            scores: { ...(existing.scores || {}), ...(progress.scores || {}) },
-            passcoScores: { ...(existing.passcoScores || {}), ...(progress.passcoScores || {}) },
-            achievements: (() => {
-              const merged = [...(existing.achievements || [])];
-              (progress.achievements || []).forEach((a) => { if (a && a.id && !merged.find((m) => m.id === a.id)) merged.push(a); });
-              return merged;
-            })(),
-            bookmarks: Array.isArray(progress.bookmarks) ? progress.bookmarks : (existing.bookmarks || []),
-          };
-          // ADMIN LOCK: once an admin correction (ascendAdminSetXp/
-          // ascendAdminAddXp) has been applied, existing.adminXpLocked is
-          // set to true. While that flag is set, ignore whatever XP this
-          // save brought in and keep the admin-corrected number instead -
-          // otherwise a stale tab that still has the student's old XP in
-          // memory will re-save that old value on their next action, and
-          // the normal "XP only goes up" floor above would keep that
-          // stale-but-higher-or-equal number instead of the admin's fix.
-          // This lock does NOT expire on its own - it stays in effect
-          // (protecting whatever the admin last set) until an admin runs
-          // ascendAdminSetXp/ascendAdminAddXp again (which just re-locks at
-          // the new value) or explicitly clears it with
-          // ascendAdminUnlockXp("username").
-          if (existing.adminXpLocked) {
-            toSave.xp = existing.xp;
-            toSave.adminXpLocked = true;
-          }
-          // Same lock, for streak. Without this, a manual Supabase edit (or
-          // ascendAdminSetStreak) gets silently overwritten right back up on
-          // the student's next save, because the merge above always takes
-          // the max of incoming/existing/calendar-derived streak. Locking
-          // pins the corrected number until an admin explicitly unlocks it.
-          if (existing.adminStreakLocked) {
-            toSave.streak = existing.streak;
-            toSave.adminStreakLocked = true;
-          }
-        }
-      } catch {} // if this safety read fails, fall through and save the payload as-is (unchanged behaviour)
-      if (toSave.forceStreak) { toSave = { ...toSave }; delete toSave.forceStreak; } // transient, one save only
-      const r1 = await supabase.from("progress").upsert({ id: uid, data: toSave, updated_at: new Date().toISOString() });
-      if (r1.error) console.error("saveProgress: progress upsert failed:", r1.error.message);
-      const r2 = await supabase.from("profiles").upsert({
-        id: uid,
-        name: toSave.name,
-        xp: toSave.xp,
-        streak: toSave.streak,
-        updated_at: new Date().toISOString(),
-      });
-      if (r2.error) console.error("saveProgress: profiles upsert failed:", r2.error.message);
-    } catch (e) { console.error("saveProgress: unexpected error:", e); }
-  },
-
-  // change the display name / username on the profile
-  async setUsername(uid, name) {
-    try {
-      await supabase.from("profiles").upsert({ id: uid, name, username: name, updated_at: new Date().toISOString() });
-    } catch {}
+  // All app progress writes go through the durable, account-scoped queue.
+  // RPC serializes concurrent writes and applies each award ID once.
+  async saveProgress(uid, progress, awards = []) {
+    return progressSync.save(uid, progress, awards);
   },
 
   // read the whole class leaderboard (everyone who has signed up)
   async leaderboard() {
     try {
-      const { data, error } = await supabase.from("profiles").select("id, name, xp, streak").order("xp", { ascending: false }).limit(500);
+      const { data, error } = await supabase.from("profiles").select("id, name, xp, streak").is("archived_at",null).order("xp", { ascending: false }).limit(500);
       if (error || !data) return [];
       return data;
     } catch { return []; }
@@ -4134,15 +3957,6 @@ const API_ENDPOINT = "/api/claude";
 /* Password-reset backend (see password-reset.js), e.g. "/api/request-reset".
    While empty, the reset screen explains that email delivery is not yet connected. */
 const AUTH_ENDPOINT = "";
-// Guard flag: while a self-service password reset is verifying its OTP code,
-// Supabase briefly creates a real auth session for the reset email. The app's
-// global onAuthStateChange listener must NOT adopt that as a sign-in (it would
-// log the student into a different, throwaway identity mid-reset). This flag
-// is flipped on right before verifyOtp is called during a reset, and back off
-// right after (in both success and failure paths), so the listener can tell
-// "resetting a password" apart from a genuine sign-in.
-let ASCEND_RESET_GUARD = false;
-
 /* Gemini sometimes wraps JSON in markdown fences, adds prose around it, or
    leaves a trailing comma - all of which break JSON.parse. This helper pulls out
    the JSON and cleans the common problems so LAMLA and Papers parse reliably. */
@@ -4854,29 +4668,30 @@ function gradeOf(pct) {
 function QuizView({ app }) {
   const t = contentFor(app.courseId, app.topicId);
   const mcqs = t ? (t.mcqs || []) : [];
-  const sessKey = "ascend_quiz_" + app.courseId + "_" + app.topicId;
+  const sessKey = "ascend_quiz_" + app.accountId + "_" + app.courseId + "_" + app.topicId;
 
   // The quiz state is saved in localStorage under generic keys. If that saved
   // session belongs to a DIFFERENT topic than the one now open, discard it so the
   // new topic starts fresh - otherwise the previous topic's (often finished)
   // questions load here and block you from starting a new set.
   try {
-    if (localStorage.getItem('ascend_quiz_topic') !== sessKey) {
-      localStorage.removeItem('ascend_quiz_questions');
-      localStorage.removeItem('ascend_quiz_mode');
-      localStorage.removeItem('ascend_quiz_index');
-      localStorage.removeItem('ascend_quiz_answers');
-      localStorage.removeItem('ascend_quiz_reveal');
-      localStorage.removeItem('ascend_quiz_done');
-      localStorage.removeItem('ascend_quiz_left');
-      localStorage.removeItem('ascend_quiz_elapsed');
+    if (localStorage.getItem(('ascend_quiz_topic:' + app.accountId)) !== sessKey) {
+      localStorage.removeItem(('ascend_quiz_questions:' + app.accountId));
+      localStorage.removeItem(('ascend_quiz_mode:' + app.accountId));
+      localStorage.removeItem(('ascend_quiz_index:' + app.accountId));
+      localStorage.removeItem(('ascend_quiz_answers:' + app.accountId));
+      localStorage.removeItem(('ascend_quiz_reveal:' + app.accountId));
+      localStorage.removeItem(('ascend_quiz_done:' + app.accountId));
+      localStorage.removeItem(('ascend_quiz_left:' + app.accountId));
+      localStorage.removeItem(('ascend_quiz_elapsed:' + app.accountId));
+      localStorage.removeItem(('ascend_quiz_attempt:' + app.accountId));
     }
   } catch {}
   
   // PERSISTENCE: Load from localStorage on mount
   const [q, setQ] = useState(() => {
     try {
-      const saved = localStorage.getItem('ascend_quiz_questions');
+      const saved = localStorage.getItem(('ascend_quiz_questions:' + app.accountId));
       if (saved) {
         const parsed = JSON.parse(saved);
         if (parsed && parsed.length > 0) return parsed;
@@ -4887,40 +4702,46 @@ function QuizView({ app }) {
 
   const [mode, setMode] = useState(() => {
     try {
-      const saved = localStorage.getItem('ascend_quiz_mode');
+      const saved = localStorage.getItem(('ascend_quiz_mode:' + app.accountId));
       return saved || null;
     } catch { return null; }
   });
 
   const [i, setI] = useState(() => {
     try {
-      const saved = localStorage.getItem('ascend_quiz_index');
+      const saved = localStorage.getItem(('ascend_quiz_index:' + app.accountId));
       return saved ? parseInt(saved, 10) : 0;
     } catch { return 0; }
   });
 
   const [answers, setAnswers] = useState(() => {
     try {
-      const saved = localStorage.getItem('ascend_quiz_answers');
+      const saved = localStorage.getItem(('ascend_quiz_answers:' + app.accountId));
       return saved ? JSON.parse(saved) : {};
     } catch { return {}; }
   });
 
   const [reveal, setReveal] = useState(() => {
     try {
-      const saved = localStorage.getItem('ascend_quiz_reveal');
+      const saved = localStorage.getItem(('ascend_quiz_reveal:' + app.accountId));
       return saved === "true";
     } catch { return false; }
   });
 
   const [done, setDone] = useState(() => {
     try {
-      const saved = localStorage.getItem('ascend_quiz_done');
+      const saved = localStorage.getItem(('ascend_quiz_done:' + app.accountId));
       return saved === "true";
     } catch { return false; }
   });
 
-  const [earnedXp, setEarnedXp] = useState(true);
+  const [earnedXp, setEarnedXp] = useState(0);
+  const finishedRef = useRef(false);
+  const attemptRef = useRef(null);
+  if (!attemptRef.current) {
+    try { attemptRef.current = localStorage.getItem(('ascend_quiz_attempt:' + app.accountId)); } catch {}
+    if (!attemptRef.current) attemptRef.current = newAttemptId();
+  }
   // Previous best score on this topic, captured right before finishQuiz
   // overwrites it - used to show "you improved" on the results screen,
   // which is a number a student can actually explain, unlike raw XP.
@@ -4929,7 +4750,7 @@ function QuizView({ app }) {
 
   const [left, setLeft] = useState(() => {
     try {
-      const saved = localStorage.getItem('ascend_quiz_left');
+      const saved = localStorage.getItem(('ascend_quiz_left:' + app.accountId));
       if (saved) {
         const val = parseInt(saved, 10);
         if (val > 0) return val;
@@ -4940,7 +4761,7 @@ function QuizView({ app }) {
 
   const [elapsed, setElapsed] = useState(() => {
     try {
-      const saved = localStorage.getItem('ascend_quiz_elapsed');
+      const saved = localStorage.getItem(('ascend_quiz_elapsed:' + app.accountId));
       if (saved) {
         const val = parseInt(saved, 10);
         if (val > 0) return val;
@@ -4954,31 +4775,33 @@ function QuizView({ app }) {
     if (mode === null) return;
     try {
       if (q && q.length > 0) {
-        localStorage.setItem('ascend_quiz_questions', JSON.stringify(q));
+        localStorage.setItem(('ascend_quiz_questions:' + app.accountId), JSON.stringify(q));
       }
-      localStorage.setItem('ascend_quiz_mode', mode);
-      localStorage.setItem('ascend_quiz_index', String(i));
-      localStorage.setItem('ascend_quiz_answers', JSON.stringify(answers));
-      localStorage.setItem('ascend_quiz_reveal', String(reveal));
-      localStorage.setItem('ascend_quiz_done', String(done));
-      localStorage.setItem('ascend_quiz_left', String(left));
-      localStorage.setItem('ascend_quiz_elapsed', String(elapsed));
-      localStorage.setItem('ascend_quiz_topic', sessKey);
+      localStorage.setItem(('ascend_quiz_mode:' + app.accountId), mode);
+      localStorage.setItem(('ascend_quiz_index:' + app.accountId), String(i));
+      localStorage.setItem(('ascend_quiz_answers:' + app.accountId), JSON.stringify(answers));
+      localStorage.setItem(('ascend_quiz_reveal:' + app.accountId), String(reveal));
+      localStorage.setItem(('ascend_quiz_done:' + app.accountId), String(done));
+      localStorage.setItem(('ascend_quiz_left:' + app.accountId), String(left));
+      localStorage.setItem(('ascend_quiz_elapsed:' + app.accountId), String(elapsed));
+      localStorage.setItem(('ascend_quiz_topic:' + app.accountId), sessKey);
+      localStorage.setItem(('ascend_quiz_attempt:' + app.accountId),attemptRef.current);
     } catch {}
   }, [q, mode, i, answers, reveal, done, left, elapsed]);
 
   // Clear all quiz session storage
   const clearQuizSession = () => {
     try {
-      localStorage.removeItem('ascend_quiz_questions');
-      localStorage.removeItem('ascend_quiz_mode');
-      localStorage.removeItem('ascend_quiz_index');
-      localStorage.removeItem('ascend_quiz_answers');
-      localStorage.removeItem('ascend_quiz_reveal');
-      localStorage.removeItem('ascend_quiz_done');
-      localStorage.removeItem('ascend_quiz_left');
-      localStorage.removeItem('ascend_quiz_elapsed');
-      localStorage.removeItem('ascend_quiz_topic');
+      localStorage.removeItem(('ascend_quiz_questions:' + app.accountId));
+      localStorage.removeItem(('ascend_quiz_mode:' + app.accountId));
+      localStorage.removeItem(('ascend_quiz_index:' + app.accountId));
+      localStorage.removeItem(('ascend_quiz_answers:' + app.accountId));
+      localStorage.removeItem(('ascend_quiz_reveal:' + app.accountId));
+      localStorage.removeItem(('ascend_quiz_done:' + app.accountId));
+      localStorage.removeItem(('ascend_quiz_left:' + app.accountId));
+      localStorage.removeItem(('ascend_quiz_elapsed:' + app.accountId));
+      localStorage.removeItem(('ascend_quiz_topic:' + app.accountId));
+      localStorage.removeItem(('ascend_quiz_attempt:' + app.accountId));
     } catch {}
   };
 
@@ -5021,6 +4844,7 @@ function QuizView({ app }) {
       
       // Use all available questions
       const shuffled = shuffleBank(complete, complete.length);
+      attemptRef.current = newAttemptId(); finishedRef.current = false;
       setQ(shuffled);
       setMode(nextMode); 
       setI(0); 
@@ -5038,14 +4862,15 @@ function QuizView({ app }) {
   };
 
   const finish = () => {
+    if (finishedRef.current) return;
+    finishedRef.current = true;
     const correct = q.reduce((n, item, idx) => n + (answers[idx] === item.a ? 1 : 0), 0);
     if (t) {
-      const already = !!app.progress.completed?.[`${t.courseId}:${t.topicIndex}`];
-      setEarnedXp(!already);
+
       setPrevBest(app.progress.scores?.[`${t.courseId}:${t.topicIndex}`] ?? null);
       const missed = q.filter((item, idx) => answers[idx] !== undefined && answers[idx] !== item.a)
         .map((item) => ({ q: item.q, o: item.o, a: item.a, w: item.w, topic: t.title, courseId: t.courseId }));
-      app.finishQuiz(t.courseId, t.topicIndex, correct, missed, bankLen);
+      setEarnedXp(app.finishQuiz(t.courseId, t.topicIndex, correct, missed, bankLen, attemptRef.current) || 0);
     }
     setDone(true);
     clearQuizSession();
@@ -5127,7 +4952,7 @@ function QuizView({ app }) {
         <div className="card" style={{ textAlign: "center", padding: "30px 20px" }}>
           <div className="eyebrow">Result</div>
           <div className="mono" style={{ fontSize: 46, fontWeight: 700, color: "var(--amber)", margin: "8px 0" }}>{score}/{bankLen}</div>
-          <div style={{ color: "var(--text-2)" }}>{pct}% correct{earnedXp ? ` · +${score * 10} XP earned` : " · practice run, no new XP"}</div>
+          <div style={{ color: "var(--text-2)" }}>{pct}% correct · {earnedXp > 0 ? `+${earnedXp} XP reward` : "No XP earned for this attempt"}</div>
           {improved && (
             <div style={{ display: "inline-flex", alignItems: "center", gap: 8, marginTop: 10, padding: "8px 16px", borderRadius: 12, background: "rgba(16,185,129,0.12)", border: "1px solid rgba(16,185,129,0.35)" }}>
               <Ic.up p={16} style={{ color: "var(--good, #10B981)" }} />
@@ -5329,7 +5154,9 @@ function TopicView({ app, rootCls }) {
   const [readTime, setReadTime] = useState(0);
   const [readingAwarded, setReadingAwarded] = useState(false);
   const [readingNotif, setReadingNotif] = useState(false);
-  const timerRef = useRef(null);
+  const readingRef = useRef(0);
+  const readAwardRef = useRef(false);
+  const [readingGain,setReadingGain] = useState(0);
   const [downloadingPdf, setDownloadingPdf] = useState(false);
 
   // READING PROGRESS - which numbered step (0-indexed) the student has
@@ -5534,76 +5361,33 @@ function TopicView({ app, rootCls }) {
     return () => clearTimeout(timer);
   }, [activeStep]);
 
-  // READING TIMER - Save state
+  const readingDay = todayKey();
+  const readingKey = "ascend_read_v2:" + app.accountId + ":" + app.courseId + ":" + app.topicId + ":" + readingDay;
   useEffect(() => {
-    if (!t) return;
-    try {
-      const state = {
-        readTime: readTime,
-        readingAwarded: readingAwarded,
-        readingNotif: readingNotif
-      };
-      localStorage.setItem('ascend_topic_read_' + app.courseId + '_' + app.topicId, JSON.stringify(state));
-    } catch (error) {
-      // Silently fail
-    }
-  }, [t, readTime, readingAwarded, readingNotif, app.courseId, app.topicId]);
-
-  // READING TIMER - Restore state on mount
-  useEffect(() => {
-    if (!t) return;
-    try {
-      const saved = localStorage.getItem('ascend_topic_read_' + app.courseId + '_' + app.topicId);
-      if (saved) {
-        const state = JSON.parse(saved);
-        if (state.readTime !== undefined) {
-          setReadTime(state.readTime);
-        }
-        if (state.readingAwarded !== undefined) {
-          setReadingAwarded(state.readingAwarded);
-        }
-        if (state.readingNotif !== undefined) {
-          setReadingNotif(state.readingNotif);
-        }
-      }
-    } catch (error) {
-      // Silently fail
-    }
-  }, [t, app.courseId, app.topicId]);
-
-  // READING TIMER - Timer functionality
-  useEffect(() => {
-    if (!t) return;
-    // Reset when topic changes
-    setReadTime(0);
-    setReadingAwarded(false);
-    setReadingNotif(false);
-
+    if (!t || !app.accountId) return;
+    let initial = 0;
+    try { initial = Math.min(300, Math.max(0,Number(localStorage.getItem(readingKey)) || 0)); } catch {}
+    readingRef.current = initial;
+    readAwardRef.current = app.hasReadingAward(app.courseId,app.topicId,readingDay);
+    setReadTime(initial); setReadingAwarded(readAwardRef.current); setReadingNotif(false); setReadingGain(0);
     const timer = setInterval(() => {
-      setReadTime(function(prev) {
-        var newTime = prev + 1;
-        if (newTime >= 300 && !readingAwarded) {
-          setReadingAwarded(true);
-          setReadingNotif(true);
-          var multiplier = app.getStreakMultiplier ? app.getStreakMultiplier(app.progress.streak) : { multiplier: 1 };
-          var baseXp = 15;
-          var gained = Math.round(baseXp * multiplier.multiplier);
-          var newXp = app.progress.xp + gained;
-          if (app.setReadingXp) {
-            app.setReadingXp(newXp);
-          }
-          setTimeout(function() {
-            setReadingNotif(false);
-          }, 5000);
-        }
-        return newTime;
-      });
-    }, 1000);
-
-    return function cleanup() {
-      clearInterval(timer);
-    };
-  }, [t, app.courseId, app.topicId, app.progress?.streak, readingAwarded]);
+      if (document.visibilityState !== "visible" || readAwardRef.current) return;
+      readingRef.current = Math.min(300,readingRef.current+1);
+      setReadTime(readingRef.current);
+      try { localStorage.setItem(readingKey,String(readingRef.current)); } catch {}
+      if (readingRef.current >= 300) {
+        readAwardRef.current = true;
+        const gained = app.setReadingXp(app.courseId,app.topicId,readingDay);
+        setReadingAwarded(true); setReadingGain(gained); setReadingNotif(gained > 0);
+      }
+    },1000);
+    return () => clearInterval(timer);
+  },[readingKey,t]);
+  useEffect(() => {
+    if (!readingNotif) return;
+    const timer = setTimeout(() => setReadingNotif(false),5000);
+    return () => clearTimeout(timer);
+  },[readingNotif]);
 
   // LISTEN (PODCAST) - reads the lesson notes aloud via the Web Speech API,
   // stepping through t.note the same way the reading-progress tracker does
@@ -5899,7 +5683,7 @@ function TopicView({ app, rootCls }) {
         </svg>
         <span>{Math.floor(readTime / 60)}m {readTime % 60}s read</span>
         {readingAwarded && (
-          <span style={{ color: "var(--live)", fontWeight: 600, marginLeft: 6 }}>✓ +15 XP</span>
+          <span style={{ color: "var(--live)", fontWeight: 600, marginLeft: 6 }}>✓ Reading reward recorded</span>
         )}
       </div>
       
@@ -5921,7 +5705,7 @@ function TopicView({ app, rootCls }) {
             <path d="M2 12l10 5 10-5" />
           </svg>
           <div>
-            <span style={{ fontWeight: 600, color: "var(--live)" }}>+15 XP</span>
+            <span style={{ fontWeight: 600, color: "var(--live)" }}>+{readingGain} XP</span>
             <span style={{ color: "var(--text-2)", fontSize: 13.5, marginLeft: 6 }}>for reading this topic</span>
           </div>
         </div>
@@ -6607,6 +6391,8 @@ function CoursesView({ app }) {
   const c = courseById(dayMeta.courseId);
   const tk = todayKey();
   const alreadyDone = app.progress?.dailyDone?.[tk] || false;
+  const dailyStorageKey = "ascend_daily_cbt:" + app.accountId + ":" + tk;
+  const dailyFinishRef = useRef(false);
 
   // Deterministic 5-question set for today: same for everyone, stable across
   // reloads, changes tomorrow. Pulled from the course's full topic syllabus.
@@ -6621,7 +6407,7 @@ function CoursesView({ app }) {
   // on the same day. A saved state from a previous day is ignored.
   useEffect(() => {
     try {
-      const saved = JSON.parse(localStorage.getItem("ascend_daily_cbt") || "null");
+      const saved = JSON.parse(localStorage.getItem(dailyStorageKey) || "null");
       if (saved && saved.tk === tk && Array.isArray(saved.answers) && saved.answers.length === questions.length) {
         setAnswers(saved.answers);
         setQIndex(Math.min(saved.qIndex || 0, questions.length - 1));
@@ -6629,14 +6415,14 @@ function CoursesView({ app }) {
       }
     } catch {}
     setRestored(true);
-  }, [tk, questions.length]);
+  }, [dailyStorageKey, questions.length]);
 
   // SAVE state on every change, once restore has run (so we don't
   // immediately clobber a just-restored state with fresh defaults).
   useEffect(() => {
     if (!restored) return;
     try {
-      localStorage.setItem("ascend_daily_cbt", JSON.stringify({ tk, qIndex, answers, finished }));
+      localStorage.setItem(dailyStorageKey, JSON.stringify({ tk, qIndex, answers, finished }));
     } catch {}
   }, [restored, tk, qIndex, answers, finished]);
 
@@ -6669,6 +6455,8 @@ function CoursesView({ app }) {
   const goPrev = () => { if (qIndex > 0) setQIndex(qIndex - 1); };
 
   const finish = () => {
+    if (dailyFinishRef.current) return;
+    dailyFinishRef.current = true;
     setFinished(true);
     if (!alreadyDone) app.recordDaily(correctCount, questions.length, { courseCode: c.code, title: c.name });
   };
@@ -7285,7 +7073,7 @@ function StageBadges({ xp, achievements }) {
 }
 
 function RanksView({ app }) {
-  const meKey = String(app.progress.name).toLowerCase().replace(/[^a-z0-9]/g, "");
+  const meKey = String(app.accountId || "").replace(/^local-/, "");
   const [others, setOthers] = useState([]);
   const [loading, setLoading] = useState(true);
   const [refreshTick, setRefreshTick] = useState(0);
@@ -7349,10 +7137,8 @@ function RanksView({ app }) {
     try {
       const rows = await db.leaderboard();
       if (Array.isArray(rows) && rows.length) {
-        const mine = app.supaUid;
-        const filtered = rows.filter((r) =>
-          !isTestAccount(r.name) && (mine ? r.id !== mine : String(r.name || "").toLowerCase().replace(/[^a-z0-9]/g, "") !== meKey)
-        );
+        const mine = app.accountId;
+        const filtered = rows.filter((r) => !isTestAccount(r.name) && r.id !== mine);
         setOthers(filtered);
         setLoading(false);
         return;
@@ -7365,7 +7151,7 @@ function RanksView({ app }) {
       const rows = [];
       for (const k of keys) {
         const v = await store.get(k, true);
-        if (v && v.name && k !== "ascend_board:" + meKey && !isTestAccount(v.name)) rows.push(v);
+        if (v && v.name && v.id !== app.accountId && k !== "ascend_board:" + meKey && !isTestAccount(v.name)) rows.push(v);
       }
       setOthers(rows);
     } catch (error) {
@@ -7379,9 +7165,9 @@ function RanksView({ app }) {
     const onVis = () => { if (document.visibilityState === "visible") loadBoard(); };
     document.addEventListener("visibilitychange", onVis);
     return () => document.removeEventListener("visibilitychange", onVis);
-  }, [meKey, app.progress.xp, app.supaUid, refreshTick]);
+  }, [meKey, app.progress.xp, app.accountId, refreshTick]);
 
-  const me = { name: app.progress.name, xp: app.progress.xp, streak: app.progress.streak, me: true, id: app.supaUid };
+  const me = { name: app.progress.name, xp: app.progress.xp, streak: app.progress.streak, me: true, id: app.accountId };
   
   // Parse XP-earned history once (not inside the sort comparator, which runs many
   // times). Used to tie-break equal XP by who reached that XP first.
@@ -7981,7 +7767,8 @@ function ChunkedPracticeSet({ course, topicName, requireMastery, onExit, finishQ
   const [runMissed, setRunMissed] = useState([]);
   const [correctionQueue, setCorrectionQueue] = useState([]);
   const [correctionPicked, setCorrectionPicked] = useState({});
-  const recordedRef = useRef(false);
+  const recordedRef = useRef(new Set());
+  const aiRunId = useRef(newAttemptId());
   const pendingPromiseRef = useRef(null);
 
   const buildPrompt = (n, avoidStems, progress) => {
@@ -8118,15 +7905,16 @@ function ChunkedPracticeSet({ course, topicName, requireMastery, onExit, finishQ
   // to gate on mastery or move straight to "result".
   useEffect(() => {
     if (!chunkComplete || phase !== "answering") return;
-    recordedRef.current = false;
+    if (recordedRef.current.has(chunkNum)) return;
+    recordedRef.current.add(chunkNum);
     const missedList = items.map((it, idx) => ({ it, idx })).filter(({ it, idx }) => picked[idx] !== it.a);
     const missed = missedList.map(({ it }) => ({ q: it.q, o: it.o, a: it.a, w: it.w, topic: topicName || course.name, courseId: course.id }));
     setRunCorrect((c) => c + chunkScore);
     setRunAnswered((a) => a + items.length);
     setRunMissed((m) => [...m, ...missed]);
-    if (typeof finishQuiz === "function" && !recordedRef.current) {
-      recordedRef.current = true;
-      finishQuiz(course.id, "ai-practice-" + course.id + "-" + chunkNum + "-" + Date.now(), chunkScore, missed, items.length);
+    if (typeof finishQuiz === "function") {
+      const attemptId = aiRunId.current + ":" + chunkNum;
+      finishQuiz(course.id, "ai-practice-" + course.id + "-" + attemptId, chunkScore, missed, items.length,attemptId);
     }
     const isLast = chunkNum + 1 >= totalChunks;
     const needsCorrection = requireMastery && chunkScore < PASS_MARK;
@@ -10893,7 +10681,7 @@ function PasscoPicker({ onStart, chunk, passcoScores, progress }) {
 function PasscoSet({ paper, chunkStart, chunkEnd, mode, onExit, app }) {
   const questions = paper.questions.slice(chunkStart, chunkEnd);
   const setKey = `${paper.id}_${chunkStart}_${chunkEnd}_${mode}`;
-  const doneFlagKey = "ascend_passco_done_" + setKey;
+  const passcoAttempt = useRef(newAttemptId());
 
   // Prior best score on this exact set, captured once at mount before this
   // attempt's award() call overwrites app.progress.passcoScores[setKey] -
@@ -10960,13 +10748,9 @@ function PasscoSet({ paper, chunkStart, chunkEnd, mode, onExit, app }) {
 
   const award = () => {
     if (awardedRef.current) return;
-    let already = false;
-    try { already = !!sessionStorage.getItem(doneFlagKey); } catch {}
-    if (already) { awardedRef.current = true; return; }
     awardedRef.current = true;
-    try { sessionStorage.setItem(doneFlagKey, "true"); } catch {}
     if (app && typeof app.setPasscoXp === "function") {
-      app.setPasscoXp(correctCount * 5, setKey, correctCount, questions.length, { courseCode: paper.courseCode, title: paper.title });
+      app.setPasscoXp(correctCount * 5, setKey, correctCount, questions.length, { courseCode: paper.courseCode, title: paper.title },passcoAttempt.current);
     }
     if (app && typeof app.addMissedToReview === "function") {
       const missed = questions
@@ -12033,7 +11817,7 @@ function CommunityPulseCard({ app }) {
 }
 
 function DuoStreakCard({ app }) {
-  const duoUid = app.supaUid || ("local-" + String(app.progress.name || "").toLowerCase().replace(/[^a-z0-9]/g, ""));
+  const duoUid = app.accountId;
   const [pair, setPair] = useState(null);
   const [partnerName, setPartnerName] = useState(null);
   const [loading, setLoading] = useState(true);
@@ -12207,7 +11991,7 @@ function WeeklyRecapCard({ app }) {
   const [dismissed, setDismissed] = useState(() => {
     try { return localStorage.getItem(storageKey) === wk; } catch { return false; }
   });
-  const recap = buildWeeklyRecap(app.progress, app.supaUid);
+  const recap = buildWeeklyRecap(app.progress, app.accountId);
 
   if (dismissed) return null;
 
@@ -12630,7 +12414,7 @@ function HomeView({ app }) {
   const dailyProgress = (() => {
     if (doneToday) return { answered: 5, total: 5 };
     try {
-      const saved = JSON.parse(localStorage.getItem("ascend_daily_cbt") || "null");
+      const saved = JSON.parse(localStorage.getItem("ascend_daily_cbt:" + app.accountId + ":" + todayKey()) || "null");
       if (saved && saved.tk === tk && Array.isArray(saved.answers)) {
         const answered = saved.answers.filter((a) => a !== null).length;
         return { answered, total: saved.answers.length || 5 };
@@ -12951,6 +12735,8 @@ function HomeView({ app }) {
   </button>
 </div>
 
+{app.supaUid && <AccountPasswordPanel key={app.supaUid} uid={app.supaUid} />}
+
 <div className="card card-feature" style={{ marginTop: 26, textAlign: "center" }}>
   <div className="eyebrow" style={{ color: "var(--amber)", marginBottom: 10 }}>Built by the ASCEND team</div>
   <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "center", gap: 8 }}>
@@ -13159,553 +12945,232 @@ function LevelSemesterGate({ onDone, name }) {
   );
 }
 
+const normalizeEmail = (value) => String(value || "").trim().toLowerCase();
+const validEmail = (value) => /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(value);
+const exactEmailPattern = (email) => email.replace(/[\\%_*]/g, "\\$&");
+
 function AuthScreen({ onAuthed }) {
-  const [tab, setTab] = useState("login");        // login | signup | forgot
+  const [tab, setTab] = useState("login"); // login | signup | legacy | code
+  const [email, setEmail] = useState("");
   const [username, setUsername] = useState("");
   const [pw, setPw] = useState("");
   const [pw2, setPw2] = useState("");
-  const [email, setEmail] = useState("");
-  // Which level + semester a new student is currently in - asked once at
-  // signup, as two follow-on questions, so CoursesView can show only the
-  // right materials from the very first login. Level offers every level the
-  // program has (100-400) even though content only currently goes up to
-  // Level 200 Sem 1 - see effectiveLevelSemester(), which clamps anyone who
-  // picks beyond what's built (e.g. Level 200 Sem 2, or 300/400) down to the
-  // most advanced materials that actually exist, rather than showing them
-  // nothing. Extend LEVEL_SEMESTER_CONTENT as higher levels get authored.
-  
+  const [code, setCode] = useState("");
+  const [sentTo, setSentTo] = useState("");
   const [err, setErr] = useState("");
   const [ok, setOk] = useState("");
   const [busy, setBusy] = useState(false);
-  const [fStage, setFStage] = useState("who");    // who | code | newpass | done
-  const [resetUserKey, setResetUserKey] = useState(""); // ascend_accounts key being reset
-  const [resetEmail, setResetEmail] = useState("");
-  const [resetLookupEmail, setResetLookupEmail] = useState(""); // what the student types on the "who" stage
-  const [resetCode, setResetCode] = useState("");
-  const [resetPw, setResetPw] = useState("");
-  const [resetPw2, setResetPw2] = useState("");
-
-  // remember the last student who used this device, so the field is prefilled
-  useEffect(() => { (async () => { const last = await store.get("ascend_last_user"); if (last) setUsername(last); })(); }, []);
-
-  const clearMsgs = () => { setErr(""); setOk(""); };
-
-  const signInWithGoogle = async () => {
-    clearMsgs();
-    try {
-      setBusy(true);
-      const { error } = await supabase.auth.signInWithOAuth({
-        provider: "google",
-        options: {
-          redirectTo: window.location.origin,
-          // Force Google's "choose an account" picker instead of letting the
-          // installed PWA fall back to the raw email + password form (which most
-          // students can't complete, because the account picker normally saves
-          // them from ever typing that password).
-          queryParams: { prompt: "select_account" },
-        },
-      });
-      if (error) throw error;
-      // The page now redirects to Google and returns to redirectTo after sign-in.
-    } catch (e) {
-      setErr(e && e.message ? e.message : "Google sign-in could not start. Please try again.");
-      setBusy(false);
-    }
-  };
-
-  // Email one-time-code sign-in. This works fully inside an installed PWA (no
-  // password page, no browser hand-off), which Google OAuth cannot guarantee on
-  // iOS. The student enters their email, gets a 6-digit code, and is signed in;
-  // the App's onAuthStateChange then adopts the session, exactly like Google.
-  const [otpOpen, setOtpOpen] = useState(false);
-  const [otpStage, setOtpStage] = useState("email"); // email | code
-  const [otpEmail, setOtpEmail] = useState("");
-  const [otpCode, setOtpCode] = useState("");
-
-  const sendOtp = async () => {
-    clearMsgs();
-    const em = otpEmail.trim().toLowerCase();
-    if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em)) { setErr("Enter a valid email address."); return; }
-    setBusy(true);
-    try {
-      const { error } = await supabase.auth.signInWithOtp({
-        email: em,
-        options: { shouldCreateUser: true, emailRedirectTo: window.location.origin },
-      });
-      if (error) throw error;
-      setOtpStage("code");
-      setOk("We sent a 6-digit code to " + em + ". Check your inbox (and spam).");
-    } catch (e) {
-      setErr(e && e.message ? e.message : "Could not send the code. Please try again in a moment.");
-    } finally {
-      setBusy(false);
-    }
-  };
-
-  const verifyOtpCode = async () => {
-    clearMsgs();
-    const em = otpEmail.trim().toLowerCase();
-    const code = otpCode.trim();
-    if (code.length < 6) { setErr("Enter the 6-digit code from your email."); return; }
-    setBusy(true);
-    try {
-      const { error } = await supabase.auth.verifyOtp({ email: em, token: code, type: "email" });
-      if (error) throw error;
-      // Success: the App's onAuthStateChange adopts the new session and signs the
-      // student in (same path as Google), so this screen will unmount itself.
-    } catch (e) {
-      setErr(e && e.message ? e.message : "That code was not valid. Check it, or resend a new one.");
-      setBusy(false);
-    }
-  };
-
-  // Is ASCEND running as an installed home-screen app (standalone PWA)? Google's
-  // account-picker OAuth does not work reliably there (the webview is isolated
-  // from the browser's Google session), so in that case the primary sign-in
-  // button uses the email-code flow instead. On the website it stays real Google.
+  const running = useRef(false);
   const isStandalone = typeof window !== "undefined" && (
     (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches) ||
     window.navigator.standalone === true
   );
-
-  const handlePrimarySignIn = () => {
-    if (isStandalone) {
-      clearMsgs();
-      setOtpOpen(true);
-      setOtpStage("email");
+  const switchTab = (next) => {
+    if (running.current) return;
+    setTab(next);
+    setPw(""); setPw2(""); setCode(""); setSentTo(""); setErr(""); setOk("");
+  };
+  const run = async (action) => {
+    if (running.current) return;
+    running.current = true;
+    setBusy(true); setErr(""); setOk("");
+    try { await action(); }
+    catch (e) { setErr(e?.message || "Something went wrong. Please try again."); }
+    finally { running.current = false; setBusy(false); }
+  };
+  const google = () => run(async () => {
+    const { error } = await supabase.auth.signInWithOAuth({
+      provider: "google",
+      options: { redirectTo: window.location.origin, queryParams: { prompt: "select_account" } },
+    });
+    if (error) throw error;
+  });
+  const sendCode = () => run(async () => {
+    const em = normalizeEmail(email);
+    if (!validEmail(em)) throw new Error("Enter the email you registered with.");
+    const { error } = await supabase.auth.signInWithOtp({
+      email: em,
+      options: { shouldCreateUser: false, emailRedirectTo: window.location.origin },
+    });
+    if (error) throw new Error("Could not send a sign-in email. Check the address, wait a minute and try again. If you have an old username account, use that option instead.");
+    setSentTo(em); setCode("");
+    setOk("Check your inbox and spam folder. Enter the code, or follow the sign-in link if your email contains one.");
+  });
+  const verifyCode = () => run(async () => {
+    if (!sentTo || !/^\d{6}$/.test(code)) throw new Error("Enter the six-digit email code.");
+    const { error } = await supabase.auth.verifyOtp({ email: sentTo, token: code, type: "email" });
+    if (error) throw new Error("That code is invalid or expired. Request another code and try again.");
+  });
+  const legacyLogin = async () => {
+    const input = username.trim();
+    if (!input || !pw) throw new Error("Enter your original username (or registered email) and password.");
+    const accounts = (await store.get("ascend_accounts")) || {};
+    const byEmail = validEmail(normalizeEmail(input));
+    let acct;
+    // Prefer the cloud record: a stale browser copy must never overwrite a
+    // password changed on another device. Do not create or publish a new account.
+    if (byEmail) {
+      const { data, error } = await supabase.from("local_accounts").select("id,name,email,salt,hash,algo")
+        .ilike("email", exactEmailPattern(normalizeEmail(input))).limit(100);
+      if (error) throw new Error("Could not check your old account. Check your connection and try again.");
+      const matches = (data || []).filter(row => normalizeEmail(row.email) === normalizeEmail(input));
+      const localMatches = Object.values(accounts).filter(a => normalizeEmail(a?.email) === normalizeEmail(input));
+      const keys = new Set([...matches.map(a => a.id), ...localMatches.map(a => String(a.username).toLowerCase())]);
+      if (keys.size > 1) throw new Error("More than one old account uses that email. Enter your original username instead. Ask the ASCEND team to review the duplicates.");
+      acct = matches[0] ? { username: String(matches[0].name || "").toLowerCase() === matches[0].id ? matches[0].name : matches[0].id, email: matches[0].email, salt: matches[0].salt, hash: matches[0].hash, algo: matches[0].algo } : localMatches[0];
     } else {
-      signInWithGoogle();
+      const key = input.toLowerCase();
+      const { data, error } = await supabase.from("local_accounts").select("id,name,email,salt,hash,algo").eq("id", key).maybeSingle();
+      if (error) throw new Error("Could not check your old account. Check your connection and try again.");
+      acct = data ? { username: String(data.name || "").toLowerCase() === data.id ? data.name : data.id, email: data.email, salt: data.salt, hash: data.hash, algo: data.algo } : accounts[key];
     }
-  };
-
-  const submit = async () => {
-    clearMsgs();
-    const u = username.trim();
-    if (u.length < 2) { setErr("Pick a username of at least 2 characters."); return; }
-    if (pw.length < 4) { setErr("Use a password of at least 4 characters."); return; }
-    if (tab === "signup") {
-      if (pw !== pw2) { setErr("The two passwords do not match."); return; }
-      if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email.trim())) { setErr("Enter a valid email so you can reset your password later."); return; }
-      
-    }
-    setBusy(true);
-    const key = u.toLowerCase();
-    try {
-      const accounts = (await store.get("ascend_accounts")) || {};
-      if (tab === "signup") {
-        if (accounts[key]) {
-          setBusy(false);
-          setErr("That username already exists. Switch to Log in to sign in with it.");
-          return;
-        }
-        const { salt, hash, algo } = await hashNewPw(pw);
-        // `level` isn't persisted on the account record itself (accounts are
-        // just credentials) - it's carried separately into this student's
-        // fresh progress object by handleAuthed, right below.
-        const acct = { username: u, email: email.trim().toLowerCase(), salt, hash, algo, createdAt: Date.now(), level: 200, semester: 1 };
-        accounts[key] = acct;
-        await store.set("ascend_accounts", accounts);
-        await store.set("ascend_session", key);
-        await store.set("ascend_last_user", acct.username);
-        // Mirror the account to the cloud so login/reset can find it even if
-        // this device's storage is later cleared or they use a different one.
-        await db.upsertLocalAccount(acct);
-        
-        // ============================================================
-        // FIXED: Register on the class board with the correct username
-        // ============================================================
-        if (!isTestAccount(u)) {
-          const boardKey = "ascend_board:" + u.toLowerCase().replace(/[^a-z0-9]/g, "");
-          await store.setShared(boardKey, { name: u, xp: 10, streak: 0 });
-          // Also publish to Supabase cloud leaderboard
-          await db.publishLocalUser(u, 10, 0);
-        }
-        
-        setBusy(false);
-        onAuthed(acct);
-        return;
-      }
-      
-      // ============================================================
-      // FIXED: Login section with board sync
-      // ============================================================
-      // login
-      let acct = accounts[key];
-      if (!acct) {
-        // Not found on this device/browser - this is exactly the scenario that
-        // used to force "create a new account". Check the cloud copy before
-        // giving up: if they signed up (or logged in) at least once since the
-        // cloud mirror was added, their account lives there too.
-        const cloudAcct = await db.fetchLocalAccountByUsername(key);
-        if (cloudAcct) {
-          acct = cloudAcct;
-          accounts[key] = cloudAcct;
-          await store.set("ascend_accounts", accounts); // heal local cache for next time
-        }
-      }
-      if (!acct) { setBusy(false); setErr("No account with that username. Tap Create account to sign up."); return; }
-      const result = await verifyAndMigratePw(acct, pw);
-      if (result.locked) {
-        setBusy(false);
-        const mins = Math.max(1, Math.ceil((result.retryAt - Date.now()) / 60000));
-        setErr(`Too many wrong passwords. This account is temporarily locked - try again in about ${mins} minute${mins === 1 ? "" : "s"}, or reset your password.`);
-        return;
-      }
-      if (!result.ok) {
-        // Persist the failed attempt so lockout survives even if the student
-        // closes the app and comes straight back to try again.
-        accounts[key] = { ...acct, failCount: result.failCount, ...(result.lockUntil ? { lockUntil: result.lockUntil } : {}) };
-        await store.set("ascend_accounts", accounts);
-        setBusy(false);
-        if (result.lockUntil) {
-          setErr("Too many wrong passwords. This account is now locked for 15 minutes. Please try again later, or reset your password.");
-        } else {
-          const left = MAX_FAILED_ATTEMPTS - result.failCount;
-          setErr(`Password is not right. ${left} attempt${left === 1 ? "" : "s"} left before a temporary lockout. Try again or reset it.`);
-        }
-        return;
-      }
-      let finalAcct = acct;
-      if (result.upgrade) {
-        // The login just proved the password - this is the one safe moment
-        // to move this account onto the strongest hashing scheme available.
-        finalAcct = { ...acct, salt: result.upgrade.salt, hash: result.upgrade.hash, algo: result.upgrade.algo };
-        delete finalAcct.pass;
-      }
-      // A successful login always clears any failed-attempt history.
-      delete finalAcct.failCount;
-      delete finalAcct.lockUntil;
-      accounts[key] = finalAcct;
+    if (!acct) throw new Error("No matching old account. Check your username or email. Do not create a second account to recover your old progress.");
+    const key = String(acct.username).toLowerCase();
+    const cached = accounts[key];
+    // The legacy lockout is device-local, not a server-side security control.
+    const check = await verifyAndMigratePw({ ...acct, failCount: cached?.failCount, lockUntil: cached?.lockUntil }, pw);
+    if (!check.ok) {
+      accounts[key] = { ...acct, failCount: check.failCount, lockUntil: check.lockUntil || check.retryAt || null };
       await store.set("ascend_accounts", accounts);
-      await store.set("ascend_session", key);
-      await store.set("ascend_last_user", finalAcct.username);
-      // Keep the cloud copy in sync too (covers hash-upgrade migration and
-      // clears any stale failCount/lockUntil there as well).
-      await db.upsertLocalAccount(finalAcct);
-      
-      // FIXED: Make sure this user appears on the board (real accounts only -
-      // test/demo accounts are deliberately kept off the shared leaderboard)
-      if (!isTestAccount(finalAcct.username)) {
-        const boardKey = "ascend_board:" + finalAcct.username.toLowerCase().replace(/[^a-z0-9]/g, "");
-        const savedP = await store.get(progKey(finalAcct.username));
-        await store.setShared(boardKey, { 
-          name: finalAcct.username, 
-          xp: savedP ? savedP.xp || 0 : 0, 
-          streak: savedP ? savedP.streak || 0 : 0 
-        });
-        db.publishLocalUser(finalAcct.username, savedP ? savedP.xp || 0 : 0, savedP ? savedP.streak || 0 : 0);
-      }
-      
-      setBusy(false);
-      onAuthed(finalAcct);
-    } catch (e) {
-      setBusy(false);
-      setErr("Something went wrong. Please try again.");
+      throw new Error(check.locked || check.lockUntil ? "Too many attempts. Try again in 15 minutes." : "Username, email or password is incorrect.");
     }
+    const finalAcct = { ...acct };
+    delete finalAcct.failCount; delete finalAcct.lockUntil;
+    accounts[key] = finalAcct;
+    await store.set("ascend_accounts", accounts);
+    await store.set("ascend_last_user", finalAcct.username);
+    await onAuthed(finalAcct);
+    await store.set("ascend_session", key);
   };
-
-  // Self-service reset for local username/password accounts. These accounts
-  // aren't Supabase auth users, but we captured their email at signup and
-  // email delivery now works - so we borrow the same OTP system used for
-  // email sign-in purely as an identity-verification step: send a 6-digit
-  // code to the email on file, verify it, then let the student set a new
-  // local password. The OTP-created Supabase session is discarded right
-  // after verification (see ASCEND_RESET_GUARD above) so this never logs
-  // them into an unrelated account.
-  const requestReset = async () => {
-    clearMsgs();
-    const id = resetLookupEmail.trim().toLowerCase();
-    if (!id) {
-      setErr("Type the email you signed up with.");
-      return;
-    }
-    if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(id)) {
-      setErr("Enter a valid email address.");
-      return;
-    }
-    setBusy(true);
-    try {
-      const accounts = (await store.get("ascend_accounts")) || {};
-      let key = Object.keys(accounts).find((k) => accounts[k].email && accounts[k].email.toLowerCase() === id) || "";
-      let localMatch = key ? accounts[key] : null;
-      if (!localMatch) {
-        // Not found on this device - check the cloud copy before concluding
-        // there's no account at all (this is the same fix as login: local
-        // storage being empty doesn't mean the account doesn't exist).
-        const cloudAcct = await db.fetchLocalAccountByEmail(id);
-        if (cloudAcct) {
-          key = String(cloudAcct.username).toLowerCase();
-          localMatch = cloudAcct;
-          accounts[key] = cloudAcct;
-          await store.set("ascend_accounts", accounts);
+  const submit = (event) => {
+    event.preventDefault();
+    run(async () => {
+      if (tab === "legacy") return legacyLogin();
+      const em = normalizeEmail(email);
+      if (!validEmail(em)) throw new Error("Enter a valid email address.");
+      if (!pw) throw new Error("Enter your ASCEND password.");
+      if (tab === "login") {
+        const { error } = await supabase.auth.signInWithPassword({ email: em, password: pw });
+        if (error) {
+          if (error.code === "email_not_confirmed") throw new Error("Confirm your email first. Check your inbox and spam folder.");
+          if (error.code === "invalid_credentials" || error.status === 400) throw new Error("Email or password is incorrect. Try an email code to sign in, or use the old username option if you registered that way.");
+          throw error;
         }
-      }
-      if (!key) {
-        // Not a local username/password account. Check whether this email
-        // belongs to a real Supabase Auth user instead (e.g. signed up via
-        // Google) - those accounts have no local password to reset, so the
-        // student should be told to use Google sign-in rather than being
-        // left thinking the app is broken. shouldCreateUser:false means
-        // this never creates a new account or sends a code to a stranger's
-        // inbox - it only succeeds if the email is already a real user.
-        try {
-          const { error: probeError } = await supabase.auth.signInWithOtp({
-            email: id,
-            options: { shouldCreateUser: false },
-          });
-          if (!probeError) {
-            setBusy(false);
-            setOk("This email is signed in with Google, so there's no separate ASCEND password to reset - just use \"Continue with Google\" to log in.");
-            setFStage("who");
-            return;
-          }
-        } catch (probeErr) { /* fall through to the generic not-found message */ }
-        setBusy(false);
-        setErr("No account found with that email. Check the spelling, or contact the ASCEND team if you're sure it's right.");
         return;
       }
-      const acct = accounts[key];
-      const { error } = await supabase.auth.signInWithOtp({
-        email: acct.email,
-        options: { shouldCreateUser: true },
+      if (username.trim().length < 2) throw new Error("Choose a display name of at least two characters.");
+      if (pw.length < 8) throw new Error("Choose a password of at least eight characters.");
+      if (pw !== pw2) throw new Error("The passwords do not match.");
+      // Do not create a second identity for a known legacy email. Real Auth
+      // enforces email identity uniqueness even across simultaneous signups.
+      const local = (await store.get("ascend_accounts")) || {};
+      if (Object.values(local).some(a => normalizeEmail(a?.email) === em)) {
+        throw new Error("An old username account uses that email. Sign in using the old account, or contact the ASCEND team to recover it.");
+      }
+      const { data: oldRows, error: oldError } = await supabase.from("local_accounts").select("id,email").ilike("email", exactEmailPattern(em)).limit(100);
+      if (oldError) throw new Error("We could not check for an existing account. Please try again later rather than creating a duplicate.");
+      if ((oldRows || []).some(row => normalizeEmail(row.email) === em)) {
+        throw new Error("An old username account uses that email. Sign in using the old account, or contact the ASCEND team to recover it.");
+      }
+      const { data, error } = await supabase.auth.signUp({
+        email: em, password: pw,
+        options: { data: { name: username.trim().slice(0, 24) }, emailRedirectTo: window.location.origin },
       });
       if (error) throw error;
-      setResetUserKey(key);
-      setResetEmail(acct.email);
-      setResetCode("");
-      setBusy(false);
-      setOk("We sent a 6-digit code to " + acct.email + ". Check your inbox (and spam).");
-      setFStage("code");
-    } catch (e) {
-      setBusy(false);
-      setErr(e && e.message ? e.message : "The reset code could not be sent right now. Please try again later.");
-    }
-  };
-
-  const verifyResetCode = async () => {
-    clearMsgs();
-    const code = resetCode.trim();
-    if (code.length < 6) { setErr("Enter the 6-digit code from your email."); return; }
-    setBusy(true);
-    ASCEND_RESET_GUARD = true;
-    try {
-      const { error } = await supabase.auth.verifyOtp({ email: resetEmail, token: code, type: "email" });
-      if (error) throw error;
-      // Discard the throwaway Supabase session the OTP verify just created -
-      // we only needed it to prove the student owns this email.
-      try { await supabase.auth.signOut(); } catch {}
-      setBusy(false);
-      setResetPw("");
-      setResetPw2("");
-      setOk("");
-      setFStage("newpass");
-    } catch (e) {
-      setBusy(false);
-      setErr(e && e.message ? e.message : "That code was not valid. Check it, or go back and resend a new one.");
-    } finally {
-      ASCEND_RESET_GUARD = false;
-    }
-  };
-
-  const confirmNewPassword = async () => {
-    clearMsgs();
-    if (resetPw.length < 4) { setErr("Use a password of at least 4 characters."); return; }
-    if (resetPw !== resetPw2) { setErr("The two passwords do not match."); return; }
-    setBusy(true);
-    try {
-      const accounts = (await store.get("ascend_accounts")) || {};
-      if (!accounts[resetUserKey]) {
-        setBusy(false);
-        setErr("Something went wrong finding that account. Please start the reset again.");
-        setFStage("who");
-        return;
+      if (!data.session) {
+        setPw(""); setPw2("");
+        setOk("Check your inbox and spam folder for confirmation. If you already registered with this email, log in or use an email code instead.");
       }
-      const { salt, hash, algo } = await hashNewPw(resetPw);
-      const upd = { ...accounts[resetUserKey], salt, hash, algo };
-      delete upd.pass;
-      delete upd.failCount;
-      delete upd.lockUntil;
-      accounts[resetUserKey] = upd;
-      await store.set("ascend_accounts", accounts);
-      // Push the new password to the cloud copy too, so it's the new password
-      // that's found on any other device, not the stale local-only one.
-      await db.upsertLocalAccount(upd);
-      setBusy(false);
-      setResetPw("");
-      setResetPw2("");
-      setFStage("done");
-    } catch (e) {
-      setBusy(false);
-      setErr("Something went wrong saving the new password. Please try again.");
-    }
+    });
   };
-
-  const goTab = (t) => {
-    setTab(t);
-    clearMsgs();
-    setPw("");
-    setPw2("");
-    setFStage("who");
-    setResetUserKey("");
-    setResetLookupEmail("");
-    setResetEmail("");
-    setResetCode("");
-    setResetPw("");
-    setResetPw2("");
-  };
-
-  const Logo = (
-    <div className="auth-logo">
-      <div className="auth-mark">
-        <svg width="46" height="46" viewBox="0 0 26 26" aria-hidden>
-          <rect x="3" y="15" width="4.5" height="8" rx="1.4" fill="var(--amber)" opacity=".55" />
-          <rect x="10.8" y="9" width="4.5" height="14" rx="1.4" fill="var(--amber)" opacity=".8" />
-          <rect x="18.5" y="3" width="4.5" height="20" rx="1.4" fill="var(--amber)" />
-        </svg>
-        <span className="auth-name">ASCEND</span>
-      </div>
-      <p className="auth-tag">The climb to First Class, together. <strong>No gatekeeping.</strong> Learn the why, not just the what.</p>
-    </div>
-  );
-
-  if (tab === "forgot") return (
-    <div className="auth-wrap">
-      {Logo}
-      <div className="auth-card">
-        <div className="eyebrow" style={{ marginBottom: 4 }}>Password reset</div>
-        <h2 style={{ fontSize: 19, margin: "0 0 12px" }}>Forgot your password?</h2>
-        {fStage === "who" && (
-          <>
-            <p style={{ color: "var(--text-2)", fontSize: 13.5, marginTop: 0, lineHeight: 1.6 }}>Enter the email you signed up with, and we'll email you a 6-digit code to verify it's you.</p>
-            <label className="field"><span>Email</span>
-              <input className="auth-input" type="email" name="email" autoComplete="email" value={resetLookupEmail} onChange={(e) => setResetLookupEmail(e.target.value)} placeholder="you@gmail.com" autoCapitalize="none" autoCorrect="off" />
-            </label>
-            {err && <div className="auth-err">{err}</div>}
-            {ok && <div style={{ color: "var(--good)", fontSize: 13, margin: "2px 0 12px" }}>{ok}</div>}
-            <button className="btn btn-a auth-btn" onClick={requestReset} disabled={busy}>{busy ? "Sending..." : "Send code"}</button>
-            <button className="btn btn-g btn-sm" style={{ width: "100%", marginTop: 10 }} onClick={() => goTab("login")}>Back to log in</button>
-          </>
-        )}
-        {fStage === "code" && (
-          <>
-            <p style={{ color: "var(--text-2)", fontSize: 13.5, marginTop: 0, lineHeight: 1.6 }}>Enter the 6-digit code we sent to <strong>{resetEmail}</strong>.</p>
-            <label className="field"><span>6-digit code</span>
-              <input className="auth-input" inputMode="numeric" value={resetCode} onChange={(e) => setResetCode(e.target.value.replace(/[^0-9]/g, "").slice(0, 6))} placeholder="123456" maxLength={6} style={{ letterSpacing: 4, textAlign: "center", fontSize: 20, fontWeight: 700 }} />
-            </label>
-            {err && <div className="auth-err">{err}</div>}
-            <button className="btn btn-a auth-btn" onClick={verifyResetCode} disabled={busy}>{busy ? "Verifying..." : "Verify code"}</button>
-            <button className="btn btn-g btn-sm" style={{ width: "100%", marginTop: 10 }} onClick={requestReset} disabled={busy}>Resend code</button>
-            <button className="btn btn-g btn-sm" style={{ width: "100%", marginTop: 6 }} onClick={() => goTab("login")}>Back to log in</button>
-          </>
-        )}
-        {fStage === "newpass" && (
-          <>
-            <p style={{ color: "var(--text-2)", fontSize: 13.5, marginTop: 0, lineHeight: 1.6 }}>Verified! Choose a new password.</p>
-            <PasswordInput label="New password" id="reset-newpass" autoComplete="new-password" value={resetPw} onChange={(e) => setResetPw(e.target.value)} placeholder="At least 4 characters" />
-            <PasswordInput label="Confirm new password" id="reset-newpass2" autoComplete="new-password" value={resetPw2} onChange={(e) => setResetPw2(e.target.value)} placeholder="Repeat password" />
-            {err && <div className="auth-err">{err}</div>}
-            <button className="btn btn-a auth-btn" onClick={confirmNewPassword} disabled={busy}>{busy ? "Saving..." : "Set new password"}</button>
-          </>
-        )}
-        {fStage === "done" && (
-          <>
-            <div className="card" style={{ background: "var(--good-dim)", padding: 16, marginBottom: 14 }}>
-              <div style={{ fontWeight: 700, color: "var(--good)", marginBottom: 5 }}>Password updated</div>
-              <div style={{ color: "var(--text-2)", fontSize: 13.5, lineHeight: 1.6 }}>
-                Your password has been reset. You can log in with it now.
-              </div>
-            </div>
-            <button className="btn btn-a auth-btn" onClick={() => goTab("login")}>Back to log in</button>
-          </>
-        )}
-      </div>
-    </div>
-  );
 
   return (
     <div className="auth-wrap">
-      {Logo}
+      <div className="auth-logo">
+        <div className="auth-mark">
+          <svg width="46" height="46" viewBox="0 0 26 26" aria-hidden="true">
+            <rect x="3" y="15" width="4.5" height="8" rx="1.4" fill="var(--amber)" opacity=".55" />
+            <rect x="10.8" y="9" width="4.5" height="14" rx="1.4" fill="var(--amber)" opacity=".8" />
+            <rect x="18.5" y="3" width="4.5" height="20" rx="1.4" fill="var(--amber)" />
+          </svg>
+          <span className="auth-name">ASCEND</span>
+        </div>
+        <p className="auth-tag">The climb to First Class, together. <strong>No gatekeeping.</strong></p>
+      </div>
       <div className="auth-card">
         <div className="seg">
-          <button className={tab === "login" ? "on" : ""} onClick={() => goTab("login")}>Log in</button>
-          <button className={tab === "signup" ? "on" : ""} onClick={() => goTab("signup")}>Create account</button>
+          <button disabled={busy} className={tab === "login" ? "on" : ""} onClick={() => switchTab("login")}>Log in</button>
+          <button disabled={busy} className={tab === "signup" ? "on" : ""} onClick={() => switchTab("signup")}>Create account</button>
         </div>
-
-        <button className="btn btn-a auth-btn" style={{ width: "100%", display: "flex", alignItems: "center", justifyContent: "center", gap: 10, fontWeight: 700, fontSize: 15.5, marginBottom: 4 }} onClick={handlePrimarySignIn} disabled={busy || otpOpen}>
-          {isStandalone ? (
-            <>
-              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
-                <rect x="2" y="4" width="20" height="16" rx="2" />
-                <path d="m22 7-10 6L2 7" />
-              </svg>
-              Continue with email
-            </>
-          ) : (
-            <>
-              <svg width="20" height="20" viewBox="0 0 18 18" aria-hidden>
-                <path fill="#fff" d="M17.64 9.2c0-.64-.06-1.25-.16-1.84H9v3.48h4.84a4.14 4.14 0 0 1-1.8 2.72v2.26h2.92c1.7-1.57 2.68-3.88 2.68-6.62z" opacity="0.0"/>
-                <path fill="#4285F4" d="M17.64 9.2c0-.64-.06-1.25-.16-1.84H9v3.48h4.84a4.14 4.14 0 0 1-1.8 2.72v2.26h2.92c1.7-1.57 2.68-3.88 2.68-6.62z"/>
-                <path fill="#34A853" d="M9 18c2.43 0 4.47-.8 5.96-2.18l-2.92-2.26c-.8.54-1.84.86-3.04.86-2.34 0-4.32-1.58-5.03-3.7H.96v2.33A9 9 0 0 0 9 18z"/>
-                <path fill="#FBBC05" d="M3.97 10.72a5.4 5.4 0 0 1 0-3.44V4.95H.96a9 9 0 0 0 0 8.1l3.01-2.33z"/>
-                <path fill="#EA4335" d="M9 3.58c1.32 0 2.5.45 3.44 1.35l2.58-2.58C13.47.9 11.43 0 9 0A9 9 0 0 0 .96 4.95l3.01 2.33C4.68 5.16 6.66 3.58 9 3.58z"/>
-              </svg>
-              Continue with Google
-            </>
-          )}
-        </button>
-        <p className="note-hint" style={{ textAlign: "center", margin: "0 0 12px", fontSize: 12 }}>Recommended - saves your progress and rank across all your devices.</p>
-
-        {otpOpen && (
-          <div style={{ border: "1px solid var(--line)", borderRadius: 12, padding: 14, marginBottom: 6 }}>
-            <div style={{ fontWeight: 700, fontSize: 14, marginBottom: 4 }}>Sign in with an email code</div>
-            <div style={{ color: "var(--text-3)", fontSize: 12.5, marginBottom: 10, lineHeight: 1.5 }}>No password needed - we email you a 6-digit code.</div>
-            {otpStage === "email" ? (
-              <>
-                <input className="auth-input" type="email" value={otpEmail} onChange={(e) => setOtpEmail(e.target.value)} placeholder="you@gmail.com" autoCapitalize="none" autoCorrect="off" style={{ marginBottom: 10 }} />
-                <button className="btn btn-a auth-btn" style={{ width: "100%" }} onClick={sendOtp} disabled={busy}>{busy ? "Sending..." : "Send me a code"}</button>
-              </>
-            ) : (
-              <>
-                <input className="auth-input" inputMode="numeric" value={otpCode} onChange={(e) => setOtpCode(e.target.value.replace(/[^0-9]/g, "").slice(0, 6))} placeholder="6-digit code" maxLength={6} style={{ marginBottom: 10, letterSpacing: 4, textAlign: "center", fontSize: 20, fontWeight: 700 }} />
-                <button className="btn btn-a auth-btn" style={{ width: "100%" }} onClick={verifyOtpCode} disabled={busy}>{busy ? "Verifying..." : "Verify & sign in"}</button>
-                <button className="btn btn-g btn-sm" style={{ width: "100%", marginTop: 8 }} onClick={sendOtp} disabled={busy}>Resend code</button>
-              </>
-            )}
-            {err && <div className="auth-err" style={{ marginTop: 10 }}>{err}</div>}
-            {ok && <div style={{ color: "var(--good)", fontSize: 13, marginTop: 10 }}>{ok}</div>}
-            <button className="btn btn-g btn-sm" style={{ width: "100%", marginTop: 8 }} onClick={() => { setOtpOpen(false); setOtpStage("email"); setOtpCode(""); clearMsgs(); }} disabled={busy}>Back to other options</button>
-          </div>
+        <h2 style={{fontSize: 20, margin: "14px 0 6px"}}>{tab === "signup" ? "Join ASCEND" : tab === "legacy" ? "Existing username account" : tab === "code" ? "Sign in without a password" : "Welcome back"}</h2>
+        <p className="note-hint" style={{ margin: "0 0 14px", lineHeight: 1.5 }}>
+          {tab === "signup" ? "Already registered? Use your existing account to keep your progress. Old username accounts should use the username option below." : tab === "legacy" ? "Use the username or email and password from your original ASCEND account." : tab === "code" ? "For an existing email/Google account. Once signed in, you can set an ASCEND password on Home." : "Use the email and ASCEND password you registered with."}
+        </p>
+        {tab === "code" ? (
+          <form onSubmit={e => { e.preventDefault(); sentTo ? verifyCode() : sendCode(); }}>
+            <label className="field"><span>Registered email</span><input className="auth-input" type="email" autoComplete="email" value={email} disabled={busy} onChange={e => { setEmail(e.target.value); setSentTo(""); setCode(""); setErr(""); setOk(""); }} placeholder="you@example.com" required /></label>
+            {sentTo && <label className="field"><span>Six-digit code</span><input className="auth-input" inputMode="numeric" autoComplete="one-time-code" maxLength={6} value={code} onChange={e => setCode(e.target.value.replace(/\D/g, "").slice(0, 6))} required /></label>}
+            <button className="btn btn-a auth-btn" type="submit" disabled={busy}>{busy ? "Please wait…" : sentTo ? "Verify & sign in" : "Send sign-in email"}</button>
+            {sentTo && <button className="btn btn-g btn-sm" type="button" disabled={busy} style={{width:"100%", marginTop:8}} onClick={sendCode}>Resend email</button>}
+          </form>
+        ) : (
+          <form onSubmit={submit}>
+            {tab === "legacy" || tab === "signup" ? <label className="field"><span>{tab === "signup" ? "Display name" : "Original username or email"}</span><input className="auth-input" autoComplete={tab === "legacy" ? "username" : "nickname"} value={username} onChange={e => setUsername(e.target.value)} autoCapitalize="none" autoCorrect="off" required /></label> : null}
+            {tab !== "legacy" && <label className="field"><span>Email address</span><input className="auth-input" type="email" name="email" autoComplete="username" value={email} onChange={e => setEmail(e.target.value)} autoCapitalize="none" autoCorrect="off" placeholder="you@example.com" required /></label>}
+            <PasswordInput id="password" label="ASCEND password" autoComplete={tab === "signup" ? "new-password" : "current-password"} value={pw} onChange={e => setPw(e.target.value)} placeholder={tab === "signup" ? "At least 8 characters" : "Your ASCEND password"} />
+            {tab === "signup" && <PasswordInput id="password2" label="Confirm password" autoComplete="new-password" value={pw2} onChange={e => setPw2(e.target.value)} placeholder="Repeat password" />}
+            <button className="btn btn-a auth-btn" type="submit" disabled={busy}>{busy ? "Please wait…" : tab === "signup" ? "Create account" : "Log in"}</button>
+          </form>
         )}
-
-        <div style={{ display: "flex", alignItems: "center", gap: 10, margin: "4px 0 14px" }}>
-          <div style={{ flex: 1, height: 1, background: "var(--line)" }} />
-          <span style={{ color: "var(--text-3)", fontSize: 12 }}>or use a username</span>
-          <div style={{ flex: 1, height: 1, background: "var(--line)" }} />
-        </div>
-
-        <label className="field">
-          <span>{tab === "signup" ? "Username (your name on the leaderboard - a nickname is fine)" : "Username"}</span>
-          <input className="auth-input" name="username" autoComplete="username" value={username} onChange={(e) => setUsername(e.target.value)} placeholder="e.g. prince_a" autoCapitalize="none" autoCorrect="off" />
-        </label>
-        <PasswordInput id="password" autoComplete={tab === "signup" ? "new-password" : "current-password"} label="Password" value={pw} onChange={(e) => setPw(e.target.value)} placeholder="At least 4 characters" />
-        {tab === "signup" && (
-          <>
-            <PasswordInput id="password2" autoComplete="new-password" label="Confirm password" value={pw2} onChange={(e) => setPw2(e.target.value)} placeholder="Type it again" />
-            <label className="field"><span>Email (so you can reset your password if you forget it)</span>
-              <input className="auth-input" type="email" name="email" autoComplete="email" value={email} onChange={(e) => setEmail(e.target.value)} placeholder="you@gmail.com" autoCapitalize="none" autoCorrect="off" />
-            </label>
-            
-          </>
-        )}
-        {!otpOpen && err && <div className="auth-err">{err}</div>}
-        {!otpOpen && ok && <div style={{ color: "var(--good)", fontSize: 13, margin: "2px 0 12px" }}>{ok}</div>}
-        <button className="btn btn-g auth-btn" onClick={submit} disabled={busy}>{busy ? "Please wait..." : tab === "signup" ? "Create account" : "Log in"}</button>
-        {tab === "login" && (
-          <button className="btn btn-g btn-sm" style={{ width: "100%", marginTop: 10 }} onClick={() => goTab("forgot")}>Forgot password?</button>
-        )}
+        {err && <div className="auth-err" role="alert" style={{marginTop:10}}>{err}</div>}
+        {ok && <div role="status" style={{color:"var(--good)", fontSize:13, marginTop:10, lineHeight:1.5}}>{ok}</div>}
+        {tab === "login" && <button className="btn btn-g btn-sm" style={{width:"100%",marginTop:8}} disabled={busy} onClick={() => switchTab("code")}>Forgot password? Sign in with email instead</button>}
+        {tab === "legacy" && <p className="note-hint" style={{lineHeight:1.5}}>Forgot your old password? Contact the ASCEND team to recover your original account. Don't create another account.</p>}
+        <div style={{display:"flex",alignItems:"center",gap:10,margin:"16px 0 10px"}}><div style={{flex:1,height:1,background:"var(--line)"}}/><span style={{color:"var(--text-3)",fontSize:12}}>Other sign-in options</span><div style={{flex:1,height:1,background:"var(--line)"}}/></div>
+        {tab !== "legacy" && <button className="btn btn-g auth-btn" style={{marginBottom:8}} disabled={busy} onClick={() => switchTab("legacy")}>I already have a username account</button>}
+        {tab !== "code" && <button className="btn btn-g auth-btn" style={{marginBottom:8}} disabled={busy} onClick={() => switchTab("code")}>Sign in with email code</button>}
+        {!isStandalone && <button className="btn btn-g auth-btn" disabled={busy} onClick={google}>Continue with Google</button>}
+        {tab === "legacy" || tab === "code" ? <button className="btn btn-g btn-sm" style={{width:"100%",marginTop:8}} disabled={busy} onClick={() => switchTab("login")}>Back to log in</button> : null}
       </div>
     </div>
   );
+}
+
+function AccountPasswordPanel({ uid }) {
+  const [open, setOpen] = useState(false);
+  const [pw, setPw] = useState("");
+  const [again, setAgain] = useState("");
+  const [busy, setBusy] = useState(false);
+  const [msg, setMsg] = useState("");
+  const [failed, setFailed] = useState(false);
+  const saving = useRef(false);
+  const change = async (e) => {
+    e.preventDefault();
+    if (saving.current) return;
+    setMsg(""); setFailed(true);
+    if (pw.length < 8 || pw !== again) { setMsg("Use at least 8 characters and make sure both passwords match."); return; }
+    saving.current = true; setBusy(true);
+    try {
+      const { data, error } = await supabase.auth.getUser();
+      if (error || data?.user?.id !== uid) throw new Error("Your session has expired. Sign in again using an email code.");
+      const { error: updateError } = await supabase.auth.updateUser({ password: pw });
+      if (updateError) throw updateError;
+      setFailed(false); setMsg("Password saved. Next time you can sign in with your email and ASCEND password.");
+      setOpen(false); setPw(""); setAgain("");
+    } catch (err) { setMsg(err?.message || "Could not set your password. Sign in again and retry."); }
+    finally { saving.current = false; setBusy(false); }
+  };
+  return <div className="card" style={{marginTop:16}}>
+    <div style={{fontWeight:700}}>Email and password</div>
+    <p className="note-hint">Set an ASCEND password so you can sign in without Google or an email code.</p>
+    {!open ? <button className="btn btn-g btn-sm" onClick={() => { setOpen(true); setMsg(""); }}>Set or change password</button> : <form onSubmit={change}>
+      <PasswordInput label="New password" id="account-password" autoComplete="new-password" value={pw} onChange={e => setPw(e.target.value)} placeholder="At least 8 characters" />
+      <PasswordInput label="Confirm password" id="account-password-confirm" autoComplete="new-password" value={again} onChange={e => setAgain(e.target.value)} placeholder="Repeat password" />
+      <button type="submit" className="btn btn-a" disabled={busy}>{busy ? "Saving…" : "Save password"}</button>
+      <button type="button" className="btn btn-g" disabled={busy} style={{marginLeft:8}} onClick={() => { setOpen(false); setPw(""); setAgain(""); setMsg(""); }}>Cancel</button>
+    </form>}
+    {msg && <div role={failed ? "alert" : "status"} style={{fontSize:13,marginTop:8,color:failed ? "var(--text)" : "var(--good)"}}>{msg}</div>}
+  </div>;
 }
 
 // Hand-maintained announcements list, newest first. For "Update" (what's
@@ -14983,9 +14448,13 @@ export default function App() {
     return { view: "home" };
   });
 
-  const [progress, setProgress] = useState(null);
+  const [progress, setProgressState] = useState(null);
   const progressRef = useRef(null);
-  useEffect(() => { progressRef.current = progress; }, [progress]);
+  const setProgress = (next) => {
+    progressRef.current = next;
+    setProgressState(next);
+  };
+  const [progressSyncStatus, setProgressSyncStatus] = useState({pending:0,unsaved:false,saving:false,error:""});
   const [rankUpNotif, setRankUpNotif] = useState(null);
   // Auto-dismiss the rank-up popup so a student who doesn't tap it isn't
   // blocked forever. Declared here (with the other hooks, before any early
@@ -15004,10 +14473,12 @@ export default function App() {
     return () => clearTimeout(t);
   }, [achNotif]);
   const [auth, setAuth] = useState(null);
+  const [authLoadError, setAuthLoadError] = useState("");
   const authRef = useRef(null);
   useEffect(() => { authRef.current = auth; }, [auth]);
   const [supaUid, setSupaUid] = useState(null);
   const supaUidRef = useRef(null);
+  const adoptionRef = useRef({ id: null, promise: null, generation: 0 });
   useEffect(() => { supaUidRef.current = supaUid; }, [supaUid]);
   const [loaded, setLoaded] = useState(false);
   // Offline banner: notes/materials/questions already work offline (cached
@@ -15114,9 +14585,7 @@ export default function App() {
         if (state.route && state.route.view) {
           setRoute(state.route);
         }
-        if (state.progress) {
-          setProgress(state.progress);
-        }
+        // Study progress is restored only after the account identity is known.
         if (state.lastTopic) {
           setLastTopic(state.lastTopic);
         }
@@ -15215,7 +14684,7 @@ export default function App() {
   };
 
   // RANK UP CHECK
-  const checkRankUp = (currentXp) => {
+  const checkRankUp = (currentXp, priorXp) => {
     let newRank = RANKS[0];
     for (const r of RANKS) {
       if (currentXp >= r.min) newRank = r;
@@ -15225,7 +14694,7 @@ export default function App() {
     // this before the progress state has re-rendered, so the `progress` closure
     // still holds the old XP). A genuine promotion is crossing into a higher tier.
     let prevRank = RANKS[0];
-    const prevXp = (progress && typeof progress.xp === "number") ? progress.xp : currentXp;
+    const prevXp = typeof priorXp === "number" ? priorXp : (progress && typeof progress.xp === "number") ? progress.xp : currentXp;
     for (const r of RANKS) {
       if (prevXp >= r.min) prevRank = r;
     }
@@ -15259,57 +14728,56 @@ export default function App() {
   // pulling can only ever ADD what happened elsewhere, and never erase
   // something this device did that just hasn't reached the cloud yet
   // (e.g. answering the daily question right as this pull fires).
-  const pullCloudProgress = async () => {
-    try {
-      const uid = supaUidRef.current || (authRef.current && !supaUidRef.current ? localSynthId(authRef.current.username) : null);
-      if (!uid) return;
-      const cloud = await db.loadProgress(uid);
-      if (!cloud) return;
-      let changed = false;
-      setProgress((cur) => {
-        if (!cur) return cur;
-        const merged = {
-          ...cur,
-          xp: Math.max(cur.xp || 0, cloud.xp || 0),
-          streak: Math.max(cur.streak || 0, cloud.streak || 0),
-          dailyDone: { ...(cloud.dailyDone || {}), ...(cur.dailyDone || {}) },
-          completed: { ...(cloud.completed || {}), ...(cur.completed || {}) },
-          scores: { ...(cloud.scores || {}), ...(cur.scores || {}) },
-          passcoScores: { ...(cloud.passcoScores || {}), ...(cur.passcoScores || {}) },
-          achievements: Array.from(new Set([...(cur.achievements || []), ...(cloud.achievements || [])])),
-          bookmarks: Array.from(new Set([...(cur.bookmarks || []), ...(cloud.bookmarks || [])])),
-          streakFreezes: Math.max(cur.streakFreezes || 0, cloud.streakFreezes || 0),
-          frozenDays: { ...(cloud.frozenDays || {}), ...(cur.frozenDays || {}) },
-          passcoCompleted: Math.max(cur.passcoCompleted || 0, cloud.passcoCompleted || 0),
-          readAnn: Array.from(new Set([...(cur.readAnn || []), ...(cloud.readAnn || [])])),
-          review: Array.isArray(cur.review) && cur.review.length >= (cloud.review || []).length ? cur.review : (cloud.review || cur.review),
-        };
-        if (JSON.stringify(merged) !== JSON.stringify(cur)) { changed = true; return merged; }
-        return cur;
-      });
-      // If the union produced something new, write it straight back so this
-      // device's cloud row (and the next device that pulls) sees the full
-      // picture too - otherwise two devices could keep bouncing partial
-      // updates back and forth instead of converging.
-      if (changed) {
-        setTimeout(() => { if (progressRef.current) db.saveProgress(uid, progressRef.current); }, 50);
-      }
-    } catch {}
+  const currentAccountId = () => supaUidRef.current || (authRef.current && !authRef.current.supabase ? localSynthId(authRef.current.username) : null);
+  const applySyncedProgress = (uid, incoming) => {
+    if (!incoming || currentAccountId() !== uid || !progressRef.current) return;
+    const cur = progressRef.current;
+    // The acknowledged server value plus still-pending awards is authoritative
+    // for XP. Preserve current device preferences and current review session.
+    const merged = {
+      ...cur,
+      xp: xpNumber(incoming.xp),
+      xpEventsV2: incoming.xpEventsV2 || {},
+      xpSyncV2: !!incoming.xpSyncV2,
+      streak: Math.max(cur.streak || 0, incoming.streak || 0),
+      dailyDone: { ...(incoming.dailyDone || {}), ...(cur.dailyDone || {}) },
+      completed: { ...(incoming.completed || {}), ...(cur.completed || {}) },
+      scores: Object.fromEntries([...new Set([...Object.keys(incoming.scores || {}), ...Object.keys(cur.scores || {})])].map(k => [k, Math.max(incoming.scores?.[k] || 0, cur.scores?.[k] || 0)])),
+      passcoScores: { ...(incoming.passcoScores || {}), ...(cur.passcoScores || {}) },
+      frozenDays: { ...(incoming.frozenDays || {}), ...(cur.frozenDays || {}) },
+      achievements: Array.from(new Map([...(incoming.achievements || []), ...(cur.achievements || [])].filter(a => a?.id).map(a => [a.id,a])).values()),
+      vitroAttempts: { ...(incoming.vitroAttempts || {}), ...(cur.vitroAttempts || {}) },
+    };
+    if (JSON.stringify(cur) !== JSON.stringify(merged)) setProgress(merged);
+    if (!supaUidRef.current && authRef.current?.username) {
+      store.set(progKey(authRef.current.username), merged);
+    }
   };
-
-  // Pull on every resume (tab refocus / PWA foregrounded - the exact
-  // scenario in the bug report: phone app left open, laptop does the daily
-  // quiz, phone never saw it) and on a slow background interval so two
-  // devices open side-by-side at the same time still converge without
-  // needing a resume event at all.
+  const pullCloudProgress = async () => {
+    const uid = currentAccountId();
+    if (!uid) return;
+    await progressSync.flush(uid);
+    if (currentAccountId() !== uid) return;
+    const cloud = await db.loadProgress(uid);
+    if (cloud && currentAccountId() === uid) applySyncedProgress(uid, progressSync.restore(uid,cloud));
+  };
   useEffect(() => {
+    const unsubscribe = progressSync.subscribe((uid,result) => {
+      if (currentAccountId() !== uid) return;
+      setProgressSyncStatus({pending:result.pending || 0,unsaved:!!result.unsaved,saving:!!result.saving,volatile:!!result.volatile,error:result.error || ""});
+      if (result.progress) applySyncedProgress(uid,result.progress);
+    });
     const onVis = () => { if (document.visibilityState === "visible") { pullCloudProgress(); checkSemesterClose(); } };
+    const retry = () => pullCloudProgress();
+    window.addEventListener("online", retry);
     document.addEventListener("visibilitychange", onVis);
     window.addEventListener("focus", onVis);
-    const interval = setInterval(pullCloudProgress, 90 * 1000);
+    const interval = setInterval(retry, 15000);
     return () => {
+      unsubscribe();
       document.removeEventListener("visibilitychange", onVis);
       window.removeEventListener("focus", onVis);
+      window.removeEventListener("online", retry);
       clearInterval(interval);
     };
   }, []);
@@ -15321,236 +14789,48 @@ export default function App() {
   // and persists all of it. No-op (and cheap) the vast majority of the time,
   // since the key only changes on a real calendar boundary.
   const checkSemesterClose = () => {
-    setProgress((cur) => {
-      if (!cur) return cur;
-      const next = closeSemesterIfNeeded(cur);
-      if (next.closed) {
-        publishHallOfFameEntry(next.closed.key, cur.name, next.closed.streak);
-      }
-      const { closed, ...clean } = next;
-      if (JSON.stringify(clean) === JSON.stringify(cur)) return cur;
-      // forceStreak tells saveProgress this streak=0 is a deliberate reset,
-      // not a stale/blank payload - otherwise its "streak never goes down"
-      // safety net would take the max against the old (higher) cloud value
-      // and silently restore the just-closed semester's streak right back,
-      // making the reset look like it never happened. It's transient - only
-      // sent to saveProgress, which strips it before persisting; the local
-      // `clean` object kept in app state and local storage never has it.
-      const forSave = { ...clean, forceStreak: next.closed ? true : undefined };
-      if (supaUid) db.saveProgress(supaUid, forSave);
-      else if (auth) { store.set(progKey(auth.username), clean); db.saveProgress(localSynthId(clean.name), forSave); }
-      return clean;
-    });
+    const cur = progressRef.current;
+    const uid = currentAccountId();
+    if (!uid || !cur) return;
+    const next = closeSemesterIfNeeded(cur);
+    if (next.closed) publishHallOfFameEntry(next.closed.key, cur.name, next.closed.streak);
+    const { closed, ...clean } = next;
+    if (JSON.stringify(clean) === JSON.stringify(cur)) return;
+    setProgress(clean);
+    if (!supaUidRef.current && authRef.current?.username) store.set(progKey(authRef.current.username),clean);
+    db.saveProgress(uid,{ ...clean, forceStreak:!!next.closed });
   };
 
-  const persist = (pIn) => {
-    // Fold any newly-unlocked achievements into the SAME object being saved,
-    // rather than tracking them in separate, never-persisted state (see
-    // computeAchievements above for why that broke unlocking).
-    const p = { ...pIn, achievements: computeAchievements(pIn) };
+  // Read the latest synchronous ref before every activity. A second UI
+  // action in the same React tick can no longer overwrite an earlier award.
+  const persist = (pIn, awards = []) => {
+    const uid = currentAccountId();
+    if (!uid || !pIn) return 0;
+    const current = progressRef.current || pIn;
+    const list = (Array.isArray(awards) ? awards : [awards]).filter(a => a && a.amount > 0 && !progressSync.hasAward(uid,a.id,current));
+    const gained = list.reduce((n,a)=>n+xpNumber(a.amount),0);
+    const p = { ...pIn, xp: xpNumber(current.xp) + gained, achievements: computeAchievements({ ...pIn, xp:xpNumber(current.xp)+gained }) };
     setProgress(p);
-    
-    // Check for rank up
-    checkRankUp(p.xp);
-    
-    if (supaUid) {
-      db.saveProgress(supaUid, p);
-    } else if (auth) {
-      store.set(progKey(auth.username), p);
-      if (!isTestAccount(p.name)) {
-        store.setShared("ascend_board:" + p.name.toLowerCase().replace(/[^a-z0-9]/g, ""), { name: p.name, xp: p.xp, streak: p.streak });
-        db.publishLocalUser(p.name, p.xp, p.streak);
-      }
-      // Also save the FULL progress to the cloud (not just the leaderboard
-      // summary above), keyed by a stable id derived from the username. This
-      // is what makes a local account's progress survive lost local storage
-      // or a different device, the same way a Google account's does.
-      db.saveProgress(localSynthId(p.name), p);
+    if (gained > 0) {
+      setXpChange(p.xp); checkRankUp(p.xp,current.xp);
+      try {
+        const history = JSON.parse(localStorage.getItem("ascend_xp_history") || "{}");
+        const mine = history[uid] || [];
+        if (!mine.length) mine.push({xp:xpNumber(current.xp),time:Date.now()-1});
+        mine.push({xp:p.xp,time:Date.now()});
+        history[uid] = mine.slice(-200);
+        localStorage.setItem("ascend_xp_history",JSON.stringify(history));
+      } catch {}
     }
+    if (!supaUidRef.current && authRef.current?.username) {
+      store.set(progKey(authRef.current.username),p);
+      if (!isTestAccount(authRef.current.username)) store.setShared("ascend_board:" + uid.slice(6), { id:uid,name:p.name,xp:p.xp,streak:p.streak });
+    }
+    db.saveProgress(uid,p,list);
+    return gained;
   };
 
-  // ONE-TIME PERSONAL REPAIR: exposes a console command that fixes *your own*
-  // streak only. It saves through the currently logged-in session (persist ->
-  // db.saveProgress(supaUid, ...)), so it can only ever touch the account
-  // that's actually signed in when you run it - nobody else's data is
-  // affected. Usage: open the browser console on the deployed site while
-  // logged into your account and run:  ascendRepairMyStreak(10)
-  useEffect(() => {
-    window.ascendRepairMyStreak = (days) => {
-      if (!progress) { console.warn("Progress not loaded yet - wait a moment and try again."); return; }
-      const target = typeof days === "number" && days > 0 ? days : 10;
-      // Backfill the calendar so it actually shows `target` consecutive days
-      // ending today - otherwise the calendar-derived safety net (which is
-      // the real source of truth) would just clamp the number back down on
-      // the very next save.
-      const dd = { ...(progress.dailyDone || {}) };
-      let d = new Date();
-      for (let i = 0; i < target; i++) {
-        dd[localDateKey(d)] = true;
-        d.setDate(d.getDate() - 1);
-      }
-      const fixed = { ...progress, streak: target, dailyDone: dd, lastActive: todayKey() };
-      persist(fixed);
-      console.log("Streak repaired to", target, "- reload the app to see it.");
-      return "done";
-    };
-  }, [progress]);
-
-  // ADMIN TOOL: directly set (or nudge) ANY user's XP from the console, not
-  // just the currently logged-in account. Unlike persist()/db.saveProgress,
-  // this deliberately bypasses the "XP can only go up" safety net - that
-  // floor exists to stop a stale client overwriting real progress, but an
-  // admin correcting a wrong value needs to be able to move it either way.
-  //
-  // Usage (paste into the browser console on the deployed site, logged in as
-  // anyone - it writes straight to the cloud, it doesn't touch your own
-  // session or account):
-  //
-  //   ascendAdminSetXp("kwame", 750)        // set kwame's XP to exactly 750
-  //   ascendAdminAddXp("kwame", -50)        // subtract 50 from kwame's XP
-  //   ascendAdminAddXp("kwame", 200)        // add 200 to kwame's XP
-  //   ascendAdminUnlockXp("kwame")          // let normal play affect their XP again
-  //
-  // Once you set/add XP for someone, their XP is LOCKED at that number - it
-  // will not move again (even from real gameplay) until you either run one
-  // of these commands again for them or run ascendAdminUnlockXp on them.
-  //
-  // The first argument can be their username (matches either a real
-  // Supabase-auth profile name or a local username/password account) or,
-  // if you already have it, the raw profile id.
-  useEffect(() => {
-    const findProfileRow = async (usernameOrId) => {
-      let { data: row } = await supabase.from("profiles").select("id,name,xp,streak").eq("id", usernameOrId).maybeSingle();
-      if (!row) {
-        const { data } = await supabase.from("profiles").select("id,name,xp,streak").ilike("name", usernameOrId).maybeSingle();
-        row = data;
-      }
-      if (!row) {
-        // Local username/password accounts are stored under a synthetic id.
-        const synth = "local-" + String(usernameOrId).toLowerCase().replace(/[^a-z0-9]/g, "");
-        const { data } = await supabase.from("profiles").select("id,name,xp,streak").eq("id", synth).maybeSingle();
-        row = data;
-      }
-      return row || null;
-    };
-
-    // How the lock behaves: it does NOT expire on its own. Once set, that
-    // student's XP is pinned at whatever the admin last wrote - normal
-    // gameplay saves will no longer move it - until an admin either sets it
-    // again or explicitly releases the lock with ascendAdminUnlockXp.
-    const writeXp = async (row, newXp) => {
-      const clamped = Math.max(0, Math.round(newXp));
-      const { data: progRow } = await supabase.from("progress").select("data").eq("id", row.id).maybeSingle();
-      const data = { ...(progRow && progRow.data ? progRow.data : {}), xp: clamped, adminXpLocked: true };
-      await supabase.from("progress").upsert({ id: row.id, data, updated_at: new Date().toISOString() });
-      await supabase.from("profiles").upsert({ id: row.id, name: row.name, xp: clamped, streak: row.streak || 0, updated_at: new Date().toISOString() });
-      console.log(`Set ${row.name}'s XP to ${clamped}${row.xp !== undefined ? ` (was ${row.xp})` : ""}. They'll see it next time they reload/reopen the app. This value is now LOCKED - it will stay exactly ${clamped} through future saves until you run ascendAdminUnlockXp("${row.name}") to let their normal XP gains resume.`);
-      return clamped;
-    };
-
-    window.ascendAdminUnlockXp = async (usernameOrId) => {
-      if (!usernameOrId) { console.warn('Usage: ascendAdminUnlockXp("username")'); return; }
-      try {
-        const row = await findProfileRow(usernameOrId);
-        if (!row) { console.warn("No user found matching:", usernameOrId); return; }
-        const { data: progRow } = await supabase.from("progress").select("data").eq("id", row.id).maybeSingle();
-        if (!progRow || !progRow.data) { console.warn("No progress row found for:", usernameOrId); return; }
-        const data = { ...progRow.data };
-        delete data.adminXpLocked;
-        await supabase.from("progress").upsert({ id: row.id, data, updated_at: new Date().toISOString() });
-        console.log(`${row.name}'s XP is unlocked - normal play will affect it again.`);
-      } catch (e) { console.error("ascendAdminUnlockXp failed:", e); }
-    };
-
-    window.ascendAdminSetXp = async (usernameOrId, newXp) => {
-      if (!usernameOrId || typeof newXp !== "number" || isNaN(newXp)) { console.warn("Usage: ascendAdminSetXp('username', 500)"); return; }
-      try {
-        const row = await findProfileRow(usernameOrId);
-        if (!row) { console.warn("No user found matching:", usernameOrId); return; }
-        return await writeXp(row, newXp);
-      } catch (e) { console.error("ascendAdminSetXp failed:", e); }
-    };
-
-    window.ascendAdminAddXp = async (usernameOrId, delta) => {
-      if (!usernameOrId || typeof delta !== "number" || isNaN(delta)) { console.warn("Usage: ascendAdminAddXp('username', -50)"); return; }
-      try {
-        const row = await findProfileRow(usernameOrId);
-        if (!row) { console.warn("No user found matching:", usernameOrId); return; }
-        return await writeXp(row, (row.xp || 0) + delta);
-      } catch (e) { console.error("ascendAdminAddXp failed:", e); }
-    };
-
-    // Same idea as the XP tools above, for streak. This is the one to use
-    // when a student's streak is wrong (e.g. desynced by a bug) - it writes
-    // both the source of truth (progress.data.streak) and the leaderboard
-    // mirror (profiles.streak), and LOCKS the value the same way XP locks,
-    // so it survives their next save instead of getting silently pulled
-    // back up by the "streak only moves via a real daily save" merge logic.
-    //
-    //   ascendAdminSetStreak("kwame", 5)     // set kwame's streak to exactly 5
-    //   ascendAdminAddStreak("kwame", -2)    // subtract 2 from kwame's streak
-    //   ascendAdminUnlockStreak("kwame")     // let normal play affect it again
-    // IMPORTANT: streak isn't just a stored number - every save recomputes
-    // it from the dailyDone calendar (see countConsecutiveStreak / the
-    // saveProgress merge), and always keeps whichever is higher. That's
-    // exactly why a bare "set streak = 9" done by hand in the Supabase
-    // table editor looked frozen: the calendar underneath still showed
-    // their real, much shorter run, so every future save just re-picked
-    // the stored 9 and never moved past it - normal daily activity kept
-    // computing a lower number that got discarded. The fix is to backfill
-    // the calendar itself so it agrees with the corrected number, not
-    // just overwrite the number - then ordinary daily play extends it
-    // forward exactly like it does for everyone else, no lock needed.
-    const writeStreak = async (row, newStreak) => {
-      const clamped = Math.max(0, Math.round(newStreak));
-      const { data: progRow } = await supabase.from("progress").select("data").eq("id", row.id).maybeSingle();
-      const existingData = (progRow && progRow.data) || {};
-      const existingDailyDone = { ...(existingData.dailyDone || {}) };
-      // Mark `clamped` consecutive days as done, ending today, so the
-      // calendar-derived streak matches the number you're setting.
-      const tk = todayKey();
-      const backfilled = { ...existingDailyDone, [tk]: true };
-      for (let i = 1; i < clamped; i++) backfilled[shift(-i)] = true;
-      const data = { ...existingData, streak: clamped, dailyDone: backfilled };
-      delete data.adminStreakLocked; // no longer needed - calendar now backs the number up
-      await supabase.from("progress").upsert({ id: row.id, data, updated_at: new Date().toISOString() });
-      await supabase.from("profiles").upsert({ id: row.id, name: row.name, xp: row.xp || 0, streak: clamped, updated_at: new Date().toISOString() });
-      console.log(`Set ${row.name}'s streak to ${clamped}${row.streak !== undefined ? ` (was ${row.streak})` : ""}, and backfilled their calendar to match, so it will keep growing normally from here - no lock, no need to redo this tomorrow. They'll see it next time they reload/reopen the app.`);
-      return clamped;
-    };
-
-    window.ascendAdminUnlockStreak = async (usernameOrId) => {
-      if (!usernameOrId) { console.warn('Usage: ascendAdminUnlockStreak("username")'); return; }
-      try {
-        const row = await findProfileRow(usernameOrId);
-        if (!row) { console.warn("No user found matching:", usernameOrId); return; }
-        const { data: progRow } = await supabase.from("progress").select("data").eq("id", row.id).maybeSingle();
-        if (!progRow || !progRow.data) { console.warn("No progress row found for:", usernameOrId); return; }
-        const data = { ...progRow.data };
-        delete data.adminStreakLocked;
-        await supabase.from("progress").upsert({ id: row.id, data, updated_at: new Date().toISOString() });
-        console.log(`${row.name}'s streak is unlocked - normal play will affect it again.`);
-      } catch (e) { console.error("ascendAdminUnlockStreak failed:", e); }
-    };
-
-    window.ascendAdminSetStreak = async (usernameOrId, newStreak) => {
-      if (!usernameOrId || typeof newStreak !== "number" || isNaN(newStreak)) { console.warn("Usage: ascendAdminSetStreak('username', 5)"); return; }
-      try {
-        const row = await findProfileRow(usernameOrId);
-        if (!row) { console.warn("No user found matching:", usernameOrId); return; }
-        return await writeStreak(row, newStreak);
-      } catch (e) { console.error("ascendAdminSetStreak failed:", e); }
-    };
-
-    window.ascendAdminAddStreak = async (usernameOrId, delta) => {
-      if (!usernameOrId || typeof delta !== "number" || isNaN(delta)) { console.warn("Usage: ascendAdminAddStreak('username', -2)"); return; }
-      try {
-        const row = await findProfileRow(usernameOrId);
-        if (!row) { console.warn("No user found matching:", usernameOrId); return; }
-        return await writeStreak(row, (row.streak || 0) + delta);
-      } catch (e) { console.error("ascendAdminAddStreak failed:", e); }
-    };
-  }, []);
+  // Manual XP/streak adjustments are restricted to reviewed owner-side SQL.
 
   // Self-heal the streak number: if the study calendar (dailyDone) shows a
   // longer unbroken run than the stored streak counter reflects - which is
@@ -15565,7 +14845,7 @@ export default function App() {
     const throughKey = progress.dailyDone[tk] ? tk : shift(-1);
     const calendarStreak = countConsecutiveStreak(progress.dailyDone, throughKey, progress.frozenDays);
     if (calendarStreak > (progress.streak || 0)) {
-      persist({ ...progress, streak: calendarStreak });
+      persist({ ...progressRef.current, streak: calendarStreak });
     }
     // eslint-disable-next-line
   }, [progress?.dailyDone, progress?.frozenDays]);
@@ -15579,7 +14859,6 @@ export default function App() {
       if (!route || !route.view) return;
       const state = {
         route,
-        progress,
         lastTopic,
         theme,
         menuOpen,
@@ -15828,18 +15107,21 @@ export default function App() {
           if (window.location.hash && /access_token=/.test(window.location.hash)) {
             try { window.history.replaceState(null, "", window.location.pathname + window.location.search); } catch {}
           }
-          await adoptSupabaseUser(sUser, false);
+          try { await adoptSupabaseUser(sUser, false); } catch (e) { setAuthLoadError(e.message); }
           setLoaded(true);
           return;
         }
       } catch {}
 
+      if (supaUidRef.current || adoptionRef.current.promise) {
+        if (adoptionRef.current.promise) { try { await adoptionRef.current.promise; } catch (e) { setAuthLoadError(e.message); } }
+        setLoaded(true); return;
+      }
       const session = await store.get("ascend_session");
       if (session) {
         const accounts = (await store.get("ascend_accounts")) || {};
         const acct = accounts[session];
         if (acct) {
-          setAuth(acct);
           // Merge local + cloud, same as an explicit login (see
           // mergeLocalCloudProgress) - a silently-restored session (the
           // normal case every time the app/PWA reopens) previously loaded
@@ -15848,55 +15130,51 @@ export default function App() {
           // while never picked up progress pushed from a laptop.
           const { finalProgress } = await mergeLocalCloudProgress(acct.username);
           setProgress(finalProgress);
-          const savedLastTopic = (await store.get(lastTopicKey(acct.username))) || (await store.get(lastTopicKey("anon")));
-          if (savedLastTopic) setLastTopic((prev) => prev || savedLastTopic);
+          authRef.current = acct;
+          setAuth(acct);
+          db.saveProgress(localSynthId(acct.username),finalProgress);
+          const savedLastTopic = (await store.get(lastTopicKey(acct.username)));
+          setLastTopic(savedLastTopic || null);
         }
       } else {
         // No logged-in session (guest) - still restore the anonymous
         // durable lastTopic so "Jump back in" survives closing the app.
         const savedLastTopic = await store.get(lastTopicKey("anon"));
-        if (savedLastTopic) setLastTopic((prev) => prev || savedLastTopic);
+        setLastTopic(savedLastTopic || null);
       }
       setLoaded(true);
     })();
 
     let sub;
+    let active = true;
+    const authTimers = new Set();
     try {
       const res = supabase.auth.onAuthStateChange((event, session) => {
-        if (ASCEND_RESET_GUARD) return; // mid password-reset OTP verify - not a real sign-in
-        if (event === "SIGNED_IN" && session && session.user) {
-          // Supabase re-fires SIGNED_IN when it silently refreshes the auth
-          // token, which happens automatically whenever the tab regains
-          // focus/visibility. If we already have this exact user adopted,
-          // this is just a token refresh, not a new login - adopting again
-          // would reset the route to "home" and wipe the user's current
-          // screen/progress-in-view for no reason. Only run the full adopt
-          // flow for a genuinely new sign-in.
-          if (supaUidRef.current === session.user.id) return;
-          if (window.location.hash && /access_token=/.test(window.location.hash)) {
-            try { window.history.replaceState(null, "", window.location.pathname + window.location.search); } catch {}
-          }
-          adoptSupabaseUser(session.user, true);
+        // Never perform another Supabase operation inside this callback.
+        if ((event === "SIGNED_IN" || event === "PASSWORD_RECOVERY") && session?.user) {
+          const timer = setTimeout(() => {
+            authTimers.delete(timer);
+            if (!active) return;
+            adoptSupabaseUser(session.user, true).catch(e => setAuthLoadError(e.message || "Could not load your account. Reload ASCEND."));
+          }, 0);
+          authTimers.add(timer);
         }
         if (event === "SIGNED_OUT") {
+          authTimers.forEach(clearTimeout); authTimers.clear();
+          adoptionRef.current = { id: null, promise: null, generation: adoptionRef.current.generation + 1 };
+          supaUidRef.current = null;
           setSupaUid(null);
-          // Local username/password accounts never sign in through Supabase at all,
-          // so this event only ever legitimately applies to a Google/OTP session.
-          // Supabase fires SIGNED_OUT (or an equivalent startup event) on its own
-          // during the initial session check whenever no Supabase session exists -
-          // which is the normal, expected case for every local-login user. Clearing
-          // auth unconditionally here was wiping out the local session that the
-          // mount effect had just restored moments earlier, bouncing local-login
-          // users back to the login screen on every app reopen while Google-login
-          // users (whose session Supabase itself manages) were unaffected. Only
-          // clear auth if the currently-adopted session actually was a Supabase one.
-          setAuth((prev) => (prev && prev.supabase ? null : prev));
+          if (authRef.current?.supabase) {
+            authRef.current = null;
+            setAuth(null); setProgress(null);
+          }
         }
       });
-      sub = res.data ? res.data.subscription : null;
+      sub = res.data?.subscription;
     } catch {}
-
+    
     return () => { 
+      active = false; authTimers.forEach(clearTimeout); authTimers.clear();
       try { 
         document.head.removeChild(link); 
         // Save state on unmount
@@ -15912,30 +15190,46 @@ export default function App() {
   // ============================================================
   // 9. adoptSupabaseUser, handleAuthed, logout, toggleTheme (unchanged)
   // ============================================================
-  const adoptSupabaseUser = async (sUser, isFreshLogin = true) => {
+  const adoptSupabaseUser = (sUser, isFreshLogin = true) => {
     const uid = sUser.id;
+    const current = adoptionRef.current;
+    if (current.id === uid && current.promise) return current.promise;
+    if (supaUidRef.current === uid && authRef.current?.supabase) return Promise.resolve();
+    const generation = current.generation + 1;
+    setAuthLoadError("");
+    const pending = (async () => {
+
     const displayName =
       (sUser.user_metadata && (sUser.user_metadata.full_name || sUser.user_metadata.name)) ||
       (sUser.email ? sUser.email.split("@")[0] : "student");
-    setSupaUid(uid);
-    const cloud = await db.loadProgress(uid);
+    const { data: cloudRow, error: cloudError } = await supabase.from("progress").select("data").eq("id", uid).maybeSingle();
+    if (cloudError) throw new Error("Signed in, but your progress could not load. Check your connection and reload ASCEND.");
+    const cloud = cloudRow?.data || null;
     const isNewAccount = !cloud;
     let profileXp = 0, profileStreak = 0, profileName = null;
     try {
-      const { data } = await supabase.from("profiles").select("name, xp, streak").eq("id", uid).maybeSingle();
+      const { data, error } = await supabase.from("profiles").select("name, xp, streak").eq("id", uid).maybeSingle();
+      if (error) throw error;
       if (data) { profileXp = data.xp || 0; profileStreak = data.streak || 0; profileName = data.name; }
-    } catch {}
+    } catch { throw new Error("Signed in, but your profile could not load. Check your connection and reload ASCEND."); }
     const base = isNewAccount ? starterProgress(displayName) : freshProgress(displayName);
-    const merged = cloud ? { ...base, ...cloud } : { ...base };
-    merged.xp = Math.max(merged.xp || 0, profileXp);
+    const merged = { ...base, ...progressSync.restore(uid,cloud || base) };
+    if (!cloud?.xpSyncV2) merged.xp = Math.max(merged.xp || 0, profileXp);
     merged.streak = Math.max(merged.streak || 0, profileStreak);
     merged.name = (cloud && cloud.name) || profileName || displayName;
-    setAuth({ username: merged.name, email: sUser.email, name: merged.name, supabase: true });
+    if (adoptionRef.current.generation !== generation) return;
+    await store.set("ascend_session", "");
+    if (adoptionRef.current.generation !== generation) return;
+    supaUidRef.current = uid;
+    setSupaUid(uid);
+    const nextAuth = { username: merged.name, email: sUser.email, name: merged.name, supabase: true };
+    authRef.current = nextAuth;
+    setAuth(nextAuth);
     setXpChange(merged.xp || 0);
     setProgress(merged);
     try {
-      const savedLastTopic = (await store.get(lastTopicKey(uid))) || (await store.get(lastTopicKey("anon")));
-      if (savedLastTopic) setLastTopic((prev) => prev || savedLastTopic);
+      const savedLastTopic = (await store.get(lastTopicKey(uid)));
+      setLastTopic(savedLastTopic || null);
     } catch {}
     // Only force the home screen for a genuine new sign-in. When we're just
     // re-adopting an existing session (initial mount / tab was reloaded in
@@ -15943,17 +15237,12 @@ export default function App() {
     // sessionStorage by the state-restoration effect, and stomping on it
     // here is what was wiping the user's in-progress screen on tab switch.
     if (isFreshLogin) setRoute({ view: "home" });
-    try {
-      await supabase.from("profiles").upsert({
-        id: uid,
-        name: merged.name,
-        username: merged.name,
-        xp: merged.xp || 0,
-        streak: merged.streak || 0,
-        updated_at: new Date().toISOString(),
-      });
-    } catch {}
-    db.saveProgress(uid, merged);
+    if (adoptionRef.current.generation === generation) db.saveProgress(uid, progressRef.current || merged);
+    })().finally(() => {
+      if (adoptionRef.current.generation === generation) adoptionRef.current = { id: uid, promise: null, generation };
+    });
+    adoptionRef.current = { id: uid, promise: pending, generation };
+    return pending;
   };
 
   // Shared by handleAuthed (fresh login) and the silent mount-restore path
@@ -15975,7 +15264,7 @@ export default function App() {
         ...base,
         ...(cloudP || {}),
         ...(localP || {}),
-        name: username,
+        name: (localP && localP.name) || (cloudP && cloudP.name) || username,
         xp: Math.max((cloudP && cloudP.xp) || 0, (localP && localP.xp) || 0),
         streak: Math.max((cloudP && cloudP.streak) || 0, (localP && localP.streak) || 0),
         dailyDone: { ...((cloudP && cloudP.dailyDone) || {}), ...((localP && localP.dailyDone) || {}) },
@@ -15994,25 +15283,21 @@ export default function App() {
     } else {
       finalProgress = base;
     }
-    // One-time XP reset for every existing account, requested directly -
-    // everyone's XP goes back to 0 exactly once. Gated on a flag, persisted
-    // immediately (not just held in memory) so it doesn't quietly re-fire
-    // every time this account's progress gets reloaded. Never touches
-    // lifetimeStreak, which is a separate, deliberately-persistent number -
-    // see the lifetime-streak/Hall-of-Fame section near coursesForStudent.
-    if (!finalProgress.xpResetV1) {
-      finalProgress.xp = 0;
-      finalProgress.xpResetV1 = true;
-      try {
-        await store.set(progKey(username), finalProgress);
-        await db.saveProgress(localSynthId(username), finalProgress);
-      } catch {}
+    // Preserve a failed or interrupted local save, including queued XP.
+    const baseForRecovery = cloudP?.xpSyncV2 ? { ...finalProgress,xp:cloudP.xp,xpEventsV2:cloudP.xpEventsV2,xpSyncV2:true } : finalProgress;
+    // When offline, the saved snapshot baseline excludes pending awards.
+    if (!cloudP && localP?.xpSyncV2 && progressSync.stats(localSynthId(username)).pending) {
+      baseForRecovery.xp = 0; baseForRecovery.xpSyncV2 = false;
     }
+    const recovered = progressSync.restore(localSynthId(username),baseForRecovery);
+    finalProgress = { ...finalProgress, ...recovered };
     return { finalProgress, isNewAccount };
   };
 
   const handleAuthed = async (acct) => {
-    setAuth(acct);
+    const { data: sessionData, error: sessionError } = await supabase.auth.getSession();
+    if (sessionError) throw sessionError;
+    if (sessionData?.session) throw new Error("An email account is already signed in. Reload ASCEND before switching accounts.");
     // Merge local + cloud progress, same pattern as adoptSupabaseUser, so
     // progress follows this account across devices/cleared storage too.
     const { finalProgress, isNewAccount } = await mergeLocalCloudProgress(acct.username);
@@ -16028,13 +15313,16 @@ export default function App() {
       finalProgress.semester = (acct && acct.semester) || 1;
       try {
         await store.set(progKey(acct.username), finalProgress);
-        await db.saveProgress(localSynthId(acct.username), finalProgress);
+        // This snapshot is queued after the account is adopted below.
       } catch {}
     }
     setXpChange(finalProgress.xp || 0);
     setProgress(finalProgress);
-    const savedLastTopic = (await store.get(lastTopicKey(acct.username))) || (await store.get(lastTopicKey("anon")));
-    if (savedLastTopic) setLastTopic((prev) => prev || savedLastTopic);
+    authRef.current = acct;
+    setAuth(acct);
+    db.saveProgress(localSynthId(acct.username),finalProgress);
+    const savedLastTopic = (await store.get(lastTopicKey(acct.username)));
+    setLastTopic(savedLastTopic || null);
     setRoute({ view: "home" });
     // Check for a semester boundary crossed while this student was away
     // (e.g. logging back in after the break) right after progress lands.
@@ -16049,9 +15337,12 @@ export default function App() {
       if (supaUid) { try { await supabase.auth.signOut(); } catch {} }
       try { await store.set("ascend_session", ""); } catch {}
     } finally {
+      adoptionRef.current = { id: null, promise: null, generation: adoptionRef.current.generation + 1 };
+      supaUidRef.current = null; authRef.current = null;
       setSupaUid(null);
       setAuth(null);
       setProgress(null);
+      setProgressSyncStatus({pending:0,unsaved:false,saving:false,error:""});
       setMenuOpen(false);
       setNotifOpen(false);
       setRoute({ view: "home" });
@@ -16120,6 +15411,8 @@ export default function App() {
   }, [route, auth]);
   
   const recordDaily = (correctCount, total, meta) => {
+    const progress = progressRef.current;
+    if (!progress) return 0;
     const tk = todayKey();
     if (progress.dailyDone?.[tk]) return;
     // Daily CBT attempts feed the same passcoScores bucket Passco writes
@@ -16181,30 +15474,29 @@ export default function App() {
     const multiplier = getStreakMultiplier(streak);
     const comebackBonus = event && event.type === "comeback" ? 10 : 0;
     const gained = Math.round(baseXp * multiplier.multiplier) + comebackBonus;
-    const newXp = progress.xp + gained;
-    setXpChange(newXp);
     if (event) {
       try { sessionStorage.setItem("ascend_streak_event", JSON.stringify(event)); } catch {}
     }
     persist({
       ...progress,
-      xp: newXp,
       streak,
       lastActive: tk,
       dailyDone: { ...progress.dailyDone, [tk]: true },
       frozenDays: newFrozenDays,
       streakFreezes: freezesLeft,
       passcoScores,
-    });
+    }, {id:"daily:" + tk,kind:"daily",amount:gained});
 
     // Opt-in duo streak: mark today done on whichever side of the pair this
     // student is, if they're in one. Silent no-op if they aren't paired -
     // this never blocks or affects the personal streak above.
-    const duoUid = supaUid || ("local-" + String(progress.name).toLowerCase().replace(/[^a-z0-9]/g, ""));
+    const duoUid = currentAccountId();
     db.markDuoDayDone(duoUid, tk).catch(() => {});
   };
 
-  const finishQuiz = (cid, tid, correct, missed = [], total = 0) => {
+  const finishQuiz = (cid, tid, correct, missed = [], total = 0, attemptId = newAttemptId()) => {
+    const progress = progressRef.current;
+    if (!progress) return 0;
     const tkey = `${cid}:${tid}`;
     const firstTime = !progress.completed?.[tkey];
     
@@ -16213,7 +15505,8 @@ export default function App() {
     const bonusXp = firstTime ? correct * 5 : 0;
     
     const multiplier = getStreakMultiplier(progress.streak);
-    const gained = Math.round((baseXp + bonusXp) * multiplier.multiplier);
+    const baseGain = Math.round(baseXp * multiplier.multiplier);
+    const bonusGain = Math.round(bonusXp * multiplier.multiplier);
     
     const prevReview = Array.isArray(progress.review) ? progress.review : [];
     const seen = new Set(prevReview.map((m) => m.q));
@@ -16240,31 +15533,15 @@ export default function App() {
       ? { ...prevPassco, [`quiz_${tkey}`]: { pct, correct, total, at: Date.now(), courseCode: quizCourse.code, title: quizCourse.name } }
       : prevPassco;
     
-    const newXp = progress.xp + gained;
-    
-    // Record WHEN this XP level was reached, so the leaderboard can tie-break equal
-    // XP by who got there first. Keyed by user id (or a local fallback).
-    try {
-      const myId = supaUid || ('local-' + String(progress.name).toLowerCase().replace(/[^a-z0-9]/g, ''));
-      const hist = JSON.parse(localStorage.getItem('ascend_xp_history') || '{}');
-      const mine = hist[myId] || [];
-      if (!mine.find(function(h) { return h.xp === newXp; })) {
-        mine.push({ xp: newXp, time: Date.now() });
-        if (mine.length > 200) mine.splice(0, mine.length - 200);
-        hist[myId] = mine;
-        localStorage.setItem('ascend_xp_history', JSON.stringify(hist));
-      }
-    } catch (e) {}
-    
-    setXpChange(newXp);
-    persist({ 
-      ...progress, 
-      xp: newXp, 
-      completed: { ...progress.completed, [tkey]: true }, 
-      review: merged, 
+    const awards = [{id:"quiz:" + attemptId,kind:"quiz",amount:baseGain}];
+    if (bonusGain) awards.push({id:"quiz-first:" + tkey,kind:"quizbonus",amount:bonusGain});
+    return persist({
+      ...progress,
+      completed: { ...progress.completed, [tkey]: true },
+      review: merged,
       scores,
       passcoScores
-    });
+    },awards);
   };
 
   // Passco sets award XP through setPasscoXp (a different formula from finishQuiz),
@@ -16272,6 +15549,8 @@ export default function App() {
   // XP/streak/scores - keeping "every wrong answer lands in Review" true everywhere
   // a quiz is taken, not just lesson/AI-practice quizzes that call finishQuiz.
   const addMissedToReview = (missed = []) => {
+    const progress = progressRef.current;
+    if (!progress) return;
     if (!missed.length) return;
     const prevReview = Array.isArray(progress.review) ? progress.review : [];
     const seen = new Set(prevReview.map((m) => m.q));
@@ -16288,6 +15567,8 @@ export default function App() {
   };
 
     const toggleBookmark = (cid, tid) => {
+    const progress = progressRef.current;
+    if (!progress) return;
     const key = `${cid}:${tid}`;
     const prev = Array.isArray(progress.bookmarks) ? progress.bookmarks : [];
     const next = prev.includes(key) ? prev.filter((k) => k !== key) : [...prev, key];
@@ -16295,10 +15576,14 @@ export default function App() {
   };
 
   const setAvatar = (config) => {
+    const progress = progressRef.current;
+    if (!progress) return;
     persist({ ...progress, avatar: config });
   };
 
   const clearReviewItem = (questionText) => {
+    const progress = progressRef.current;
+    if (!progress) return;
     const prev = Array.isArray(progress.review) ? progress.review : [];
     persist({ ...progress, review: prev.filter((m) => m.q !== questionText) });
   };
@@ -16309,6 +15594,8 @@ export default function App() {
   // deck entirely. A wrong answer resets it to box 0, due immediately, so it
   // keeps resurfacing in the same session until it is actually learned.
   const gradeReviewItem = (questionText, wasCorrect) => {
+    const progress = progressRef.current;
+    if (!progress) return;
     const prev = Array.isArray(progress.review) ? progress.review : [];
     const now = Date.now();
     let mastered = false;
@@ -16329,158 +15616,57 @@ export default function App() {
   // is null, so CoursesView falls back to showing everything - this is what
   // fixes that) and anyone who just needs to correct/update it later.
   const setLevelSemester = (level, semester) => {
+    const progress = progressRef.current;
+    if (!progress) return;
     persist({ ...progress, level, semester });
   };
 
   const setName = async () => {
+    const progress = progressRef.current;
+    if (!progress) return;
     if (typeof window === "undefined") return;
     const raw = window.prompt("Change your username (this is your name on the leaderboard)", progress.name);
     if (!raw) return;
     const newName = raw.trim().slice(0, 24);
     if (newName.length < 2 || newName === progress.name) return;
 
-    if (supaUid) {
-      try {
-        const { error } = await supabase.from("profiles").upsert({
-          id: supaUid, 
-          name: newName, 
-          username: newName,
-          xp: progress.xp || 0, 
-          streak: progress.streak || 0,
-          updated_at: new Date().toISOString(),
-        });
-        if (error) {
-          // Surface the real reason instead of silently reverting on next reload.
-          // Common causes: RLS policy blocking the update, or a unique constraint
-          // on "username" because someone else already has that name.
-          if (error.code === "23505" || /duplicate|unique/i.test(error.message || "")) {
-            window.alert("That username is already taken. Please choose another.");
-          } else {
-            window.alert("Couldn't save your new username (" + (error.message || "unknown error") + "). Please try again.");
-          }
-          return;
-        }
-      } catch (e) {
-        window.alert("Couldn't save your new username - check your connection and try again.");
-        return;
-      }
-      persist({ ...progress, name: newName });
-      return;
-    }
-    
-    if (progress.name) {
-      const oldBoardKey = "ascend_board:" + String(progress.name).toLowerCase().replace(/[^a-z0-9]/g, "");
-      try { 
-        if (hasWS()) { 
-          await window.storage.delete?.(oldBoardKey, true); 
-        } else { 
-          localStorage.removeItem(oldBoardKey); 
-        } 
-      } catch {}
-    }
-    
-    if (auth) {
-      const accounts = (await store.get("ascend_accounts")) || {};
-      const key = auth.username.toLowerCase();
-      if (accounts[key]) { 
-        accounts[key] = { ...accounts[key], name: newName }; 
-        await store.set("ascend_accounts", accounts); 
-      }
-    }
-    persist({ ...progress, name: newName });
+    persist({ ...progressRef.current, name:newName });
   };
 
-  const setReadingXp = (newXp) => {
-    const key = `${route.courseId}:${route.topicId}`;
-    const awarded = sessionStorage.getItem('ascend_read_' + key);
-    if (awarded) return;
-    sessionStorage.setItem('ascend_read_' + key, 'true');
-    const multiplier = getStreakMultiplier(progress.streak);
-    const baseXp = 15;
-    const gained = Math.round(baseXp * multiplier.multiplier);
-    const updated = { ...progress, xp: progress.xp + gained };
-    setProgress(updated);
-    persist(updated);
+  const setReadingXp = (courseId, topicId, day = todayKey()) => {
+    const progress = progressRef.current;
+    if (!progress) return 0;
+    const gained = Math.round(15 * getStreakMultiplier(progress.streak).multiplier);
+    return persist(progress,{id:readingAwardId(day,courseId,topicId),kind:"read",amount:gained});
   };
 
-  // setKey (optional) identifies which passco set this was (paper+range+mode) so
-  // the score can be recorded and shown back on the picker as "last score: X%",
-  // instead of only flashing on the results screen and then disappearing.
-  const setPasscoXp = (earnedXp, setKey, correctCount, totalCount, meta) => {
-    const key = `passco_${Date.now()}`;
-    const awarded = sessionStorage.getItem('ascend_passco_' + key);
-    if (awarded) return;
-    sessionStorage.setItem('ascend_passco_' + key, 'true');
-    const multiplier = getStreakMultiplier(progress.streak);
-    const gained = Math.round(earnedXp * multiplier.multiplier);
-    const newXp = progress.xp + gained;
-    const prevPasscoScores = progress.passcoScores || {};
+  const setPasscoXp = (earnedXp, setKey, correctCount, totalCount, meta, attemptId = newAttemptId()) => {
+    const progress = progressRef.current;
+    if (!progress) return 0;
+    const id = "passco:" + attemptId;
+    if (progressSync.hasAward(currentAccountId(),id,progress)) return 0;
+    const gained = Math.round(xpNumber(earnedXp) * getStreakMultiplier(progress.streak).multiplier);
     const pct = totalCount > 0 ? Math.round((correctCount / totalCount) * 100) : undefined;
-    // courseCode/title (meta) let the home screen work out which course a
-    // student is weakest in, so it can nudge them toward it directly.
     const passcoScores = setKey && pct !== undefined
-      ? { ...prevPasscoScores, [setKey]: { pct, correct: correctCount, total: totalCount, at: Date.now(), courseCode: meta && meta.courseCode, title: meta && meta.title } }
-      : prevPasscoScores;
-    const updated = { 
-      ...progress, 
-      xp: newXp, 
-      passcoCompleted: (progress.passcoCompleted || 0) + 1,
-      passcoScores
-    };
-    // Record XP history (for leaderboard tie-break) and the session XP change (for
-    // the "+150" indicator), so passco XP behaves exactly like quiz XP.
-    try {
-      const myId = supaUid || ('local-' + String(progress.name).toLowerCase().replace(/[^a-z0-9]/g, ''));
-      const hist = JSON.parse(localStorage.getItem('ascend_xp_history') || '{}');
-      const mine = hist[myId] || [];
-      if (!mine.find(function(h) { return h.xp === newXp; })) {
-        mine.push({ xp: newXp, time: Date.now() });
-        if (mine.length > 200) mine.splice(0, mine.length - 200);
-        hist[myId] = mine;
-        localStorage.setItem('ascend_xp_history', JSON.stringify(hist));
-      }
-    } catch (e) {}
-    setXpChange(newXp);
-    setProgress(updated);
-    persist(updated);
-    
-    sessionStorage.setItem('ascend_passco_notif', JSON.stringify({
-      earned: gained,
-      total: updated.xp
-    }));
+      ? { ...(progress.passcoScores || {}), [setKey]: { pct, correct:correctCount, total:totalCount, at:Date.now(), courseCode:meta?.courseCode, title:meta?.title } }
+      : progress.passcoScores || {};
+    const credited = persist({ ...progress, passcoCompleted:(progress.passcoCompleted || 0)+1, passcoScores },{id,kind:"passco",amount:gained});
+    try { sessionStorage.setItem("ascend_passco_notif",JSON.stringify({earned:credited,total:progressRef.current.xp})); } catch {}
+    return credited;
   };
 
-  // Forum XP: +5 ask, +10 answer, +5 when your answer is chosen best. Deduped
-  // per id (so re-renders never double-award) and capped per day so nobody can
-  // farm the board by spamming low-effort posts. No streak multiplier - the
-  // rank banner advertises fixed values, so we keep them exact.
   const FORUM_XP_DAILY_CAP = 60;
   const awardForumXp = (amount, dedupeKey) => {
-    if (!progress) return 0;
-    try { if (dedupeKey && localStorage.getItem('ascend_fxp_' + dedupeKey)) return 0; } catch (e) {}
+    const progress = progressRef.current;
+    if (!progress || !dedupeKey) return 0;
+    const id = "forum:" + dedupeKey;
+    if (progressSync.hasAward(currentAccountId(),id,progress)) return 0;
+    // Retain per-day cap; server still deduplicates the same award across tabs.
     const tk = todayKey();
-    const fx = (progress.forumXp && progress.forumXp.d === tk) ? progress.forumXp : { d: tk, n: 0 };
-    const remaining = Math.max(0, FORUM_XP_DAILY_CAP - fx.n);
-    const gained = Math.min(amount, remaining);
-    try { if (dedupeKey) localStorage.setItem('ascend_fxp_' + dedupeKey, '1'); } catch (e) {}
-    if (gained <= 0) return 0;
-    const newXp = progress.xp + gained;
-    const updated = { ...progress, xp: newXp, forumXp: { d: tk, n: fx.n + gained } };
-    try {
-      const myId = supaUid || ('local-' + String(progress.name).toLowerCase().replace(/[^a-z0-9]/g, ''));
-      const hist = JSON.parse(localStorage.getItem('ascend_xp_history') || '{}');
-      const mine = hist[myId] || [];
-      if (!mine.find(function (h) { return h.xp === newXp; })) {
-        mine.push({ xp: newXp, time: Date.now() });
-        if (mine.length > 200) mine.splice(0, mine.length - 200);
-        hist[myId] = mine;
-        localStorage.setItem('ascend_xp_history', JSON.stringify(hist));
-      }
-    } catch (e) {}
-    setXpChange(newXp);
-    setProgress(updated);
-    persist(updated);
-    return gained;
+    const fx = progress.forumXp?.d === tk ? progress.forumXp : {d:tk,n:0};
+    const gained = Math.min(xpNumber(amount),Math.max(0,FORUM_XP_DAILY_CAP-fx.n));
+    if (!gained) return 0;
+    return persist({ ...progress,forumXp:{d:tk,n:fx.n+gained} },{id,kind:"forum",amount:gained});
   };
 
   // Track presence app-wide so the leaderboard's "online now" reflects everyone
@@ -16488,7 +15674,7 @@ export default function App() {
   useEffect(() => {
     if (typeof window === "undefined") return;
     if (!progress || !progress.name) return;
-    const myKey = presenceKeyFor(supaUid, progress.name);
+    const myKey = presenceKeyFor(supaUid || (auth ? localSynthId(auth.username) : null), progress.name);
     const STALE_MS = 30000;
     let channel, heartbeatId, refreshId;
     const refresh = () => {
@@ -16538,19 +15724,22 @@ export default function App() {
       window.removeEventListener("focus", onFocus);
       try { if (channel) { channel.untrack(); supabase.removeChannel(channel); } } catch (e) {}
     };
-  }, [supaUid, progress && progress.name]);
+  }, [supaUid, auth && auth.username, progress && progress.name]);
 
-  const app = { 
-    progress, 
-    go, 
-    recordDaily, 
-    finishQuiz, 
-    addMissedToReview,
-    clearReviewItem,
+  const renderedAccountId = currentAccountId();
+  const forAccount = (fn) => (...args) => renderedAccountId && currentAccountId() === renderedAccountId ? fn(...args) : 0;
+  const app = {
+    progress,
+    go,
+    recordDaily: forAccount(recordDaily),
+    finishQuiz: forAccount(finishQuiz), 
+    addMissedToReview: forAccount(addMissedToReview),
+    clearReviewItem: forAccount(clearReviewItem),
     gradeReviewItem,
     toggleBookmark, 
     setAvatar,
     supaUid,
+    accountId: renderedAccountId,
     courseId: route.courseId, 
     topicId: route.topicId, 
     practicalId: route.practicalId,
@@ -16559,13 +15748,19 @@ export default function App() {
     setLevelSemester,
     openLevelPicker: () => setLevelPickerOpen(true),
     recordVitroAttempt: (scriptId, competencyMap) => {
+      if (currentAccountId() !== renderedAccountId) return 0;
       const current = progressRef.current || progress;
       if (!current) return;
       const updated = recordVitroAttempt(current, scriptId, competencyMap);
-      persist(updated);
+      const previousBest = current.vitroAttempts?.[scriptId]?.best || {};
+      const awards = Object.entries(competencyMap || {}).filter(([k,v]) => v === true && previousBest[k] !== true)
+        .map(([k]) => ({id:"vitro:" + scriptId + ":" + k,kind:"vitro",amount:10}));
+      return persist(updated,awards);
     },
-    setPasscoXp,
-    awardForumXp,
+    setPasscoXp: forAccount(setPasscoXp),
+    setReadingXp: forAccount(setReadingXp),
+    hasReadingAward: (course,topic,day) => progressSync.hasAward(currentAccountId(),readingAwardId(day,course,topic),progressRef.current),
+    awardForumXp: forAccount(awardForumXp),
     forumCourse: route.forumCourse,
     forumTopic: route.forumTopic,
     forumTopicName: route.forumTopicName,
@@ -16638,11 +15833,11 @@ export default function App() {
   const markAnnRead = (id) => {
     if (!progress || isAnnRead(id)) return;
     const next = VISIBLE_ANNOUNCEMENTS.filter((a) => isAnnRead(a.id) || a.id === id).map((a) => a.id);
-    persist({ ...progress, readAnn: next, seenAnn: Math.max(legacySeen, next.length) });
+    persist({ ...progressRef.current, readAnn: next, seenAnn: Math.max(legacySeen, next.length) });
   };
   const markAllAnnRead = () => {
     if (!progress) return;
-    persist({ ...progress, readAnn: VISIBLE_ANNOUNCEMENTS.map((a) => a.id), seenAnn: VISIBLE_ANNOUNCEMENTS.length });
+    persist({ ...progressRef.current, readAnn: VISIBLE_ANNOUNCEMENTS.map((a) => a.id), seenAnn: VISIBLE_ANNOUNCEMENTS.length });
   };
   // Opening the panel no longer wipes the badge - the student marks items read
   // themselves (like an inbox), so the count reflects what they've actually seen.
@@ -16653,7 +15848,7 @@ export default function App() {
     // fresh unlock, not linger forever once they've actually looked.
     const achCount = (progress?.achievements || []).length;
     if (progress && achCount > (progress.trophySeenCount || 0)) {
-      persist({ ...progress, trophySeenCount: achCount });
+      persist({ ...progressRef.current, trophySeenCount: achCount });
     }
   };
 
@@ -16666,7 +15861,7 @@ export default function App() {
   const visibleAchievements = (progress?.achievements || []).filter((a) => !dismissedAch.includes(a.id));
   const dismissAch = (id) => {
     if (!progress) return;
-    persist({ ...progress, dismissedAch: [...dismissedAch, id] });
+    persist({ ...progressRef.current, dismissedAch: [...dismissedAch, id] });
   };
   // New-since-last-open indicator for the Trophy Case section header.
   const hasNewTrophy = (progress?.achievements || []).length > (progress?.trophySeenCount || 0);
@@ -16728,7 +15923,13 @@ export default function App() {
 
     <SeasonalExperience />
 
-    <AuthScreen onAuthed={handleAuthed} />
+    {authLoadError ? <div className="auth-wrap"><div className="auth-card">
+      <h2>Account loading interrupted</h2><p role="alert">{authLoadError}</p>
+      <button className="btn btn-a auth-btn" onClick={() => window.location.reload()}>Retry loading account</button>
+      <button className="btn btn-g auth-btn" style={{marginTop:8}} onClick={async () => {
+        try { await supabase.auth.signOut(); } finally { setAuthLoadError(""); }
+      }}>Back to log in</button>
+    </div></div> : <AuthScreen onAuthed={handleAuthed} />}
   </div>
 );
 
@@ -17058,6 +16259,10 @@ export default function App() {
 
           <div className="content">
             {isOffline && <OfflineBanner />}
+            {(progressSyncStatus.unsaved || progressSyncStatus.pending > 0 || progressSyncStatus.error) && <div role="status" className="card" style={{marginBottom:12,padding:12,borderColor:"var(--amber)",display:"flex",alignItems:"center",gap:10,flexWrap:"wrap"}}>
+              <div style={{flex:1,fontSize:13,color:"var(--text-2)"}}>{progressSyncStatus.volatile ? "Device storage unavailable. Keep ASCEND open until sync completes." : progressSyncStatus.error ? "Progress is queued on this device; cloud sync needs attention." : "Synchronizing your progress…"}{progressSyncStatus.pending > 0 ? " " + progressSyncStatus.pending + " XP reward(s) pending." : ""}</div>
+              <button className="btn btn-g btn-sm" onClick={pullCloudProgress} disabled={progressSyncStatus.saving && !progressSyncStatus.error}>Retry sync</button>
+            </div>}
             {render()}
           </div>
 
@@ -17266,8 +16471,8 @@ export default function App() {
                   </button>
                 ))}
               </div>
-              <button className="btn btn-a" style={{ width: "100%" }} disabled={rateStars === 0} onClick={() => { store.setShared("ascend_feedback:" + Date.now(), { rating: rateStars, comment: "", timestamp: new Date().toISOString() }); persist({ ...progress, rated: true }); setRateDismissed(true); }}>Submit</button>
-              <button className="btn btn-g btn-sm" style={{ width: "100%", marginTop: 8 }} onClick={() => { persist({ ...progress, ratePromptSeen: true }); setRateDismissed(true); }}>Maybe later</button>
+              <button className="btn btn-a" style={{ width: "100%" }} disabled={rateStars === 0} onClick={() => { store.setShared("ascend_feedback:" + Date.now(), { rating: rateStars, comment: "", timestamp: new Date().toISOString() }); persist({ ...progressRef.current, rated: true }); setRateDismissed(true); }}>Submit</button>
+              <button className="btn btn-g btn-sm" style={{ width: "100%", marginTop: 8 }} onClick={() => { persist({ ...progressRef.current, ratePromptSeen: true }); setRateDismissed(true); }}>Maybe later</button>
             </div>
           </div>
         </div>
