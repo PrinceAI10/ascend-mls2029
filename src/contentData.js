@@ -42207,48 +42207,28 @@ const T_BC1_ELEMENTAL_COMPOSITION_EXPANDED = {
   "minutes": 35,
   "note": [
   {
-    "q": "Where did the atoms that make up a living cell come from, and why did life have to wait for stars?",
-    "body": "Before learning what a cell is made of, imagine travelling backwards in time, long before the Earth or even the first stars existed. The raw material of the early universe was remarkably simple. During the first minutes after the Big Bang, nuclear reactions produced mostly hydrogen and helium nuclei, along with small amounts of lithium. There was not enough carbon to construct a sugar molecule, enough oxygen to make ordinary water, or enough phosphorus to build DNA. The atoms that distinguish a living cell from a simple cloud of gas had yet to be produced in appreciable amounts.\n\nMy Socratic question: if the young universe contained mostly hydrogen and helium, how could the carbon in your own cells ever have appeared?\n\nThe answer lies inside stars, where extremely high temperatures allow light nuclei to fuse. Fusion joins nuclei rather than merely rearranging the electrons around them. Stars convert hydrogen into helium, and under suitable conditions helium nuclei combine to form carbon. Further reactions produce oxygen and, in sufficiently massive stars, nuclei extending towards the iron group. Many heavier elements are formed by neutron-capture processes in evolved stars, stellar explosions and neutron-star mergers. Material expelled into space provides the raw ingredients from which later stars and planets form. This is how elements originally made by nuclear reactions eventually become available for chemical reactions on Earth.\n\nThis distinction will remain important throughout the course. Making a new carbon nucleus is a nuclear process. Joining carbon atoms to produce glucose is an ordinary chemical process, involving their electrons while leaving their nuclei intact. The universe supplied the elements, but biological chemistry determines how those elements are assembled.\n\nCrucial insight: the Big Bang supplied mainly hydrogen and helium, stars and other astrophysical processes supplied many heavier elements, and biological chemistry rearranges the electrons and bonds of those pre-existing elements to construct living matter."
+    "q": "How did the universe produce the elements, and how did those elements become living matter?",
+    "body": "Before learning what a cell is made of, imagine travelling backwards in time, long before the Earth or even the first stars existed. The raw material of the early universe was remarkably simple. During the first minutes after the Big Bang, nuclear reactions produced mostly hydrogen and helium nuclei, along with small amounts of lithium. There was not enough carbon to construct a sugar molecule, enough oxygen to make ordinary water, or enough phosphorus to build DNA. The atoms that distinguish a living cell from a simple cloud of gas had yet to be produced in appreciable amounts.\n\nMy Socratic question: if the young universe contained mostly hydrogen and helium, how could the carbon in your own cells ever have appeared? if all these substances are chemically different, what makes them comparable at the elemental level?\n\nThe answer lies inside stars, where extremely high temperatures allow light nuclei to fuse. Fusion joins nuclei rather than merely rearranging the electrons around them. Stars convert hydrogen into helium, and under suitable conditions helium nuclei combine to form carbon. Further reactions produce oxygen and, in sufficiently massive stars, nuclei extending towards the iron group. Many heavier elements are formed by neutron-capture processes in evolved stars, stellar explosions and neutron-star mergers. Material expelled into space provides the raw ingredients from which later stars and planets form. This is how elements originally made by nuclear reactions eventually become available for chemical reactions on Earth.\n\nThis distinction will remain important throughout the course. Making a new carbon nucleus is a nuclear process. Joining carbon atoms to produce glucose is an ordinary chemical process, involving their electrons while leaving their nuclei intact. The universe supplied the elements, but biological chemistry determines how those elements are assembled.\n\nNow that we understand where the atoms came from, let us bring the discussion down to a single living cell. Imagine that a laboratory scientist weighs a sample of cells, removes all its water and weighs the remaining material. The first measurement is the wet mass. The second is the dry mass. The material remaining is not one pure chemical substance: it contains proteins, lipids, nucleic acids, carbohydrates, salts and many other compounds.\n\nThe answer is that a very large variety of molecules can be constructed from a relatively small collection of elements. An element is defined by the number of protons in its atoms. Water is a compound of hydrogen and oxygen, glucose is a compound of carbon, hydrogen and oxygen, and the entire cell is a mixture of many such compounds. When a chemist measures the elemental composition of this mixture, the measurement tells us how much carbon, nitrogen or oxygen is present, but not necessarily how those atoms are arranged.\n\nWater contributes substantially to the mass of most living cells. Using approximate whole-human-body figures rather than a universal formula for every cell, oxygen, carbon, hydrogen and nitrogen account for roughly 96% of total mass. The exact proportions depend on the tissue, organism, water content and whether wet or dry mass is being compared. A fat-rich cell, for instance, can have a very different composition from a highly hydrated cell.\n\nCrucial insight: the Big Bang supplied mainly hydrogen and helium, stars and other astrophysical processes supplied many heavier elements, and biological chemistry rearranges the electrons and bonds of those pre-existing elements to construct living matter. a cell is a mixture of many compounds made from the same chemical elements found outside living organisms. Its elemental composition is not identical to its molecular composition, and the measured proportions depend partly on how the sample is prepared."
   },
   {
-    "q": "The universe supplied many elements, but what actually makes up a cell?",
-    "body": "Now that we understand where the atoms came from, let us bring the discussion down to a single living cell. Imagine that a laboratory scientist weighs a sample of cells, removes all its water and weighs the remaining material. The first measurement is the wet mass. The second is the dry mass. The material remaining is not one pure chemical substance: it contains proteins, lipids, nucleic acids, carbohydrates, salts and many other compounds.\n\nMy Socratic question: if all these substances are chemically different, what makes them comparable at the elemental level?\n\nThe answer is that a very large variety of molecules can be constructed from a relatively small collection of elements. An element is defined by the number of protons in its atoms. Water is a compound of hydrogen and oxygen, glucose is a compound of carbon, hydrogen and oxygen, and the entire cell is a mixture of many such compounds. When a chemist measures the elemental composition of this mixture, the measurement tells us how much carbon, nitrogen or oxygen is present, but not necessarily how those atoms are arranged.\n\nWater contributes substantially to the mass of most living cells. Using approximate whole-human-body figures rather than a universal formula for every cell, oxygen, carbon, hydrogen and nitrogen account for roughly 96% of total mass. The exact proportions depend on the tissue, organism, water content and whether wet or dry mass is being compared. A fat-rich cell, for instance, can have a very different composition from a highly hydrated cell.\n\nCrucial insight: a cell is a mixture of many compounds made from the same chemical elements found outside living organisms. Its elemental composition is not identical to its molecular composition, and the measured proportions depend partly on how the sample is prepared."
-  },
-  {
-    "q": "If elements differ in their behaviour, can the periodic table help us predict which ones cells will use?",
-    "body": "Knowing that a cell is assembled from ordinary elements now raises a question about selection. Why do carbon and oxygen appear repeatedly in biological molecules while other elements are used only in small amounts? The periodic table gives us a way to approach this problem systematically rather than learning the biological elements as an arbitrary list.\n\nMy Socratic question: why do carbon and silicon appear in the same vertical column, even though their functions in living organisms are very different?\n\nThe answer is that the modern periodic table is arranged in increasing atomic number, and recurring arrangements of outer electrons produce recurring chemical properties. A vertical column is a group; a horizontal row is a period. Main-group elements in the same group often possess similar valence electron arrangements. Carbon and silicon both belong to Group 14 and have four valence electrons. Nitrogen and phosphorus belong to Group 15, while oxygen and sulfur belong to Group 16. Hydrogen is conventionally placed in Group 1, though its chemical behaviour is unusual compared with the alkali metals.\n\nThe table also reveals important differences. Metals, such as sodium, commonly form positive ions by losing electrons. Many non-metals form covalent bonds or negative ions, and metalloids such as silicon display intermediate properties. Carbon, nitrogen and oxygen occupy Period 2, a fact that becomes important when considering their small size and the strength of their bonds. The metals used in cells, meanwhile, frequently serve specialised functions as ions or as parts of proteins rather than forming the main organic skeleton.\n\nCrucial insight: periodic position offers clues about the outer electrons and likely bonding behaviour of an element. Those clues explain why elements can cooperate in biological molecules, but periodic similarity alone does not guarantee biological suitability."
-  },
-  {
-    "q": "What makes an element suitable for a living system rather than merely chemically reactive?",
-    "body": "The periodic table helps us predict possible reactions, but living organisms cannot use every possible reaction. A cell functions in water, at relatively mild temperatures and within a limited range of pH. It needs molecules that can survive long enough to perform their functions, yet be transformed whenever the cell needs to grow, obtain energy or repair damage.\n\nMy Socratic question: would a cell be better off building its structures from the strongest imaginable bonds, or from bonds that break very easily?\n\nNeither extreme solves the problem. Very weak connections would make long-lived molecular structures difficult to maintain, whereas molecules that cannot be transformed under biological conditions would be poor metabolic substrates. Many small atoms form relatively short and strong covalent bonds because their orbitals can overlap effectively. However, stability of a bond does not mean a reaction involving that bond is impossible. Enzymes lower the activation-energy barrier for particular reactions, allowing cells to control chemical transformations without requiring a furnace or a highly corrosive environment.\n\nSuitability involves more than atomic size. An element's electronic configuration determines its likely bonding patterns. Its chemical form determines whether it is soluble or accessible to an organism. Its concentration must be compatible with cellular processes, and the organism must be capable of regulating its use. For example, iron is extremely valuable in electron transfer and oxygen transport, but unregulated iron can promote damaging chemical reactions. This shows why being useful in a small amount does not mean that being present in a large amount is advantageous.\n\nCrucial insight: the elements incorporated into living systems support stable yet controllable chemistry. Atomic size, outer electrons, bond properties, availability and toxicity all help determine suitability."
+    "q": "What does the periodic table reveal about which elements are suitable for living cells?",
+    "body": "Knowing that a cell is assembled from ordinary elements now raises a question about selection. Why do carbon and oxygen appear repeatedly in biological molecules while other elements are used only in small amounts? The periodic table gives us a way to approach this problem systematically rather than learning the biological elements as an arbitrary list.\n\nMy Socratic question: why do carbon and silicon appear in the same vertical column, even though their functions in living organisms are very different? would a cell be better off building its structures from the strongest imaginable bonds, or from bonds that break very easily?\n\nThe answer is that the modern periodic table is arranged in increasing atomic number, and recurring arrangements of outer electrons produce recurring chemical properties. A vertical column is a group; a horizontal row is a period. Main-group elements in the same group often possess similar valence electron arrangements. Carbon and silicon both belong to Group 14 and have four valence electrons. Nitrogen and phosphorus belong to Group 15, while oxygen and sulfur belong to Group 16. Hydrogen is conventionally placed in Group 1, though its chemical behaviour is unusual compared with the alkali metals.\n\nThe table also reveals important differences. Metals, such as sodium, commonly form positive ions by losing electrons. Many non-metals form covalent bonds or negative ions, and metalloids such as silicon display intermediate properties. Carbon, nitrogen and oxygen occupy Period 2, a fact that becomes important when considering their small size and the strength of their bonds. The metals used in cells, meanwhile, frequently serve specialised functions as ions or as parts of proteins rather than forming the main organic skeleton.\n\nThe periodic table helps us predict possible reactions, but living organisms cannot use every possible reaction. A cell functions in water, at relatively mild temperatures and within a limited range of pH. It needs molecules that can survive long enough to perform their functions, yet be transformed whenever the cell needs to grow, obtain energy or repair damage.\n\nNeither extreme solves the problem. Very weak connections would make long-lived molecular structures difficult to maintain, whereas molecules that cannot be transformed under biological conditions would be poor metabolic substrates. Many small atoms form relatively short and strong covalent bonds because their orbitals can overlap effectively. However, stability of a bond does not mean a reaction involving that bond is impossible. Enzymes lower the activation-energy barrier for particular reactions, allowing cells to control chemical transformations without requiring a furnace or a highly corrosive environment.\n\nSuitability involves more than atomic size. An element's electronic configuration determines its likely bonding patterns. Its chemical form determines whether it is soluble or accessible to an organism. Its concentration must be compatible with cellular processes, and the organism must be capable of regulating its use. For example, iron is extremely valuable in electron transfer and oxygen transport, but unregulated iron can promote damaging chemical reactions. This shows why being useful in a small amount does not mean that being present in a large amount is advantageous.\n\nCrucial insight: periodic position offers clues about the outer electrons and likely bonding behaviour of an element. Those clues explain why elements can cooperate in biological molecules, but periodic similarity alone does not guarantee biological suitability. the elements incorporated into living systems support stable yet controllable chemistry. Atomic size, outer electrons, bond properties, availability and toxicity all help determine suitability."
   },
   {
     "q": "With that selection principle established, why do carbon, hydrogen, oxygen and nitrogen dominate living matter?",
     "body": "We now have a way of understanding why a particular element is useful. The next step is to examine how the most abundant biological elements cooperate with one another. Carbon, hydrogen, oxygen and nitrogen are especially prominent in living matter, commonly remembered together as CHON. Phosphorus and sulfur complete the familiar CHONPS set of major elements of biological macromolecules.\n\nMy Socratic question: if carbon is the defining element of organic chemistry, why does oxygen often contribute more mass to a living organism?\n\nThe answer is that abundance and structural importance are not the same thing. Oxygen is relatively heavy compared with hydrogen and occurs abundantly in water, which contributes a large proportion of cellular mass. Carbon, on the other hand, provides the framework of many organic compounds, even when it is not the largest contributor to total wet mass. Hydrogen is ubiquitous in water and organic molecules. Nitrogen makes possible the chemical structures of amino acids and nitrogenous bases, and therefore contributes to proteins and genetic material.\n\nNotice that these elements do not simply perform interchangeable jobs. A protein needs nitrogen to make amino acid residues, while its carbon skeleton provides a framework to which different functional groups can be attached. A cell uses phosphorus to construct nucleic acid backbones and energy-transfer molecules, and sulfur contributes to particular amino acids and cofactors. Calcium, sodium, potassium, magnesium and other elements perform essential ionic or structural functions without being the main skeleton of every organic molecule.\n\nCrucial insight: CHONPS is a useful way to remember the principal elemental building materials of biological macromolecules. The relative abundance of an element reflects water content, atomic mass and the molecules present, while its importance depends on the specific chemical problem it solves."
   },
   {
-    "q": "Carbon supplies the framework, so what is it about carbon that makes such a framework possible?",
-    "body": "The previous step established that carbon contributes something beyond mere abundance. Examine a molecule such as glucose, a fatty acid or an amino acid. All three have different biological functions, yet each contains a carbon framework because carbon possesses a remarkable combination of bonding properties.\n\nMy Socratic question: why can carbon create networks that hydrogen or oxygen alone cannot create?\n\nCarbon has four valence electrons and commonly forms four covalent bonds in its ordinary neutral organic structures. Because carbon can also form stable bonds to other carbon atoms, a bound carbon atom may still have available bonding positions through which the chain can be extended or modified. This property is called catenation. Catenation allows the construction of straight chains, branched chains and rings. Carbon can form single, double and triple bonds, so the same set of atoms can be arranged in different shapes with different reactivities.\n\nPicture a carbon skeleton as the framework of a building. A long carbon chain can remain relatively non-polar if it is attached mainly to hydrogen, while adding oxygen or nitrogen creates different functional groups. For example, a carbon chain with a carboxyl group behaves differently from one carrying a hydroxyl group. Carbon's versatility is therefore not simply the ability to make a very long chain, but the ability to make a stable, modifiable framework that supports chemically diverse attachments.\n\nCrucial insight: carbon's tetravalency and strong carbon-carbon bonding make catenation possible. The resulting chains, rings and functional groups are the basis of the enormous structural and functional diversity of organic compounds."
+    "q": "Why does carbon build the framework of life while silicon, with the same valency, does not?",
+    "body": "The previous step established that carbon contributes something beyond mere abundance. Examine a molecule such as glucose, a fatty acid or an amino acid. All three have different biological functions, yet each contains a carbon framework because carbon possesses a remarkable combination of bonding properties.\n\nMy Socratic question: why can carbon create networks that hydrogen or oxygen alone cannot create? what changes when we move from a small Period 2 element such as carbon to the larger Period 3 element silicon?\n\nCarbon has four valence electrons and commonly forms four covalent bonds in its ordinary neutral organic structures. Because carbon can also form stable bonds to other carbon atoms, a bound carbon atom may still have available bonding positions through which the chain can be extended or modified. This property is called catenation. Catenation allows the construction of straight chains, branched chains and rings. Carbon can form single, double and triple bonds, so the same set of atoms can be arranged in different shapes with different reactivities.\n\nPicture a carbon skeleton as the framework of a building. A long carbon chain can remain relatively non-polar if it is attached mainly to hydrogen, while adding oxygen or nitrogen creates different functional groups. For example, a carbon chain with a carboxyl group behaves differently from one carrying a hydroxyl group. Carbon's versatility is therefore not simply the ability to make a very long chain, but the ability to make a stable, modifiable framework that supports chemically diverse attachments.\n\nWe have explained why carbon can construct complex skeletons, but the periodic table presents an interesting challenge to that explanation. Silicon is directly below carbon in Group 14 and also has four valence electrons. If valency alone determined suitability, silicon should be an equally useful principal framework for life.\n\nAlthough both elements exhibit tetravalency, their orbitals and bond properties differ. Carbon is particularly effective at forming stable carbon-carbon bonds and a wide range of multiple bonds. Silicon is larger and has a strong tendency to form silicon-oxygen bonds, giving rise to extended structures such as silicates. These are chemically important, but many have properties that are poorly suited to the flexible, soluble, readily remodelled molecular networks characteristic of ordinary living cells.\n\nThis is not a claim that silicon cannot form useful compounds. Some organisms use silica in structural components, for example. Rather, silicon does not provide the same combination of extensive, stable catenation, diverse carbon-like functional groups and compatibility with the aqueous chemistry of known terrestrial life. The comparison exposes an important limitation of memorising group numbers: a periodic group tells us about recurring valence arrangements, but does not make its members chemically identical.\n\nCrucial insight: carbon's tetravalency and strong carbon-carbon bonding make catenation possible. The resulting chains, rings and functional groups are the basis of the enormous structural and functional diversity of organic compounds. carbon's superiority as the principal framework of known life depends on its full range of bonding properties, not on four valence electrons alone. Its relatively small size, stable carbon-carbon bonds and diverse organic chemistry allow complex molecules to function in water."
   },
   {
-    "q": "Carbon is tetravalent, but silicon is also tetravalent. Why is terrestrial life based primarily on carbon?",
-    "body": "We have explained why carbon can construct complex skeletons, but the periodic table presents an interesting challenge to that explanation. Silicon is directly below carbon in Group 14 and also has four valence electrons. If valency alone determined suitability, silicon should be an equally useful principal framework for life.\n\nMy Socratic question: what changes when we move from a small Period 2 element such as carbon to the larger Period 3 element silicon?\n\nAlthough both elements exhibit tetravalency, their orbitals and bond properties differ. Carbon is particularly effective at forming stable carbon-carbon bonds and a wide range of multiple bonds. Silicon is larger and has a strong tendency to form silicon-oxygen bonds, giving rise to extended structures such as silicates. These are chemically important, but many have properties that are poorly suited to the flexible, soluble, readily remodelled molecular networks characteristic of ordinary living cells.\n\nThis is not a claim that silicon cannot form useful compounds. Some organisms use silica in structural components, for example. Rather, silicon does not provide the same combination of extensive, stable catenation, diverse carbon-like functional groups and compatibility with the aqueous chemistry of known terrestrial life. The comparison exposes an important limitation of memorising group numbers: a periodic group tells us about recurring valence arrangements, but does not make its members chemically identical.\n\nCrucial insight: carbon's superiority as the principal framework of known life depends on its full range of bonding properties, not on four valence electrons alone. Its relatively small size, stable carbon-carbon bonds and diverse organic chemistry allow complex molecules to function in water."
+    "q": "What chemical capabilities do hydrogen, oxygen, nitrogen, phosphorus and sulfur add to carbon?",
+    "body": "With the carbon skeleton established, consider how its remaining bonding positions can alter the behaviour of a molecule. Hydrogen is the smallest element and typically forms one covalent bond. Oxygen usually forms two bonds in common neutral organic molecules and is far more electronegative than hydrogen or carbon.\n\nMy Socratic question: why does a hydrocarbon chain interact poorly with water, while replacing one attachment with a hydroxyl group may make a molecule more water-soluble? what would the cell lose if nitrogen, phosphorus and sulfur were removed from its supply of usable elements?\n\nA C-H bond is relatively weakly polar, so a hydrocarbon framework offers few strongly charged regions capable of favourable interactions with water. When an oxygen atom is attached, the distribution of electrons changes. Oxygen attracts bonding electron density and can produce a polar region. Hydroxyl and carbonyl groups therefore have properties that differ substantially from simple hydrocarbon chains. The extent of water solubility still depends on the whole molecule, including how large its non-polar region is.\n\nHydrogen and oxygen also combine to form water itself. Water surrounds cellular structures, helps dissolve many ionic and polar substances, and participates in numerous metabolic reactions. Its large contribution to cellular mass explains why oxygen is so abundant in most hydrated tissues. Even though a water molecule contains two hydrogen atoms for every oxygen atom, its mass is dominated by oxygen: taking relative atomic masses of 1 and 16, oxygen contributes 16 of the 18 mass units, or about 88.9%.\n\nThe preceding section explains the fundamental chemistry of many carbohydrates and lipids, but those molecules are not enough to run a cell. The cell must produce enzymes, transmit genetic information and control energy-dependent reactions. These functions require additional chemical groups that cannot be supplied by carbon, hydrogen and oxygen alone.\n\nNitrogen contributes the amino groups from which proteins are constructed, and it is present in the bases of DNA and RNA. Without nitrogen-containing precursors, the cell cannot produce its usual amino acids or nucleotide bases. Phosphorus is incorporated into phosphate groups, which connect the units of nucleic acids, contribute to phospholipid head groups and participate in ATP-dependent energy transfer. Phosphorylation also offers a way for cells to regulate proteins by adding or removing phosphate groups.\n\nSulfur is found in the amino acids cysteine and methionine, as well as certain essential cofactors. Cysteine residues can form disulfide bonds under suitable conditions. Such bonds help stabilise the shapes of many extracellular and secreted proteins. Sulfur therefore illustrates how the presence of a relatively small amount of an element can have a disproportionately large effect on molecular structure.\n\nCrucial insight: hydrogen commonly completes bonds in organic frameworks, while oxygen often introduces polarity and sites of chemical interaction. Together they also make water, which provides the environment in which much of biological chemistry occurs. nitrogen enables important informational and catalytic molecules, phosphorus links structural chemistry with energy transfer and regulation, and sulfur provides distinctive chemical properties in selected proteins and cofactors. The six CHONPS elements work together rather than functioning as isolated ingredients."
   },
   {
-    "q": "Once the carbon framework exists, why are hydrogen and oxygen so important?",
-    "body": "With the carbon skeleton established, consider how its remaining bonding positions can alter the behaviour of a molecule. Hydrogen is the smallest element and typically forms one covalent bond. Oxygen usually forms two bonds in common neutral organic molecules and is far more electronegative than hydrogen or carbon.\n\nMy Socratic question: why does a hydrocarbon chain interact poorly with water, while replacing one attachment with a hydroxyl group may make a molecule more water-soluble?\n\nA C-H bond is relatively weakly polar, so a hydrocarbon framework offers few strongly charged regions capable of favourable interactions with water. When an oxygen atom is attached, the distribution of electrons changes. Oxygen attracts bonding electron density and can produce a polar region. Hydroxyl and carbonyl groups therefore have properties that differ substantially from simple hydrocarbon chains. The extent of water solubility still depends on the whole molecule, including how large its non-polar region is.\n\nHydrogen and oxygen also combine to form water itself. Water surrounds cellular structures, helps dissolve many ionic and polar substances, and participates in numerous metabolic reactions. Its large contribution to cellular mass explains why oxygen is so abundant in most hydrated tissues. Even though a water molecule contains two hydrogen atoms for every oxygen atom, its mass is dominated by oxygen: taking relative atomic masses of 1 and 16, oxygen contributes 16 of the 18 mass units, or about 88.9%.\n\nCrucial insight: hydrogen commonly completes bonds in organic frameworks, while oxygen often introduces polarity and sites of chemical interaction. Together they also make water, which provides the environment in which much of biological chemistry occurs."
-  },
-  {
-    "q": "Carbon, hydrogen and oxygen can build sugars and fats. What additional capabilities do nitrogen, phosphorus and sulfur provide?",
-    "body": "The preceding section explains the fundamental chemistry of many carbohydrates and lipids, but those molecules are not enough to run a cell. The cell must produce enzymes, transmit genetic information and control energy-dependent reactions. These functions require additional chemical groups that cannot be supplied by carbon, hydrogen and oxygen alone.\n\nMy Socratic question: what would the cell lose if nitrogen, phosphorus and sulfur were removed from its supply of usable elements?\n\nNitrogen contributes the amino groups from which proteins are constructed, and it is present in the bases of DNA and RNA. Without nitrogen-containing precursors, the cell cannot produce its usual amino acids or nucleotide bases. Phosphorus is incorporated into phosphate groups, which connect the units of nucleic acids, contribute to phospholipid head groups and participate in ATP-dependent energy transfer. Phosphorylation also offers a way for cells to regulate proteins by adding or removing phosphate groups.\n\nSulfur is found in the amino acids cysteine and methionine, as well as certain essential cofactors. Cysteine residues can form disulfide bonds under suitable conditions. Such bonds help stabilise the shapes of many extracellular and secreted proteins. Sulfur therefore illustrates how the presence of a relatively small amount of an element can have a disproportionately large effect on molecular structure.\n\nCrucial insight: nitrogen enables important informational and catalytic molecules, phosphorus links structural chemistry with energy transfer and regulation, and sulfur provides distinctive chemical properties in selected proteins and cofactors. The six CHONPS elements work together rather than functioning as isolated ingredients."
-  },
-  {
-    "q": "These six elements form much of the organic framework, but why does the watery cell also require metal ions and chloride?",
-    "body": "Until now, we have mostly discussed atoms incorporated into covalent molecular frameworks. A living cell, however, is also an electrically active compartment separated from extracellular fluid by a membrane. That introduces a new set of chemical requirements: maintaining charged solutes, electrical gradients and controlled signalling.\n\nMy Socratic question: sodium metal reacts vigorously with water, so how can sodium be an essential constituent of blood and other body fluids?\n\nThe answer lies in chemical form. Cellular sodium exists predominantly as Na⁺, not as reactive elemental sodium metal. Potassium similarly occurs as K⁺, calcium as Ca²⁺ and chloride as Cl⁻. These ions have different properties from their neutral elemental forms. In many animal cells, K⁺ is relatively concentrated inside the cell while Na⁺ is concentrated outside. Maintaining these concentration gradients helps establish membrane potentials and provides driving forces for certain transport processes.\n\nCalcium illustrates another important function. Although extracellular calcium is relatively abundant, the concentration of free calcium ions in the cytosol is maintained at a much lower level. A regulated increase in cytosolic calcium can transmit a signal. Magnesium binds to many phosphate-containing molecules and supports the activities of numerous enzymes. Chloride contributes to electrical neutrality, fluid balance and ion transport.\n\nCrucial insight: biological elements do not need to form the carbon skeleton to be essential. Their ionic forms allow cells to maintain electrical activity, transport, water distribution and signalling. Always distinguish an element's total presence from the particular chemical species in which it functions."
-  },
-  {
-    "q": "Some elements are needed in much smaller quantities. Why can a trace element still be indispensable?",
-    "body": "We have now seen that the functions of ions may be quite different from those of carbon-based structural molecules. The same reasoning helps explain why trace elements can be crucial even when their total mass in the body is very small. They frequently occupy specific positions within molecules where their chemical properties are required for the molecule to work.\n\nMy Socratic question: if glucose and water are far more abundant than iron or zinc in a cell, does that make iron and zinc less important?\n\nIron in haem helps haemoglobin bind oxygen, and iron is also used in proteins involved in electron transfer. Zinc is required by many enzymes and helps maintain the structure of certain regulatory proteins. Iodine is incorporated into thyroid hormones. Copper participates in selected oxidation-reduction enzymes. In each case, the element supplies a distinctive chemical property that abundant carbon or hydrogen cannot simply replace.\n\nBecause these elements perform particular tasks, their biological importance is not proportional to their mass. However, their quantities must also be controlled. The same redox-active metal that is useful within a protein can contribute to damaging reactions when incorrectly located or poorly regulated. A useful way to think about a trace element is therefore as a specialised component of a larger mechanism, not as a miniature version of a bulk structural nutrient.\n\nCrucial insight: trace elements are required in small amounts because they frequently perform specific catalytic, structural or regulatory functions. Their concentration and chemical environment must be appropriate for those functions."
+    "q": "Why does a cell need physiological ions and trace elements in addition to its organic framework?",
+    "body": "Until now, we have mostly discussed atoms incorporated into covalent molecular frameworks. A living cell, however, is also an electrically active compartment separated from extracellular fluid by a membrane. That introduces a new set of chemical requirements: maintaining charged solutes, electrical gradients and controlled signalling.\n\nMy Socratic question: sodium metal reacts vigorously with water, so how can sodium be an essential constituent of blood and other body fluids? if glucose and water are far more abundant than iron or zinc in a cell, does that make iron and zinc less important?\n\nThe answer lies in chemical form. Cellular sodium exists predominantly as Na⁺, not as reactive elemental sodium metal. Potassium similarly occurs as K⁺, calcium as Ca²⁺ and chloride as Cl⁻. These ions have different properties from their neutral elemental forms. In many animal cells, K⁺ is relatively concentrated inside the cell while Na⁺ is concentrated outside. Maintaining these concentration gradients helps establish membrane potentials and provides driving forces for certain transport processes.\n\nCalcium illustrates another important function. Although extracellular calcium is relatively abundant, the concentration of free calcium ions in the cytosol is maintained at a much lower level. A regulated increase in cytosolic calcium can transmit a signal. Magnesium binds to many phosphate-containing molecules and supports the activities of numerous enzymes. Chloride contributes to electrical neutrality, fluid balance and ion transport.\n\nWe have now seen that the functions of ions may be quite different from those of carbon-based structural molecules. The same reasoning helps explain why trace elements can be crucial even when their total mass in the body is very small. They frequently occupy specific positions within molecules where their chemical properties are required for the molecule to work.\n\nIron in haem helps haemoglobin bind oxygen, and iron is also used in proteins involved in electron transfer. Zinc is required by many enzymes and helps maintain the structure of certain regulatory proteins. Iodine is incorporated into thyroid hormones. Copper participates in selected oxidation-reduction enzymes. In each case, the element supplies a distinctive chemical property that abundant carbon or hydrogen cannot simply replace.\n\nBecause these elements perform particular tasks, their biological importance is not proportional to their mass. However, their quantities must also be controlled. The same redox-active metal that is useful within a protein can contribute to damaging reactions when incorrectly located or poorly regulated. A useful way to think about a trace element is therefore as a specialised component of a larger mechanism, not as a miniature version of a bulk structural nutrient.\n\nCrucial insight: biological elements do not need to form the carbon skeleton to be essential. Their ionic forms allow cells to maintain electrical activity, transport, water distribution and signalling. Always distinguish an element's total presence from the particular chemical species in which it functions. trace elements are required in small amounts because they frequently perform specific catalytic, structural or regulatory functions. Their concentration and chemical environment must be appropriate for those functions."
   },
   {
     "q": "Knowing the jobs of the elements, can we now deduce which elements occur in the major biomolecules?",
@@ -42268,71 +42248,47 @@ const T_BC1_ELEMENTAL_COMPOSITION_EXPANDED = {
   }
 ],
   "theory": [
-    {
-      "q": "Distinguish an element, atom, compound and mixture, using cellular examples.",
-      "a": "An element is a substance whose atoms have the same proton number; an atom is one unit of an element. A compound is composed of two or more elements chemically combined, such as H₂O. A mixture contains multiple substances that retain their identities, as in cytoplasm."
-    },
-    {
-      "q": "State the six elements especially important in biological macromolecules and explain why CHON contribute so much mass.",
-      "a": "Carbon, hydrogen, oxygen, nitrogen, phosphorus and sulfur (CHONPS). Water and major organic biomolecules contribute abundant oxygen and hydrogen; carbon forms organic frameworks and nitrogen occurs in proteins and nucleic acids. Exact abundances depend on tissue and measurement basis."
-    },
-    {
-      "q": "Explain why carbon is a suitable framework for biomolecules.",
-      "a": "Carbon forms four covalent bonds and can bond to itself, forming long chains, branches and rings. Functional groups attached to those frameworks determine properties such as polarity and reactivity."
-    },
-    {
-      "q": "Calculate the percentage of oxygen by mass in H₂O, taking H = 1 and O = 16.",
-      "a": "Formula mass = 2(1) + 16 = 18. Oxygen fraction = 16/18; percentage is approximately 88.9%. Hydrogen forms approximately 11.1%."
-    },
-    {
-      "q": "Compare the typical elemental composition of carbohydrates, proteins, nucleic acids and phospholipids.",
-      "a": "Carbohydrates usually contain C, H and O. Proteins contain C, H, O and N, often S. Nucleic acids contain C, H, O, N and P. Phospholipids contain P in the head group as well as the organic framework; some contain N."
-    },
-    {
-      "q": "Explain the specific roles of phosphorus and sulfur in biomolecules.",
-      "a": "Phosphorus participates in nucleic-acid backbones, ATP, phospholipids and phosphorylation. Sulfur is present in cysteine and methionine, particular cofactors and some protein-stabilising disulfide bonds."
-    },
-    {
-      "q": "Distinguish physiological sodium ions from elemental sodium and explain why ion gradients matter.",
-      "a": "Na⁺ is the charged species found in biological fluids, not sodium metal. Gradients of Na⁺, K⁺ and other ions contribute to membrane potentials, solute transport and water distribution."
-    },
-    {
-      "q": "Define trace elements and give three examples with their biological functions.",
-      "a": "Trace elements are required in small amounts. Iron is found in haem; zinc supports certain enzymes and protein structures; iodine occurs in thyroid hormones."
-    },
-    {
-      "q": "A sample has wet mass 250 mg, dry mass 50 mg and contains 4 mg phosphorus. Calculate phosphorus percentage on both bases.",
-      "a": "Wet mass: 4/250 × 100 = 1.6%. Dry mass: 4/50 × 100 = 8%. The different percentages arise from the different denominators."
-    },
-    {
-      "q": "Explain why detecting a particular element alone is insufficient to identify a biomolecule.",
-      "a": "Many compounds share an element: for example, phosphorus occurs in nucleic acids, phospholipids and ATP. Molecular structure and chemical form are needed to distinguish them."
-    },
-    {
-      "q": "Distinguish Big Bang nucleosynthesis from stellar nucleosynthesis.",
-      "a": "Big Bang nucleosynthesis produced mainly hydrogen and helium nuclei with small amounts of lithium. Stellar nucleosynthesis produced many heavier elements through fusion and other nuclear reactions."
-    },
-    {
-      "q": "State five factors influencing incorporation of an element into living organisms.",
-      "a": "Atomic size, electronic configuration, chemical stability, controlled reactivity, bioavailability and toxicity are important factors."
-    },
-    {
-      "q": "Define catenation and explain its biological importance.",
-      "a": "Catenation is bonding between atoms of the same element. Carbon's extensive catenation allows chains, branches and rings to serve as biomolecular frameworks."
-    },
-    {
-      "q": "Why is carbon generally more suitable than silicon as the main framework of terrestrial life?",
-      "a": "Carbon forms stable carbon-carbon bonds and diverse covalent compounds with other biological elements, supporting flexible structures in aqueous cells."
-    },
-    {
-      "q": "Distinguish chemical toxicity from nuclear instability.",
-      "a": "Chemical toxicity arises from harmful interactions with cellular components. Nuclear instability results in radioactive decay that may release damaging radiation."
-    },
-    {
-      "q": "Why may an essential element become toxic at excessive concentrations?",
-      "a": "Essential elements are needed within regulated ranges. Excesses can disrupt enzyme activity, ionic balance or redox homeostasis."
-    }
-  ],
+  {
+    "q": "Distinguish Big Bang nucleosynthesis from stellar nucleosynthesis, then explain the difference between an element, a compound and a cellular mixture.",
+    "a": "Big Bang nucleosynthesis produced mainly hydrogen and helium nuclei, with small amounts of lithium. Stellar nucleosynthesis and other astrophysical nuclear reactions produced heavier elements. An element has a defined proton number; a compound consists of chemically combined elements, while a cell is a mixture of many compounds."
+  },
+  {
+    "q": "Explain how periodic position, atomic size, electronic configuration, stability and availability determine biological suitability.",
+    "a": "Recurring valence configurations determine likely bonding tendencies. Small atoms often form short, strong comparable bonds with effective overlap. Biological use additionally requires suitable chemical stability, controlled reactivity, accessible forms and acceptable toxicity."
+  },
+  {
+    "q": "State the six elements especially important in biological macromolecules and explain why CHON contribute so much mass.",
+    "a": "Carbon, hydrogen, oxygen, nitrogen, phosphorus and sulfur (CHONPS). Water and major organic biomolecules contribute abundant oxygen and hydrogen; carbon forms organic frameworks and nitrogen occurs in proteins and nucleic acids. Exact abundances depend on tissue and measurement basis."
+  },
+  {
+    "q": "Explain carbon's tetravalency and catenation, and why silicon is not the principal framework of known terrestrial life.",
+    "a": "Carbon commonly forms four covalent bonds, including stable bonds to itself, producing chains, branches and rings. Unlike silicon, whose chemistry strongly favours silicon-oxygen structures, carbon provides versatile and stable organic frameworks compatible with aqueous cells."
+  },
+  {
+    "q": "Explain the chemical contributions of hydrogen, oxygen, nitrogen, phosphorus and sulfur, and calculate oxygen's percentage by mass in water.",
+    "a": "Hydrogen commonly completes bonds; oxygen contributes polarity and water chemistry; nitrogen enables amino acids and nitrogenous bases; phosphorus participates in nucleic acids, ATP and phospholipids; sulfur contributes to selected amino acids and cofactors. Oxygen accounts for 16/18 × 100 = 88.9% by mass of H₂O."
+  },
+  {
+    "q": "Discuss the biological importance of sodium, potassium, calcium, magnesium, iron and zinc and distinguish their ionic or bound forms from elemental metals.",
+    "a": "Sodium and potassium gradients support membrane activity; calcium supports signalling; magnesium supports phosphate-associated reactions; iron participates in haem and electron transfer; zinc assists certain enzymes and structures. They operate in specific ionic or molecular forms, not as elemental metal."
+  },
+  {
+    "q": "Compare the typical elemental composition of carbohydrates, proteins, nucleic acids and phospholipids.",
+    "a": "Carbohydrates usually contain C, H and O. Proteins contain C, H, O and N, often S. Nucleic acids contain C, H, O, N and P. Phospholipids contain P in the head group as well as the organic framework; some contain N."
+  },
+  {
+    "q": "A sample has wet mass 250 mg, dry mass 50 mg and contains 4 mg phosphorus. Calculate phosphorus percentage on both bases.",
+    "a": "Wet mass: 4/250 × 100 = 1.6%. Dry mass: 4/50 × 100 = 8%. The different percentages arise from the different denominators."
+  },
+  {
+    "q": "Distinguish chemical toxicity and nuclear instability and explain why even an essential element may be harmful in excess.",
+    "a": "Chemical toxicity results from harmful interactions, as when mercury binds sulfur-containing groups. Nuclear instability may produce damaging radiation. Essential elements can become toxic if concentration or chemical form is not controlled. Natural radioactive isotopes such as potassium-40 can still occur in organisms."
+  },
+  {
+    "q": "Explain why detecting a particular element alone is insufficient to identify a biomolecule.",
+    "a": "Many compounds share an element: for example, phosphorus occurs in nucleic acids, phospholipids and ATP. Molecular structure and chemical form are needed to distinguish them."
+  }
+],
   "videos": [
     {
       "channel": "YouTube search",
@@ -42354,425 +42310,337 @@ const T_BC1_ELEMENTAL_COMPOSITION_EXPANDED = {
     }
   ],
   "mcqs": [
-    {
-      "q": "A cell sample contains glucose, water and dissolved sodium chloride. The sample is best described as:",
-      "o": [
-        "An element",
-        "A mixture",
-        "A single compound",
-        "An isotope"
-      ],
-      "a": 1,
-      "w": "The sample contains multiple substances; it is a mixture, not a single chemical compound."
-    },
-    {
-      "q": "The property that defines the identity of an element is its number of:",
-      "o": [
-        "Neutrons",
-        "Electron shells",
-        "Protons",
-        "Covalent bonds"
-      ],
-      "a": 2,
-      "w": "Atomic number is the proton count; changing neutron number gives isotopes of the same element."
-    },
-    {
-      "q": "Which set represents the six elements particularly important in biological macromolecules?",
-      "o": [
-        "C, H, O, N, P, S",
-        "C, H, O, Ca, Na, Cl",
-        "Fe, Zn, Na, K, Mg, Ca",
-        "C, N, O, Fe, I, K"
-      ],
-      "a": 0,
-      "w": "CHONPS includes phosphorus and sulfur in addition to the four dominant organic elements."
-    },
-    {
-      "q": "Using illustrative whole-body mass values, which four elements account for roughly 96% of human body mass?",
-      "o": [
-        "C, P, Ca, Fe",
-        "Na, K, Cl, Mg",
-        "O, Ca, N, P",
-        "O, C, H, N"
-      ],
-      "a": 3,
-      "w": "These percentages describe approximate whole-body mass; individual cell composition varies."
-    },
-    {
-      "q": "A molecule has two hydrogen atoms for every oxygen atom, but most of its mass is oxygen. What explains this?",
-      "o": [
-        "Hydrogen has the greater atomic mass",
-        "Oxygen has the greater atomic mass",
-        "Hydrogen is absent from the compound",
-        "Oxygen has twice as many atoms"
-      ],
-      "a": 1,
-      "w": "One oxygen atom has approximately 16 times the mass of a hydrogen atom."
-    },
-    {
-      "q": "Taking H = 1 and O = 16, hydrogen contributes approximately what percentage of the mass of H₂O?",
-      "o": [
-        "2.0%",
-        "33.3%",
-        "11.1%",
-        "88.9%"
-      ],
-      "a": 2,
-      "w": "Two hydrogen atoms contribute 2 of 18 relative mass units, or approximately 11.1%."
-    },
-    {
-      "q": "An illustrative 50 g sample contains 18% carbon by mass. The carbon mass is:",
-      "o": [
-        "9 g",
-        "18 g",
-        "27.8 g",
-        "32.5 g"
-      ],
-      "a": 0,
-      "w": "50 × 0.18 = 9 g."
-    },
-    {
-      "q": "Carbon's ability to form diverse biological skeletons is best explained by its capacity to:",
-      "o": [
-        "Form only ionic compounds",
-        "Change its atomic number",
-        "Bind exclusively to oxygen",
-        "Form four covalent bonds and bond to itself"
-      ],
-      "a": 3,
-      "w": "Carbon can form stable chains, branches and rings using covalent bonds."
-    },
-    {
-      "q": "Which is a carbon-containing inorganic compound?",
-      "o": [
-        "Glucose",
-        "Carbon dioxide",
-        "Glycine",
-        "Cholesterol"
-      ],
-      "a": 1,
-      "w": "Carbon dioxide is considered inorganic despite containing carbon."
-    },
-    {
-      "q": "Glucose and a storage fat both contain C, H and O but behave differently in water primarily because they differ in:",
-      "o": [
-        "Their atomic numbers",
-        "The existence of carbon isotopes",
-        "Molecular structure and functional groups",
-        "The identity of their oxygen atoms"
-      ],
-      "a": 2,
-      "w": "Glucose has multiple polar hydroxyl groups, whereas fatty regions are relatively hydrophobic."
-    },
-    {
-      "q": "Which biological polymer is built from nitrogen-containing amino acids?",
-      "o": [
-        "Protein",
-        "Glycogen",
-        "DNA",
-        "Cellulose"
-      ],
-      "a": 0,
-      "w": "Amino acids form proteins; glycogen and cellulose are carbohydrates, DNA consists of nucleotides."
-    },
-    {
-      "q": "Which molecule consists of a nitrogenous base and a pentose sugar but has no phosphate group?",
-      "o": [
-        "Phospholipid",
-        "Amino acid",
-        "Nucleotide",
-        "Nucleoside"
-      ],
-      "a": 3,
-      "w": "Nucleosides have a base and sugar; addition of phosphate produces a nucleotide."
-    },
-    {
-      "q": "The repeating backbone of a DNA strand contains which phosphorus-containing group?",
-      "o": [
-        "Amino",
-        "Phosphate",
-        "Sulfhydryl",
-        "Methyl"
-      ],
-      "a": 1,
-      "w": "Phosphate groups bridge adjacent sugars in DNA."
-    },
-    {
-      "q": "Which pair of amino acids contains sulfur?",
-      "o": [
-        "Glycine and alanine",
-        "Lysine and arginine",
-        "Cysteine and methionine",
-        "Serine and threonine"
-      ],
-      "a": 2,
-      "w": "Cysteine and methionine contain sulfur in their side chains."
-    },
-    {
-      "q": "Disulfide bonds in a protein usually form between residues of:",
-      "o": [
-        "Cysteine",
-        "Proline",
-        "Aspartate",
-        "Valine"
-      ],
-      "a": 0,
-      "w": "Oxidation of cysteine thiol groups can form a disulfide link."
-    },
-    {
-      "q": "Sodium dissolved in cellular fluid is ordinarily present chiefly as:",
-      "o": [
-        "Sodium metal",
-        "Neutral sodium atoms",
-        "Na²⁺",
-        "Na⁺"
-      ],
-      "a": 3,
-      "w": "Physiological sodium is predominantly the monovalent cation Na⁺."
-    },
-    {
-      "q": "Which ion is generally present at a greater concentration inside than outside a typical animal cell?",
-      "o": [
-        "Na⁺",
-        "K⁺",
-        "Ca²⁺ (free)",
-        "Cl⁻"
-      ],
-      "a": 1,
-      "w": "Animal cells typically maintain high intracellular potassium and high extracellular sodium."
-    },
-    {
-      "q": "Which ion can act as an intracellular signal when its cytosolic free concentration rises transiently?",
-      "o": [
-        "Cl⁻",
-        "Na⁺",
-        "Ca²⁺",
-        "I⁻"
-      ],
-      "a": 2,
-      "w": "Changes in free cytosolic calcium transmit many intracellular signals, including those involved in contraction."
-    },
-    {
-      "q": "The metal atom at the centre of functional haem in haemoglobin is:",
-      "o": [
-        "Iron",
-        "Zinc",
-        "Calcium",
-        "Sodium"
-      ],
-      "a": 0,
-      "w": "Iron in haem binds oxygen reversibly in haemoglobin."
-    },
-    {
-      "q": "Which trace element is incorporated into thyroid hormones?",
-      "o": [
-        "Phosphorus",
-        "Sodium",
-        "Magnesium",
-        "Iodine"
-      ],
-      "a": 3,
-      "w": "Iodine is incorporated into T3 and T4."
-    },
-    {
-      "q": "Carbonic anhydrase is an example of an enzyme that uses which metal cofactor?",
-      "o": [
-        "Sodium",
-        "Zinc",
-        "Iodine",
-        "Chloride"
-      ],
-      "a": 1,
-      "w": "Carbonic anhydrase uses zinc at its catalytic centre."
-    },
-    {
-      "q": "Which statement about trace elements is most accurate?",
-      "o": [
-        "They are absent from healthy cells",
-        "They always occur as free metals",
-        "They may be essential despite being required in small amounts",
-        "Their biological importance can be ranked solely by mass"
-      ],
-      "a": 2,
-      "w": "Trace elements can have essential functions at enzyme active sites or within regulatory molecules."
-    },
-    {
-      "q": "Phosphorus in a cell membrane is most directly associated with which class of components?",
-      "o": [
-        "Phospholipids",
-        "Triacylglycerols only",
-        "Cellulose",
-        "Glycogen"
-      ],
-      "a": 0,
-      "w": "Phospholipids have phosphate-containing head groups and contribute to membrane structure."
-    },
-    {
-      "q": "A protein consists of amino acids but has no cysteine or methionine residues. Which statement is correct?",
-      "o": [
-        "It must be a carbohydrate",
-        "It must contain phosphorus",
-        "It cannot contain nitrogen",
-        "It can still be a protein without sulfur-containing residues"
-      ],
-      "a": 3,
-      "w": "A protein is identified by its amino-acid chain, not by the presence of sulfur."
-    },
-    {
-      "q": "A sample contains 200 mg of wet material, 40 mg dry material and 2 mg of an element. What percentage of its wet mass is that element?",
-      "o": [
-        "5%",
-        "1%",
-        "10%",
-        "2%"
-      ],
-      "a": 1,
-      "w": "2/200 × 100 = 1%. The dry mass is not the denominator in this question."
-    },
-    {
-      "q": "Using the sample in which dry mass is 40 mg and element mass is 2 mg, what percentage is the element on a dry-mass basis?",
-      "o": [
-        "1%",
-        "2%",
-        "5%",
-        "20%"
-      ],
-      "a": 2,
-      "w": "2/40 × 100 = 5%."
-    },
-    {
-      "q": "Two samples contain the same absolute mass of phosphorus, but the second contains more water. Which comparison is necessarily true?",
-      "o": [
-        "The second has a lower phosphorus percentage by wet mass if its dry mass is unchanged",
-        "The second has less total phosphorus",
-        "The second contains no phosphate",
-        "The phosphorus atoms in the second are lighter"
-      ],
-      "a": 0,
-      "w": "Adding water increases the wet-mass denominator without changing phosphorus content."
-    },
-    {
-      "q": "A molecule contains phosphate, sugar and nitrogenous bases. Which conclusion is best justified?",
-      "o": [
-        "It is necessarily ATP",
-        "It is necessarily a protein",
-        "It contains only carbon, hydrogen and oxygen",
-        "It has nucleotide-related components, but composition alone cannot establish its exact identity"
-      ],
-      "a": 3,
-      "w": "DNA, RNA and free nucleotides share these components; structural information is needed."
-    },
-    {
-      "q": "Which statement correctly distinguishes elemental content from chemical speciation?",
-      "o": [
-        "Total phosphorus is identical to free inorganic phosphate in every sample",
-        "Total iron may include iron bound to different molecules",
-        "Chemical form has no effect on biological function",
-        "An element's atomic number changes when it binds a protein"
-      ],
-      "a": 1,
-      "w": "Total elemental mass may be distributed between several molecular and ionic forms."
-    },
-    {
-      "q": "An expanding cell needs to synthesise new DNA. Which statement connects its chemical composition to this task?",
-      "o": [
-        "Only oxygen and hydrogen are required",
-        "DNA synthesis requires sulfur in every nucleotide",
-        "Nitrogen-containing bases and phosphate groups must be available along with sugars",
-        "Calcium replaces phosphorus in the DNA backbone"
-      ],
-      "a": 2,
-      "w": "The nucleotide precursors contain a sugar, nitrogenous base and phosphate; sulfur is not obligatory in standard DNA nucleotides."
-    },
-    {
-      "q": "Which elements were produced most abundantly during Big Bang nucleosynthesis?",
-      "o": [
-        "Carbon and oxygen",
-        "Hydrogen and helium",
-        "Iron and nickel",
-        "Sodium and potassium"
-      ],
-      "a": 1,
-      "w": "The early universe produced mainly hydrogen and helium nuclei, plus small amounts of lithium."
-    },
-    {
-      "q": "Carbon nuclei forming inside stars are an example of:",
-      "o": [
-        "Chemical ionization",
-        "Radioactive contamination",
-        "Stellar nucleosynthesis",
-        "Covalent bonding"
-      ],
-      "a": 2,
-      "w": "Stellar nucleosynthesis produces new nuclei through nuclear reactions."
-    },
-    {
-      "q": "The ability of carbon to form chains of carbon atoms is called:",
-      "o": [
-        "Catenation",
-        "Ionization",
-        "Hydration",
-        "Radioactivity"
-      ],
-      "a": 0,
-      "w": "Catenation permits atoms of the same element to bond to one another."
-    },
-    {
-      "q": "Which property best explains carbon's suitability as a biomolecular backbone?",
-      "o": [
-        "Inability to form multiple bonds",
-        "Metallic character",
-        "Absence of valence electrons",
-        "Tetravalency and stable carbon-carbon bonds"
-      ],
-      "a": 3,
-      "w": "Carbon combines tetravalency with extensive stable catenation."
-    },
-    {
-      "q": "Mercury can interfere with protein function through interactions with:",
-      "o": [
-        "Only phosphate ions",
-        "Sulfur-containing groups",
-        "Neutrons in carbon nuclei",
-        "Only water molecules"
-      ],
-      "a": 1,
-      "w": "Mercury can bind to sulfur-containing groups, including cysteine residues."
-    },
-    {
-      "q": "Which statement about radioactive isotopes in organisms is most accurate?",
-      "o": [
-        "Living organisms are entirely free of radioactive isotopes",
-        "Radioactive decay changes only valence electrons",
-        "Naturally occurring radioactive isotopes are present in organisms",
-        "All radioactive isotopes are essential nutrients"
-      ],
-      "a": 2,
-      "w": "Naturally occurring potassium-40 is present in living organisms."
-    },
-    {
-      "q": "When comparing similar covalent bonds, smaller atomic size often favours:",
-      "o": [
-        "Effective orbital overlap",
-        "Mandatory electron transfer",
-        "Loss of all nuclear protons",
-        "Radioactive decay"
-      ],
-      "a": 0,
-      "w": "Smaller atoms often achieve effective overlap and form shorter, stronger comparable covalent bonds."
-    },
-    {
-      "q": "Which statement best summarises biological elemental selection?",
-      "o": [
-        "The heaviest elements are always preferred",
-        "Cosmic abundance alone determines selection",
-        "Every element is equally useful",
-        "Versatility, stability, availability and regulated reactivity matter"
-      ],
-      "a": 3,
-      "w": "Biological suitability depends on interacting chemical and environmental factors."
-    }
-  ]
+  {
+    "q": "Which elements were produced most abundantly during Big Bang nucleosynthesis?",
+    "o": [
+      "Carbon and oxygen",
+      "Hydrogen and helium",
+      "Iron and nickel",
+      "Sodium and potassium"
+    ],
+    "a": 1,
+    "w": "The early universe produced mainly hydrogen and helium nuclei, plus small amounts of lithium."
+  },
+  {
+    "q": "Carbon nuclei forming inside stars are an example of:",
+    "o": [
+      "Chemical ionization",
+      "Radioactive contamination",
+      "Stellar nucleosynthesis",
+      "Covalent bonding"
+    ],
+    "a": 2,
+    "w": "Stellar nucleosynthesis produces new nuclei through nuclear reactions."
+  },
+  {
+    "q": "A cell sample contains glucose, water and dissolved sodium chloride. The sample is best described as:",
+    "o": [
+      "An element",
+      "A mixture",
+      "A single compound",
+      "An isotope"
+    ],
+    "a": 1,
+    "w": "The sample contains multiple substances; it is a mixture, not a single chemical compound."
+  },
+  {
+    "q": "The property that defines the identity of an element is its number of:",
+    "o": [
+      "Neutrons",
+      "Electron shells",
+      "Protons",
+      "Covalent bonds"
+    ],
+    "a": 2,
+    "w": "Atomic number is the proton count; changing neutron number gives isotopes of the same element."
+  },
+  {
+    "q": "When comparing similar covalent bonds, smaller atomic size often favours:",
+    "o": [
+      "Effective orbital overlap",
+      "Mandatory electron transfer",
+      "Loss of all nuclear protons",
+      "Radioactive decay"
+    ],
+    "a": 0,
+    "w": "Smaller atoms often achieve effective overlap and form shorter, stronger comparable covalent bonds."
+  },
+  {
+    "q": "Which statement best summarises biological elemental selection?",
+    "o": [
+      "The heaviest elements are always preferred",
+      "Cosmic abundance alone determines selection",
+      "Every element is equally useful",
+      "Versatility, stability, availability and regulated reactivity matter"
+    ],
+    "a": 3,
+    "w": "Biological suitability depends on interacting chemical and environmental factors."
+  },
+  {
+    "q": "Which set represents the six elements particularly important in biological macromolecules?",
+    "o": [
+      "C, H, O, N, P, S",
+      "C, H, O, Ca, Na, Cl",
+      "Fe, Zn, Na, K, Mg, Ca",
+      "C, N, O, Fe, I, K"
+    ],
+    "a": 0,
+    "w": "CHONPS includes phosphorus and sulfur in addition to the four dominant organic elements."
+  },
+  {
+    "q": "Using illustrative whole-body mass values, which four elements account for roughly 96% of human body mass?",
+    "o": [
+      "C, P, Ca, Fe",
+      "Na, K, Cl, Mg",
+      "O, Ca, N, P",
+      "O, C, H, N"
+    ],
+    "a": 3,
+    "w": "These percentages describe approximate whole-body mass; individual cell composition varies."
+  },
+  {
+    "q": "An illustrative 50 g sample contains 18% carbon by mass. The carbon mass is:",
+    "o": [
+      "9 g",
+      "18 g",
+      "27.8 g",
+      "32.5 g"
+    ],
+    "a": 0,
+    "w": "50 × 0.18 = 9 g."
+  },
+  {
+    "q": "Carbon's ability to form diverse biological skeletons is best explained by its capacity to:",
+    "o": [
+      "Form only ionic compounds",
+      "Change its atomic number",
+      "Bind exclusively to oxygen",
+      "Form four covalent bonds and bond to itself"
+    ],
+    "a": 3,
+    "w": "Carbon can form stable chains, branches and rings using covalent bonds."
+  },
+  {
+    "q": "The ability of carbon to form chains of carbon atoms is called:",
+    "o": [
+      "Catenation",
+      "Ionization",
+      "Hydration",
+      "Radioactivity"
+    ],
+    "a": 0,
+    "w": "Catenation permits atoms of the same element to bond to one another."
+  },
+  {
+    "q": "Which property best explains carbon's suitability as a biomolecular backbone?",
+    "o": [
+      "Inability to form multiple bonds",
+      "Metallic character",
+      "Absence of valence electrons",
+      "Tetravalency and stable carbon-carbon bonds"
+    ],
+    "a": 3,
+    "w": "Carbon combines tetravalency with extensive stable catenation."
+  },
+  {
+    "q": "Taking H = 1 and O = 16, hydrogen contributes approximately what percentage of the mass of H₂O?",
+    "o": [
+      "2.0%",
+      "33.3%",
+      "11.1%",
+      "88.9%"
+    ],
+    "a": 2,
+    "w": "Two hydrogen atoms contribute 2 of 18 relative mass units, or approximately 11.1%."
+  },
+  {
+    "q": "Which pair of amino acids contains sulfur?",
+    "o": [
+      "Glycine and alanine",
+      "Lysine and arginine",
+      "Cysteine and methionine",
+      "Serine and threonine"
+    ],
+    "a": 2,
+    "w": "Cysteine and methionine contain sulfur in their side chains."
+  },
+  {
+    "q": "Disulfide bonds in a protein usually form between residues of:",
+    "o": [
+      "Cysteine",
+      "Proline",
+      "Aspartate",
+      "Valine"
+    ],
+    "a": 0,
+    "w": "Oxidation of cysteine thiol groups can form a disulfide link."
+  },
+  {
+    "q": "Which ion is generally present at a greater concentration inside than outside a typical animal cell?",
+    "o": [
+      "Na⁺",
+      "K⁺",
+      "Ca²⁺ (free)",
+      "Cl⁻"
+    ],
+    "a": 1,
+    "w": "Animal cells typically maintain high intracellular potassium and high extracellular sodium."
+  },
+  {
+    "q": "The metal atom at the centre of functional haem in haemoglobin is:",
+    "o": [
+      "Iron",
+      "Zinc",
+      "Calcium",
+      "Sodium"
+    ],
+    "a": 0,
+    "w": "Iron in haem binds oxygen reversibly in haemoglobin."
+  },
+  {
+    "q": "Carbonic anhydrase is an example of an enzyme that uses which metal cofactor?",
+    "o": [
+      "Sodium",
+      "Zinc",
+      "Iodine",
+      "Chloride"
+    ],
+    "a": 1,
+    "w": "Carbonic anhydrase uses zinc at its catalytic centre."
+  },
+  {
+    "q": "Glucose and a storage fat both contain C, H and O but behave differently in water primarily because they differ in:",
+    "o": [
+      "Their atomic numbers",
+      "The existence of carbon isotopes",
+      "Molecular structure and functional groups",
+      "The identity of their oxygen atoms"
+    ],
+    "a": 2,
+    "w": "Glucose has multiple polar hydroxyl groups, whereas fatty regions are relatively hydrophobic."
+  },
+  {
+    "q": "Which biological polymer is built from nitrogen-containing amino acids?",
+    "o": [
+      "Protein",
+      "Glycogen",
+      "DNA",
+      "Cellulose"
+    ],
+    "a": 0,
+    "w": "Amino acids form proteins; glycogen and cellulose are carbohydrates, DNA consists of nucleotides."
+  },
+  {
+    "q": "Phosphorus in a cell membrane is most directly associated with which class of components?",
+    "o": [
+      "Phospholipids",
+      "Triacylglycerols only",
+      "Cellulose",
+      "Glycogen"
+    ],
+    "a": 0,
+    "w": "Phospholipids have phosphate-containing head groups and contribute to membrane structure."
+  },
+  {
+    "q": "A sample contains 200 mg of wet material, 40 mg dry material and 2 mg of an element. What percentage of its wet mass is that element?",
+    "o": [
+      "5%",
+      "1%",
+      "10%",
+      "2%"
+    ],
+    "a": 1,
+    "w": "2/200 × 100 = 1%. The dry mass is not the denominator in this question."
+  },
+  {
+    "q": "Using the sample in which dry mass is 40 mg and element mass is 2 mg, what percentage is the element on a dry-mass basis?",
+    "o": [
+      "1%",
+      "2%",
+      "5%",
+      "20%"
+    ],
+    "a": 2,
+    "w": "2/40 × 100 = 5%."
+  },
+  {
+    "q": "Which statement correctly distinguishes elemental content from chemical speciation?",
+    "o": [
+      "Total phosphorus is identical to free inorganic phosphate in every sample",
+      "Total iron may include iron bound to different molecules",
+      "Chemical form has no effect on biological function",
+      "An element's atomic number changes when it binds a protein"
+    ],
+    "a": 1,
+    "w": "Total elemental mass may be distributed between several molecular and ionic forms."
+  },
+  {
+    "q": "Mercury can interfere with protein function through interactions with:",
+    "o": [
+      "Only phosphate ions",
+      "Sulfur-containing groups",
+      "Neutrons in carbon nuclei",
+      "Only water molecules"
+    ],
+    "a": 1,
+    "w": "Mercury can bind to sulfur-containing groups, including cysteine residues."
+  },
+  {
+    "q": "Which statement about radioactive isotopes in organisms is most accurate?",
+    "o": [
+      "Living organisms are entirely free of radioactive isotopes",
+      "Radioactive decay changes only valence electrons",
+      "Naturally occurring radioactive isotopes are present in organisms",
+      "All radioactive isotopes are essential nutrients"
+    ],
+    "a": 2,
+    "w": "Naturally occurring potassium-40 is present in living organisms."
+  },
+  {
+    "q": "Why can an essential trace element also be toxic?",
+    "o": [
+      "Its atomic number changes",
+      "Its concentration or chemical form may disrupt normal reactions",
+      "Every trace element is radioactive",
+      "It cannot interact with a protein"
+    ],
+    "a": 1,
+    "w": "Essentiality depends on controlled amounts and chemical form; excessive or poorly regulated exposure can disrupt cells."
+  },
+  {
+    "q": "Which is a carbon-containing inorganic compound?",
+    "o": [
+      "Glucose",
+      "Carbon dioxide",
+      "Glycine",
+      "Cholesterol"
+    ],
+    "a": 1,
+    "w": "Carbon dioxide is considered inorganic despite containing carbon."
+  },
+  {
+    "q": "A molecule contains phosphate, sugar and nitrogenous bases. Which conclusion is best justified?",
+    "o": [
+      "It is necessarily ATP",
+      "It is necessarily a protein",
+      "It contains only carbon, hydrogen and oxygen",
+      "It has nucleotide-related components, but composition alone cannot establish its exact identity"
+    ],
+    "a": 3,
+    "w": "DNA, RNA and free nucleotides share these components; structural information is needed."
+  },
+  {
+    "q": "An expanding cell needs to synthesise new DNA. Which statement connects its chemical composition to this task?",
+    "o": [
+      "Only oxygen and hydrogen are required",
+      "DNA synthesis requires sulfur in every nucleotide",
+      "Nitrogen-containing bases and phosphate groups must be available along with sugars",
+      "Calcium replaces phosphorus in the DNA backbone"
+    ],
+    "a": 2,
+    "w": "The nucleotide precursors contain a sugar, nitrogenous base and phosphate; sulfur is not obligatory in standard DNA nucleotides."
+  }
+]
 };
 
 
@@ -42791,24 +42659,16 @@ const T_BC1_ATOMIC_STRUCTURE = {
 
   note: [
   {
-    "q": "The elements behave differently because their atoms differ. How did scientists first establish that matter consists of atoms?",
-    "body": "The previous lesson showed that all the complexity of a living cell comes from the way a relatively small collection of elements is arranged. But calling carbon a tetravalent element does not actually explain why it can form four bonds. To answer that question, we have to understand the atom itself, following the experimental discoveries that gradually revealed its internal structure.\n\nMy Socratic question: if you repeatedly divide a piece of matter, what evidence would convince you that there are basic units from which the substance is made?\n\nDemocritus proposed the existence of indivisible particles, which he called atomos. His proposal was philosophical rather than a modern experimental theory. Centuries later, John Dalton developed a scientific atomic theory using observations of chemical composition. A given pure compound contains its constituent elements in definite proportions by mass, and when the same elements form several simple compounds, the relevant masses can occur in small whole-number ratios. These observations made sense if compounds were built by combining discrete atoms rather than by mixing matter in arbitrary proportions.\n\nDalton therefore described matter as consisting of atoms, with compounds formed by their combination in whole-number ratios, and chemical reactions as rearrangements of atoms. He regarded atoms as indivisible and atoms of a single element as identical in mass. Later discoveries of subatomic particles and isotopes required modification of those assumptions, but the basic explanation of chemical combinations remained extremely useful.\n\nCrucial insight: Dalton established the atom as a scientific explanation for the definite chemical composition of compounds. The next question is whether atoms really are indivisible, which can only be resolved through experiments that investigate their internal structure."
-  },
-  {
-    "q": "Dalton's atom was indivisible, but what evidence showed that it contains smaller particles?",
-    "body": "Dalton's atomic theory could explain the proportions in which elements combine, but it did not explain electrical behaviour. Imagine a glass tube containing gas at low pressure, with a voltage applied between electrodes. A beam called a cathode ray can travel through the tube, making it possible to investigate how this beam behaves.\n\nMy Socratic question: if the beam is deflected by an electric field towards a positively charged plate, what can you infer about the particles that make it up?\n\nJ. J. Thomson studied the deflection of cathode rays by electric and magnetic fields. Their behaviour was consistent with negatively charged particles, and similar results were obtained using different electrode materials. This suggested that the particles were not merely peculiar to one particular element. They were basic constituents of matter, later called electrons. Their existence meant that the atoms Dalton had treated as indivisible could in fact contain smaller components.\n\nThe discovery produced a new problem. An ordinary atom is electrically neutral, but Thomson had demonstrated the existence of negative charges within it. Something positive was required to balance those charges. He proposed a model in which electrons were embedded in a diffuse positively charged region, much as fruit might be embedded in a pudding. It was therefore known as the plum-pudding model. The model accounted qualitatively for neutrality and the presence of electrons, but it made an assumption about how positive charge was distributed.\n\nCrucial insight: Thomson's experiments established that electrons are negatively charged components of atoms. His model distributed positive charge throughout the atom, a prediction that could now be tested by examining what happens when charged particles pass through matter."
+    "q": "How did the atom develop from Dalton's indivisible particle into Thomson's electron-containing model?",
+    "body": "The previous lesson showed that all the complexity of a living cell comes from the way a relatively small collection of elements is arranged. But calling carbon a tetravalent element does not actually explain why it can form four bonds. To answer that question, we have to understand the atom itself, following the experimental discoveries that gradually revealed its internal structure.\n\nMy Socratic question: if you repeatedly divide a piece of matter, what evidence would convince you that there are basic units from which the substance is made? if the beam is deflected by an electric field towards a positively charged plate, what can you infer about the particles that make it up?\n\nDemocritus proposed the existence of indivisible particles, which he called atomos. His proposal was philosophical rather than a modern experimental theory. Centuries later, John Dalton developed a scientific atomic theory using observations of chemical composition. A given pure compound contains its constituent elements in definite proportions by mass, and when the same elements form several simple compounds, the relevant masses can occur in small whole-number ratios. These observations made sense if compounds were built by combining discrete atoms rather than by mixing matter in arbitrary proportions.\n\nDalton therefore described matter as consisting of atoms, with compounds formed by their combination in whole-number ratios, and chemical reactions as rearrangements of atoms. He regarded atoms as indivisible and atoms of a single element as identical in mass. Later discoveries of subatomic particles and isotopes required modification of those assumptions, but the basic explanation of chemical combinations remained extremely useful.\n\nDalton's atomic theory could explain the proportions in which elements combine, but it did not explain electrical behaviour. Imagine a glass tube containing gas at low pressure, with a voltage applied between electrodes. A beam called a cathode ray can travel through the tube, making it possible to investigate how this beam behaves.\n\nJ. J. Thomson studied the deflection of cathode rays by electric and magnetic fields. Their behaviour was consistent with negatively charged particles, and similar results were obtained using different electrode materials. This suggested that the particles were not merely peculiar to one particular element. They were basic constituents of matter, later called electrons. Their existence meant that the atoms Dalton had treated as indivisible could in fact contain smaller components.\n\nThe discovery produced a new problem. An ordinary atom is electrically neutral, but Thomson had demonstrated the existence of negative charges within it. Something positive was required to balance those charges. He proposed a model in which electrons were embedded in a diffuse positively charged region, much as fruit might be embedded in a pudding. It was therefore known as the plum-pudding model. The model accounted qualitatively for neutrality and the presence of electrons, but it made an assumption about how positive charge was distributed.\n\nCrucial insight: Dalton established the atom as a scientific explanation for the definite chemical composition of compounds. The next question is whether atoms really are indivisible, which can only be resolved through experiments that investigate their internal structure. Thomson's experiments established that electrons are negatively charged components of atoms. His model distributed positive charge throughout the atom, a prediction that could now be tested by examining what happens when charged particles pass through matter."
   },
   {
     "q": "Thomson spread the positive charge throughout the atom. What did Rutherford discover when that prediction was tested?",
     "body": "Thomson's model suggested that an atom had no small, intensely charged centre. If that picture were correct, a relatively massive positively charged particle passing through thin material should generally experience only modest changes in direction. Rutherford and his colleagues therefore investigated the scattering of alpha particles by thin gold foil.\n\nMy Socratic question: if almost all the alpha particles pass through the foil, but a tiny minority are deflected through large angles or scattered backwards, what kind of charge distribution can explain both observations?\n\nMost particles encountered no sufficiently strong interaction to deflect them greatly. This implied that most of the volume of an atom is not occupied by a dense positive core. The unusual particles, however, had experienced very strong repulsion, suggesting they had approached a small region in which positive charge was concentrated. Rutherford's interpretation was that each atom contains a tiny, positively charged nucleus in which most of its mass is concentrated, with electrons outside it. The rare large deflections were the crucial evidence, not the particles passing straight through by themselves.\n\nRutherford's model therefore replaced Thomson's diffuse positive region with a nuclear atom. It also left an important theoretical difficulty. If electrons behaved like classical charged particles travelling around a nucleus, electromagnetic theory predicted that accelerating electrons would radiate energy. They should lose energy and spiral inwards, rather than persist in stable atoms. Yet ordinary matter exists with remarkable stability.\n\nCrucial insight: alpha-particle scattering established the small, dense, positively charged nucleus and large surrounding atomic volume. The nuclear model still could not explain the stability of the surrounding electrons, introducing the problem Bohr attempted to solve."
   },
   {
-    "q": "Rutherford identified the nucleus, but how could an electron remain stable instead of falling into it?",
-    "body": "The nuclear model gave the atom a centre, but it could not explain the behaviour of the electrons around that centre. A second experimental clue came from the light emitted by excited hydrogen. Instead of emitting a continuous spectrum of every possible colour, hydrogen produces discrete spectral lines of particular wavelengths.\n\nMy Socratic question: if an excited hydrogen atom can release only certain amounts of energy as light, what does that suggest about the energies available to its electron?\n\nNiels Bohr proposed that the electron in hydrogen can occupy only specific permitted energy levels. When it remains in one of the permitted stationary states, the model does not treat it as continuously losing energy. If energy is absorbed, the electron may move from a lower permitted level to a higher one. If it returns to a lower level, it can emit a photon whose energy equals the difference between the two levels, expressed by ΔE = hf, where h is Planck's constant and f is the photon's frequency.\n\nThis explains why hydrogen emits a line spectrum: only particular energy differences are available, so only particular photon frequencies are emitted. It is a substantial improvement over a model that allows the electron to have any energy at all. However, the idea of an electron following a fixed circular orbit is not adequate for the electronic structure of more complex atoms. Hydrogen is a useful special case because it contains only one electron, whereas atoms such as carbon and oxygen require an explanation of several interacting electrons.\n\nCrucial insight: Bohr introduced quantised electronic energies and connected electron transitions with line spectra. Quantisation survives in the modern atomic model, but the fixed circular orbit must be replaced with a more accurate description."
-  },
-  {
-    "q": "Bohr gave electrons permitted energies. Why did Schrödinger replace the fixed orbit with an orbital?",
-    "body": "Bohr's model allows us to imagine a hydrogen electron on a particular path around the nucleus, but that picture becomes misleading when we attempt to predict the arrangement of electrons in larger atoms. The modern model retains discrete electronic states while treating electrons according to quantum mechanics.\n\nMy Socratic question: if an electron has wave-like as well as particle-like properties, must it be possible to assign it a definite classical trajectory at every instant?\n\nSchrödinger's wave equation describes the electron using a wavefunction. The squared magnitude of the wavefunction gives a probability density from which we can calculate the likelihood of finding the electron in a region of space. An atomic orbital is a one-electron quantum state often illustrated by surfaces enclosing regions of substantial probability. It is therefore not equivalent to the circular orbit of the Bohr atom. An orbit specifies a path; an orbital provides a mathematical description of an electronic state.\n\nDifferent orbitals have different spatial distributions. The commonly depicted s orbital has spherical symmetry, whereas p orbitals are usually portrayed with two lobes and directions relative to coordinate axes. The d and f orbitals exhibit more complex distributions. The different shapes become especially important when atoms approach one another, because their orbitals may overlap in particular directions to form bonds. Thus, the modern concept of the orbital already begins to explain why chemical bonding produces distinct three-dimensional structures.\n\nCrucial insight: Schrödinger's model describes quantised electron states using wavefunctions and probability distributions rather than predetermined paths. Understanding orbital size, orientation and occupancy prepares us to explain both electronic configuration and molecular structure."
+    "q": "How did the hydrogen spectrum lead from Bohr's quantized energies to Schrödinger's orbitals?",
+    "body": "The nuclear model gave the atom a centre, but it could not explain the behaviour of the electrons around that centre. A second experimental clue came from the light emitted by excited hydrogen. Instead of emitting a continuous spectrum of every possible colour, hydrogen produces discrete spectral lines of particular wavelengths.\n\nMy Socratic question: if an excited hydrogen atom can release only certain amounts of energy as light, what does that suggest about the energies available to its electron? if an electron has wave-like as well as particle-like properties, must it be possible to assign it a definite classical trajectory at every instant?\n\nNiels Bohr proposed that the electron in hydrogen can occupy only specific permitted energy levels. When it remains in one of the permitted stationary states, the model does not treat it as continuously losing energy. If energy is absorbed, the electron may move from a lower permitted level to a higher one. If it returns to a lower level, it can emit a photon whose energy equals the difference between the two levels, expressed by ΔE = hf, where h is Planck's constant and f is the photon's frequency.\n\nThis explains why hydrogen emits a line spectrum: only particular energy differences are available, so only particular photon frequencies are emitted. It is a substantial improvement over a model that allows the electron to have any energy at all. However, the idea of an electron following a fixed circular orbit is not adequate for the electronic structure of more complex atoms. Hydrogen is a useful special case because it contains only one electron, whereas atoms such as carbon and oxygen require an explanation of several interacting electrons.\n\nBohr's model allows us to imagine a hydrogen electron on a particular path around the nucleus, but that picture becomes misleading when we attempt to predict the arrangement of electrons in larger atoms. The modern model retains discrete electronic states while treating electrons according to quantum mechanics.\n\nSchrödinger's wave equation describes the electron using a wavefunction. The squared magnitude of the wavefunction gives a probability density from which we can calculate the likelihood of finding the electron in a region of space. An atomic orbital is a one-electron quantum state often illustrated by surfaces enclosing regions of substantial probability. It is therefore not equivalent to the circular orbit of the Bohr atom. An orbit specifies a path; an orbital provides a mathematical description of an electronic state.\n\nDifferent orbitals have different spatial distributions. The commonly depicted s orbital has spherical symmetry, whereas p orbitals are usually portrayed with two lobes and directions relative to coordinate axes. The d and f orbitals exhibit more complex distributions. The different shapes become especially important when atoms approach one another, because their orbitals may overlap in particular directions to form bonds. Thus, the modern concept of the orbital already begins to explain why chemical bonding produces distinct three-dimensional structures.\n\nCrucial insight: Bohr introduced quantised electronic energies and connected electron transitions with line spectra. Quantisation survives in the modern atomic model, but the fixed circular orbit must be replaced with a more accurate description. Schrödinger's model describes quantised electron states using wavefunctions and probability distributions rather than predetermined paths. Understanding orbital size, orientation and occupancy prepares us to explain both electronic configuration and molecular structure."
   },
   {
     "q": "Now that the atom has an internal structure, which particles determine its identity, mass and electrical charge?",
@@ -42823,12 +42683,8 @@ const T_BC1_ATOMIC_STRUCTURE = {
     "body": "Quantum numbers tell us which electronic states are available, but knowing the available seats does not tell us where the electrons will sit. Ground-state electron configuration describes the distribution in the lowest-energy arrangement of an atom. To understand how it is established, we need three principles that work together.\n\nMy Socratic question: nitrogen has three electrons to place in its 2p subshell. Why does it not pair two of them in the first p orbital before occupying the others?\n\nThe Aufbau principle describes the preferential occupation of lower-energy orbitals in a ground-state configuration. A typical filling sequence progresses through 1s, 2s, 2p, 3s, 3p, 4s, 3d and 4p. It is a useful guide, though actual subshell energies depend on the atom and its configuration, and exceptions such as chromium and copper occur. The Pauli exclusion principle establishes that no two electrons in the same atom can have the same four quantum numbers. This permits at most two electrons with opposite spins in the same orbital.\n\nHund's rule addresses the question about nitrogen. When equivalent orbitals are available, electrons occupy them singly with parallel spins before pairing. Nitrogen, which has seven electrons, has the ground-state configuration 1s² 2s² 2p³. The three 2p electrons occupy separate orbitals. Oxygen has eight electrons, with configuration 1s² 2s² 2p⁴. Its fourth p electron must pair in one of the three orbitals. Thus, two neighbouring elements can have a similar configuration yet differ significantly in their electron pairing. This difference will later explain an apparent exception to a periodic trend.\n\nCrucial insight: Aufbau guides the occupation of lower-energy states, Pauli limits each orbital to two appropriately paired electrons, and Hund's rule favours single occupancy of equivalent orbitals before pairing. The result determines how valence electrons are available for bonding."
   },
   {
-    "q": "If valence electrons determine chemical behaviour, why does the periodic table place similar elements in the same group?",
-    "body": "The three filling principles now allow us to write a configuration for a neutral atom. When we repeat this exercise for many elements arranged by atomic number, a pattern emerges. The outer electron arrangement recurs, and chemical properties often recur with it. That recurring pattern is the physical explanation of the periodic table introduced in the first lesson.\n\nMy Socratic question: lithium, sodium and potassium contain different numbers of electrons, so why do they commonly form ions with the same +1 charge?\n\nLithium has configuration 1s² 2s¹, sodium has [Ne] 3s¹ and potassium has [Ar] 4s¹. Although each atom has a different number of inner electrons, each possesses a single s electron outside a noble-gas-like core. Removing that outer electron gives each a singly charged positive ion. This recurring arrangement explains why they occupy the same group and share several chemical tendencies. The period distinguishes the progression of shells and configurations across horizontal rows, while the group identifies recurring patterns in chemical behaviour.\n\nThe table may also be considered in terms of electron configurations associated with the s, p, d and f blocks. The block relates to the subshell being progressively filled in that region of the table. Groups 1 and 2 form the main s-block region, and most elements in Groups 13–18 occupy the p-block region, with helium having an s configuration despite its Group 18 position. The transition and inner-transition regions are associated with the d and f subshells.\n\nCrucial insight: the periodic table is not merely a collection of names and symbols. Its repeating chemical patterns arise from recurring valence electron configurations. To explain the variations across a group or period, we must now consider the forces acting on those outer electrons."
-  },
-  {
-    "q": "A nucleus attracts electrons, but how much of that attraction does an outer electron actually experience?",
-    "body": "Electronic configurations tell us where the inner and outer electrons are situated in quantum states. However, the strength with which an outer electron is held depends not only on the number of protons, but also on how the other electrons are distributed. It is the balance between nuclear attraction and electron-electron repulsion that explains many periodic properties.\n\nMy Socratic question: if sodium contains eleven protons, why does its outer 3s electron not experience the same attraction that it would experience from an isolated, unscreened charge of +11?\n\nThe ten inner electrons partially screen the outer electron from the nucleus. This is known as shielding. The effective nuclear charge, often represented by the approximation Zeff ≈ Z − S, describes the reduced attractive nuclear effect experienced by an electron after accounting for shielding. Z is the actual proton number and S is an estimated shielding contribution. The approximation is a way of understanding a complicated many-electron interaction; it should not be interpreted as every inner electron cancelling exactly one proton in every situation.\n\nAcross a period, protons are added to the nucleus while the added valence electrons generally occupy the same principal shell. Shielding does increase, but it usually does not fully cancel the extra nuclear attraction, so effective nuclear charge increases. Down a group, outer electrons occupy progressively more distant principal shells, with additional inner electrons providing shielding. These changes in distance and screening often dominate the behaviour of the outer electron.\n\nCrucial insight: the properties of an atom depend on the effective nuclear attraction experienced by its electrons, as well as the distance and shielding of those electrons. The next sections will apply this single mechanism to atomic radius, ionic radius and electron removal."
+    "q": "How do recurring electronic configurations, shielding and nuclear attraction explain the periodic table?",
+    "body": "The three filling principles now allow us to write a configuration for a neutral atom. When we repeat this exercise for many elements arranged by atomic number, a pattern emerges. The outer electron arrangement recurs, and chemical properties often recur with it. That recurring pattern is the physical explanation of the periodic table introduced in the first lesson.\n\nMy Socratic question: lithium, sodium and potassium contain different numbers of electrons, so why do they commonly form ions with the same +1 charge? if sodium contains eleven protons, why does its outer 3s electron not experience the same attraction that it would experience from an isolated, unscreened charge of +11?\n\nLithium has configuration 1s² 2s¹, sodium has [Ne] 3s¹ and potassium has [Ar] 4s¹. Although each atom has a different number of inner electrons, each possesses a single s electron outside a noble-gas-like core. Removing that outer electron gives each a singly charged positive ion. This recurring arrangement explains why they occupy the same group and share several chemical tendencies. The period distinguishes the progression of shells and configurations across horizontal rows, while the group identifies recurring patterns in chemical behaviour.\n\nThe table may also be considered in terms of electron configurations associated with the s, p, d and f blocks. The block relates to the subshell being progressively filled in that region of the table. Groups 1 and 2 form the main s-block region, and most elements in Groups 13–18 occupy the p-block region, with helium having an s configuration despite its Group 18 position. The transition and inner-transition regions are associated with the d and f subshells.\n\nElectronic configurations tell us where the inner and outer electrons are situated in quantum states. However, the strength with which an outer electron is held depends not only on the number of protons, but also on how the other electrons are distributed. It is the balance between nuclear attraction and electron-electron repulsion that explains many periodic properties.\n\nThe ten inner electrons partially screen the outer electron from the nucleus. This is known as shielding. The effective nuclear charge, often represented by the approximation Zeff ≈ Z − S, describes the reduced attractive nuclear effect experienced by an electron after accounting for shielding. Z is the actual proton number and S is an estimated shielding contribution. The approximation is a way of understanding a complicated many-electron interaction; it should not be interpreted as every inner electron cancelling exactly one proton in every situation.\n\nAcross a period, protons are added to the nucleus while the added valence electrons generally occupy the same principal shell. Shielding does increase, but it usually does not fully cancel the extra nuclear attraction, so effective nuclear charge increases. Down a group, outer electrons occupy progressively more distant principal shells, with additional inner electrons providing shielding. These changes in distance and screening often dominate the behaviour of the outer electron.\n\nCrucial insight: the periodic table is not merely a collection of names and symbols. Its repeating chemical patterns arise from recurring valence electron configurations. To explain the variations across a group or period, we must now consider the forces acting on those outer electrons. the properties of an atom depend on the effective nuclear attraction experienced by its electrons, as well as the distance and shielding of those electrons. The next sections will apply this single mechanism to atomic radius, ionic radius and electron removal."
   },
   {
     "q": "If effective nuclear charge changes across the periodic table, what happens to the size of atoms and ions?",
@@ -42845,47 +42701,47 @@ const T_BC1_ATOMIC_STRUCTURE = {
 ],
 
   theory: [
-    {
-      q: "Compare the atomic models of Dalton, Thomson, Rutherford, Bohr and Schrödinger.",
-      a: "Dalton proposed indivisible atoms. Thomson discovered electrons and proposed diffuse positive charge. Rutherford established the nuclear model. Bohr introduced quantized energy levels. Schrödinger described electron states using wavefunctions and probability distributions."
-    },
-    {
-      q: "Explain Rutherford's observations and the conclusions drawn from them.",
-      a: "Most alpha particles passed through with little deflection, indicating mostly empty atomic space. Rare large deflections indicated a small concentrated positive nucleus containing most atomic mass."
-    },
-    {
-      q: "Distinguish an orbit from an orbital.",
-      a: "An orbit is a definite trajectory. An orbital is a quantum state of an electron, commonly represented by a region of high probability of finding it."
-    },
-    {
-      q: "Describe the four quantum numbers and their permitted values.",
-      a: "n describes the principal shell; l ranges from 0 to n-1 and describes the subshell; mₗ ranges from -l to +l and distinguishes orbitals; mₛ is +½ or -½."
-    },
-    {
-      q: "Explain the Aufbau principle, Pauli exclusion principle and Hund's rule.",
-      a: "Aufbau describes preferential filling of lower-energy states. Pauli prohibits two electrons from having identical sets of quantum numbers. Hund's rule favours single occupation of equivalent orbitals with parallel spins before pairing."
-    },
-    {
-      q: "Write the electronic configurations of Na, Na⁺, Cl and Cl⁻.",
-      a: "Na: [Ne] 3s¹. Na⁺: [Ne]. Cl: [Ne] 3s² 3p⁵. Cl⁻: [Ar]."
-    },
-    {
-      q: "Explain why atomic radius generally decreases across a period.",
-      a: "Proton number increases while electrons enter the same principal shell. Shielding does not fully compensate for the increased nuclear charge, so electron density is attracted closer to the nucleus."
-    },
-    {
-      q: "Why is the first ionization energy of oxygen lower than that of nitrogen?",
-      a: "Oxygen has a paired 2p electron that experiences additional electron-electron repulsion. Removing this electron is easier than removing an unpaired electron from nitrogen's half-filled 2p subshell."
-    },
-    {
-      q: "Distinguish ionization energy, electron affinity and electronegativity.",
-      a: "Ionization energy concerns electron removal from a gaseous atom. Electron affinity concerns electron addition to a gaseous atom. Electronegativity concerns attraction for shared electrons in a chemical bond."
-    },
-    {
-      q: "Arrange O²⁻, F⁻, Na⁺ and Mg²⁺ in decreasing ionic radius and explain your answer.",
-      a: "O²⁻ > F⁻ > Na⁺ > Mg²⁺. All possess ten electrons, but increasing proton number produces stronger nuclear attraction and generally smaller radius."
-    }
-  ],
+  {
+    "q": "Compare the atomic models of Dalton, Thomson, Rutherford, Bohr and Schrödinger.",
+    "a": "Dalton proposed indivisible atoms. Thomson discovered electrons and proposed diffuse positive charge. Rutherford established the nuclear model. Bohr introduced quantized energy levels. Schrödinger described electron states using wavefunctions and probability distributions."
+  },
+  {
+    "q": "Explain Rutherford's observations and the conclusions drawn from them.",
+    "a": "Most alpha particles passed through with little deflection, indicating mostly empty atomic space. Rare large deflections indicated a small concentrated positive nucleus containing most atomic mass."
+  },
+  {
+    "q": "Distinguish an orbit from an orbital.",
+    "a": "An orbit is a definite trajectory. An orbital is a quantum state of an electron, commonly represented by a region of high probability of finding it."
+  },
+  {
+    "q": "Describe the four quantum numbers and their permitted values.",
+    "a": "n describes the principal shell; l ranges from 0 to n-1 and describes the subshell; mₗ ranges from -l to +l and distinguishes orbitals; mₛ is +½ or -½."
+  },
+  {
+    "q": "Explain the Aufbau principle, Pauli exclusion principle and Hund's rule.",
+    "a": "Aufbau describes preferential filling of lower-energy states. Pauli prohibits two electrons from having identical sets of quantum numbers. Hund's rule favours single occupation of equivalent orbitals with parallel spins before pairing."
+  },
+  {
+    "q": "Write the electronic configurations of Na, Na⁺, Cl and Cl⁻.",
+    "a": "Na: [Ne] 3s¹. Na⁺: [Ne]. Cl: [Ne] 3s² 3p⁵. Cl⁻: [Ar]."
+  },
+  {
+    "q": "Explain why atomic radius generally decreases across a period.",
+    "a": "Proton number increases while electrons enter the same principal shell. Shielding does not fully compensate for the increased nuclear charge, so electron density is attracted closer to the nucleus."
+  },
+  {
+    "q": "Why is the first ionization energy of oxygen lower than that of nitrogen?",
+    "a": "Oxygen has a paired 2p electron that experiences additional electron-electron repulsion. Removing this electron is easier than removing an unpaired electron from nitrogen's half-filled 2p subshell."
+  },
+  {
+    "q": "Distinguish ionization energy, electron affinity and electronegativity.",
+    "a": "Ionization energy concerns electron removal from a gaseous atom. Electron affinity concerns electron addition to a gaseous atom. Electronegativity concerns attraction for shared electrons in a chemical bond."
+  },
+  {
+    "q": "Arrange O²⁻, F⁻, Na⁺ and Mg²⁺ in decreasing ionic radius and explain your answer.",
+    "a": "O²⁻ > F⁻ > Na⁺ > Mg²⁺. All possess ten electrons, but increasing proton number produces stronger nuclear attraction and generally smaller radius."
+  }
+],
 
   videos: [
     {
@@ -42909,137 +42765,337 @@ const T_BC1_ATOMIC_STRUCTURE = {
   ],
 
   mcqs: [
-    {
-      q: "The earliest philosophical proposal that matter consisted of indivisible particles is associated with:",
-      o: ["Bohr", "Democritus", "Rutherford", "Schrödinger"],
-      a: 1,
-      w: "Democritus proposed the concept of indivisible particles called atomos."
-    },
-    {
-      q: "Which discovery directly demonstrated that Dalton's indivisible atom model was incomplete?",
-      o: ["Periodic trends", "Chemical equilibrium", "Covalent bonding", "The electron"],
-      a: 3,
-      w: "Thomson's discovery of the electron established the existence of subatomic particles."
-    },
-    {
-      q: "The rare large deflections observed during Rutherford scattering provided evidence for:",
-      o: ["A small concentrated positive nucleus", "A diffuse negative nucleus", "Uniform atomic density", "Fixed electron energy levels"],
-      a: 0,
-      w: "A small positively charged nucleus explains the occasional strong repulsion of alpha particles."
-    },
-    {
-      q: "An electron falling from a higher to a lower permitted energy level may:",
-      o: ["Increase the proton number", "Become a neutron", "Emit a photon", "Increase the nuclear mass number"],
-      a: 2,
-      w: "Electronic transitions to lower energy levels can release energy as photons."
-    },
-    {
-      q: "An atomic orbital is best described as:",
-      o: ["A definite circular electron path", "A quantum state represented by a probability distribution", "A collection of neutrons", "The boundary of the nucleus"],
-      a: 1,
-      w: "The quantum mechanical model describes electron states probabilistically."
-    },
-    {
-      q: "An atom with 16 protons and 18 neutrons has a mass number of:",
-      o: ["16", "18", "32", "34"],
-      a: 3,
-      w: "Mass number equals proton number plus neutron number: 16 + 18 = 34."
-    },
-    {
-      q: "Which pair represents isotopes of the same element?",
-      o: ["Carbon-12 and carbon-14", "Carbon-14 and nitrogen-14", "Sodium and magnesium", "Oxygen and fluorine"],
-      a: 0,
-      w: "Isotopes have the same proton number but different neutron numbers."
-    },
-    {
-      q: "Which electron configuration represents the ground state of neutral oxygen?",
-      o: ["1s² 2s² 2p²", "1s² 2s² 2p⁶", "1s² 2s² 2p⁴", "1s² 2s¹ 2p⁵"],
-      a: 2,
-      w: "Oxygen has eight electrons, giving 1s² 2s² 2p⁴."
-    },
-    {
-      q: "Which quantum number identifies the subshell?",
-      o: ["n", "l", "mₗ", "mₛ"],
-      a: 1,
-      w: "The azimuthal quantum number l identifies the subshell."
-    },
-    {
-      q: "How many orbitals are present in a d subshell?",
-      o: ["1", "3", "7", "5"],
-      a: 3,
-      w: "For l = 2, the five possible mₗ values are -2, -1, 0, +1 and +2."
-    },
-    {
-      q: "Which set of quantum numbers is impossible?",
-      o: [
-        "n = 2, l = 2, mₗ = 0, mₛ = +½",
-        "n = 2, l = 1, mₗ = 0, mₛ = +½",
-        "n = 3, l = 2, mₗ = -1, mₛ = -½",
-        "n = 1, l = 0, mₗ = 0, mₛ = +½"
-      ],
-      a: 0,
-      w: "For n = 2, the allowed l values are 0 and 1 only."
-    },
-    {
-      q: "The rule requiring electrons to occupy equivalent orbitals singly before pairing is:",
-      o: ["Dalton's theory", "Pauli exclusion principle", "Hund's rule", "Rutherford's model"],
-      a: 2,
-      w: "Hund's rule describes single occupancy of equivalent orbitals before pairing."
-    },
-    {
-      q: "Why does neutral sodium commonly form Na⁺?",
-      o: ["It gains a proton", "It loses its outer 3s electron", "It gains an electron", "It loses all its electrons"],
-      a: 1,
-      w: "Removal of sodium's 3s electron leaves the neon-like electron configuration."
-    },
-    {
-      q: "Atomic radius generally decreases across a period primarily because:",
-      o: ["New principal shells are added", "Nuclear charge decreases", "Protons are lost", "Effective nuclear attraction increases"],
-      a: 3,
-      w: "Increasing effective nuclear charge attracts the electron cloud closer to the nucleus."
-    },
-    {
-      q: "Which species is generally smallest?",
-      o: ["Mg²⁺", "Na⁺", "F⁻", "O²⁻"],
-      a: 0,
-      w: "All four are isoelectronic; Mg²⁺ has the greatest proton number and generally the smallest radius."
-    },
-    {
-      q: "Why is the first ionization energy of boron lower than that of beryllium?",
-      o: [
-        "Boron has a smaller nuclear charge",
-        "Boron contains fewer protons",
-        "Boron loses a higher-energy 2p electron",
-        "Beryllium is a noble gas"
-      ],
-      a: 2,
-      w: "The electron removed from boron occupies a higher-energy 2p subshell rather than the 2s subshell."
-    },
-    {
-      q: "A large increase between the second and third ionization energies suggests that an atom likely possesses:",
-      o: ["One valence electron", "Two valence electrons", "Three valence electrons", "Six valence electrons"],
-      a: 1,
-      w: "After two valence electrons are removed, the third electron may need to be removed from a much more tightly bound inner shell."
-    },
-    {
-      q: "Which element has the greatest electronegativity on the Pauling scale?",
-      o: ["Oxygen", "Chlorine", "Nitrogen", "Fluorine"],
-      a: 3,
-      w: "Fluorine is the most electronegative element on the Pauling scale."
-    },
-    {
-      q: "Which property concerns the attraction of shared electrons in a chemical bond?",
-      o: ["Electronegativity", "Ionization energy", "Mass number", "Electron shielding"],
-      a: 0,
-      w: "Electronegativity describes an atom's tendency to attract bonding electrons."
-    },
-    {
-      q: "Which factor explains the generally larger atomic radius of potassium compared with sodium?",
-      o: ["Potassium possesses fewer electrons", "Potassium has fewer protons", "Potassium occupies an additional principal electron shell", "Potassium is an isotope of sodium"],
-      a: 2,
-      w: "Potassium has an occupied fourth shell, while sodium's outer electron occupies the third shell."
-    }
-  ]
+  {
+    "q": "The earliest philosophical proposal that matter consisted of indivisible particles is associated with:",
+    "o": [
+      "Bohr",
+      "Democritus",
+      "Rutherford",
+      "Schrödinger"
+    ],
+    "a": 1,
+    "w": "Democritus proposed the concept of indivisible particles called atomos."
+  },
+  {
+    "q": "Which discovery directly demonstrated that Dalton's indivisible atom model was incomplete?",
+    "o": [
+      "Periodic trends",
+      "Chemical equilibrium",
+      "Covalent bonding",
+      "The electron"
+    ],
+    "a": 3,
+    "w": "Thomson's discovery of the electron established the existence of subatomic particles."
+  },
+  {
+    "q": "Why did Thomson propose a positively charged region in his model?",
+    "o": [
+      "To account for the electrical neutrality of an atom containing negative electrons",
+      "To explain neutron decay",
+      "To account for the hydrogen line spectrum",
+      "To explain electron-pair repulsion"
+    ],
+    "a": 0,
+    "w": "The presence of electrons and the overall neutrality of ordinary atoms required an offsetting positive charge."
+  },
+  {
+    "q": "The rare large deflections observed during Rutherford scattering provided evidence for:",
+    "o": [
+      "A small concentrated positive nucleus",
+      "A diffuse negative nucleus",
+      "Uniform atomic density",
+      "Fixed electron energy levels"
+    ],
+    "a": 0,
+    "w": "A small positively charged nucleus explains the occasional strong repulsion of alpha particles."
+  },
+  {
+    "q": "Which observation from gold foil scattering established that most atomic volume is not occupied by a dense positive core?",
+    "o": [
+      "All particles bounced backwards",
+      "Most particles passed through with little deflection",
+      "All particles acquired electrons",
+      "The gold produced a continuous spectrum"
+    ],
+    "a": 1,
+    "w": "Most particles passed with little deflection, while rare large deflections indicated concentrated nuclear charge."
+  },
+  {
+    "q": "Which limitation of Rutherford's model motivated Bohr's model?",
+    "o": [
+      "It could not account for the periodic table's atomic numbers",
+      "It described atoms as wholly indivisible",
+      "Classically orbiting electrons should radiate energy and lose stability",
+      "It placed all protons in the electron cloud"
+    ],
+    "a": 2,
+    "w": "Classical electrodynamics predicts energy loss by accelerating charges; Bohr introduced permitted electronic energy states."
+  },
+  {
+    "q": "An electron falling from a higher to a lower permitted energy level may:",
+    "o": [
+      "Increase the proton number",
+      "Become a neutron",
+      "Emit a photon",
+      "Increase the nuclear mass number"
+    ],
+    "a": 2,
+    "w": "Electronic transitions to lower energy levels can release energy as photons."
+  },
+  {
+    "q": "An atomic orbital is best described as:",
+    "o": [
+      "A definite circular electron path",
+      "A quantum state represented by a probability distribution",
+      "A collection of neutrons",
+      "The boundary of the nucleus"
+    ],
+    "a": 1,
+    "w": "The quantum mechanical model describes electron states probabilistically."
+  },
+  {
+    "q": "Which equation relates the energy of a photon emitted during an atomic transition to its frequency?",
+    "o": [
+      "E = mc²",
+      "A = Z + N",
+      "Zeff = Z − S",
+      "ΔE = hf"
+    ],
+    "a": 3,
+    "w": "The energy of a photon equals Planck's constant multiplied by its frequency."
+  },
+  {
+    "q": "An atom with 16 protons and 18 neutrons has a mass number of:",
+    "o": [
+      "16",
+      "18",
+      "32",
+      "34"
+    ],
+    "a": 3,
+    "w": "Mass number equals proton number plus neutron number: 16 + 18 = 34."
+  },
+  {
+    "q": "Which pair represents isotopes of the same element?",
+    "o": [
+      "Carbon-12 and carbon-14",
+      "Carbon-14 and nitrogen-14",
+      "Sodium and magnesium",
+      "Oxygen and fluorine"
+    ],
+    "a": 0,
+    "w": "Isotopes have the same proton number but different neutron numbers."
+  },
+  {
+    "q": "A species contains 17 protons and 18 electrons. What is its charge?",
+    "o": [
+      "−1",
+      "0",
+      "+1",
+      "+2"
+    ],
+    "a": 0,
+    "w": "There is one more electron than proton, giving an overall charge of −1."
+  },
+  {
+    "q": "Which quantum number identifies the subshell?",
+    "o": [
+      "n",
+      "l",
+      "mₗ",
+      "mₛ"
+    ],
+    "a": 1,
+    "w": "The azimuthal quantum number l identifies the subshell."
+  },
+  {
+    "q": "How many orbitals are present in a d subshell?",
+    "o": [
+      "1",
+      "3",
+      "7",
+      "5"
+    ],
+    "a": 3,
+    "w": "For l = 2, the five possible mₗ values are -2, -1, 0, +1 and +2."
+  },
+  {
+    "q": "Which set of quantum numbers is impossible?",
+    "o": [
+      "n = 2, l = 2, mₗ = 0, mₛ = +½",
+      "n = 2, l = 1, mₗ = 0, mₛ = +½",
+      "n = 3, l = 2, mₗ = -1, mₛ = -½",
+      "n = 1, l = 0, mₗ = 0, mₛ = +½"
+    ],
+    "a": 0,
+    "w": "For n = 2, the allowed l values are 0 and 1 only."
+  },
+  {
+    "q": "Which electron configuration represents the ground state of neutral oxygen?",
+    "o": [
+      "1s² 2s² 2p²",
+      "1s² 2s² 2p⁶",
+      "1s² 2s² 2p⁴",
+      "1s² 2s¹ 2p⁵"
+    ],
+    "a": 2,
+    "w": "Oxygen has eight electrons, giving 1s² 2s² 2p⁴."
+  },
+  {
+    "q": "The rule requiring electrons to occupy equivalent orbitals singly before pairing is:",
+    "o": [
+      "Dalton's theory",
+      "Pauli exclusion principle",
+      "Hund's rule",
+      "Rutherford's model"
+    ],
+    "a": 2,
+    "w": "Hund's rule describes single occupancy of equivalent orbitals before pairing."
+  },
+  {
+    "q": "Why does neutral sodium commonly form Na⁺?",
+    "o": [
+      "It gains a proton",
+      "It loses its outer 3s electron",
+      "It gains an electron",
+      "It loses all its electrons"
+    ],
+    "a": 1,
+    "w": "Removal of sodium's 3s electron leaves the neon-like electron configuration."
+  },
+  {
+    "q": "Which configuration belongs to a typical Group 1 valence shell?",
+    "o": [
+      "ns²np⁵",
+      "ns²",
+      "ns¹",
+      "ns²np⁶"
+    ],
+    "a": 2,
+    "w": "Group 1 elements commonly possess a single outer s electron."
+  },
+  {
+    "q": "Which effect partially reduces the nuclear attraction experienced by an outer electron?",
+    "o": [
+      "Nuclear fusion",
+      "Formation of neutrons",
+      "Covalent catenation",
+      "Shielding by other electrons"
+    ],
+    "a": 3,
+    "w": "Other electrons partially screen the attractive nuclear charge."
+  },
+  {
+    "q": "Across a period, why does effective nuclear charge generally increase?",
+    "o": [
+      "The proton number rises while additional electrons do not fully compensate through shielding",
+      "Every element gains an entirely new principal shell",
+      "Neutrons remove all electron repulsion",
+      "The nuclear charge becomes negative"
+    ],
+    "a": 0,
+    "w": "Valence electrons generally enter the same shell while the effective nuclear attraction increases."
+  },
+  {
+    "q": "Atomic radius generally decreases across a period primarily because:",
+    "o": [
+      "New principal shells are added",
+      "Nuclear charge decreases",
+      "Protons are lost",
+      "Effective nuclear attraction increases"
+    ],
+    "a": 3,
+    "w": "Increasing effective nuclear charge attracts the electron cloud closer to the nucleus."
+  },
+  {
+    "q": "Which species is generally smallest?",
+    "o": [
+      "Mg²⁺",
+      "Na⁺",
+      "F⁻",
+      "O²⁻"
+    ],
+    "a": 0,
+    "w": "All four are isoelectronic; Mg²⁺ has the greatest proton number and generally the smallest radius."
+  },
+  {
+    "q": "Which factor explains the generally larger atomic radius of potassium compared with sodium?",
+    "o": [
+      "Potassium possesses fewer electrons",
+      "Potassium has fewer protons",
+      "Potassium occupies an additional principal electron shell",
+      "Potassium is an isotope of sodium"
+    ],
+    "a": 2,
+    "w": "Potassium has an occupied fourth shell, while sodium's outer electron occupies the third shell."
+  },
+  {
+    "q": "Why is the first ionization energy of boron lower than that of beryllium?",
+    "o": [
+      "Boron has a smaller nuclear charge",
+      "Boron contains fewer protons",
+      "Boron loses a higher-energy 2p electron",
+      "Beryllium is a noble gas"
+    ],
+    "a": 2,
+    "w": "The electron removed from boron occupies a higher-energy 2p subshell rather than the 2s subshell."
+  },
+  {
+    "q": "A large increase between the second and third ionization energies suggests that an atom likely possesses:",
+    "o": [
+      "One valence electron",
+      "Two valence electrons",
+      "Three valence electrons",
+      "Six valence electrons"
+    ],
+    "a": 1,
+    "w": "After two valence electrons are removed, the third electron may need to be removed from a much more tightly bound inner shell."
+  },
+  {
+    "q": "Why is oxygen's first ionization energy lower than nitrogen's?",
+    "o": [
+      "Oxygen contains fewer protons",
+      "Nitrogen has a larger radius in every context",
+      "Oxygen has a paired 2p electron experiencing extra repulsion",
+      "Oxygen's valence electron is in the 3d subshell"
+    ],
+    "a": 2,
+    "w": "The paired 2p electron in oxygen is more easily removed than an electron in nitrogen's singly occupied 2p subshell."
+  },
+  {
+    "q": "Which element has the greatest electronegativity on the Pauling scale?",
+    "o": [
+      "Oxygen",
+      "Chlorine",
+      "Nitrogen",
+      "Fluorine"
+    ],
+    "a": 3,
+    "w": "Fluorine is the most electronegative element on the Pauling scale."
+  },
+  {
+    "q": "Which property concerns the attraction of shared electrons in a chemical bond?",
+    "o": [
+      "Electronegativity",
+      "Ionization energy",
+      "Mass number",
+      "Electron shielding"
+    ],
+    "a": 0,
+    "w": "Electronegativity describes an atom's tendency to attract bonding electrons."
+  },
+  {
+    "q": "Which statement distinguishes electron affinity from electronegativity?",
+    "o": [
+      "Both measure electron removal",
+      "Electron affinity concerns an isolated gaseous atom gaining an electron; electronegativity concerns bonded electrons",
+      "Both measure nuclear mass",
+      "Electronegativity applies only to isolated noble gases"
+    ],
+    "a": 1,
+    "w": "Electron affinity concerns electron addition, whereas electronegativity describes attraction of shared electrons within a bond."
+  }
+]
 };
 
 
@@ -43055,12 +43111,8 @@ const T_BC1_CHEMICAL_BONDING_I = {
 
   note: [
   {
-    "q": "We understand how electrons behave in isolated atoms. What makes two atoms form a chemical bond?",
-    "body": "In the previous lesson, we learned that an atom's outer electrons determine how it interacts with other atoms. We ended by distinguishing ionization energy, electron affinity and electronegativity, because these properties tell us how readily electron density can be removed, added or attracted. Chemical bonding is the natural next step: it describes what happens when the nuclei and electrons of separate atoms begin to interact.\n\nMy Socratic question: since two atomic nuclei are positively charged and therefore repel one another, how can bringing atoms together ever produce a stable molecule?\n\nThe answer is that nuclear repulsion is only one of the interactions involved. When two hydrogen atoms approach one another, each negatively charged electron is attracted to both positively charged nuclei. The electron distribution may reorganise to create a lower-energy arrangement. At very large separations the interaction is weak, but at a suitable distance the attractions and repulsions balance in an energetically favourable bond. At excessively short distances, repulsion becomes very important and the energy rises again. The separation corresponding to the energy minimum is the equilibrium bond length. Energy is released when the stable bond forms from the separated gaseous atoms, and energy must be supplied to dissociate that bond into the same separated atoms.\n\nThis principle connects the entire lesson. Whether bonding is described through ion formation, sharing of electrons or overlapping orbitals, the underlying reason is that the interacting system can achieve a favourable energetic arrangement. It is not that atoms consciously seek eight electrons or have a desire to become noble gases.\n\nCrucial insight: chemical bonding arises from the energetic balance of attractive and repulsive interactions. Valence electrons participate in that balance, and their arrangement determines which types of bonds an atom can form."
-  },
-  {
-    "q": "If bonding is governed by energy, why do chemists often predict bonds using the octet rule?",
-    "body": "We have just established that the formation of a bond depends on favourable interactions. However, calculating those interactions for every possible molecule would be rather difficult in introductory chemistry. A more convenient starting point is to consider the valence electron arrangements of elements, particularly the stable configurations often associated with the noble gases.\n\nMy Socratic question: if hydrogen has only one electron and the first shell can accommodate a maximum of two, would it make any sense for hydrogen to acquire an octet?\n\nNo. Hydrogen often forms a bond in which two electrons are associated with its 1s shell, achieving a helium-like arrangement known as the duet rule. Many main-group atoms in the second period form bonds in which eight electrons are associated with their valence shell, which is the basis of the octet rule. The patterns can be visualised using Lewis symbols, where dots represent valence electrons. Carbon has four valence electrons, nitrogen five, oxygen six and chlorine seven. A shared electron pair is a bonding pair, while a pair not directly involved in a bond is called a lone pair.\n\nConsider oxygen, which commonly forms two covalent bonds and retains two lone pairs in a water molecule. This arrangement helps us predict not only its usual number of bonds but also why water cannot be represented accurately by a simple flat drawing of atoms without considering its electron pairs. The rule is useful, but it does not explain every molecule. Boron in BCl₃ has six electrons around it in its simple Lewis structure, and in an isolated BeH₂ molecule beryllium has four. Other compounds have odd-electron or more complex bonding arrangements.\n\nCrucial insight: the duet and octet rules are predictive patterns based on valence electrons, not universal laws of stability. Lewis structures allow us to track bonding and lone pairs before moving to the two major bonding mechanisms."
+    "q": "Why do atoms form bonds, and how can valence electrons help us predict them?",
+    "body": "In the previous lesson, we learned that an atom's outer electrons determine how it interacts with other atoms. We ended by distinguishing ionization energy, electron affinity and electronegativity, because these properties tell us how readily electron density can be removed, added or attracted. Chemical bonding is the natural next step: it describes what happens when the nuclei and electrons of separate atoms begin to interact.\n\nMy Socratic question: since two atomic nuclei are positively charged and therefore repel one another, how can bringing atoms together ever produce a stable molecule? if hydrogen has only one electron and the first shell can accommodate a maximum of two, would it make any sense for hydrogen to acquire an octet?\n\nThe answer is that nuclear repulsion is only one of the interactions involved. When two hydrogen atoms approach one another, each negatively charged electron is attracted to both positively charged nuclei. The electron distribution may reorganise to create a lower-energy arrangement. At very large separations the interaction is weak, but at a suitable distance the attractions and repulsions balance in an energetically favourable bond. At excessively short distances, repulsion becomes very important and the energy rises again. The separation corresponding to the energy minimum is the equilibrium bond length. Energy is released when the stable bond forms from the separated gaseous atoms, and energy must be supplied to dissociate that bond into the same separated atoms.\n\nThis principle connects the entire lesson. Whether bonding is described through ion formation, sharing of electrons or overlapping orbitals, the underlying reason is that the interacting system can achieve a favourable energetic arrangement. It is not that atoms consciously seek eight electrons or have a desire to become noble gases.\n\nWe have just established that the formation of a bond depends on favourable interactions. However, calculating those interactions for every possible molecule would be rather difficult in introductory chemistry. A more convenient starting point is to consider the valence electron arrangements of elements, particularly the stable configurations often associated with the noble gases.\n\nNo. Hydrogen often forms a bond in which two electrons are associated with its 1s shell, achieving a helium-like arrangement known as the duet rule. Many main-group atoms in the second period form bonds in which eight electrons are associated with their valence shell, which is the basis of the octet rule. The patterns can be visualised using Lewis symbols, where dots represent valence electrons. Carbon has four valence electrons, nitrogen five, oxygen six and chlorine seven. A shared electron pair is a bonding pair, while a pair not directly involved in a bond is called a lone pair.\n\nConsider oxygen, which commonly forms two covalent bonds and retains two lone pairs in a water molecule. This arrangement helps us predict not only its usual number of bonds but also why water cannot be represented accurately by a simple flat drawing of atoms without considering its electron pairs. The rule is useful, but it does not explain every molecule. Boron in BCl₃ has six electrons around it in its simple Lewis structure, and in an isolated BeH₂ molecule beryllium has four. Other compounds have odd-electron or more complex bonding arrangements.\n\nCrucial insight: chemical bonding arises from the energetic balance of attractive and repulsive interactions. Valence electrons participate in that balance, and their arrangement determines which types of bonds an atom can form. the duet and octet rules are predictive patterns based on valence electrons, not universal laws of stability. Lewis structures allow us to track bonding and lone pairs before moving to the two major bonding mechanisms."
   },
   {
     "q": "Sodium readily loses an electron while chlorine can gain one. How do those tendencies establish ionic bonding?",
@@ -43075,12 +43127,8 @@ const T_BC1_CHEMICAL_BONDING_I = {
     "body": "The hydrogen molecule provides the simplest example of a covalent bond because its two atoms have the same electronegativity. In a biological molecule, however, atoms such as hydrogen, carbon, nitrogen and oxygen do not have identical electronegativities. We therefore need to determine how the sharing of electrons changes when different atoms are joined.\n\nMy Socratic question: if chlorine attracts bonding electron density more strongly than hydrogen, how can HCl remain neutral overall while having charged regions?\n\nThe shared electron density in H-Cl is distributed more towards chlorine. As a result, chlorine bears a partial negative charge, denoted δ−, while hydrogen bears a partial positive charge, denoted δ+. These partial charges are not equivalent to the full charges on Na⁺ and Cl⁻ in the simple ionic model, and the total molecule remains electrically neutral. This is called a polar covalent bond. In a homonuclear molecule such as H₂ or Cl₂, the electron distribution is symmetric, so there is no permanent bond dipole. Increasing the difference in electronegativity generally increases the ionic character of a bond, although there is no single universal threshold that perfectly separates all ionic and covalent compounds.\n\nNow consider the whole molecule rather than one bond. CO₂ has polar carbon-oxygen bonds, but its linear arrangement causes their equal opposing dipoles to cancel. Water has polar oxygen-hydrogen bonds, yet its bent shape prevents the dipoles from cancelling, leaving a permanent molecular dipole. This is why we cannot infer the polarity of a molecule merely by identifying a polar bond.\n\nCrucial insight: electronegativity differences determine how bonding electrons tend to be shared, while molecular geometry determines whether the individual bond dipoles produce a net molecular dipole. We must therefore study shape to understand molecular behaviour."
   },
   {
-    "q": "A Lewis structure tells us which atoms are connected. How do we predict the three-dimensional arrangement?",
-    "body": "In the previous section we saw that molecular geometry determines whether bond dipoles reinforce or cancel one another. A two-dimensional Lewis structure, however, does not directly tell us how atoms are oriented in space. The Valence Shell Electron Pair Repulsion model, or VSEPR, provides a way to predict this arrangement from the electron regions around a central atom.\n\nMy Socratic question: if four electron regions around a central atom repel one another, why does placing them at the corners of a square fail to provide the greatest possible separation?\n\nAllowing the regions to extend into three dimensions produces a tetrahedral arrangement with ideal angles of approximately 109.5°, rather than a flat square with neighbouring regions only 90° apart. Two electron regions occupy opposite directions and produce a linear arrangement with an angle of 180°. Three regions arrange themselves in a plane with angles of approximately 120°, producing a trigonal planar arrangement. Four regions produce the tetrahedral electron-domain geometry. A single, double or triple bond is counted as one electron region in introductory VSEPR, as is a lone pair.\n\nIt is essential to distinguish electron-domain geometry from molecular geometry. Methane has four bonding regions and no lone pairs on carbon, so both its electron-domain and molecular geometries are tetrahedral. Ammonia has three bonding regions and one lone pair, giving an approximately tetrahedral electron-domain arrangement but a trigonal pyramidal molecular shape. Water has two bonding regions and two lone pairs, giving a bent molecular shape. Lone-pair interactions tend to compress the bond angles compared with the ideal tetrahedron; ammonia is about 107° and water about 104.5°.\n\nCrucial insight: VSEPR predicts electron-region arrangement from mutual repulsion, while molecular shape describes the positions of bonded atoms. To connect those shapes with the actual electronic structure of the atom, we now introduce hybridization."
-  },
-  {
-    "q": "VSEPR predicts the geometry, but how can the atomic orbitals produce bonds pointing in those directions?",
-    "body": "We have reached the central problem of this lesson. The shape of a methane molecule is tetrahedral, yet the pure atomic orbitals described in Atomic Structure do not immediately resemble four identical orbitals directed towards the corners of a tetrahedron. The 2s orbital has spherical symmetry, and the three 2p orbitals are conventionally represented along mutually perpendicular axes.\n\nMy Socratic question: if a carbon atom used one unmodified s orbital and three unmodified p orbitals independently for four bonds in methane, why would we not expect the bonds to have different characters and directions?\n\nTo describe the observed equivalent bonds conveniently, the valence-bond model introduces orbital hybridization. Hybridization is the mathematical combination of orbitals on the same atom to form new orbitals with spatial orientations suited to the local bonding arrangement. The new orbitals are constructed from the original orbital set. Mixing four atomic orbitals produces four hybrid orbitals; mixing three orbitals produces three; mixing two produces two. No extra electrons are created by the process.\n\nThe three patterns we will study differ in how many p orbitals are included in the hybrid set. An s orbital combined with all three p orbitals gives sp³ hybridization. An s orbital combined with two p orbitals gives sp², leaving one unhybridized p orbital. An s orbital combined with one p orbital gives sp, leaving two unhybridized p orbitals. That leftover orbital count will become extremely important in explaining the difference between single, double and triple bonds.\n\nCrucial insight: hybridization is a model that connects the shapes and directions of atomic orbitals with local molecular geometry. The total number of orbitals is conserved, and any p orbitals not included in the hybrid set remain available for other bonding interactions."
+    "q": "How can electron-region repulsion and hybridization explain molecular geometry?",
+    "body": "In the previous section we saw that molecular geometry determines whether bond dipoles reinforce or cancel one another. A two-dimensional Lewis structure, however, does not directly tell us how atoms are oriented in space. The Valence Shell Electron Pair Repulsion model, or VSEPR, provides a way to predict this arrangement from the electron regions around a central atom.\n\nMy Socratic question: if four electron regions around a central atom repel one another, why does placing them at the corners of a square fail to provide the greatest possible separation? if a carbon atom used one unmodified s orbital and three unmodified p orbitals independently for four bonds in methane, why would we not expect the bonds to have different characters and directions?\n\nAllowing the regions to extend into three dimensions produces a tetrahedral arrangement with ideal angles of approximately 109.5°, rather than a flat square with neighbouring regions only 90° apart. Two electron regions occupy opposite directions and produce a linear arrangement with an angle of 180°. Three regions arrange themselves in a plane with angles of approximately 120°, producing a trigonal planar arrangement. Four regions produce the tetrahedral electron-domain geometry. A single, double or triple bond is counted as one electron region in introductory VSEPR, as is a lone pair.\n\nIt is essential to distinguish electron-domain geometry from molecular geometry. Methane has four bonding regions and no lone pairs on carbon, so both its electron-domain and molecular geometries are tetrahedral. Ammonia has three bonding regions and one lone pair, giving an approximately tetrahedral electron-domain arrangement but a trigonal pyramidal molecular shape. Water has two bonding regions and two lone pairs, giving a bent molecular shape. Lone-pair interactions tend to compress the bond angles compared with the ideal tetrahedron; ammonia is about 107° and water about 104.5°.\n\nWe have reached the central problem of this lesson. The shape of a methane molecule is tetrahedral, yet the pure atomic orbitals described in Atomic Structure do not immediately resemble four identical orbitals directed towards the corners of a tetrahedron. The 2s orbital has spherical symmetry, and the three 2p orbitals are conventionally represented along mutually perpendicular axes.\n\nTo describe the observed equivalent bonds conveniently, the valence-bond model introduces orbital hybridization. Hybridization is the mathematical combination of orbitals on the same atom to form new orbitals with spatial orientations suited to the local bonding arrangement. The new orbitals are constructed from the original orbital set. Mixing four atomic orbitals produces four hybrid orbitals; mixing three orbitals produces three; mixing two produces two. No extra electrons are created by the process.\n\nThe three patterns we will study differ in how many p orbitals are included in the hybrid set. An s orbital combined with all three p orbitals gives sp³ hybridization. An s orbital combined with two p orbitals gives sp², leaving one unhybridized p orbital. An s orbital combined with one p orbital gives sp, leaving two unhybridized p orbitals. That leftover orbital count will become extremely important in explaining the difference between single, double and triple bonds.\n\nCrucial insight: VSEPR predicts electron-region arrangement from mutual repulsion, while molecular shape describes the positions of bonded atoms. To connect those shapes with the actual electronic structure of the atom, we now introduce hybridization. hybridization is a model that connects the shapes and directions of atomic orbitals with local molecular geometry. The total number of orbitals is conserved, and any p orbitals not included in the hybrid set remain available for other bonding interactions."
   },
   {
     "q": "If carbon forms four equivalent bonds in methane, how does sp³ hybridization construct its tetrahedral shape?",
@@ -43105,47 +43153,47 @@ const T_BC1_CHEMICAL_BONDING_I = {
 ],
 
   theory: [
-    {
-      q: "Explain why atoms form chemical bonds.",
-      a: "Chemical bonds form when attractive interactions produce an energetically favourable arrangement compared with separated atoms under the relevant conditions. Valence electrons are particularly important in bonding."
-    },
-    {
-      q: "Distinguish the octet rule from the duet rule and give two octet exceptions.",
-      a: "The octet rule describes the tendency towards eight valence electrons in many main-group compounds. The duet rule describes stable two-electron arrangements such as hydrogen. BCl₃ and isolated BeH₂ are examples of electron-deficient compounds."
-    },
-    {
-      q: "Describe ionic bond formation using sodium chloride.",
-      a: "Sodium loses an electron to form Na⁺, while chlorine gains an electron to form Cl⁻. Electrostatic attraction between oppositely charged ions produces ionic bonding in an extended lattice."
-    },
-    {
-      q: "Differentiate ordinary covalent bonding from coordinate covalent bond formation.",
-      a: "Covalent bonding involves shared electron density. In coordinate covalent bond formation, both electrons in the initial shared pair are supplied by one atom."
-    },
-    {
-      q: "Explain why CO₂ is non-polar despite possessing polar bonds.",
-      a: "CO₂ has a linear, symmetrical arrangement. The two C=O bond dipoles oppose each other and cancel."
-    },
-    {
-      q: "Explain the relationship between VSEPR and molecular geometry.",
-      a: "VSEPR predicts the arrangement of electron regions around a central atom by considering their repulsions. Molecular geometry describes the resulting positions of the bonded atoms."
-    },
-    {
-      q: "Describe sp³ hybridization using methane.",
-      a: "One s and three p orbitals combine in the model to produce four sp³ hybrid orbitals directed tetrahedrally. They overlap with hydrogen 1s orbitals to form four sigma bonds at approximately 109.5°."
-    },
-    {
-      q: "Compare sp² hybridization in BCl₃ with sp hybridization in isolated BeH₂.",
-      a: "BCl₃ is trigonal planar with three sp² hybrid orbitals, one unhybridized p orbital and approximately 120° angles. Isolated BeH₂ is linear with two sp hybrid orbitals, two unhybridized p orbitals and a 180° angle."
-    },
-    {
-      q: "Differentiate sigma bonds from pi bonds.",
-      a: "Sigma bonds involve overlap along the internuclear axis. Pi bonds involve sideways overlap of appropriately aligned orbitals, commonly parallel unhybridized p orbitals."
-    },
-    {
-      q: "Explain why restricted rotation around a carbon-carbon double bond is biologically significant.",
-      a: "Rotation disrupts pi orbital overlap, creating a high rotational barrier. Consequently, cis and trans configurations can differ in molecular shape, packing and biological properties, as seen in unsaturated fatty acids."
-    }
-  ],
+  {
+    "q": "Explain why atoms form chemical bonds.",
+    "a": "Chemical bonds form when attractive interactions produce an energetically favourable arrangement compared with separated atoms under the relevant conditions. Valence electrons are particularly important in bonding."
+  },
+  {
+    "q": "Distinguish the octet rule from the duet rule and give two octet exceptions.",
+    "a": "The octet rule describes the tendency towards eight valence electrons in many main-group compounds. The duet rule describes stable two-electron arrangements such as hydrogen. BCl₃ and isolated BeH₂ are examples of electron-deficient compounds."
+  },
+  {
+    "q": "Describe ionic bond formation using sodium chloride.",
+    "a": "Sodium loses an electron to form Na⁺, while chlorine gains an electron to form Cl⁻. Electrostatic attraction between oppositely charged ions produces ionic bonding in an extended lattice."
+  },
+  {
+    "q": "Differentiate ordinary covalent bonding from coordinate covalent bond formation.",
+    "a": "Covalent bonding involves shared electron density. In coordinate covalent bond formation, both electrons in the initial shared pair are supplied by one atom."
+  },
+  {
+    "q": "Explain why CO₂ is non-polar despite possessing polar bonds.",
+    "a": "CO₂ has a linear, symmetrical arrangement. The two C=O bond dipoles oppose each other and cancel."
+  },
+  {
+    "q": "Explain the relationship between VSEPR and molecular geometry.",
+    "a": "VSEPR predicts the arrangement of electron regions around a central atom by considering their repulsions. Molecular geometry describes the resulting positions of the bonded atoms."
+  },
+  {
+    "q": "Describe sp³ hybridization using methane.",
+    "a": "One s and three p orbitals combine in the model to produce four sp³ hybrid orbitals directed tetrahedrally. They overlap with hydrogen 1s orbitals to form four sigma bonds at approximately 109.5°."
+  },
+  {
+    "q": "Compare sp² hybridization in BCl₃ with sp hybridization in isolated BeH₂.",
+    "a": "BCl₃ is trigonal planar with three sp² hybrid orbitals, one unhybridized p orbital and approximately 120° angles. Isolated BeH₂ is linear with two sp hybrid orbitals, two unhybridized p orbitals and a 180° angle."
+  },
+  {
+    "q": "Differentiate sigma bonds from pi bonds.",
+    "a": "Sigma bonds involve overlap along the internuclear axis. Pi bonds involve sideways overlap of appropriately aligned orbitals, commonly parallel unhybridized p orbitals."
+  },
+  {
+    "q": "Explain why restricted rotation around a carbon-carbon double bond is biologically significant.",
+    "a": "Rotation disrupts pi orbital overlap, creating a high rotational barrier. Consequently, cis and trans configurations can differ in molecular shape, packing and biological properties, as seen in unsaturated fatty acids."
+  }
+],
 
   videos: [
     {
@@ -43169,157 +43217,337 @@ const T_BC1_CHEMICAL_BONDING_I = {
   ],
 
   mcqs: [
-    {
-      q: "The fundamental reason a stable chemical bond forms is that:",
-      o: [
-        "All atoms attempt to increase their mass",
-        "Nuclei combine into a new element",
-        "The bonded arrangement is energetically favourable",
-        "Every atom must acquire exactly eight electrons"
-      ],
-      a: 2,
-      w: "Chemical bonding reflects favourable energetic interactions. The octet rule is a useful model with exceptions."
-    },
-    {
-      q: "An ionic bond is best described as:",
-      o: [
-        "Electrostatic attraction between oppositely charged ions",
-        "Equal sharing of two neutrons",
-        "Sideways overlap of p orbitals",
-        "Fusion of atomic nuclei"
-      ],
-      a: 0,
-      w: "Transfer of electrons can generate ions, whose electrostatic attraction constitutes ionic bonding."
-    },
-    {
-      q: "Molten sodium chloride conducts electricity because:",
-      o: [
-        "Its protons move freely between nuclei",
-        "All chloride ions become chlorine gas",
-        "Its crystal lattice remains completely rigid",
-        "Its ions are able to move"
-      ],
-      a: 3,
-      w: "Melting allows charged ions to move and carry electrical current."
-    },
-    {
-      q: "In the formation of NH₄⁺ from ammonia and H⁺, the shared electron pair is initially provided by:",
-      o: ["Hydrogen", "Nitrogen", "Both atoms equally", "A neighbouring neutron"],
-      a: 1,
-      w: "Nitrogen donates its lone pair to H⁺ during coordinate covalent bond formation."
-    },
-    {
-      q: "Which compound possesses an electron-deficient central atom in its simple Lewis structure?",
-      o: ["CH₄", "NH₃", "BCl₃", "H₂O"],
-      a: 2,
-      w: "Boron has only six electrons around it in the simple Lewis structure of BCl₃."
-    },
-    {
-      q: "The bonding electron density in H-Cl is drawn towards:",
-      o: ["Chlorine", "Hydrogen", "Both nuclei equally", "Neither nucleus"],
-      a: 0,
-      w: "Chlorine is more electronegative than hydrogen."
-    },
-    {
-      q: "Which molecule contains polar bonds but has no net dipole because of its symmetrical linear geometry?",
-      o: ["H₂O", "NH₃", "HCl", "CO₂"],
-      a: 3,
-      w: "The opposing C=O bond dipoles cancel in linear carbon dioxide."
-    },
-    {
-      q: "The electron-domain geometry around a central atom possessing four electron regions is:",
-      o: ["Linear", "Tetrahedral", "Trigonal planar", "Octahedral"],
-      a: 1,
-      w: "Four electron regions adopt a tetrahedral arrangement in the basic VSEPR model."
-    },
-    {
-      q: "A central atom has three bonding regions and one lone pair. What is its expected molecular geometry?",
-      o: ["Linear", "Trigonal planar", "Trigonal pyramidal", "Tetrahedral"],
-      a: 2,
-      w: "There are four electron regions but only three bonded atoms, giving a trigonal pyramidal molecular shape."
-    },
-    {
-      q: "The hybridization of carbon in methane is:",
-      o: ["sp³", "sp²", "sp", "d²sp³"],
-      a: 0,
-      w: "Methane contains four equivalent sigma bonding regions directed tetrahedrally."
-    },
-    {
-      q: "The ideal bond angle in methane is approximately:",
-      o: ["90°", "120°", "180°", "109.5°"],
-      a: 3,
-      w: "The ideal tetrahedral angle is approximately 109.5 degrees."
-    },
-    {
-      q: "One s orbital and two p orbitals combine to produce:",
-      o: ["Two sp orbitals", "Three sp² orbitals", "Four sp³ orbitals", "Five d orbitals"],
-      a: 1,
-      w: "sp² hybridization combines three atomic orbitals to produce three hybrid orbitals."
-    },
-    {
-      q: "The molecular geometry of BCl₃ is:",
-      o: ["Linear", "Bent", "Trigonal planar", "Tetrahedral"],
-      a: 2,
-      w: "BCl₃ has three bonding regions around boron and no central lone pair in its simple structure."
-    },
-    {
-      q: "An sp-hybridized central atom retains how many unhybridized p orbitals in the corresponding valence shell?",
-      o: ["Two", "Zero", "One", "Three"],
-      a: 0,
-      w: "sp hybridization combines one s orbital with one of three p orbitals, leaving two unhybridized."
-    },
-    {
-      q: "An isolated BeH₂ molecule is conventionally described as:",
-      o: ["sp³ and tetrahedral", "sp² and trigonal planar", "sp and bent", "sp and linear"],
-      a: 3,
-      w: "Two bonding regions in isolated BeH₂ give the linear geometry described using sp hybridization."
-    },
-    {
-      q: "Which statement correctly describes a pi bond?",
-      o: [
-        "It forms only through complete electron transfer",
-        "It commonly forms by sideways overlap of parallel p orbitals",
-        "It is a bond between neutrons",
-        "It always permits unrestricted rotation"
-      ],
-      a: 1,
-      w: "Pi bonding requires suitable sideways overlap of orbitals."
-    },
-    {
-      q: "How many sigma and pi bonds are present in ethene, C₂H₄?",
-      o: ["4 sigma and 2 pi", "6 sigma and 0 pi", "5 sigma and 1 pi", "3 sigma and 3 pi"],
-      a: 2,
-      w: "Four C-H sigma bonds and one C-C sigma bond give five sigma bonds; the second component of C=C is one pi bond."
-    },
-    {
-      q: "How many sigma and pi bonds are present in ethyne, C₂H₂?",
-      o: ["3 sigma and 2 pi", "2 sigma and 3 pi", "5 sigma and 0 pi", "1 sigma and 4 pi"],
-      a: 0,
-      w: "Ethyne contains two C-H sigma bonds, one C-C sigma bond and two C-C pi bonds."
-    },
-    {
-      q: "Restricted rotation around a typical carbon-carbon double bond is explained chiefly by:",
-      o: [
-        "The absence of electrons",
-        "The formation of an ionic crystal",
-        "The presence of two atomic nuclei",
-        "The need to maintain pi orbital overlap"
-      ],
-      a: 3,
-      w: "Rotation would disrupt sideways p orbital overlap, producing a substantial energy barrier."
-    },
-    {
-      q: "The characteristic bend introduced by a cis double bond in an unsaturated fatty acid may influence membrane fluidity by:",
-      o: [
-        "Removing all carbon atoms",
-        "Reducing efficient packing of hydrocarbon chains",
-        "Changing carbon into nitrogen",
-        "Converting all covalent bonds into ionic bonds"
-      ],
-      a: 1,
-      w: "Cis double bonds can introduce bends that interfere with close packing of fatty acid chains."
-    }
-  ]
+  {
+    "q": "The fundamental reason a stable chemical bond forms is that:",
+    "o": [
+      "All atoms attempt to increase their mass",
+      "Nuclei combine into a new element",
+      "The bonded arrangement is energetically favourable",
+      "Every atom must acquire exactly eight electrons"
+    ],
+    "a": 2,
+    "w": "Chemical bonding reflects favourable energetic interactions. The octet rule is a useful model with exceptions."
+  },
+  {
+    "q": "Which compound possesses an electron-deficient central atom in its simple Lewis structure?",
+    "o": [
+      "CH₄",
+      "NH₃",
+      "BCl₃",
+      "H₂O"
+    ],
+    "a": 2,
+    "w": "Boron has only six electrons around it in the simple Lewis structure of BCl₃."
+  },
+  {
+    "q": "Why does hydrogen commonly follow the duet rule rather than the octet rule?",
+    "o": [
+      "Its first shell can accommodate at most two electrons",
+      "It possesses no nucleus",
+      "It can fill the d subshell first",
+      "It always forms an ionic compound"
+    ],
+    "a": 0,
+    "w": "Hydrogen uses its 1s shell, which holds a maximum of two electrons."
+  },
+  {
+    "q": "An ionic bond is best described as:",
+    "o": [
+      "Electrostatic attraction between oppositely charged ions",
+      "Equal sharing of two neutrons",
+      "Sideways overlap of p orbitals",
+      "Fusion of atomic nuclei"
+    ],
+    "a": 0,
+    "w": "Transfer of electrons can generate ions, whose electrostatic attraction constitutes ionic bonding."
+  },
+  {
+    "q": "Molten sodium chloride conducts electricity because:",
+    "o": [
+      "Its protons move freely between nuclei",
+      "All chloride ions become chlorine gas",
+      "Its crystal lattice remains completely rigid",
+      "Its ions are able to move"
+    ],
+    "a": 3,
+    "w": "Melting allows charged ions to move and carry electrical current."
+  },
+  {
+    "q": "Which interaction is chiefly responsible for stabilising the sodium chloride lattice?",
+    "o": [
+      "Pi bonding between sodium nuclei",
+      "A shared neutron pair",
+      "Electrostatic attraction of oppositely charged ions",
+      "Radioactive decay"
+    ],
+    "a": 2,
+    "w": "Oppositely charged sodium and chloride ions attract within their extended lattice."
+  },
+  {
+    "q": "In the formation of NH₄⁺ from ammonia and H⁺, the shared electron pair is initially provided by:",
+    "o": [
+      "Hydrogen",
+      "Nitrogen",
+      "Both atoms equally",
+      "A neighbouring neutron"
+    ],
+    "a": 1,
+    "w": "Nitrogen donates its lone pair to H⁺ during coordinate covalent bond formation."
+  },
+  {
+    "q": "In H₂, each hydrogen atom contributes an electron to a stable bonding arrangement. What is the bond type?",
+    "o": [
+      "Metallic",
+      "Non-polar covalent",
+      "Ionic",
+      "Coordinate bond donated entirely by one hydrogen"
+    ],
+    "a": 1,
+    "w": "Identical hydrogen atoms share electron density symmetrically."
+  },
+  {
+    "q": "What distinguishes coordinate covalent bond formation from ordinary electron-pair sharing in the initial description?",
+    "o": [
+      "The bond has no electrons",
+      "Only nuclei take part",
+      "The electrons must remain wholly outside both atoms",
+      "Both electrons in the initial shared pair originate from one atom"
+    ],
+    "a": 3,
+    "w": "A donor provides the initial electron pair to an acceptor; the resulting interaction is covalent."
+  },
+  {
+    "q": "The bonding electron density in H-Cl is drawn towards:",
+    "o": [
+      "Chlorine",
+      "Hydrogen",
+      "Both nuclei equally",
+      "Neither nucleus"
+    ],
+    "a": 0,
+    "w": "Chlorine is more electronegative than hydrogen."
+  },
+  {
+    "q": "Which molecule contains polar bonds but has no net dipole because of its symmetrical linear geometry?",
+    "o": [
+      "H₂O",
+      "NH₃",
+      "HCl",
+      "CO₂"
+    ],
+    "a": 3,
+    "w": "The opposing C=O bond dipoles cancel in linear carbon dioxide."
+  },
+  {
+    "q": "Why does water have a net molecular dipole?",
+    "o": [
+      "Its polar O-H bonds are arranged in a bent geometry so their dipoles do not cancel",
+      "All its bonds are non-polar",
+      "Its oxygen has no electrons",
+      "Its two bonds are oppositely directed at 180°"
+    ],
+    "a": 0,
+    "w": "The bent geometry prevents cancellation of the polar bond dipoles."
+  },
+  {
+    "q": "The electron-domain geometry around a central atom possessing four electron regions is:",
+    "o": [
+      "Linear",
+      "Tetrahedral",
+      "Trigonal planar",
+      "Octahedral"
+    ],
+    "a": 1,
+    "w": "Four electron regions adopt a tetrahedral arrangement in the basic VSEPR model."
+  },
+  {
+    "q": "A central atom has three bonding regions and one lone pair. What is its expected molecular geometry?",
+    "o": [
+      "Linear",
+      "Trigonal planar",
+      "Trigonal pyramidal",
+      "Tetrahedral"
+    ],
+    "a": 2,
+    "w": "There are four electron regions but only three bonded atoms, giving a trigonal pyramidal molecular shape."
+  },
+  {
+    "q": "A central atom has two single bonds and two lone pairs. What is its basic VSEPR molecular shape?",
+    "o": [
+      "Linear",
+      "Bent",
+      "Trigonal planar",
+      "Trigonal pyramidal"
+    ],
+    "a": 1,
+    "w": "Four electron regions have a tetrahedral domain arrangement, but the two bonded atoms create a bent shape."
+  },
+  {
+    "q": "The hybridization of carbon in methane is:",
+    "o": [
+      "sp³",
+      "sp²",
+      "sp",
+      "d²sp³"
+    ],
+    "a": 0,
+    "w": "Methane contains four equivalent sigma bonding regions directed tetrahedrally."
+  },
+  {
+    "q": "The ideal bond angle in methane is approximately:",
+    "o": [
+      "90°",
+      "120°",
+      "180°",
+      "109.5°"
+    ],
+    "a": 3,
+    "w": "The ideal tetrahedral angle is approximately 109.5 degrees."
+  },
+  {
+    "q": "How many unhybridized 2p orbitals remain on carbon in the simple sp³ model of methane?",
+    "o": [
+      "One",
+      "Two",
+      "Three",
+      "Zero"
+    ],
+    "a": 3,
+    "w": "All three 2p orbitals and one 2s orbital are included in the sp³ hybrid set."
+  },
+  {
+    "q": "One s orbital and two p orbitals combine to produce:",
+    "o": [
+      "Two sp orbitals",
+      "Three sp² orbitals",
+      "Four sp³ orbitals",
+      "Five d orbitals"
+    ],
+    "a": 1,
+    "w": "sp² hybridization combines three atomic orbitals to produce three hybrid orbitals."
+  },
+  {
+    "q": "The molecular geometry of BCl₃ is:",
+    "o": [
+      "Linear",
+      "Bent",
+      "Trigonal planar",
+      "Tetrahedral"
+    ],
+    "a": 2,
+    "w": "BCl₃ has three bonding regions around boron and no central lone pair in its simple structure."
+  },
+  {
+    "q": "Which description best fits the unhybridized p orbital in the simple sp² model of BCl₃?",
+    "o": [
+      "It lies perpendicular to the trigonal plane",
+      "It is one of four sp³ orbitals",
+      "It is a neutron",
+      "It has necessarily been removed from boron"
+    ],
+    "a": 0,
+    "w": "sp² hybridization leaves one p orbital oriented perpendicular to the hybrid plane."
+  },
+  {
+    "q": "An sp-hybridized central atom retains how many unhybridized p orbitals in the corresponding valence shell?",
+    "o": [
+      "Two",
+      "Zero",
+      "One",
+      "Three"
+    ],
+    "a": 0,
+    "w": "sp hybridization combines one s orbital with one of three p orbitals, leaving two unhybridized."
+  },
+  {
+    "q": "An isolated BeH₂ molecule is conventionally described as:",
+    "o": [
+      "sp³ and tetrahedral",
+      "sp² and trigonal planar",
+      "sp and bent",
+      "sp and linear"
+    ],
+    "a": 3,
+    "w": "Two bonding regions in isolated BeH₂ give the linear geometry described using sp hybridization."
+  },
+  {
+    "q": "What is the approximate s character of each sp hybrid orbital?",
+    "o": [
+      "25%",
+      "33.3%",
+      "50%",
+      "75%"
+    ],
+    "a": 2,
+    "w": "An sp set combines one s and one p orbital, giving each equal s and p character."
+  },
+  {
+    "q": "Which statement correctly describes a pi bond?",
+    "o": [
+      "It forms only through complete electron transfer",
+      "It commonly forms by sideways overlap of parallel p orbitals",
+      "It is a bond between neutrons",
+      "It always permits unrestricted rotation"
+    ],
+    "a": 1,
+    "w": "Pi bonding requires suitable sideways overlap of orbitals."
+  },
+  {
+    "q": "How many sigma and pi bonds are present in ethene, C₂H₄?",
+    "o": [
+      "4 sigma and 2 pi",
+      "6 sigma and 0 pi",
+      "5 sigma and 1 pi",
+      "3 sigma and 3 pi"
+    ],
+    "a": 2,
+    "w": "Four C-H sigma bonds and one C-C sigma bond give five sigma bonds; the second component of C=C is one pi bond."
+  },
+  {
+    "q": "How many sigma and pi bonds are present in ethyne, C₂H₂?",
+    "o": [
+      "3 sigma and 2 pi",
+      "2 sigma and 3 pi",
+      "5 sigma and 0 pi",
+      "1 sigma and 4 pi"
+    ],
+    "a": 0,
+    "w": "Ethyne contains two C-H sigma bonds, one C-C sigma bond and two C-C pi bonds."
+  },
+  {
+    "q": "Restricted rotation around a typical carbon-carbon double bond is explained chiefly by:",
+    "o": [
+      "The absence of electrons",
+      "The formation of an ionic crystal",
+      "The presence of two atomic nuclei",
+      "The need to maintain pi orbital overlap"
+    ],
+    "a": 3,
+    "w": "Rotation would disrupt sideways p orbital overlap, producing a substantial energy barrier."
+  },
+  {
+    "q": "The characteristic bend introduced by a cis double bond in an unsaturated fatty acid may influence membrane fluidity by:",
+    "o": [
+      "Removing all carbon atoms",
+      "Reducing efficient packing of hydrocarbon chains",
+      "Changing carbon into nitrogen",
+      "Converting all covalent bonds into ionic bonds"
+    ],
+    "a": 1,
+    "w": "Cis double bonds can introduce bends that interfere with close packing of fatty acid chains."
+  },
+  {
+    "q": "Why is rotation around a peptide bond restricted?",
+    "o": [
+      "Every peptide bond is ionic",
+      "The peptide bond has partial double-bond character through resonance",
+      "The peptide bond has no electrons",
+      "Every peptide bond is a carbon-carbon triple bond"
+    ],
+    "a": 1,
+    "w": "Resonance gives the peptide bond partial double-bond character and a substantial rotational barrier."
+  }
+]
 };
 
 
