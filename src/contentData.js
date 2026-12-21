@@ -42201,289 +42201,582 @@ Carry turbidity logging, generation time calculation, and medium selection by or
 // TOPIC 0: ELEMENTAL COMPOSITION OF A CELL
 
 const T_BC1_ELEMENTAL_COMPOSITION_EXPANDED = {
-  ...T_BC1_ELEMENTAL_COMPOSITION,
-
-  courseId: "bc1",
-  topicIndex: 0,
-  title: "Elemental Composition of a Cell",
-  minutes: 35,
-
-  note: [
+  "courseId": "bc1",
+  "topicIndex": 0,
+  "title": "Elemental Composition of a Cell",
+  "minutes": 35,
+  "note": [
     {
-      q: "Where did the elements that make up living cells originally come from?",
-      body: `Before studying the chemistry of a living cell, we must understand where its raw materials originated.
-
-My Socratic question: if the early universe contained mainly hydrogen and helium, where did the carbon in your DNA, oxygen in your blood and calcium in your bones come from?
-
-(Hint: consider what happens inside stars.)
-
-THE BIG BANG
-
-The early universe was extremely hot and dense. As it expanded and cooled, nuclear reactions produced mainly hydrogen and helium nuclei, together with small amounts of lithium.
-
-STELLAR NUCLEOSYNTHESIS
-
-Stars subsequently formed from clouds of gas. Under extremely high temperatures, light atomic nuclei combine through nuclear fusion.
-
-Hydrogen nuclei → Helium
-Helium nuclei → Carbon
-Further fusion and nuclear reactions → Oxygen and other heavier elements.
-
-In massive stars, successive nuclear reactions can produce elements up to the iron-group region. Many heavier elements are formed through neutron-capture processes, including those occurring in evolved stars, stellar explosions and neutron-star mergers.
-
-These elements were dispersed into space and eventually became incorporated into planets and living organisms.
-
-Crucial insight: the chemistry of a living cell depends on elements that existed long before life itself appeared.`
-    },
-
-    T_BC1_ELEMENTAL_COMPOSITION.note[0],
-
-    {
-      q: "What does the periodic table reveal about the elements used by living organisms?",
-      body: `The periodic table arranges elements according to increasing atomic number.
-
-My Socratic question: why do carbon and silicon belong to the same group, even though their biological roles are very different?
-
-The periodic table reveals patterns in electronic configuration and chemical behaviour.
-
-GROUPS are vertical columns. Main-group elements within a group often possess similar valence electron configurations.
-
-PERIODS are horizontal rows. Across a period, the atomic number increases.
-
-METALS generally tend to lose electrons and form positive ions.
-
-NON-METALS frequently form covalent bonds or gain electrons to form negative ions.
-
-METALLOIDS possess properties intermediate between typical metals and non-metals.
-
-Examine these important biological elements:
-
-Hydrogen — Group 1
-Carbon — Group 14
-Nitrogen — Group 15
-Oxygen — Group 16
-Phosphorus — Group 15
-Sulfur — Group 16
-
-Carbon, nitrogen and oxygen belong to Period 2. Their relatively small atomic sizes contribute to their ability to form stable covalent bonds.
-
-Sodium and potassium are useful chiefly as ions. Iron and zinc are important in particular proteins and enzymes.
-
-Crucial insight: an element's location on the periodic table helps predict its bonding behaviour, but its biological usefulness also depends on availability, chemical form and compatibility with cellular conditions.`
-    },
-
-    {
-      q: "Why are some elements chemically suitable for life while others are not?",
-      body: `Imagine designing a molecule that must survive inside a warm, watery environment but must also be capable of controlled chemical modification.
-
-My Socratic question: would extremely weak bonds or completely unreactive atoms make suitable materials for constructing living cells?
-
-Several factors influence the biological usefulness of an element.
-
-1. Atomic size
-
-Smaller atoms often possess better orbital overlap when forming comparable covalent bonds, resulting in relatively short and strong bonds.
-
-2. Electronic configuration
-
-Valence electrons determine how an element can participate in chemical bonding.
-
-3. Chemical stability
-
-Biological molecules must remain intact under normal physiological conditions.
-
-4. Controlled reactivity
-
-Cells must be capable of producing and transforming molecules through regulated chemical reactions.
-
-Enzymes facilitate many of these transformations by lowering activation energy.
-
-5. Availability and solubility
-
-An element must be accessible in a chemical form that organisms can acquire and use.
-
-6. Toxicity
-
-Certain elements interfere with enzymes, membranes or other essential cellular structures.
-
-Crucial insight: useful biological chemistry requires a balance between stability and reactivity. Molecules must survive long enough to function but remain capable of controlled change.`
-    },
-
-    ...T_BC1_ELEMENTAL_COMPOSITION.note.slice(1, 9),
-
-    {
-      q: "Why is carbon more suitable than silicon as the principal framework of biological molecules?",
-      body: `Carbon and silicon both belong to Group 14 and commonly exhibit a valency of four.
-
-My Socratic question: if both can form four bonds, why is known terrestrial life carbon-based rather than silicon-based?
-
-Carbon is smaller than silicon and forms particularly stable carbon-carbon bonds. It also forms stable bonds with hydrogen, nitrogen, oxygen, phosphorus and sulfur.
-
-Carbon demonstrates extensive CATENATION: the ability of atoms of an element to bond to one another.
-
-This allows carbon to form:
-
-• Straight chains
-• Branched chains
-• Rings
-• Single, double and triple bonds
-• Complex three-dimensional frameworks
-
-Carbon forms a particularly diverse range of compounds compatible with the aqueous environment of living cells.
-
-Silicon has useful chemical properties, but its bonding behaviour differs. For example, silicon strongly favours silicon-oxygen structures, many of which are unsuitable as flexible molecular frameworks in ordinary aqueous cells.
-
-Crucial insight: carbon's biological dominance cannot be explained by tetravalency alone. Its small size, catenation, stable bonds and diverse organic chemistry work together.`
-    },
-
-    {
-      q: "Why are toxic and highly radioactive elements generally unsuitable as cellular building materials?",
-      body: `My Socratic question: if mercury and lead can form chemical bonds, why does the cell not use them as ordinary structural components?
-
-Chemical reactivity alone does not guarantee biological usefulness.
-
-Mercury can bind strongly to sulfur-containing groups in proteins, interfering with their structure and function.
-
-Lead can disrupt biological processes by interacting with proteins and interfering with the normal roles of essential metal ions.
-
-Arsenic compounds can disrupt important metabolic reactions, depending on their chemical form.
-
-Radioactive isotopes present a different problem.
-
-Their unstable nuclei spontaneously decay, releasing radiation. Depending on the type and amount of radiation, this may damage DNA and other cellular structures.
-
-However, not every heavy element is toxic, and not every radioactive isotope is completely absent from living organisms.
-
-Iron, zinc and copper are essential in controlled amounts. Naturally occurring potassium includes a small proportion of radioactive potassium-40.
-
-Crucial insight: biological suitability depends on chemical form, concentration, nuclear stability and the ability of an organism to regulate the element.`
-    },
-
-    ...T_BC1_ELEMENTAL_COMPOSITION.note.slice(9)
-  ],
-
-  theory: [
-    ...T_BC1_ELEMENTAL_COMPOSITION.theory,
-
-    {
-      q: "Distinguish Big Bang nucleosynthesis from stellar nucleosynthesis.",
-      a: "Big Bang nucleosynthesis produced mainly hydrogen and helium nuclei, with small amounts of lithium. Stellar nucleosynthesis subsequently produced many heavier elements through fusion and other nuclear reactions."
+      "q": "Where did the elements found in living cells originally come from?",
+      "body": "My Socratic question: if the early universe contained mainly hydrogen and helium, where did the carbon in DNA, the oxygen in water and the calcium in bone originate?\n\nBIG BANG NUCLEOSYNTHESIS\nAs the early universe expanded and cooled, nuclear reactions produced mainly hydrogen and helium nuclei, with small amounts of lithium.\n\nSTELLAR NUCLEOSYNTHESIS\nStars formed from clouds of gas. Nuclear fusion combines light nuclei to produce heavier nuclei. Hydrogen fusion produces helium; helium fusion can produce carbon, and further nuclear reactions produce oxygen and other elements. Massive stars can produce nuclei up to the iron-group region. Many heavier elements are formed through neutron-capture processes in evolved stars, stellar explosions and neutron-star mergers.\n\nElements dispersed into space became incorporated into planets and eventually living organisms.\n\nCrucial insight: the raw elements of biological chemistry existed long before life appeared. Nuclear reactions make new nuclei; ordinary chemical reactions rearrange electrons and bonds without changing the elements."
     },
     {
-      q: "State five factors influencing the incorporation of an element into living organisms.",
-      a: "Atomic size, electronic configuration, chemical stability, controlled reactivity, biological availability and toxicity are important factors."
+      "q": "If every cell looks different, what is every cell actually made of?",
+      "body": "Imagine weighing a cell, then carefully removing all its water. You would be left with its dry material: membranes, proteins, nucleic acids, carbohydrates and dissolved salts. The living cell is not made of special 'living elements'. It is made of the same chemical elements as the nonliving world, arranged into a working system.\n\nMy Socratic question: why is knowing the elemental composition of a cell useful if a list of atoms alone cannot tell you how the cell works?\n\nAn element is a substance whose atoms share the same atomic number. An atom is one unit of an element. A compound contains at least two elements chemically combined; glucose, for example, contains carbon, hydrogen and oxygen. A mixture, such as a sample of cytoplasm, contains multiple substances. The distinction matters: the carbon in glucose is not a tiny piece of coal, and sodium ions dissolved in cytoplasm are not metallic sodium.\n\nThink at four scales: element → molecule or ion → cellular structure → biological function. The phosphorus in a phosphate group can become part of a phospholipid, which becomes part of a membrane. The element has not changed identity; its chemical surroundings determine its role.\n\nCrucial insight: the elemental inventory tells us what can be built, but chemical organisation determines what that material can do."
     },
     {
-      q: "Define catenation and explain its biological importance.",
-      a: "Catenation is the ability of atoms of an element to bond to one another. Carbon's extensive catenation allows the formation of chains, branches and rings that serve as frameworks for biomolecules."
+      "q": "What does the periodic table reveal about the elements used by living organisms?",
+      "body": "My Socratic question: why do carbon and silicon occupy the same group yet play different biological roles?\n\nThe periodic table arranges elements by increasing atomic number. Groups are vertical columns, and periods are horizontal rows. Main-group elements within a group often have similar valence electron configurations.\n\nMetals commonly form positive ions; non-metals frequently form covalent bonds or negative ions; metalloids have intermediate chemical or physical properties.\n\nH: Group 1. C: Group 14. N and P: Group 15. O and S: Group 16. Carbon, nitrogen and oxygen occupy Period 2. Their small sizes contribute to effective orbital overlap and stable covalent bonds. Sodium and potassium commonly function as ions; iron and zinc have specialized roles in proteins.\n\nCrucial insight: the periodic table helps predict bonding behaviour, but availability, chemical form and cellular conditions also determine biological usefulness."
     },
     {
-      q: "Explain why carbon is generally more suitable than silicon as the principal framework of terrestrial life.",
-      a: "Carbon forms stable carbon-carbon bonds and a diverse range of covalent compounds with other biological elements. Its chemistry supports complex, flexible molecular structures compatible with aqueous cellular environments."
+      "q": "Why are some elements chemically suitable for life while others are not?",
+      "body": "My Socratic question: would very weak bonds or completely unreactive atoms make suitable materials for building living cells?\n\nSix factors matter:\n1. Atomic size: relatively small atoms often give short, strong comparable covalent bonds through effective orbital overlap.\n2. Electronic configuration: valence electrons govern common bonding patterns.\n3. Chemical stability: biological molecules must remain intact long enough to function.\n4. Controlled reactivity: cells must be able to transform molecules under mild conditions. Enzymes lower activation energy.\n5. Availability and solubility: organisms must be able to obtain and use the element in an appropriate chemical form.\n6. Toxicity: an element or compound must not disrupt essential cellular processes at its working concentration.\n\nCrucial insight: biological chemistry balances stability with controlled reactivity. Abundance alone does not determine which elements are useful."
     },
     {
-      q: "Distinguish chemical toxicity from nuclear instability.",
-      a: "Chemical toxicity results from harmful chemical interactions with cellular components. Nuclear instability results from spontaneous radioactive decay, which may release damaging radiation."
+      "q": "Why are carbon, hydrogen, oxygen and nitrogen especially abundant?",
+      "body": "The first group to remember is CHON: carbon, hydrogen, oxygen and nitrogen. These are the dominant elements of human living matter. Adding phosphorus and sulfur gives CHONPS, the six elements especially important in biological macromolecules.\n\nMy Socratic question: if oxygen accounts for a large fraction of human body mass, does that mean the body is made mostly of oxygen gas?\n\nNo. Much of that oxygen is chemically combined in water and other compounds. A representative human-body estimate by mass is oxygen about 65%, carbon 18%, hydrogen 10% and nitrogen 3%. Together they account for about 96%. These are illustrative whole-body values, not a universal composition of each individual cell. Muscle, fat, erythrocytes and bacteria differ, and wet mass differs from dry mass.\n\nWorked example: in an illustrative 50 g sample with the same percentages, oxygen contributes 32.5 g, carbon 9 g, hydrogen 5 g and nitrogen 1.5 g. The remainder is 2 g. A percentage is a proportion by mass, not the number of atoms.\n\nCrucial insight: when asked for abundance, identify whether the question refers to mass, atom count, dry mass or a particular tissue before choosing an answer."
     },
     {
-      q: "Explain why an essential element may become toxic at excessive concentrations.",
-      a: "Biological systems require elements within regulated concentration ranges. Excessive concentrations may disrupt enzyme activity, ionic balance or cellular redox homeostasis."
+      "q": "Carbon is everywhere in biomolecules. What makes it such an effective building block?",
+      "body": "A skeleton of carbon atoms occurs in most organic biomolecules. Carbon can form four covalent bonds and link to other carbon atoms, producing chains, branches and rings. Oxygen, nitrogen, phosphorus and sulfur can then be incorporated into these frameworks to provide different chemical behaviours.\n\nMy Socratic question: glucose and many lipids both contain carbon, hydrogen and oxygen, yet glucose mixes readily with water while common storage fats do not. Why is their elemental list not enough to predict solubility?\n\nThe atoms are arranged differently. Glucose has many hydroxyl groups that interact with water. Triacylglycerols contain long hydrocarbon regions and are comparatively hydrophobic. This distinction is a structure–function relationship, not a different set of basic elements.\n\nCarbon also participates in carbon dioxide and bicarbonate, which are inorganic substances. Not every carbon-containing compound is organic. Carbon skeletons support structural molecules, fuel molecules and molecules that store information.\n\nCrucial insight: carbon provides a versatile framework; the functional groups and geometry attached to that framework establish much of the molecule's biological chemistry."
+    },
+    {
+      "q": "Why do cells contain so much hydrogen and oxygen?",
+      "body": "Hydrogen and oxygen occur together in water and in many organic compounds. Water surrounds cellular components and participates directly in reactions. Large quantities of water help explain why oxygen contributes so much to the wet mass of a cell.\n\nMy Socratic question: if water is H₂O, why does oxygen make up a much greater percentage of its mass than hydrogen even though there are twice as many hydrogen atoms?\n\nUse approximate relative atomic masses: H = 1 and O = 16. A water molecule has a formula mass of 2(1) + 16 = 18. Oxygen therefore contributes 16/18 × 100 ≈ 88.9% of its mass, and hydrogen contributes 2/18 × 100 ≈ 11.1%. Atom count and mass fraction are not interchangeable.\n\nHydrogen is also present in hydroxyl groups and hydrocarbons. The concentration of hydrogen ions is related to acidity. Oxygen occurs in water, carbonyl groups and many other molecules; molecular oxygen also accepts electrons at the end of aerobic mitochondrial respiration.\n\nCrucial insight: a cell's elemental composition reflects both its water content and its dissolved and structural molecules; it does not imply that the elements are present uncombined."
+    },
+    {
+      "q": "What makes nitrogen, phosphorus and sulfur indispensable?",
+      "body": "Nitrogen is part of the amino groups in amino acids and of the bases in DNA and RNA. A cell that builds new proteins and genetic material must therefore have access to nitrogen-containing precursors.\n\nMy Socratic question: a molecule contains a sugar and a nitrogenous base, but no phosphate. Is it a nucleotide?\n\nIt is a nucleoside. A nucleotide has at least one phosphate group in addition to the sugar and base. Phosphorus is found in the phosphate-containing backbone of DNA and RNA, ATP and many membrane lipids. ATP transfers usable free energy between reactions; phosphate groups are also used in regulatory phosphorylation.\n\nSulfur occurs in cysteine and methionine. Some cysteine residues form disulfide bonds that stabilise proteins. Sulfur is also present in certain coenzymes and iron–sulfur centres. Not every amino acid contains sulfur, and not every protein has a disulfide bond.\n\nCrucial insight: nitrogen connects chemistry to protein and genetic information; phosphorus connects chemistry to nucleotides, energy coupling and membranes; sulfur contributes to particular proteins and cofactors."
+    },
+    {
+      "q": "Why does the cell need ions such as sodium, potassium, calcium and chloride?",
+      "body": "Some elements perform their cellular roles chiefly in ionic form. Sodium, potassium, calcium and chloride are familiar examples. In many animal cells, potassium is relatively concentrated inside, while sodium is relatively concentrated outside. Membranes and transport proteins maintain these gradients.\n\nMy Socratic question: why is the same sodium element useful in a cell even though pure sodium metal reacts vigorously with water?\n\nSodium in physiological fluids is Na⁺, not elemental metal. Its electrons, charge and chemical behaviour differ from metallic sodium. Potassium occurs as K⁺, chloride as Cl⁻ and calcium as Ca²⁺. The charges matter because moving ions across a membrane can create an electrical potential, and the distribution of dissolved particles influences water movement.\n\nCalcium also participates in signalling and contraction. Cytosolic free calcium is regulated tightly; a transient rise can relay a message. Magnesium is a cofactor in many enzyme reactions, and cellular ATP commonly functions as a magnesium-associated complex.\n\nCrucial insight: an ion's chemical form, charge, concentration and location are as important as the name of its element."
+    },
+    {
+      "q": "If trace elements are found in tiny amounts, why are they still essential?",
+      "body": "Not all essential elements are needed in large quantities. Trace elements can form the crucial working part of a protein or regulatory molecule, so their function is not proportional to their total mass.\n\nMy Socratic question: a tiny fraction of an erythrocyte's material is iron. Why does the cell's oxygen transport depend so strongly on that small fraction?\n\nIron is the metal at the centre of haem, the oxygen-binding group in haemoglobin. Iron also occurs in electron transfer proteins. Zinc is a cofactor for enzymes such as carbonic anhydrase, and some proteins use zinc to stabilise their structure. Iodine is incorporated into thyroid hormones. Copper, manganese and selenium participate in particular enzyme systems.\n\nBe careful with terminology. A trace element is required in small quantities; it is not a synonym for an unimportant element. Essentiality also does not mean that unlimited amounts are beneficial. The body's use of each element depends on regulated chemical forms and biological context.\n\nCrucial insight: a small elemental contribution can have an outsized function when it lies at an active site, binding site or regulatory centre."
+    },
+    {
+      "q": "How can we predict the elemental composition of the major classes of biomolecules?",
+      "body": "Start by asking what subunits make up the molecule. Carbohydrates usually contain carbon, hydrogen and oxygen. Glucose is C₆H₁₂O₆. Many simple sugars have a hydrogen-to-oxygen ratio of approximately 2:1, but this is not a defining rule for every carbohydrate.\n\nMy Socratic question: why can phosphorus be present in the cell membrane even though ordinary storage lipids are mainly carbon, hydrogen and oxygen?\n\nMembranes contain phospholipids with phosphate-containing head groups. Some lipid species also contain nitrogen or other elements, so 'lipid = CHO only' is an oversimplification. Proteins generally contain carbon, hydrogen, oxygen and nitrogen; sulfur is present when sulfur-containing residues occur. Nucleic acids contain carbon, hydrogen, oxygen, nitrogen and phosphorus because every nucleotide includes a sugar, a nitrogenous base and phosphate.\n\nNow classify from structure rather than memorising lists. A molecule consisting of linked amino acids is a protein even if it has no sulfur. A molecule built of nucleotides is a nucleic acid even though its individual subunits also contain carbon and hydrogen.\n\nCrucial insight: elemental composition is a useful clue to molecular identity, but the arrangement of atoms and subunits is the defining feature."
+    },
+    {
+      "q": "Why should a laboratory scientist distinguish wet mass, dry mass and chemical form?",
+      "body": "Suppose two samples contain the same 20 mg of dry cellular material. One has 80 mg of water, the other has 180 mg. Their wet masses are 100 mg and 200 mg, while their dry masses are identical.\n\nMy Socratic question: if each sample contains 2 mg of phosphorus, does the second sample contain less phosphorus simply because phosphorus forms a smaller percentage of its wet mass?\n\nBy wet mass, the figures are 2/100 × 100 = 2% and 2/200 × 100 = 1%. By dry mass, both contain 2/20 × 100 = 10%. The absolute phosphorus content is the same. The denominator changed, not the phosphorus mass.\n\nElemental composition and concentration of a particular chemical species are also different measurements. Total phosphorus, for instance, is not identical to the concentration of inorganic phosphate in a sample. Similarly, the total amount of iron is not the same measurement as the amount of iron bound to a specific protein.\n\nCrucial insight: always record what was measured, in which chemical form, and relative to which mass or volume before comparing samples."
+    },
+    {
+      "q": "Why is carbon more suitable than silicon as the principal framework of biological molecules?",
+      "body": "Carbon and silicon both belong to Group 14 and commonly exhibit valency four.\n\nMy Socratic question: if both can form four bonds, why is known terrestrial life carbon-based?\n\nCarbon is smaller than silicon and forms particularly stable carbon-carbon bonds. It also forms stable bonds with hydrogen, nitrogen, oxygen, phosphorus and sulfur.\n\nCATENATION is the ability of atoms of an element to bond to other atoms of the same element. Carbon forms straight chains, branched chains, rings, single, double and triple bonds, and complex three-dimensional frameworks. Its chemistry is compatible with aqueous biological conditions.\n\nSilicon strongly favours silicon-oxygen structures, many of which are unsuitable as flexible molecular frameworks in ordinary aqueous cells.\n\nCrucial insight: carbon's dominance reflects tetravalency, small size, catenation and diverse, stable organic chemistry working together."
+    },
+    {
+      "q": "Why are toxic and highly radioactive elements generally unsuitable as cellular building materials?",
+      "body": "My Socratic question: if lead and mercury can form chemical bonds, why are they not ordinary structural components of living cells?\n\nMercury can bind strongly to sulfur-containing groups in proteins, impairing function. Lead can interfere with proteins and the normal roles of essential metal ions. Arsenic compounds can disrupt metabolic reactions depending on chemical form.\n\nRadioactive isotopes present a different problem: unstable nuclei decay and may release radiation capable of damaging DNA and other cellular structures.\n\nNot every heavy element is toxic, and not every radioactive isotope is absent from living organisms. Iron, zinc and copper are essential in regulated amounts. Naturally occurring potassium includes a small proportion of potassium-40.\n\nCrucial insight: biological suitability depends on chemical form, concentration, nuclear stability and regulation—not on atomic mass alone."
+    },
+    {
+      "q": "Consolidation and your final test: can you connect the elements to cellular function?",
+      "body": "You now have a way to reconstruct the cell's chemical inventory rather than memorise six letters in isolation.\n\nMy Socratic question: a student says that the most abundant element must be the most important, all carbon compounds are organic, and all phosphorus inside a cell is ATP. Which statements survive a careful examination?\n\nNone. Abundance does not determine importance: iron and zinc illustrate why. Carbon dioxide is inorganic. ATP is only one of several phosphorus-containing cellular substances, alongside nucleic acids, phospholipids and inorganic phosphate.\n\nApply the same reasoning to a hypothetical cell preparing to divide. It needs carbon frameworks, amino acids containing nitrogen for new proteins, nitrogenous bases and phosphate for new nucleic acids, membrane lipids, an aqueous environment and regulated ions. A shortage of any essential component can affect a specific part of this process, even if other components are plentiful.\n\nYour final test. A 200 mg cell sample contains 150 mg water and 50 mg dry matter. It contains 5 mg of an element. Calculate its percentage on wet and dry bases. Next, explain why a phosphate signal cannot establish that the molecule is ATP. Finally, name the element in haem that participates in oxygen binding.\n\nMy answers. The wet percentage is 5/200 × 100 = 2.5%; the dry percentage is 5/50 × 100 = 10%. Phosphate also occurs in nucleic acids and phospholipids, so it does not identify ATP alone. Iron is the metal in haem.\n\nCrucial insight: CHONPS gives you a map; chemical form, localisation, molecular structure and function turn that map into understanding. Next, atomic structure explains why elements behave the way they do."
     }
   ],
-
-  mcqs: [
-    ...T_BC1_ELEMENTAL_COMPOSITION.mcqs,
-
+  "theory": [
     {
-      q: "Which elements were produced most abundantly during Big Bang nucleosynthesis?",
-      o: [
+      "q": "Distinguish an element, atom, compound and mixture, using cellular examples.",
+      "a": "An element is a substance whose atoms have the same proton number; an atom is one unit of an element. A compound is composed of two or more elements chemically combined, such as H₂O. A mixture contains multiple substances that retain their identities, as in cytoplasm."
+    },
+    {
+      "q": "State the six elements especially important in biological macromolecules and explain why CHON contribute so much mass.",
+      "a": "Carbon, hydrogen, oxygen, nitrogen, phosphorus and sulfur (CHONPS). Water and major organic biomolecules contribute abundant oxygen and hydrogen; carbon forms organic frameworks and nitrogen occurs in proteins and nucleic acids. Exact abundances depend on tissue and measurement basis."
+    },
+    {
+      "q": "Explain why carbon is a suitable framework for biomolecules.",
+      "a": "Carbon forms four covalent bonds and can bond to itself, forming long chains, branches and rings. Functional groups attached to those frameworks determine properties such as polarity and reactivity."
+    },
+    {
+      "q": "Calculate the percentage of oxygen by mass in H₂O, taking H = 1 and O = 16.",
+      "a": "Formula mass = 2(1) + 16 = 18. Oxygen fraction = 16/18; percentage is approximately 88.9%. Hydrogen forms approximately 11.1%."
+    },
+    {
+      "q": "Compare the typical elemental composition of carbohydrates, proteins, nucleic acids and phospholipids.",
+      "a": "Carbohydrates usually contain C, H and O. Proteins contain C, H, O and N, often S. Nucleic acids contain C, H, O, N and P. Phospholipids contain P in the head group as well as the organic framework; some contain N."
+    },
+    {
+      "q": "Explain the specific roles of phosphorus and sulfur in biomolecules.",
+      "a": "Phosphorus participates in nucleic-acid backbones, ATP, phospholipids and phosphorylation. Sulfur is present in cysteine and methionine, particular cofactors and some protein-stabilising disulfide bonds."
+    },
+    {
+      "q": "Distinguish physiological sodium ions from elemental sodium and explain why ion gradients matter.",
+      "a": "Na⁺ is the charged species found in biological fluids, not sodium metal. Gradients of Na⁺, K⁺ and other ions contribute to membrane potentials, solute transport and water distribution."
+    },
+    {
+      "q": "Define trace elements and give three examples with their biological functions.",
+      "a": "Trace elements are required in small amounts. Iron is found in haem; zinc supports certain enzymes and protein structures; iodine occurs in thyroid hormones."
+    },
+    {
+      "q": "A sample has wet mass 250 mg, dry mass 50 mg and contains 4 mg phosphorus. Calculate phosphorus percentage on both bases.",
+      "a": "Wet mass: 4/250 × 100 = 1.6%. Dry mass: 4/50 × 100 = 8%. The different percentages arise from the different denominators."
+    },
+    {
+      "q": "Explain why detecting a particular element alone is insufficient to identify a biomolecule.",
+      "a": "Many compounds share an element: for example, phosphorus occurs in nucleic acids, phospholipids and ATP. Molecular structure and chemical form are needed to distinguish them."
+    },
+    {
+      "q": "Distinguish Big Bang nucleosynthesis from stellar nucleosynthesis.",
+      "a": "Big Bang nucleosynthesis produced mainly hydrogen and helium nuclei with small amounts of lithium. Stellar nucleosynthesis produced many heavier elements through fusion and other nuclear reactions."
+    },
+    {
+      "q": "State five factors influencing incorporation of an element into living organisms.",
+      "a": "Atomic size, electronic configuration, chemical stability, controlled reactivity, bioavailability and toxicity are important factors."
+    },
+    {
+      "q": "Define catenation and explain its biological importance.",
+      "a": "Catenation is bonding between atoms of the same element. Carbon's extensive catenation allows chains, branches and rings to serve as biomolecular frameworks."
+    },
+    {
+      "q": "Why is carbon generally more suitable than silicon as the main framework of terrestrial life?",
+      "a": "Carbon forms stable carbon-carbon bonds and diverse covalent compounds with other biological elements, supporting flexible structures in aqueous cells."
+    },
+    {
+      "q": "Distinguish chemical toxicity from nuclear instability.",
+      "a": "Chemical toxicity arises from harmful interactions with cellular components. Nuclear instability results in radioactive decay that may release damaging radiation."
+    },
+    {
+      "q": "Why may an essential element become toxic at excessive concentrations?",
+      "a": "Essential elements are needed within regulated ranges. Excesses can disrupt enzyme activity, ionic balance or redox homeostasis."
+    }
+  ],
+  "videos": [
+    {
+      "channel": "YouTube search",
+      "title": "Elements and compounds in living organisms",
+      "note": "Search for a visual chemistry introduction covering elements, atoms and compounds.",
+      "url": "https://www.youtube.com/results?search_query=elements+and+compounds+in+living+organisms"
+    },
+    {
+      "channel": "YouTube search",
+      "title": "CHONPS and biological macromolecules",
+      "note": "Find an illustrated overview linking major elements to biomolecule classes.",
+      "url": "https://www.youtube.com/results?search_query=CHONPS+biological+macromolecules"
+    },
+    {
+      "channel": "YouTube search",
+      "title": "Mass percent composition worked examples",
+      "note": "Practice mass-fraction calculations with examples; these are search suggestions, not individually verified videos.",
+      "url": "https://www.youtube.com/results?search_query=percent+composition+by+mass+worked+examples"
+    }
+  ],
+  "mcqs": [
+    {
+      "q": "A cell sample contains glucose, water and dissolved sodium chloride. The sample is best described as:",
+      "o": [
+        "An element",
+        "A mixture",
+        "A single compound",
+        "An isotope"
+      ],
+      "a": 1,
+      "w": "The sample contains multiple substances; it is a mixture, not a single chemical compound."
+    },
+    {
+      "q": "The property that defines the identity of an element is its number of:",
+      "o": [
+        "Neutrons",
+        "Electron shells",
+        "Protons",
+        "Covalent bonds"
+      ],
+      "a": 2,
+      "w": "Atomic number is the proton count; changing neutron number gives isotopes of the same element."
+    },
+    {
+      "q": "Which set represents the six elements particularly important in biological macromolecules?",
+      "o": [
+        "C, H, O, N, P, S",
+        "C, H, O, Ca, Na, Cl",
+        "Fe, Zn, Na, K, Mg, Ca",
+        "C, N, O, Fe, I, K"
+      ],
+      "a": 0,
+      "w": "CHONPS includes phosphorus and sulfur in addition to the four dominant organic elements."
+    },
+    {
+      "q": "Using illustrative whole-body mass values, which four elements account for roughly 96% of human body mass?",
+      "o": [
+        "C, P, Ca, Fe",
+        "Na, K, Cl, Mg",
+        "O, Ca, N, P",
+        "O, C, H, N"
+      ],
+      "a": 3,
+      "w": "These percentages describe approximate whole-body mass; individual cell composition varies."
+    },
+    {
+      "q": "A molecule has two hydrogen atoms for every oxygen atom, but most of its mass is oxygen. What explains this?",
+      "o": [
+        "Hydrogen has the greater atomic mass",
+        "Oxygen has the greater atomic mass",
+        "Hydrogen is absent from the compound",
+        "Oxygen has twice as many atoms"
+      ],
+      "a": 1,
+      "w": "One oxygen atom has approximately 16 times the mass of a hydrogen atom."
+    },
+    {
+      "q": "Taking H = 1 and O = 16, hydrogen contributes approximately what percentage of the mass of H₂O?",
+      "o": [
+        "2.0%",
+        "33.3%",
+        "11.1%",
+        "88.9%"
+      ],
+      "a": 2,
+      "w": "Two hydrogen atoms contribute 2 of 18 relative mass units, or approximately 11.1%."
+    },
+    {
+      "q": "An illustrative 50 g sample contains 18% carbon by mass. The carbon mass is:",
+      "o": [
+        "9 g",
+        "18 g",
+        "27.8 g",
+        "32.5 g"
+      ],
+      "a": 0,
+      "w": "50 × 0.18 = 9 g."
+    },
+    {
+      "q": "Carbon's ability to form diverse biological skeletons is best explained by its capacity to:",
+      "o": [
+        "Form only ionic compounds",
+        "Change its atomic number",
+        "Bind exclusively to oxygen",
+        "Form four covalent bonds and bond to itself"
+      ],
+      "a": 3,
+      "w": "Carbon can form stable chains, branches and rings using covalent bonds."
+    },
+    {
+      "q": "Which is a carbon-containing inorganic compound?",
+      "o": [
+        "Glucose",
+        "Carbon dioxide",
+        "Glycine",
+        "Cholesterol"
+      ],
+      "a": 1,
+      "w": "Carbon dioxide is considered inorganic despite containing carbon."
+    },
+    {
+      "q": "Glucose and a storage fat both contain C, H and O but behave differently in water primarily because they differ in:",
+      "o": [
+        "Their atomic numbers",
+        "The existence of carbon isotopes",
+        "Molecular structure and functional groups",
+        "The identity of their oxygen atoms"
+      ],
+      "a": 2,
+      "w": "Glucose has multiple polar hydroxyl groups, whereas fatty regions are relatively hydrophobic."
+    },
+    {
+      "q": "Which biological polymer is built from nitrogen-containing amino acids?",
+      "o": [
+        "Protein",
+        "Glycogen",
+        "DNA",
+        "Cellulose"
+      ],
+      "a": 0,
+      "w": "Amino acids form proteins; glycogen and cellulose are carbohydrates, DNA consists of nucleotides."
+    },
+    {
+      "q": "Which molecule consists of a nitrogenous base and a pentose sugar but has no phosphate group?",
+      "o": [
+        "Phospholipid",
+        "Amino acid",
+        "Nucleotide",
+        "Nucleoside"
+      ],
+      "a": 3,
+      "w": "Nucleosides have a base and sugar; addition of phosphate produces a nucleotide."
+    },
+    {
+      "q": "The repeating backbone of a DNA strand contains which phosphorus-containing group?",
+      "o": [
+        "Amino",
+        "Phosphate",
+        "Sulfhydryl",
+        "Methyl"
+      ],
+      "a": 1,
+      "w": "Phosphate groups bridge adjacent sugars in DNA."
+    },
+    {
+      "q": "Which pair of amino acids contains sulfur?",
+      "o": [
+        "Glycine and alanine",
+        "Lysine and arginine",
+        "Cysteine and methionine",
+        "Serine and threonine"
+      ],
+      "a": 2,
+      "w": "Cysteine and methionine contain sulfur in their side chains."
+    },
+    {
+      "q": "Disulfide bonds in a protein usually form between residues of:",
+      "o": [
+        "Cysteine",
+        "Proline",
+        "Aspartate",
+        "Valine"
+      ],
+      "a": 0,
+      "w": "Oxidation of cysteine thiol groups can form a disulfide link."
+    },
+    {
+      "q": "Sodium dissolved in cellular fluid is ordinarily present chiefly as:",
+      "o": [
+        "Sodium metal",
+        "Neutral sodium atoms",
+        "Na²⁺",
+        "Na⁺"
+      ],
+      "a": 3,
+      "w": "Physiological sodium is predominantly the monovalent cation Na⁺."
+    },
+    {
+      "q": "Which ion is generally present at a greater concentration inside than outside a typical animal cell?",
+      "o": [
+        "Na⁺",
+        "K⁺",
+        "Ca²⁺ (free)",
+        "Cl⁻"
+      ],
+      "a": 1,
+      "w": "Animal cells typically maintain high intracellular potassium and high extracellular sodium."
+    },
+    {
+      "q": "Which ion can act as an intracellular signal when its cytosolic free concentration rises transiently?",
+      "o": [
+        "Cl⁻",
+        "Na⁺",
+        "Ca²⁺",
+        "I⁻"
+      ],
+      "a": 2,
+      "w": "Changes in free cytosolic calcium transmit many intracellular signals, including those involved in contraction."
+    },
+    {
+      "q": "The metal atom at the centre of functional haem in haemoglobin is:",
+      "o": [
+        "Iron",
+        "Zinc",
+        "Calcium",
+        "Sodium"
+      ],
+      "a": 0,
+      "w": "Iron in haem binds oxygen reversibly in haemoglobin."
+    },
+    {
+      "q": "Which trace element is incorporated into thyroid hormones?",
+      "o": [
+        "Phosphorus",
+        "Sodium",
+        "Magnesium",
+        "Iodine"
+      ],
+      "a": 3,
+      "w": "Iodine is incorporated into T3 and T4."
+    },
+    {
+      "q": "Carbonic anhydrase is an example of an enzyme that uses which metal cofactor?",
+      "o": [
+        "Sodium",
+        "Zinc",
+        "Iodine",
+        "Chloride"
+      ],
+      "a": 1,
+      "w": "Carbonic anhydrase uses zinc at its catalytic centre."
+    },
+    {
+      "q": "Which statement about trace elements is most accurate?",
+      "o": [
+        "They are absent from healthy cells",
+        "They always occur as free metals",
+        "They may be essential despite being required in small amounts",
+        "Their biological importance can be ranked solely by mass"
+      ],
+      "a": 2,
+      "w": "Trace elements can have essential functions at enzyme active sites or within regulatory molecules."
+    },
+    {
+      "q": "Phosphorus in a cell membrane is most directly associated with which class of components?",
+      "o": [
+        "Phospholipids",
+        "Triacylglycerols only",
+        "Cellulose",
+        "Glycogen"
+      ],
+      "a": 0,
+      "w": "Phospholipids have phosphate-containing head groups and contribute to membrane structure."
+    },
+    {
+      "q": "A protein consists of amino acids but has no cysteine or methionine residues. Which statement is correct?",
+      "o": [
+        "It must be a carbohydrate",
+        "It must contain phosphorus",
+        "It cannot contain nitrogen",
+        "It can still be a protein without sulfur-containing residues"
+      ],
+      "a": 3,
+      "w": "A protein is identified by its amino-acid chain, not by the presence of sulfur."
+    },
+    {
+      "q": "A sample contains 200 mg of wet material, 40 mg dry material and 2 mg of an element. What percentage of its wet mass is that element?",
+      "o": [
+        "5%",
+        "1%",
+        "10%",
+        "2%"
+      ],
+      "a": 1,
+      "w": "2/200 × 100 = 1%. The dry mass is not the denominator in this question."
+    },
+    {
+      "q": "Using the sample in which dry mass is 40 mg and element mass is 2 mg, what percentage is the element on a dry-mass basis?",
+      "o": [
+        "1%",
+        "2%",
+        "5%",
+        "20%"
+      ],
+      "a": 2,
+      "w": "2/40 × 100 = 5%."
+    },
+    {
+      "q": "Two samples contain the same absolute mass of phosphorus, but the second contains more water. Which comparison is necessarily true?",
+      "o": [
+        "The second has a lower phosphorus percentage by wet mass if its dry mass is unchanged",
+        "The second has less total phosphorus",
+        "The second contains no phosphate",
+        "The phosphorus atoms in the second are lighter"
+      ],
+      "a": 0,
+      "w": "Adding water increases the wet-mass denominator without changing phosphorus content."
+    },
+    {
+      "q": "A molecule contains phosphate, sugar and nitrogenous bases. Which conclusion is best justified?",
+      "o": [
+        "It is necessarily ATP",
+        "It is necessarily a protein",
+        "It contains only carbon, hydrogen and oxygen",
+        "It has nucleotide-related components, but composition alone cannot establish its exact identity"
+      ],
+      "a": 3,
+      "w": "DNA, RNA and free nucleotides share these components; structural information is needed."
+    },
+    {
+      "q": "Which statement correctly distinguishes elemental content from chemical speciation?",
+      "o": [
+        "Total phosphorus is identical to free inorganic phosphate in every sample",
+        "Total iron may include iron bound to different molecules",
+        "Chemical form has no effect on biological function",
+        "An element's atomic number changes when it binds a protein"
+      ],
+      "a": 1,
+      "w": "Total elemental mass may be distributed between several molecular and ionic forms."
+    },
+    {
+      "q": "An expanding cell needs to synthesise new DNA. Which statement connects its chemical composition to this task?",
+      "o": [
+        "Only oxygen and hydrogen are required",
+        "DNA synthesis requires sulfur in every nucleotide",
+        "Nitrogen-containing bases and phosphate groups must be available along with sugars",
+        "Calcium replaces phosphorus in the DNA backbone"
+      ],
+      "a": 2,
+      "w": "The nucleotide precursors contain a sugar, nitrogenous base and phosphate; sulfur is not obligatory in standard DNA nucleotides."
+    },
+    {
+      "q": "Which elements were produced most abundantly during Big Bang nucleosynthesis?",
+      "o": [
         "Carbon and oxygen",
         "Hydrogen and helium",
         "Iron and nickel",
         "Sodium and potassium"
       ],
-      a: 1,
-      w: "The early universe produced mainly hydrogen and helium nuclei, with small amounts of lithium."
+      "a": 1,
+      "w": "The early universe produced mainly hydrogen and helium nuclei, plus small amounts of lithium."
     },
     {
-      q: "The formation of carbon nuclei through reactions inside stars is an example of:",
-      o: [
+      "q": "Carbon nuclei forming inside stars are an example of:",
+      "o": [
         "Chemical ionization",
         "Radioactive contamination",
         "Stellar nucleosynthesis",
         "Covalent bonding"
       ],
-      a: 2,
-      w: "Stellar nucleosynthesis produces new atomic nuclei through nuclear reactions."
+      "a": 2,
+      "w": "Stellar nucleosynthesis produces new nuclei through nuclear reactions."
     },
     {
-      q: "Carbon's ability to form long chains of carbon atoms is called:",
-      o: [
+      "q": "The ability of carbon to form chains of carbon atoms is called:",
+      "o": [
         "Catenation",
         "Ionization",
         "Hydration",
         "Radioactivity"
       ],
-      a: 0,
-      w: "Catenation allows carbon atoms to bond to one another, generating diverse molecular frameworks."
+      "a": 0,
+      "w": "Catenation permits atoms of the same element to bond to one another."
     },
     {
-      q: "Which property best explains why carbon is suitable as the backbone of large biomolecules?",
-      o: [
-        "Its inability to form multiple bonds",
-        "Its metallic character",
-        "Its lack of valence electrons",
-        "Its tetravalency and ability to form stable carbon-carbon bonds"
+      "q": "Which property best explains carbon's suitability as a biomolecular backbone?",
+      "o": [
+        "Inability to form multiple bonds",
+        "Metallic character",
+        "Absence of valence electrons",
+        "Tetravalency and stable carbon-carbon bonds"
       ],
-      a: 3,
-      w: "Carbon combines tetravalency with stable catenation and versatile covalent bonding."
+      "a": 3,
+      "w": "Carbon combines tetravalency with extensive stable catenation."
     },
     {
-      q: "Mercury may interfere with protein function through its interaction with:",
-      o: [
+      "q": "Mercury can interfere with protein function through interactions with:",
+      "o": [
         "Only phosphate ions",
-        "Sulfur-containing functional groups",
+        "Sulfur-containing groups",
         "Neutrons in carbon nuclei",
         "Only water molecules"
       ],
-      a: 1,
-      w: "Mercury can bind to sulfur-containing groups, including those in cysteine residues."
+      "a": 1,
+      "w": "Mercury can bind to sulfur-containing groups, including cysteine residues."
     },
     {
-      q: "Which statement about radioactive elements in biological systems is most accurate?",
-      o: [
-        "All living organisms are completely free of radioactive isotopes",
+      "q": "Which statement about radioactive isotopes in organisms is most accurate?",
+      "o": [
+        "Living organisms are entirely free of radioactive isotopes",
         "Radioactive decay changes only valence electrons",
-        "Some naturally occurring radioactive isotopes are present in living organisms",
+        "Naturally occurring radioactive isotopes are present in organisms",
         "All radioactive isotopes are essential nutrients"
       ],
-      a: 2,
-      w: "Naturally occurring isotopes such as potassium-40 are present in living organisms."
+      "a": 2,
+      "w": "Naturally occurring potassium-40 is present in living organisms."
     },
     {
-      q: "When comparing similar covalent bonds, smaller atomic size often favours:",
-      o: [
+      "q": "When comparing similar covalent bonds, smaller atomic size often favours:",
+      "o": [
         "Effective orbital overlap",
         "Mandatory electron transfer",
         "Loss of all nuclear protons",
         "Radioactive decay"
       ],
-      a: 0,
-      w: "Relatively small atoms often achieve effective overlap and form shorter, stronger comparable covalent bonds."
+      "a": 0,
+      "w": "Smaller atoms often achieve effective overlap and form shorter, stronger comparable covalent bonds."
     },
     {
-      q: "Which statement best summarizes the selection of elements for biological chemistry?",
-      o: [
+      "q": "Which statement best summarises biological elemental selection?",
+      "o": [
         "The heaviest elements are always preferred",
-        "Cosmic abundance is the only determining factor",
-        "Every element is equally useful in cells",
-        "Chemical versatility, stability, availability and regulated reactivity are important"
+        "Cosmic abundance alone determines selection",
+        "Every element is equally useful",
+        "Versatility, stability, availability and regulated reactivity matter"
       ],
-      a: 3,
-      w: "Biological suitability depends on several interacting chemical and environmental factors."
+      "a": 3,
+      "w": "Biological suitability depends on interacting chemical and environmental factors."
     }
   ]
 };
+
+
+
 
 
 // ============================================================
@@ -43988,8 +44281,6 @@ const CONTENT = {
  "hem:2": T_HEM_ERYTHROPOIESIS,
  "hem:3": T_HEM_LEUKOPOIESIS,
  "hem:4": T_HEM_THROMBOPOIESIS,
- "hem:5": T_HEM_ANTICOAGULANTS,
- "hem:6": T_HEM_PHLEBOTOMY,
  "hem:5": T_HEM_ANTICOAGULANTS,
  "hem:6": T_HEM_PHLEBOTOMY,
  "hem:7": T_HEM_STAINS,
