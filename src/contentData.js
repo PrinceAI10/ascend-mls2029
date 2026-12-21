@@ -23681,17 +23681,7 @@ Crucial insight: GPCRs dominate pharmacology because they are the body's most ve
  },
  {
  q: "A GPCR binds its ligand, but the signal has to be carried inside the cell. What does that job?",
- body:`The GPCR does not produce the intracellular signal itself - it activates a helper protein inside the cell. That helper is the G-protein, and
-
-My Socratic question: the GPCR is a receptor in the membrane. The effector - an enzyme or an ion channel - is also in the membrane or nearby. Why does the signal need to pass through a third protein in between?
-
-The answer is that the G-protein is the amplifier and the switch. When the GPCR binds its ligand, it changes shape and activates the G-protein. The activated G-protein then dissociates into subunits that can each interact with effectors. This allows a single receptor-ligand interaction to produce multiple downstream effects, and it allows the system to be turned off when the ligand leaves.
-
-The G-protein cycles through a clear sequence. In the resting state, the G-protein exists as a trimer of alpha, beta and gamma subunits, with the alpha subunit bound to GDP and inactive. Receptor activation begins when the ligand binds the GPCR, which changes shape and interacts with the G-protein. This triggers GDP-GTP exchange, in which the alpha subunit releases GDP and binds GTP - the activation step. The alpha subunit, now GTP-bound, then separates from the beta-gamma dimer in a process called subunit dissociation. Both the alpha subunit and the beta-gamma dimer can then interact with effector proteins such as enzymes or ion channels, producing the cellular signal, in what is called effector modulation. Finally, signal termination occurs when the alpha subunit's intrinsic GTPase activity hydrolyses GTP back to GDP, returning the system to the resting state.
-
-There are four main G-protein families. Gs stimulates adenylyl cyclase, increasing cAMP. Gi inhibits adenylyl cyclase, decreasing cAMP. Gq activates phospholipase C, producing IP3 and DAG. And G12/13 regulates Rho GTPases and cytoskeletal changes.
-
-Crucial insight: the G-protein is the molecular switch that links the receptor to the effector. It amplifies the signal (one receptor activates many G-proteins), it provides a point of regulation (the GTPase cycle), and it determines what kind of signal the receptor produces (Gs, Gi, Gq, etc.). Many drugs and toxins act on G-proteins directly - cholera toxin and pertussis toxin both disrupt G-protein function, which is how they cause disease.`
+ body:"A ligand-activated GPCR changes shape and activates an intracellular heterotrimeric G protein, which relays the signal to downstream effectors.\n\nMy Socratic question: the GPCR is a receptor in the membrane. The effector - an enzyme or an ion channel - is also in the membrane or nearby. Why does the signal need to pass through a third protein in between?\n\nThe answer is that the G-protein is the amplifier and the switch. When the GPCR binds its ligand, it changes shape and activates the G-protein. The activated G-protein then dissociates into subunits that can each interact with effectors. This allows a single receptor-ligand interaction to produce multiple downstream effects, and it allows the system to be turned off when the ligand leaves.\n\nThe G-protein cycles through a clear sequence. In the resting state, the G-protein exists as a trimer of alpha, beta and gamma subunits, with the alpha subunit bound to GDP and inactive. Receptor activation begins when the ligand binds the GPCR, which changes shape and interacts with the G-protein. This triggers GDP-GTP exchange, in which the alpha subunit releases GDP and binds GTP - the activation step. The alpha subunit, now GTP-bound, then separates from the beta-gamma dimer in a process called subunit dissociation. Both the alpha subunit and the beta-gamma dimer can then interact with effector proteins such as enzymes or ion channels, producing the cellular signal, in what is called effector modulation. Finally, signal termination occurs when the alpha subunit's intrinsic GTPase activity hydrolyses GTP back to GDP, returning the system to the resting state.\n\nThere are four main G-protein families. Gs stimulates adenylyl cyclase, increasing cAMP. Gi inhibits adenylyl cyclase, decreasing cAMP. Gq activates phospholipase C, producing IP3 and DAG. And G12/13 regulates Rho GTPases and cytoskeletal changes.\n\nCrucial insight: the G-protein is the molecular switch that links the receptor to the effector. It amplifies the signal (one receptor activates many G-proteins), it provides a point of regulation (the GTPase cycle), and it determines what kind of signal the receptor produces (Gs, Gi, Gq, etc.). Many drugs and toxins act on G-proteins directly - cholera toxin and pertussis toxin both disrupt G-protein function, which is how they cause disease.\n\nMy Socratic question: why can one activated adrenergic receptor increase cAMP while another lowers it, even though both are G-protein-coupled receptors?\n\nThe receptor subtype selects the G-protein pathway. Beta-adrenoceptors commonly couple to Gs, activating adenylyl cyclase and increasing cAMP. Alpha-2 adrenoceptors commonly couple to Gi/o, reducing adenylyl cyclase activity. Alpha-1 adrenoceptors commonly couple to Gq/11, activating phospholipase C. In the PLC pathway, hydrolysis of PIP2 generates IP3 and DAG. IP3 triggers calcium release from intracellular stores; DAG helps activate protein kinase C.\n\nCompare a beta receptor and an alpha-1 receptor: even if both cause a strong response, their principal intracellular messengers differ. For examination questions, follow receptor subtype → G protein → effector → messenger → response. Do not infer the physiological response from cAMP alone; the proteins present in each cell matter.\n\nCrucial insight: Gs, Gi/o and Gq/11 describe different coupling pathways; GTP hydrolysis is the switch-off mechanism for active G alpha. Receptor subtype and cell context determine the final effect."
  },
  {
  q: "The signal is inside the cell, but the response has to reach the whole cell. How does the message get amplified and spread?",
@@ -23863,7 +23853,7 @@ Crucial insight: signal transduction is the mechanism behind a huge proportion o
  { q: "BCR-ABL is a fusion protein that:", o: ["Has constitutive tyrosine kinase activity", "Has no kinase activity", "Is a receptor for insulin", "Is a G-protein"], a: 0, w: "BCR-ABL has constitutive tyrosine kinase activity, driving chronic myeloid leukaemia." },
  { q: "Imatinib (Gleevec) is used to treat CML because it:", o: ["Inhibits the BCR-ABL tyrosine kinase", "Activates RAS", "Blocks acetylcholine receptors", "Inhibits phosphodiesterase"], a: 0, w: "Imatinib inhibits the BCR-ABL kinase - one of the first targeted cancer therapies." },
  { q: "Myasthenia gravis is caused by:", o: ["Antibodies attacking the nicotinic acetylcholine receptor", "Overproduction of acetylcholine", "Excess calcium in the muscle", "Loss of the sodium-potassium pump"], a: 0, w: "Myasthenia gravis is an autoimmune disease in which antibodies attack the nicotinic acetylcholine receptor." },
- { q: "Cholera toxin causes disease by:", o: ["Modifying Gs so it cannot hydrolyse GTP, producing continuous cAMP signalling", "Blocking the receptor", "Destroying the G-protein", "Inhibiting adenylyl cyclase"], a: 0, w: "Cholera toxin locks Gs in the active state, producing continuous cAMP signalling and massive fluid secretion." },
+ {"q":"In a cellular signalling experiment, Gαs remains bound to GTP even after receptor stimulation stops. What response is predicted?","o":["Adenylate cyclase activity immediately stops","cAMP production may remain increased","Phospholipase C necessarily becomes inactive","The receptor is converted into a ligand-gated channel"],"a":1,"w":"Gαs-GTP activates adenylyl cyclase. Failure to hydrolyse GTP prevents normal termination and may sustain cAMP production."},
 
  // ===== Note 10: clinical applications (Q46-50) =====
  { q: "Beta-blockers (e.g. atenolol) work by:", o: ["Acting as antagonists at beta-adrenergic GPCRs", "Acting as agonists at beta-adrenergic receptors", "Blocking sodium channels", "Inhibiting phosphodiesterase"], a: 0, w: "Beta-blockers are antagonists at beta-adrenergic receptors, reducing heart rate and blood pressure." },
@@ -30266,15 +30256,7 @@ Crucial insight: collagen synthesis involves hydroxylation and glycosylation of 
  },
  {
  q: "Elastin gives the tissues their elasticity. How does its structure allow it to stretch and recoil?",
- body:`Elastin is the protein that gives the tissues their elasticity, the ability to stretch under tension and to recoil when the tension is released. It is found in the tissues that must stretch and return to their original shape: the lungs, the large arteries, the skin and the elastic ligaments. Its structure is very different from that of collagen, and the difference reflects its different function. Where collagen is a stiff, strong fibre, elastin is a flexible, rubbery network.
-
-My Socratic question: elastin must stretch and recoil millions of times without breaking, so what is special about its structure that allows this?
-
-The answer is that elastin is made of two kinds of regions: hydrophobic regions that are rich in non-polar amino acids, and cross-linking regions that are rich in lysine. The hydrophobic regions are responsible for the elasticity, because they tend to coil up in water, and when the protein is stretched, the hydrophobic regions are exposed to water, which is energetically unfavourable. The protein therefore recoils to bury the hydrophobic regions again, and this is the source of the elastic recoil. The cross-linking regions are responsible for the stability of the network, because they form covalent cross-links between the elastin molecules, called desmosine and isodesmosine, which are unique to elastin. The cross-links hold the network together and prevent it from being pulled apart when it is stretched.
-
-The elastin network is therefore a rubber-like material, and its properties are determined by the balance between the hydrophobic regions that provide the recoil and the cross-links that provide the stability. Elastin is synthesised in a similar way to collagen, with hydroxylation of some proline residues and cross-linking by lysyl oxidase, but it does not form a triple helix. Instead, the elastin molecules are secreted into the extracellular space, where they assemble into a network and are cross-linked. The synthesis of elastin is greatest in the developing tissues, and it declines with age, which is why the skin loses its elasticity and the arteries become stiffer as we get older. Defects in the elastin gene cause a condition called Williams syndrome, which is characterised by cardiovascular problems, including a narrowing of the aorta, and by a characteristic facial appearance and a friendly personality.
-
-Crucial insight: elastin gives the tissues their elasticity, and its structure is different from that of collagen. It is made of hydrophobic regions that coil up in water and provide the elastic recoil, and cross-linking regions that form covalent cross-links called desmosine and isodesmosine. The cross-links are formed by lysyl oxidase, and they hold the network together. Elastin synthesis declines with age, which is why the skin loses its elasticity and the arteries become stiffer. Defects in the elastin gene cause Williams syndrome, with cardiovascular and facial features.`
+ body:"Elastin is the protein that gives the tissues their elasticity, the ability to stretch under tension and to recoil when the tension is released. It is found in the tissues that must stretch and return to their original shape: the lungs, the large arteries, the skin and the elastic ligaments. Its structure is very different from that of collagen, and the difference reflects its different function. Where collagen is a stiff, strong fibre, elastin is a flexible, rubbery network.\n\nMy Socratic question: elastin must stretch and recoil millions of times without breaking, so what is special about its structure that allows this?\n\nThe answer is that elastin is made of two kinds of regions: hydrophobic regions that are rich in non-polar amino acids, and cross-linking regions that are rich in lysine. The hydrophobic regions are responsible for the elasticity, because they tend to coil up in water, and when the protein is stretched, the hydrophobic regions are exposed to water, which is energetically unfavourable. The protein therefore recoils to bury the hydrophobic regions again, and this is the source of the elastic recoil. The cross-linking regions are responsible for the stability of the network, because they form covalent cross-links between the elastin molecules, called desmosine and isodesmosine, which are unique to elastin. The cross-links hold the network together and prevent it from being pulled apart when it is stretched.\n\nThe elastin network is therefore a rubber-like material, and its properties are determined by the balance between the hydrophobic regions that provide the recoil and the cross-links that provide the stability. Elastin is synthesised in a similar way to collagen, with hydroxylation of some proline residues and cross-linking by lysyl oxidase, but it does not form a triple helix. Instead, the elastin molecules are secreted into the extracellular space, where they assemble into a network and are cross-linked. The synthesis of elastin is greatest in the developing tissues, and it declines with age, which is why the skin loses its elasticity and the arteries become stiffer as we get older. Williams syndrome usually results from a multigene deletion at chromosome 7q11.23 that includes ELN. The reduction in elastin contributes to arterial narrowing, including supravalvular aortic stenosis; other deleted genes contribute to the wider syndrome.\n\nCrucial insight: elastin gives the tissues their elasticity, and its structure is different from that of collagen. It is made of hydrophobic regions that coil up in water and provide the elastic recoil, and cross-linking regions that form covalent cross-links called desmosine and isodesmosine. The cross-links are formed by lysyl oxidase, and they hold the network together. Elastin synthesis declines with age, which is why the skin loses its elasticity and the arteries become stiffer. Loss of one ELN copy contributes particularly to the cardiovascular manifestations of the multigene deletion in Williams syndrome."
  },
  {
  q: "Keratin is the protein of skin, hair and nails. What makes it so tough, and why is it different from collagen and elastin?",
@@ -30302,15 +30284,7 @@ Crucial insight: the structural proteins are organised into complex assemblies i
  },
  {
  q: "Defects in the structural proteins cause a range of diseases. What are the main conditions, and what do they teach us?",
- body:`The structural proteins are essential for the integrity of the tissues, and defects in them cause a wide range of diseases. The diseases fall into several groups: the acquired conditions, such as scurvy, which are caused by a deficiency of a nutrient required for the synthesis of the proteins; the inherited conditions, such as Ehlers-Danlos syndrome and osteogenesis imperfecta, which are caused by mutations in the genes for the proteins; and the conditions caused by defects in the enzymes that modify the proteins, such as the copper deficiency that impairs lysyl oxidase. Each condition illustrates a different aspect of the biology of the structural proteins, and each has its own clinical features.
-
-My Socratic question: scurvy and Ehlers-Danlos syndrome both affect collagen, so how are they different?
-
-The answer is that scurvy is an acquired condition caused by a deficiency of vitamin C, which is required for the hydroxylation of proline and lysine in collagen, while Ehlers-Danlos syndrome is an inherited condition caused by mutations in the genes for collagen itself. In scurvy, the collagen is synthesised but is not hydroxylated properly, so the triple helix is unstable and the collagen is degraded inside the cell. The result is a deficiency of collagen in the tissues, which causes the skin to be fragile, the gums to bleed, the teeth to loosen, and the wounds to heal poorly. In Ehlers-Danlos syndrome, the collagen is synthesised and hydroxylated, but the mutation affects the structure of the collagen molecule or its assembly, so the collagen that is produced is abnormal. The result is a collagen that is weaker than normal, which causes the skin to be stretchy and fragile, the joints to be hypermobile, and the blood vessels to be prone to rupture. The two conditions therefore affect the same protein but at different points in its synthesis, and the clinical features reflect the different mechanisms.
-
-Other conditions illustrate other aspects of the biology. Osteogenesis imperfecta is caused by mutations in the genes for type I collagen, and it causes the bones to be brittle and to fracture easily. The condition illustrates the importance of collagen for the strength of the bone. Marfan syndrome is caused by mutations in the gene for fibrillin, a protein that is associated with elastin, and it causes the aorta to be weak and prone to rupture, the lens of the eye to be dislocated, and the limbs to be long and thin. The condition illustrates the importance of the elastic fibres for the integrity of the tissues. Williams syndrome is caused by a deletion of the elastin gene, and it causes a narrowing of the aorta and a characteristic facial appearance. Each condition teaches us something about the role of the structural proteins in the body, and the study of the conditions is the basis for the diagnosis and management of the patients.
-
-Crucial insight: defects in the structural proteins cause a range of diseases. Scurvy is an acquired condition caused by a deficiency of vitamin C, which impairs the hydroxylation of collagen and causes the tissues to fall apart. Ehlers-Danlos syndrome is an inherited condition caused by mutations in the collagen genes, which causes fragile skin, hypermobile joints and fragile blood vessels. Osteogenesis imperfecta is caused by mutations in type I collagen and causes brittle bones. Marfan syndrome is caused by mutations in fibrillin and causes a weak aorta and long limbs. Each condition teaches us something about the role of the structural proteins.`
+ body:"The structural proteins are essential for the integrity of the tissues, and defects in them cause a wide range of diseases. The diseases fall into several groups: the acquired conditions, such as scurvy, which are caused by a deficiency of a nutrient required for the synthesis of the proteins; the inherited conditions, such as Ehlers-Danlos syndrome and osteogenesis imperfecta, which are caused by mutations in the genes for the proteins; and the conditions caused by defects in the enzymes that modify the proteins, such as the copper deficiency that impairs lysyl oxidase. Each condition illustrates a different aspect of the biology of the structural proteins, and each has its own clinical features.\n\nMy Socratic question: scurvy and Ehlers-Danlos syndrome both affect collagen, so how are they different?\n\nThe answer is that scurvy is an acquired condition caused by a deficiency of vitamin C, which is required for the hydroxylation of proline and lysine in collagen, while Ehlers-Danlos syndrome is an inherited condition caused by mutations in the genes for collagen itself. In scurvy, the collagen is synthesised but is not hydroxylated properly, so the triple helix is unstable and the collagen is degraded inside the cell. The result is a deficiency of collagen in the tissues, which causes the skin to be fragile, the gums to bleed, the teeth to loosen, and the wounds to heal poorly. In Ehlers-Danlos syndrome, the collagen is synthesised and hydroxylated, but the mutation affects the structure of the collagen molecule or its assembly, so the collagen that is produced is abnormal. The result is a collagen that is weaker than normal, which causes the skin to be stretchy and fragile, the joints to be hypermobile, and the blood vessels to be prone to rupture. The two conditions therefore affect the same protein but at different points in its synthesis, and the clinical features reflect the different mechanisms.\n\nOther conditions illustrate other aspects of the biology. Osteogenesis imperfecta is caused by mutations in the genes for type I collagen, and it causes the bones to be brittle and to fracture easily. The condition illustrates the importance of collagen for the strength of the bone. Marfan syndrome is caused by mutations in the gene for fibrillin, a protein that is associated with elastin, and it causes the aorta to be weak and prone to rupture, the lens of the eye to be dislocated, and the limbs to be long and thin. The condition illustrates the importance of the elastic fibres for the integrity of the tissues. Williams syndrome is a 7q11.23 contiguous-gene deletion disorder. Loss of one copy of ELN contributes to arterial narrowing, while other deleted genes contribute to additional features. Each condition teaches us something about the role of the structural proteins in the body, and the study of the conditions is the basis for the diagnosis and management of the patients.\n\nCrucial insight: defects in the structural proteins cause a range of diseases. Scurvy is an acquired condition caused by a deficiency of vitamin C, which impairs the hydroxylation of collagen and causes the tissues to fall apart. Ehlers-Danlos syndrome is an inherited condition caused by mutations in the collagen genes, which causes fragile skin, hypermobile joints and fragile blood vessels. Osteogenesis imperfecta is caused by mutations in type I collagen and causes brittle bones. Marfan syndrome is caused by mutations in fibrillin and causes a weak aorta and long limbs. Each condition teaches us something about the role of the structural proteins."
  },
  {
  q: "The structural proteins are also important in medicine and industry. How are they used, and what is their clinical significance?",
@@ -30411,7 +30385,7 @@ This closes the study of the structural proteins. From here the course turns to 
  { q: "The elasticity of elastin is due to its:", o: ["Hydrophilic regions", "Charged regions", "Cross-links only", "Hydrophobic regions"], a: 3, w: "The elasticity is due to the hydrophobic regions that coil up in water." },
  { q: "The cross-links in elastin are called:", o: ["Desmosine and isodesmosine", "Disulphide bonds", "Hydrogen bonds", "Ionic bonds"], a: 0, w: "The cross-links in elastin are desmosine and isodesmosine." },
  { q: "The cross-links in elastin are formed by:", o: ["Prolyl hydroxylase", "Lysyl oxidase", "Collagenase", "Elastase"], a: 1, w: "Lysyl oxidase forms the cross-links in elastin." },
- { q: "Williams syndrome is caused by a defect in:", o: ["Collagen", "Fibrillin", "Elastin", "Keratin"], a: 2, w: "Williams syndrome is caused by a defect in the elastin gene." },
+ {"q":"Loss of which gene contributes particularly to the vascular phenotype in the multigene deletion known as Williams syndrome?","o":["COL1A1","ELN","FBN1","KRT14"],"a":1,"w":"The 7q11.23 deletion in Williams syndrome includes ELN and other genes. Loss of ELN reduces elastin and contributes to arterial abnormalities; Williams syndrome is not simply a single-gene elastin disorder."},
 
  // ===== Note 5: keratin (Q21-25) ===== grid: B A D C B
  { q: "Keratin is found in the skin, hair and:", o: ["Bone", "Nails", "Blood", "Cartilage"], a: 1, w: "Keratin is found in the skin, hair and nails." },
@@ -30432,7 +30406,7 @@ This closes the study of the structural proteins. From here the course turns to 
  { q: "The clinical features of Ehlers-Danlos syndrome include:", o: ["Fragile skin and hypermobile joints", "Brittle bones", "Blue sclera", "Long limbs"], a: 0, w: "Fragile skin and hypermobile joints are features of Ehlers-Danlos syndrome." },
  { q: "Osteogenesis imperfecta is caused by defects in:", o: ["Elastin", "Fibrillin", "Keratin", "Type I collagen"], a: 3, w: "Osteogenesis imperfecta is caused by defects in type I collagen." },
  { q: "Marfan syndrome is caused by defects in:", o: ["Collagen", "Fibrillin", "Elastin", "Keratin"], a: 1, w: "Marfan syndrome is caused by defects in fibrillin." },
- { q: "Williams syndrome is caused by a defect in:", o: ["Collagen", "Fibrillin", "Elastin", "Keratin"], a: 2, w: "Williams syndrome is caused by a defect in elastin." },
+ {"q":"A deletion including ELN reduces normal elastin synthesis. Which tissue property is most directly affected?","o":["Transport of oxygen by haemoglobin","Assembly of ribosomal RNA","Elastic recoil of large arteries","Hydrolysis of ATP by skeletal muscle myosin"],"a":2,"w":"Elastin enables elastic fibres to stretch and return toward their resting shape. ELN haploinsufficiency contributes to the vascular manifestations of Williams syndrome, which is a contiguous-gene deletion syndrome."},
 
  // ===== Note 8: medical uses (Q36-40) ===== grid: A D B C A
  { q: "Collagen is used in medicine because of its:", o: ["Biocompatibility", "Colour", "Taste", "Solubility"], a: 0, w: "Collagen is used because of its biocompatibility and strength." },
@@ -30445,7 +30419,7 @@ This closes the study of the structural proteins. From here the course turns to 
  { q: "The synthesis of collagen requires vitamin C for:", o: ["Cross-linking", "Hydroxylation", "Glycosylation", "Secretion"], a: 1, w: "Vitamin C is required for the hydroxylation of proline and lysine." },
  { q: "The synthesis of collagen also requires the trace element:", o: ["Zinc", "Selenium", "Copper", "Iodine"], a: 2, w: "Copper is required for the cross-linking of collagen." },
  { q: "A deficiency of copper impairs:", o: ["Hydroxylation", "Glycosylation", "Secretion", "Cross-linking"], a: 3, w: "A deficiency of copper impairs the cross-linking of collagen and elastin." },
- { q: "The symptoms of scurvy reflect the importance of collagen in:", o: ["Every tissue", "The brain only", "The kidneys only", "The liver only"], a: 0, w: "The symptoms of scurvy reflect the importance of collagen in every tissue." },
+ {"q":"A student is asked to explain bleeding gums and poor wound healing in scurvy. Which mechanism links the two findings?","o":["Reduced hydroxylation of collagen residues impairs connective tissue integrity","Increased cross-linking of elastin causes tissue rigidity","Increased formation of keratin weakens blood vessels","Defective synthesis of haem prevents fibroblast division"],"a":0,"w":"Vitamin C is required for normal hydroxylation during collagen synthesis. Deficiency weakens connective tissues, including structures supporting blood vessels and healing wounds."},
  { q: "The integration of collagen synthesis with other pathways explains why:", o: ["Collagen is abundant", "Different nutrient deficiencies can affect connective tissue", "Collagen is strong", "Collagen is insoluble"], a: 1, w: "The integration explains why different nutrient deficiencies can affect connective tissue." },
 
  // ===== Note 10: consolidation (Q46-50) ===== grid: D B A C D
@@ -32565,7 +32539,7 @@ This closes the study of Gram-positive cocci. From here the course continues wit
  // ===== Note 10: consolidation (Q46-50) ===== grid: B D A C B
  { q: "In the final test, the diagnosis is:", o: ["Tuberculosis", "Pneumonia with bacteraemia", "Bronchitis", "Asthma"], a: 1, w: "The diagnosis is pneumonia with bacteraemia." },
  { q: "The organism is identified as Streptococcus pneumoniae because it is:", o: ["Beta-haemolytic", "Gamma-haemolytic", "Coagulase-positive", "Alpha-haemolytic, optochin-sensitive and bile-soluble"], a: 3, w: "The organism is identified by alpha-haemolysis, optochin sensitivity, and bile solubility." },
- { q: "The most important virulence factor of Streptococcus pneumoniae is:", o: ["Capsule", "Flagellum", "Pilus", "Spore"], a: 0, w: "The capsule is the most important virulence factor." },
+ {"q":"Antibodies recognising the pneumococcal capsular polysaccharide bind to the organism. Which protective process do these antibodies and complement facilitate?","o":["Formation of bacterial endospores","Acquisition of a flagellum","Inhibition of host macrophage recognition","Opsonisation and phagocytic clearance"],"a":3,"w":"Capsule-directed antibodies cooperate with complement to promote recognition and clearance by phagocytes."},
  { q: "The capsule protects the organism from:", o: ["Antibiotics", "Heat", "Phagocytosis", "Acid"], a: 2, w: "The capsule protects the organism from phagocytosis." },
  { q: "Identification is important because it:", o: ["Increases cost", "Guides the choice of antibiotic", "Takes more time", "Has no clinical value"], a: 1, w: "Identification guides the choice of antibiotic." }
  ],
@@ -33256,7 +33230,7 @@ This closes the study of Clostridia. From here the course continues with other g
  // ===== Note 8: mechanisms of toxins (Q36-40) ===== grid: A B D C A
  { q: "Tetanospasmin and botulinum toxin both act on the nervous system, but they cause:", o: ["Opposite effects", "The same effect", "No effect", "Only sensory loss"], a: 0, w: "The two toxins cause opposite effects." },
  { q: "Tetanospasmin blocks the release of:", o: ["Inhibitory neurotransmitters", "Acetylcholine", "Dopamine", "Serotonin"], a: 1, w: "Tetanospasmin blocks release of inhibitory neurotransmitters." },
- { q: "Botulinum toxin blocks the release of:", o: ["Glycine", "GABA", "Serotonin", "Acetylcholine"], a: 3, w: "Botulinum toxin blocks release of acetylcholine." },
+ {"q":"Why does impaired acetylcholine release at a motor end plate cause flaccid weakness?","o":["The muscle fibre receives inadequate excitatory input","The motor neuron releases excess acetylcholine continuously","The muscle develops sustained contractures through excessive stimulation","The postsynaptic membrane becomes a source of acetylcholine"],"a":0,"w":"Reduced presynaptic acetylcholine release prevents normal neuromuscular transmission and reduces muscle activation."},
  { q: "Botulinum toxin is the most potent toxin known because it is active in:", o: ["Large amounts", "Moderate amounts", "Very small amounts", "Variable amounts"], a: 2, w: "Botulinum toxin is active in very small amounts." },
  { q: "Alpha toxin of Clostridium perfringens is a:", o: ["Lecithinase", "Neurotoxin", "Enterotoxin only", "Superantigen"], a: 0, w: "Alpha toxin is a lecithinase." },
 
@@ -35151,15 +35125,7 @@ Crucial insight: acute inflammation begins with vascular changes, including vaso
  },
  {
  q: "The leukocytes must move from the blood into the tissue. What are the steps of the leukocyte recruitment?",
- body:`Leukocytes are the white blood cells that defend the body against infection and injury, and they must move from the blood into the tissue to perform their function. This movement, called recruitment, occurs through several steps: margination, rolling, adhesion, transmigration, and chemotaxis. Each step has its own mechanism and molecules.
-
-My Socratic question: leukocytes must first slow down and then stop — so what molecules mediate rolling and adhesion?
-
-Rolling and adhesion are mediated by specific molecules on the surface of leukocytes and endothelial cells. Rolling is mediated by selectins, a family of adhesion molecules that bind carbohydrates — L-selectin is on the leukocyte, while E-selectin and P-selectin are on the endothelial cell. Selectin binding is weak and transient, so the leukocyte rolls along the endothelium, slowing down and making contact. Adhesion is mediated by integrins, a family of adhesion molecules that bind immunoglobulin-like molecules. Integrins on the leukocyte bind to ICAM-1 and VCAM-1 on the endothelial cell, and this binding is strong and stable, so the leukocyte adheres firmly and stops. Selectins and integrins are therefore the two families of adhesion molecules mediating rolling and adhesion.
-
-The other steps have their own mechanisms. Margination is the movement of leukocytes to the periphery of the vessel, occurring because of stasis, which slows blood flow and allows leukocytes to move out of the central stream. Transmigration, also called diapedesis, is the movement of leukocytes through the vessel wall, between endothelial cells and through the basement membrane. Chemotaxis is the movement of leukocytes toward the site of injury, occurring in response to chemical signals — chemoattractants such as complement component C5a, leukotriene B4, bacterial peptides, and cytokines. Leukocytes follow the gradient of chemoattractants and reach the site of injury, where they perform phagocytosis. The steps of recruitment are the sequence of events that brings leukocytes to the site of injury.
-
-Crucial insight: leukocyte recruitment occurs through margination, rolling, adhesion, transmigration, and chemotaxis. Margination is movement to the periphery of the vessel, rolling is mediated by selectins, adhesion is mediated by integrins, transmigration is movement through the vessel wall, and chemotaxis is movement toward the site of injury. Selectins and integrins mediate rolling and adhesion, and chemoattractants such as C5a and leukotriene B4 guide leukocytes to the injury site.`
+ body:"Leukocytes are the white blood cells that defend the body against infection and injury, and they must move from the blood into the tissue to perform their function. This movement, called recruitment, occurs through several steps: margination, rolling, adhesion, transmigration, and chemotaxis. Each step has its own mechanism and molecules.\n\nMy Socratic question: leukocytes must first slow down and then stop — so what molecules mediate rolling and adhesion?\n\nRolling and adhesion are mediated by specific molecules on the surface of leukocytes and endothelial cells. Rolling is mediated by selectins, a family of adhesion molecules that bind carbohydrates — L-selectin is on the leukocyte, while E-selectin and P-selectin are on the endothelial cell. Selectin binding is weak and transient, so the leukocyte rolls along the endothelium, slowing down and making contact. Adhesion is mediated by integrins, a family of adhesion molecules that bind immunoglobulin-like molecules. Integrins on the leukocyte bind to ICAM-1 and VCAM-1 on the endothelial cell, and this binding is strong and stable, so the leukocyte adheres firmly and stops. Selectins and integrins are therefore the two families of adhesion molecules mediating rolling and adhesion.\n\nThe other steps have their own mechanisms. Margination is the movement of leukocytes to the periphery of the vessel, occurring because of stasis, which slows blood flow and allows leukocytes to move out of the central stream. Transmigration, also called diapedesis, is the movement of leukocytes through the vessel wall, between endothelial cells and through the basement membrane. Chemotaxis is the movement of leukocytes toward the site of injury, occurring in response to chemical signals — chemoattractants such as complement component C5a, leukotriene B4, bacterial peptides, and cytokines. Leukocytes follow the gradient of chemoattractants and reach the site of injury, where they perform phagocytosis. The steps of recruitment are the sequence of events that brings leukocytes to the site of injury.\n\nCrucial insight: leukocyte recruitment occurs through margination, rolling, adhesion, transmigration, and chemotaxis. Margination is movement to the periphery of the vessel, rolling is mediated by selectins, adhesion is mediated by integrins, transmigration is movement through the vessel wall, and chemotaxis is movement toward the site of injury. Selectins and integrins mediate rolling and adhesion, and chemoattractants such as C5a and leukotriene B4 guide leukocytes to the injury site.\n\nMy Socratic question: neutrophils are seen rolling normally on a postcapillary venule, but they fail to stop and cannot enter the inflamed tissue. Which stage of recruitment is disturbed?\n\nRolling alone proves that initial contact can occur. Chemokines presented on the activated endothelium increase the affinity of leukocyte integrins. For example, the beta-2 integrins LFA-1 and Mac-1 interact with ICAM molecules to strengthen attachment. A defect in firm adhesion therefore leaves cells unable to arrest efficiently, even if selectin-dependent rolling is intact. The next step, passage across endothelial junctions, is facilitated by molecules including PECAM-1 (CD31). Chemotaxis is distinct: after leaving the vessel, the cell moves along a chemical gradient, such as C5a, LTB4 or CXCL8 (IL-8).\n\nExam application: distinguish four locations. Rolling and firm adhesion take place at the vessel surface. Diapedesis is passage across the vessel wall. Chemotaxis directs movement into tissue toward the source of the signal. A failure of one stage can therefore be recognised by observing the last stage that still occurs normally.\n\nCrucial insight: selectins slow the cell, chemokines activate integrins, integrin binding arrests it, junctional molecules help it cross, and a chemical gradient directs it to the inflammatory focus."
  },
  {
  q: "The leukocytes reach the site of the injury and perform the phagocytosis. What is the phagocytosis, and what are the steps?",
@@ -35175,15 +35141,7 @@ Crucial insight: phagocytosis is the process by which leukocytes engulf and dest
  },
  {
  q: "The inflammation is orchestrated by the chemical mediators. What are the mediators, and what does each do?",
- body:`Arachidonic acid metabolites are a family of mediators derived from arachidonic acid, a polyunsaturated fatty acid present in cell membranes. Arachidonic acid is released from the membrane by the enzyme phospholipase A2, and it is then metabolised by two main pathways: the cyclooxygenase pathway, which produces prostaglandins and thromboxanes, and the lipoxygenase pathway, which produces leukotrienes and lipoxins. These metabolites are central mediators of inflammation and are targets of many anti-inflammatory drugs.
-
-My Socratic question: the cyclooxygenase and lipoxygenase pathways both produce mediators — so what does each produce, and what does each product do?
-
-The two pathways produce different families of mediators with different functions. The cyclooxygenase pathway, also called the COX pathway, produces prostaglandins and thromboxanes. Prostaglandins, particularly prostaglandin E2, produce pain, fever, and vasodilation, and prostaglandin I2 produces vasodilation and inhibition of platelet aggregation. Thromboxane A2, produced by platelets, produces vasoconstriction and platelet aggregation. The lipoxygenase pathway, also called the LOX pathway, produces leukotrienes and lipoxins. Leukotriene B4 is a chemoattractant that attracts neutrophils, and leukotrienes C4, D4, and E4 produce increased permeability, bronchoconstriction, and vasoconstriction. Lipoxins are anti-inflammatory mediators that help resolve inflammation.
-
-Arachidonic acid metabolites are clinically important because they are targets of anti-inflammatory drugs. Aspirin and other NSAIDs inhibit cyclooxygenase, reducing production of prostaglandins and thromboxanes and producing anti-inflammatory, antipyretic, and analgesic effects. Corticosteroids inhibit phospholipase A2, reducing release of arachidonic acid and production of all the metabolites, making them potent anti-inflammatory agents. Specific lipoxygenase inhibitors are used in asthma treatment.
-
-Crucial insight: arachidonic acid metabolites are derived from arachidonic acid, released from cell membranes by phospholipase A2 and metabolised by the cyclooxygenase and lipoxygenase pathways. The cyclooxygenase pathway produces prostaglandins (pain, fever, vasodilation) and thromboxanes (vasoconstriction, platelet aggregation). The lipoxygenase pathway produces leukotrienes (increased permeability, chemotaxis, bronchoconstriction) and lipoxins (anti-inflammatory). These metabolites are targets of aspirin, NSAIDs, and corticosteroids.`
+ body:"Arachidonic acid metabolites are a family of mediators derived from arachidonic acid, a polyunsaturated fatty acid present in cell membranes. Arachidonic acid is released from the membrane by the enzyme phospholipase A2, and it is then metabolised by two main pathways: the cyclooxygenase pathway, which produces prostaglandins and thromboxanes, and the lipoxygenase pathway, which produces leukotrienes and lipoxins. These metabolites are central mediators of inflammation and are targets of many anti-inflammatory drugs.\n\nMy Socratic question: the cyclooxygenase and lipoxygenase pathways both produce mediators — so what does each produce, and what does each product do?\n\nThe two pathways produce different families of mediators with different functions. The cyclooxygenase pathway, also called the COX pathway, produces prostaglandins and thromboxanes. Prostaglandins, particularly prostaglandin E2, produce pain, fever, and vasodilation, and prostaglandin I2 produces vasodilation and inhibition of platelet aggregation. Thromboxane A2, produced by platelets, produces vasoconstriction and platelet aggregation. The lipoxygenase pathway, also called the LOX pathway, produces leukotrienes and lipoxins. Leukotriene B4 is a chemoattractant that attracts neutrophils, and leukotrienes C4, D4, and E4 produce increased permeability, bronchoconstriction, and vasoconstriction. Lipoxins are anti-inflammatory mediators that help resolve inflammation.\n\nArachidonic acid metabolites are clinically important because they are targets of anti-inflammatory drugs. Aspirin and other NSAIDs inhibit cyclooxygenase, reducing production of prostaglandins and thromboxanes and producing anti-inflammatory, antipyretic, and analgesic effects. Glucocorticoids act largely through intracellular glucocorticoid receptors to alter inflammatory gene expression; they can reduce arachidonic acid release and eicosanoid synthesis through pathways involving annexin A1 and changes in inflammatory enzyme expression. Their effects are broader than direct enzymatic COX inhibition. Specific lipoxygenase inhibitors are used in asthma treatment.\n\nCrucial insight: arachidonic acid metabolites are derived from arachidonic acid, released from cell membranes by phospholipase A2 and metabolised by the cyclooxygenase and lipoxygenase pathways. The cyclooxygenase pathway produces prostaglandins (pain, fever, vasodilation) and thromboxanes (vasoconstriction, platelet aggregation). The lipoxygenase pathway produces leukotrienes (increased permeability, chemotaxis, bronchoconstriction) and lipoxins (anti-inflammatory). These metabolites are targets of aspirin, NSAIDs, and corticosteroids.\n\nMy Socratic question: a student knows the COX and LOX pathways but cannot explain the swelling, fever and movement of neutrophils that occur together. Which other mediators complete the picture?\n\nStart with timing. Mast cells can release stored histamine promptly after activation. Histamine dilates small vessels and increases permeability, helping produce the fluid-rich swelling. Bradykinin is generated through the kinin system and contributes to pain as well as vascular changes. These are different from newly synthesised lipid mediators.\n\nComplement is activated through a cascade. C3a and C5a can promote mast cell degranulation; C5a strongly attracts neutrophils, whereas C3b coats microbes and improves phagocyte recognition. Do not interchange C3b and C5a in an examination: one is particularly important for marking a target for uptake, the other for drawing cells toward that target.\n\nCytokines coordinate the response. TNF and IL-1 activate endothelium and help increase the availability of adhesion molecules. IL-6 contributes to hepatic acute-phase protein synthesis. CXCL8 (IL-8) is a chemokine that promotes neutrophil recruitment. PGE2 contributes to pain sensitisation and fever. A single mediator may have multiple effects and several mediators can produce the same sign, so choose the one most specifically described by the question.\n\nApply the distinction: COX inhibition reduces prostaglandin production but does not directly switch off the complement cascade or block histamine receptors. Contrast the targets rather than assuming every inflammatory pathway stops simultaneously.\n\nCrucial insight: histamine helps initiate vascular changes; C5a and LTB4 guide neutrophils; C3b helps phagocytes recognise targets; TNF and IL-1 help activate endothelium; IL-6 supports the acute-phase response; PGE2 contributes to pain and fever."
  },
  {
  q: "The acute inflammation has the outcomes that depend on the cause and the severity. What are the outcomes, and what determines each?",
@@ -35267,9 +35225,9 @@ This closes the study of acute inflammation. From here the course continues with
  theory: [
  { q: "Define acute inflammation and explain its purpose and signs.", a: "Acute inflammation is the rapid response of vascularised tissue to injury, and its purpose is to remove the cause of injury, remove dead cells, and initiate repair. The response begins with vascular changes and cellular changes, orchestrated by chemical mediators. Acute inflammation has five cardinal signs: redness, heat, swelling, pain, and loss of function. Redness and heat are caused by vasodilation, which increases blood flow. Swelling is caused by increased vascular permeability, allowing fluid and proteins to leave the vessels. Pain is caused by chemical mediators, such as bradykinin and prostaglandins, which sensitise nerve endings. Loss of function is caused by the combination of pain and swelling." },
  { q: "Describe the vascular changes of acute inflammation and explain each.", a: "Acute inflammation begins with vascular changes, including vasodilation, increased vascular permeability, and stasis. Vasodilation is the dilation of arterioles, increasing blood flow to the injured area, producing redness and heat and delivering leukocytes and mediators. Increased permeability is the contraction of endothelial cells, opening gaps between them and allowing plasma proteins and fluid to leave the vessels, producing swelling and delivering antibodies and complement. Stasis is the slowing of blood flow, occurring because increased permeability causes loss of fluid, increasing blood viscosity, and it allows leukocytes to move to the periphery of the vessel. The vascular changes prepare the tissue for the cellular response." },
- { q: "Describe the steps of leukocyte recruitment and explain the molecules involved.", a: "Leukocyte recruitment occurs through margination, rolling, adhesion, transmigration, and chemotaxis. Margination is movement of leukocytes to the periphery of the vessel, occurring because of stasis. Rolling is mediated by selectins, adhesion molecules that bind carbohydrates, with weak and transient binding. Adhesion is mediated by integrins, which bind to ICAM-1 and VCAM-1 on the endothelial cell, with strong and stable binding. Transmigration is the movement of leukocytes through the vessel wall, between endothelial cells and through the basement membrane. Chemotaxis is movement toward the site of injury, occurring in response to chemoattractants, such as C5a, leukotriene B4, and bacterial peptides." },
+ { q: "Describe the steps of leukocyte recruitment and explain the molecules involved.", a: "Leukocyte recruitment occurs through margination, rolling, adhesion, transmigration, and chemotaxis. Margination is movement of leukocytes to the periphery of the vessel, occurring because of stasis. Rolling is mediated by selectins, adhesion molecules that bind carbohydrates, with weak and transient binding. Adhesion is mediated by integrins, which bind to ICAM-1 and VCAM-1 on the endothelial cell, with strong and stable binding. Transmigration is the movement of leukocytes through the vessel wall, between endothelial cells and through the basement membrane. Chemotaxis is movement toward the site of injury, occurring in response to chemoattractants, such as C5a, leukotriene B4, and bacterial peptides. Chemokines displayed on endothelium activate leukocyte integrins; LFA-1 and Mac-1 interact with ICAM molecules. PECAM-1 (CD31) helps transendothelial migration. LTB4, C5a and CXCL8 can direct neutrophil recruitment." },
  { q: "Describe phagocytosis and explain the role of opsonins.", a: "Phagocytosis is the process by which leukocytes engulf and destroy microorganisms and dead cells, with three main steps. Recognition and attachment is the step in which the leukocyte recognizes the microorganism through receptors, enhanced by opsonins — molecules that coat the microorganism and make it more recognizable, mainly antibodies (particularly IgG) and complement component C3b. Engulfment is the step in which the leukocyte extends pseudopods and forms the phagosome, which fuses with the lysosome to form the phagolysosome. Killing and degradation is the step in which the microorganism is destroyed by oxygen-dependent and oxygen-independent mechanisms and digested by enzymes." },
- { q: "Describe the chemical mediators of acute inflammation and explain the arachidonic acid metabolites.", a: "Arachidonic acid metabolites are derived from arachidonic acid, released from cell membranes by phospholipase A2 and metabolised by two main pathways. The cyclooxygenase pathway produces prostaglandins, particularly prostaglandin E2 (pain, fever, vasodilation), and thromboxane A2 (vasoconstriction, platelet aggregation). The lipoxygenase pathway produces leukotriene B4, a chemoattractant, and leukotrienes C4, D4, and E4 (increased permeability, bronchoconstriction, vasoconstriction), and lipoxins, anti-inflammatory mediators. These metabolites are targets of aspirin and NSAIDs, which inhibit cyclooxygenase, and corticosteroids, which inhibit phospholipase A2." },
+ { q: "Describe the chemical mediators of acute inflammation and explain the arachidonic acid metabolites.", a: "Arachidonic acid metabolites are derived from arachidonic acid, released from cell membranes by phospholipase A2 and metabolised by two main pathways. The cyclooxygenase pathway produces prostaglandins, particularly prostaglandin E2 (pain, fever, vasodilation), and thromboxane A2 (vasoconstriction, platelet aggregation). The lipoxygenase pathway produces leukotriene B4, a chemoattractant, and leukotrienes C4, D4, and E4 (increased permeability, bronchoconstriction, vasoconstriction), and lipoxins, anti-inflammatory mediators. These metabolites are targets of aspirin and NSAIDs, which inhibit cyclooxygenase, and glucocorticoids, which act through intracellular receptors to reduce inflammatory gene expression and eicosanoid production. Histamine contributes to vasodilation and permeability; bradykinin to pain and vascular effects; C3a and C5a to mast cell activation; C5a to chemotaxis; C3b to opsonisation; TNF and IL-1 to endothelial activation; IL-6 to the acute-phase response." },
  { q: "Describe the outcomes of acute inflammation and explain each.", a: "Acute inflammation has several outcomes, depending on cause, severity, site, and the tissue's ability to repair. Complete resolution is the outcome in which inflammation resolves fully and the tissue returns to normal, occurring when the injury is limited, the tissue can regenerate, and the response is effective. Healing by scarring occurs when the tissue cannot regenerate or the injury is extensive, resulting in replacement of tissue by fibrous tissue. Progression to chronic inflammation occurs when the cause cannot be removed or the response is prolonged, resulting in chronic inflammation with mononuclear cells and fibrosis. Abscess formation occurs when virulent microorganisms cause a collection of pus, which may require surgical drainage." },
  { q: "Describe the mechanisms that terminate acute inflammation.", a: "Termination of inflammation is an active process that resolves the response, involving several mechanisms. Removal of the cause removes the stimulus for inflammation. The switch from pro-inflammatory to anti-inflammatory mediators, including lipoxins and resolvins, reduces the response. Apoptosis of leukocytes removes the cells that produce the mediators, and phagocytosis of the apoptotic cells by macrophages prevents release of intracellular contents. Neural mechanisms reduce inflammation through the vagus nerve and other pathways. Termination is the active process that resolves inflammation and restores the tissue, and failure of termination leads to chronic inflammation." },
  { q: "Describe the systemic effects of acute inflammation.", a: "Acute inflammation can have systemic effects, including fever, the acute phase response, leukocytosis, and tachycardia. Fever is caused by pyrogens — exogenous microbial products and endogenous cytokines, such as interleukin-1 and tumour necrosis factor — which reset the hypothalamic thermostat via prostaglandins. The acute phase response is a change in plasma proteins, including an increase in C-reactive protein and fibrinogen and a decrease in albumin, produced by the liver. Leukocytosis is the increase in blood leukocytes, occurring in response to cytokines. Tachycardia is the increase in heart rate, occurring in response to fever and other changes." },
@@ -35348,9 +35306,14 @@ This closes the study of acute inflammation. From here the course continues with
  // ===== Note 10: consolidation (Q46-50) ===== grid: D A B C D
  { q: "In the final test, the diagnosis is:", o: ["Cellulitis", "Gangrene", "Ulcer", "Acute inflammation with abscess formation"], a: 3, w: "The diagnosis is acute inflammation with abscess formation." },
  { q: "The signs of acute inflammation include redness, warmth, swelling, and:", o: ["Pain", "Rash", "Jaundice", "Pallor"], a: 0, w: "The signs include pain." },
- { q: "Vasodilation produces redness and:", o: ["Swelling", "Warmth", "Pain", "Loss of function"], a: 1, w: "Vasodilation produces redness and warmth." },
+ {"q":"A tissue becomes red and warm, but little protein-rich fluid has accumulated yet. Which mechanism most directly explains the colour and temperature change?","o":["Arteriolar vasodilation increasing local blood flow","Neutrophil degranulation in the tissue","Loss of albumin through endothelial gaps","Lymphatic obstruction"],"a":0,"w":"Arteriolar dilation increases delivery of warm blood. Protein leakage is more directly associated with oedema, which may develop separately."},
  { q: "Increased permeability produces:", o: ["Redness", "Warmth", "Swelling", "Pain"], a: 2, w: "Increased permeability produces swelling." },
- { q: "The treatment includes antibiotics, drainage of the pus, and:", o: ["Surgery only", "Radiotherapy", "Chemotherapy", "Supportive care"], a: 3, w: "The treatment includes supportive care." }
+ { q: "The treatment includes antibiotics, drainage of the pus, and:", o: ["Surgery only", "Radiotherapy", "Chemotherapy", "Supportive care"], a: 3, w: "The treatment includes supportive care." },
+ {"q":"A neutrophil rolls along activated endothelium but does not achieve stable attachment. Which interaction is most directly defective?","o":["C3b binding to microbial surfaces","Selectin binding to carbohydrate ligands","Leukocyte beta-2 integrins binding endothelial ICAM molecules","PGE2 acting on the hypothalamus"],"a":2,"w":"Firm adhesion depends on activated leukocyte integrins binding endothelial ligands. Selectins mediate rolling, which remains intact in this example."},
+ {"q":"A leukocyte remains firmly attached to an endothelial cell but cannot pass efficiently through the endothelial junction. Which molecule is most closely associated with the next step?","o":["Haemoglobin","PECAM-1 (CD31)","C-reactive protein","Thromboxane synthase"],"a":1,"w":"PECAM-1 participates in transendothelial migration. It is different from the selectins involved in initial rolling."},
+ {"q":"A complement fragment deposited on a bacterium helps a neutrophil recognise and engulf it. Which is the most appropriate example?","o":["C5a","C3a","PGE2","C3b"],"a":3,"w":"C3b is a major complement opsonin. C5a attracts leukocytes and C3a participates in inflammatory activation."},
+ {"q":"An inflammatory response releases cytokines that stimulate the liver to synthesise acute-phase proteins. Which cytokine is particularly associated with this response?","o":["IL-6","IL-4","IL-2","IL-5"],"a":0,"w":"IL-6 is an important signal for hepatic acute-phase protein synthesis."},
+ {"q":"A COX inhibitor reduces PGE2 synthesis in a classroom model. Which inflammatory mechanism is not directly inhibited by this action?","o":["Prostaglandin formation through COX","PGE2-mediated pain sensitisation","Complement C5a-mediated neutrophil chemotaxis","PGE2 contribution to fever"],"a":2,"w":"COX inhibitors target prostaglandin generation. Complement is a separate pathway, so C5a-mediated chemotaxis is not directly blocked by COX inhibition."}
  ],
 };
 
@@ -36468,7 +36431,7 @@ This closes the study of the cell cycle and neoplasia. From here the course cont
  { q: "The malignant tumour is:", o: ["The localised growth", "The non-invasive growth", "The invasive and metastasising growth", "The well-differentiated growth"], a: 2, w: "The malignant tumour is the invasive and metastasising growth." },
  { q: "The benign tumour is usually:", o: ["Fast-growing", "Undifferentiated", "Invasive", "Slow-growing"], a: 3, w: "The benign tumour is usually slow-growing." },
  { q: "The malignant tumour is usually:", o: ["Slow-growing", "Fast-growing", "Non-invasive", "Non-metastasising"], a: 1, w: "The malignant tumour is usually fast-growing." },
- { q: "The benign tumour is usually:", o: ["Encapsulated", "Infiltrative", "Undifferentiated", "Metastasising"], a: 0, w: "The benign tumour is usually encapsulated." },
+ {"q":"A histology specimen shows a well-differentiated growth with no evidence of destructive local invasion. Which feature would be incompatible with a benign diagnosis?","o":["A sharply defined margin","Slow expansion of the mass","Confirmed metastasis to a distant organ","Compression of adjacent tissue"],"a":2,"w":"Metastasis is a defining behaviour of malignant neoplasms. Benign growths may compress nearby structures but do not metastasise."},
 
  // ===== Note 3: oncogenes and tumour suppressor genes (Q11-15) ===== grid: C B D A C
  { q: "The proto-oncogenes are normal genes that:", o: ["Inhibit cell division", "Promote cell division", "Repair DNA only", "Cause apoptosis only"], a: 1, w: "The proto-oncogenes promote cell division." },
@@ -36523,7 +36486,7 @@ This closes the study of the cell cycle and neoplasia. From here the course cont
  { q: "In the final test, the diagnosis is:", o: ["Pneumonia", "Tuberculosis", "Asthma", "Squamous cell carcinoma of the lung"], a: 3, w: "The diagnosis is squamous cell carcinoma of the lung." },
  { q: "Smoking causes chronic irritation and:", o: ["Genetic changes", "Infection", "Inflammation only", "Necrosis"], a: 0, w: "Smoking causes genetic changes." },
  { q: "The genetic changes include activation of oncogenes and inactivation of:", o: ["Proto-oncogenes", "Growth factors", "Tumour suppressor genes", "Receptors"], a: 2, w: "The genetic changes include inactivation of tumour suppressor genes." },
- { q: "Loss of p53 allows cells with damaged DNA to continue to:", o: ["Die", "Divide", "Differentiate", "Migrate"], a: 1, w: "Loss of p53 allows cells to continue to divide." },
+ {"q":"Following DNA damage, a normal cell increases expression of the cyclin-dependent kinase inhibitor p21. Which regulator helps initiate this checkpoint response?","o":["Cyclin B","p53","Haemoglobin","Elastin"],"a":1,"w":"p53 can induce p21, which inhibits cyclin-dependent kinase activity and helps arrest cell-cycle progression after DNA damage."},
  { q: "The treatment includes surgery, chemotherapy, radiotherapy, and:", o: ["Antibiotics", "Antivirals", "Antifungals", "Targeted therapy"], a: 3, w: "The treatment includes targeted therapy." }
  ],
 };
@@ -37151,7 +37114,7 @@ This closes the study of the lymphatic system. The course continues next with ot
     { q: "Lymph is formed from the:", o: ["Blood", "Plasma", "Tissue fluid", "Lymph"], a: 2, w: "Lymph is formed from tissue fluid." },
     { q: "Lymph from the intestine is milky because it contains:", o: ["Proteins", "Chylomicrons", "Electrolytes", "Cells"], a: 1, w: "Intestinal lymph contains chylomicrons." },
     { q: "Backflow of lymph is prevented by:", o: ["A pump", "Muscles", "Pressure", "Valves"], a: 3, w: "Backflow is prevented by valves." },
-    { q: "Lymph is propelled by skeletal muscle contraction, respiratory movements, and:", o: ["Contraction of the vessels", "Heart", "Arteries", "Veins"], a: 0, w: "Lymph is also propelled by vessel contraction." },
+    {"q":"During movement, compression of a collecting lymphatic vessel helps propel fluid. Which structural feature limits backward movement when the pressure falls?","o":["Capillary fenestrations","A muscular ventricular pump","A continuous arterial elastic lamina","One-way lymphatic valves"],"a":3,"w":"Collecting lymphatic vessels contain valves that limit reverse flow, allowing intermittent forces to move lymph toward the venous circulation."},
     { q: "Lymph enters the blood at the:", o: ["Aorta", "Vena cava", "Subclavian veins", "Pulmonary veins"], a: 2, w: "Lymph enters the blood at the subclavian veins." },
 
     // ===== Note 4: lymphatic organs (Q16-20) ===== grid: A D B C A
@@ -37177,7 +37140,7 @@ This closes the study of the lymphatic system. The course continues next with ot
 
     // ===== Note 7: integration (Q31-35) ===== grid: C A D B C
     { q: "The lymphatic system integrates with the cardiovascular system through:", o: ["Production of blood", "Filtration of blood", "Return of lymph to the blood", "Production of the heart"], a: 2, w: "The lymphatic system integrates through returning lymph to the blood." },
-    { q: "Lymph enters the blood at the:", o: ["Subclavian veins", "Aorta", "Vena cava", "Pulmonary veins"], a: 0, w: "Lymph enters the blood at the subclavian veins." },
+    {"q":"Lymph from both lower limbs normally enters the venous circulation through which major duct?","o":["Right lymphatic duct","Thoracic duct","Common hepatic duct","Cystic duct"],"a":1,"w":"The thoracic duct drains the lower body and most of the remaining regions into the left venous angle; the right lymphatic drainage serves the right upper quadrant."},
     { q: "This connection is essential for maintaining blood volume and:", o: ["Oxygen level", "Blood pressure only", "Temperature", "Fluid balance"], a: 3, w: "The connection is essential for fluid balance." },
     { q: "The lymphatic system integrates with the immune system as the site of:", o: ["Production of red cells", "Immune response", "Filtration of blood", "Production of platelets"], a: 1, w: "The lymphatic system is the site of immune response." },
     { q: "Lymphocytes are activated by antigens carried by the:", o: ["Blood", "Air", "Lymph", "Bile"], a: 2, w: "Lymphocytes are activated by antigens in the lymph." },
@@ -37191,9 +37154,9 @@ This closes the study of the lymphatic system. The course continues next with ot
 
     // ===== Note 9: consolidation (Q41-45) ===== grid: B C D A B
     { q: "The lymphatic system, which collects excess fluid and returns it to the blood, is the:", o: ["First circulatory system", "Second circulatory system", "Third circulatory system", "Only circulatory system"], a: 1, w: "The lymphatic system is the second circulatory system." },
-    { q: "Lymphatic capillaries are more permeable than blood capillaries because of wider gaps and:", o: ["Thicker walls", "Valves only", "Incomplete basement membrane", "Smooth muscle"], a: 2, w: "Lymphatic capillaries have an incomplete basement membrane." },
+    {"q":"When interstitial pressure exceeds the pressure inside an initial lymphatic capillary, how does fluid enter?","o":["Overlapping endothelial flaps open inward","The vessel forms a new arteriovenous shunt","An erythrocyte pump forces water across the wall","The capillary secretes plasma proteins into the tissue"],"a":0,"w":"Initial lymphatic endothelial cells overlap to create entry flaps. Suitable pressure gradients allow tissue fluid and macromolecules to enter."},
     { q: "Lymph nodes filter the lymph and initiate immune responses, with the cortex holding B cells and the paracortex the:", o: ["Plasma cells", "Macrophages", "Red cells", "T cells"], a: 3, w: "The paracortex holds T cells." },
-    { q: "The main function of the lymphatic system is the:", o: ["Return of excess fluid", "Production of red cells", "Production of platelets", "Transport of oxygen"], a: 0, w: "The main function is returning excess fluid." },
+    {"q":"After a lymphatic drainage pathway is obstructed, protein-rich fluid accumulates in the surrounding tissue. Which normal process has been impaired?","o":["Red-cell production in the marrow","Delivery of oxygen from haemoglobin","Return of interstitial fluid and proteins to blood","Glomerular filtration of the plasma"],"a":2,"w":"Lymphatic drainage returns excess tissue fluid and proteins to blood. Obstruction can lead to protein-rich oedema."},
     { q: "Lymphatic system disorders include lymphoedema, lymphangitis, lymphadenopathy, and:", o: ["Anaemia", "Lymphoma", "Jaundice", "Thrombosis"], a: 1, w: "Disorders also include lymphoma." },
 
     // ===== Note 10: consolidation final test (Q46-50) ===== grid: D A C B D
@@ -37414,7 +37377,7 @@ This closes the study of the immune system. The course continues next with other
 
     // ===== Note 9: consolidation (Q41-45) ===== grid: B C D A B
     { q: "The immune system's functions include defence, removal of damaged cells, destruction of abnormal cells, and maintenance of:", o: ["Infection", "Homeostasis", "Inflammation", "Allergy"], a: 1, w: "The immune system maintains homeostasis." },
-    { q: "Innate immunity includes physical barriers, chemical barriers, and:", o: ["Antibodies", "Memory cells", "Cellular defences", "T cells"], a: 2, w: "Innate immunity includes cellular defences." },
+    {"q":"A bacterium crosses an epithelial barrier and is engulfed shortly afterwards by a neutrophil. Which defence is acting?","o":["Antigen-specific antibody memory","Cellular innate immunity","Clonal expansion of memory B cells","Antibody synthesis by plasma cells"],"a":1,"w":"Neutrophil phagocytosis is an early cellular innate defence. Antibody-specific memory and B-cell expansion belong to adaptive immunity."},
     { q: "Adaptive immunity is mediated by lymphocytes, with humoral immunity mediated by antibodies and cell-mediated immunity mediated by:", o: ["B cells", "Macrophages", "Neutrophils", "T cells"], a: 3, w: "Cell-mediated immunity is mediated by T cells." },
     { q: "Antigen presentation involves MHC molecules, which present antigens to:", o: ["T cells", "B cells", "Macrophages", "Neutrophils"], a: 0, w: "MHC molecules present antigens to T cells." },
     { q: "The immune system can be defective, as in immunodeficiencies, or misdirected, as in:", o: ["Infections", "Autoimmune diseases", "Cancers", "Allergies only"], a: 1, w: "The immune system can be misdirected, as in autoimmune diseases." },
@@ -38102,7 +38065,7 @@ This closes the study of the digestive system. From here the course continues wi
 
     // ===== Note 8: liver and biliary system (Q36-40) ===== grid: A D B C A
     { q: "Bile is produced by the:", o: ["Liver", "Gallbladder", "Pancreas", "Stomach"], a: 0, w: "Bile is produced by the liver." },
-    { q: "Bile salts emulsify fats, which means they break large fat droplets into:", o: ["Amino acids", "Fatty acids", "Monoglycerides", "Small droplets"], a: 3, w: "Bile salts break large fat droplets into small droplets." },
+    {"q":"Pancreatic lipase is present in the small intestine, but emulsification is reduced. Which change most directly limits fat digestion?","o":["Lipase becomes a bile salt","Protein digestion produces fewer amino acids","The number of gastric glands falls","Less lipid surface is available to lipase"],"a":3,"w":"Emulsification produces smaller droplets and increases the lipid-water interface accessible to lipase; bile salts themselves do not hydrolyse triglycerides."},
     { q: "Bile pigments, particularly bilirubin, are waste products of:", o: ["Protein metabolism", "Haemoglobin breakdown", "Fat metabolism", "Carbohydrate metabolism"], a: 1, w: "Bile pigments are waste products of haemoglobin breakdown." },
     { q: "The gallbladder stores and concentrates bile, and it releases it in response to:", o: ["Gastrin", "Secretin", "Cholecystokinin", "Motilin"], a: 2, w: "The gallbladder releases bile in response to cholecystokinin." },
     { q: "The liver also performs metabolic functions, including the storage of glycogen, the synthesis of proteins and:", o: ["Detoxification", "Respiration", "Circulation", "Excretion"], a: 0, w: "The liver performs detoxification as well." },
@@ -38299,7 +38262,7 @@ This closes the study of the estimation of plasma glucose. From here the course 
     { q: "Hyperglycaemia is an increase in glucose above the normal range, and the most common cause is:", o: ["Diabetes mellitus", "Hypoglycaemia", "Anaemia", "Jaundice"], a: 0, w: "The most common cause of hyperglycaemia is diabetes mellitus." },
     { q: "Physiological causes of hyperglycaemia include stress, exercise, pregnancy and the:", o: ["Fasting", "Infection only", "Trauma only", "Postprandial state"], a: 3, w: "The postprandial state causes hyperglycaemia." },
     { q: "Pathological causes of hyperglycaemia include diabetes, endocrine disorders and:", o: ["Gastritis", "Pancreatitis", "Hepatitis", "Nephritis"], a: 1, w: "Pancreatitis causes hyperglycaemia." },
-    { q: "Hypoglycaemia causes confusion, seizures and:", o: ["Rash", "Jaundice", "Coma", "Anaemia"], a: 2, w: "Hypoglycaemia causes coma." },
+    {"q":"In an ideal linear glucose assay, the blank-corrected absorbance of a standard of 8 mmol/L is 0.60 and the sample absorbance is 0.30. What is the sample concentration?","o":["4 mmol/L","8 mmol/L","12 mmol/L","16 mmol/L"],"a":0,"w":"With proportional response under identical conditions, concentration = (0.30/0.60) × 8 = 4 mmol/L. This is an assay calculation, not a clinical diagnosis."},
     { q: "Causes of hypoglycaemia include overdose of insulin, prolonged fasting and:", o: ["Insulinoma", "Diabetes mellitus", "Cushing syndrome", "Phaeochromocytoma"], a: 0, w: "Insulinoma causes hypoglycaemia." },
 
     // ===== Note 5: tests for diabetes (Q21-25) ===== grid: B C D A B
@@ -38779,7 +38742,7 @@ This closes the study of order of draw. The course continues next with other bio
     // ===== Note 9: consolidation (Q41-45) ===== grid: B C D A B
     { q: "Order of draw is the fixed sequence that prevents carryover of an additive from one tube to the:", o: ["Patient", "Next tube", "Needle only", "Holder only"], a: 1, w: "Order of draw prevents carryover to the next tube." },
     { q: "The sequence is blood culture bottles first, then citrate, serum, heparin, EDTA, and:", o: ["Serum tube", "Citrate tube", "Fluoride oxalate tube last", "EDTA tube last"], a: 2, w: "The fluoride oxalate tube is last." },
-    { q: "Carryover of EDTA affects coagulation tests and:", o: ["Haematology tests", "Serology tests", "Microbiology tests", "Chemistry tests"], a: 3, w: "EDTA carryover affects chemistry tests." },
+    {"q":"A teaching example shows a serum chemistry specimen contaminated by potassium EDTA. Which pattern can this contamination create?","o":["Low potassium and high calcium","High potassium and low calcium","High sodium with unchanged divalent ions","Low potassium and high magnesium"],"a":1,"w":"Potassium EDTA introduces potassium and chelates calcium, creating misleading results. In practice this pattern requires investigation rather than assuming contamination."},
     { q: "Other requirements include correct filling, mixing, the correct tube for the test, and:", o: ["Other factors", "Diagnosis", "Treatment", "Prognosis"], a: 0, w: "Other factors are part of the requirements." },
     { q: "Order of draw matters in clinical practice because errors can lead to misdiagnosis, inappropriate treatment, delay, and:", o: ["Cost reduction", "Harm to the patient", "Speed", "Automation"], a: 1, w: "Errors can lead to harm to the patient." },
 
@@ -39490,7 +39453,7 @@ This closes the study of the dilution of solutions. From here the course continu
  { q: "The formula is the C1 times the V1 equals the C2 times the V2, and the ratio of the one to the ten corresponds to the factor of the:", o: ["One", "Five", "Nine", "Ten"], a: 3, w: "The ratio of one to ten corresponds to the factor of ten." },
  { q: "The preparation requires the volumetric flask and the:", o: ["Beaker", "Graduated cylinder", "Pipette", "Test tube"], a: 2, w: "The preparation requires the pipette as well." },
  { q: "The standard is prepared by the dilution of the stock, and the range is chosen to bracket the:", o: ["Samples", "Reagents", "Buffers", "Standards"], a: 0, w: "The range of the standards brackets the samples." },
- { q: "The control of the dilution error requires the calibration of the glassware, the standardisation of the technique and the:", o: ["Speed", "Documentation", "Automation", "Cost reduction"], a: 1, w: "The control requires the documentation as well." },
+ {"q":"An analytical sample is diluted from 2 mL to 10 mL and then an aliquot is separately diluted from 1 mL to 4 mL. What is the overall dilution factor?","o":["9","5","4","20"],"a":3,"w":"The first dilution factor is 10/2 = 5. The second is 4/1 = 4. Successive dilution factors multiply: 5 × 4 = 20."},
 
  // ===== Note 10: consolidation final test (Q46-50) ===== grid: D A C B D
  { q: "In the final test, the volume of the stock required is:", o: ["50 millilitres", "10 millilitres", "15 millilitres", "25 millilitres"], a: 3, w: "The volume of the stock required is the 25 millilitres." },
@@ -41878,7 +41841,451 @@ Carry turbidity logging, generation time calculation, and medium selection by or
 };
 
 /* Registry: add each built topic here. */
+const T_BC1_ELEMENTAL_COMPOSITION = {
+ "courseId": "bc1",
+ "topicIndex": 0,
+ "title": "Elemental Composition of a Cell",
+ "minutes": 25,
+ "note": [
+  {
+   "q": "If every cell looks different, what is every cell actually made of?",
+   "body": "Imagine weighing a cell, then carefully removing all its water. You would be left with its dry material: membranes, proteins, nucleic acids, carbohydrates and dissolved salts. The living cell is not made of special 'living elements'. It is made of the same chemical elements as the nonliving world, arranged into a working system.\n\nMy Socratic question: why is knowing the elemental composition of a cell useful if a list of atoms alone cannot tell you how the cell works?\n\nAn element is a substance whose atoms share the same atomic number. An atom is one unit of an element. A compound contains at least two elements chemically combined; glucose, for example, contains carbon, hydrogen and oxygen. A mixture, such as a sample of cytoplasm, contains multiple substances. The distinction matters: the carbon in glucose is not a tiny piece of coal, and sodium ions dissolved in cytoplasm are not metallic sodium.\n\nThink at four scales: element → molecule or ion → cellular structure → biological function. The phosphorus in a phosphate group can become part of a phospholipid, which becomes part of a membrane. The element has not changed identity; its chemical surroundings determine its role.\n\nCrucial insight: the elemental inventory tells us what can be built, but chemical organisation determines what that material can do."
+  },
+  {
+   "q": "Why are carbon, hydrogen, oxygen and nitrogen especially abundant?",
+   "body": "The first group to remember is CHON: carbon, hydrogen, oxygen and nitrogen. These are the dominant elements of human living matter. Adding phosphorus and sulfur gives CHONPS, the six elements especially important in biological macromolecules.\n\nMy Socratic question: if oxygen accounts for a large fraction of human body mass, does that mean the body is made mostly of oxygen gas?\n\nNo. Much of that oxygen is chemically combined in water and other compounds. A representative human-body estimate by mass is oxygen about 65%, carbon 18%, hydrogen 10% and nitrogen 3%. Together they account for about 96%. These are illustrative whole-body values, not a universal composition of each individual cell. Muscle, fat, erythrocytes and bacteria differ, and wet mass differs from dry mass.\n\nWorked example: in an illustrative 50 g sample with the same percentages, oxygen contributes 32.5 g, carbon 9 g, hydrogen 5 g and nitrogen 1.5 g. The remainder is 2 g. A percentage is a proportion by mass, not the number of atoms.\n\nCrucial insight: when asked for abundance, identify whether the question refers to mass, atom count, dry mass or a particular tissue before choosing an answer."
+  },
+  {
+   "q": "Carbon is everywhere in biomolecules. What makes it such an effective building block?",
+   "body": "A skeleton of carbon atoms occurs in most organic biomolecules. Carbon can form four covalent bonds and link to other carbon atoms, producing chains, branches and rings. Oxygen, nitrogen, phosphorus and sulfur can then be incorporated into these frameworks to provide different chemical behaviours.\n\nMy Socratic question: glucose and many lipids both contain carbon, hydrogen and oxygen, yet glucose mixes readily with water while common storage fats do not. Why is their elemental list not enough to predict solubility?\n\nThe atoms are arranged differently. Glucose has many hydroxyl groups that interact with water. Triacylglycerols contain long hydrocarbon regions and are comparatively hydrophobic. This distinction is a structure–function relationship, not a different set of basic elements.\n\nCarbon also participates in carbon dioxide and bicarbonate, which are inorganic substances. Not every carbon-containing compound is organic. Carbon skeletons support structural molecules, fuel molecules and molecules that store information.\n\nCrucial insight: carbon provides a versatile framework; the functional groups and geometry attached to that framework establish much of the molecule's biological chemistry."
+  },
+  {
+   "q": "Why do cells contain so much hydrogen and oxygen?",
+   "body": "Hydrogen and oxygen occur together in water and in many organic compounds. Water surrounds cellular components and participates directly in reactions. Large quantities of water help explain why oxygen contributes so much to the wet mass of a cell.\n\nMy Socratic question: if water is H₂O, why does oxygen make up a much greater percentage of its mass than hydrogen even though there are twice as many hydrogen atoms?\n\nUse approximate relative atomic masses: H = 1 and O = 16. A water molecule has a formula mass of 2(1) + 16 = 18. Oxygen therefore contributes 16/18 × 100 ≈ 88.9% of its mass, and hydrogen contributes 2/18 × 100 ≈ 11.1%. Atom count and mass fraction are not interchangeable.\n\nHydrogen is also present in hydroxyl groups and hydrocarbons. The concentration of hydrogen ions is related to acidity. Oxygen occurs in water, carbonyl groups and many other molecules; molecular oxygen also accepts electrons at the end of aerobic mitochondrial respiration.\n\nCrucial insight: a cell's elemental composition reflects both its water content and its dissolved and structural molecules; it does not imply that the elements are present uncombined."
+  },
+  {
+   "q": "What makes nitrogen, phosphorus and sulfur indispensable?",
+   "body": "Nitrogen is part of the amino groups in amino acids and of the bases in DNA and RNA. A cell that builds new proteins and genetic material must therefore have access to nitrogen-containing precursors.\n\nMy Socratic question: a molecule contains a sugar and a nitrogenous base, but no phosphate. Is it a nucleotide?\n\nIt is a nucleoside. A nucleotide has at least one phosphate group in addition to the sugar and base. Phosphorus is found in the phosphate-containing backbone of DNA and RNA, ATP and many membrane lipids. ATP transfers usable free energy between reactions; phosphate groups are also used in regulatory phosphorylation.\n\nSulfur occurs in cysteine and methionine. Some cysteine residues form disulfide bonds that stabilise proteins. Sulfur is also present in certain coenzymes and iron–sulfur centres. Not every amino acid contains sulfur, and not every protein has a disulfide bond.\n\nCrucial insight: nitrogen connects chemistry to protein and genetic information; phosphorus connects chemistry to nucleotides, energy coupling and membranes; sulfur contributes to particular proteins and cofactors."
+  },
+  {
+   "q": "Why does the cell need ions such as sodium, potassium, calcium and chloride?",
+   "body": "Some elements perform their cellular roles chiefly in ionic form. Sodium, potassium, calcium and chloride are familiar examples. In many animal cells, potassium is relatively concentrated inside, while sodium is relatively concentrated outside. Membranes and transport proteins maintain these gradients.\n\nMy Socratic question: why is the same sodium element useful in a cell even though pure sodium metal reacts vigorously with water?\n\nSodium in physiological fluids is Na⁺, not elemental metal. Its electrons, charge and chemical behaviour differ from metallic sodium. Potassium occurs as K⁺, chloride as Cl⁻ and calcium as Ca²⁺. The charges matter because moving ions across a membrane can create an electrical potential, and the distribution of dissolved particles influences water movement.\n\nCalcium also participates in signalling and contraction. Cytosolic free calcium is regulated tightly; a transient rise can relay a message. Magnesium is a cofactor in many enzyme reactions, and cellular ATP commonly functions as a magnesium-associated complex.\n\nCrucial insight: an ion's chemical form, charge, concentration and location are as important as the name of its element."
+  },
+  {
+   "q": "If trace elements are found in tiny amounts, why are they still essential?",
+   "body": "Not all essential elements are needed in large quantities. Trace elements can form the crucial working part of a protein or regulatory molecule, so their function is not proportional to their total mass.\n\nMy Socratic question: a tiny fraction of an erythrocyte's material is iron. Why does the cell's oxygen transport depend so strongly on that small fraction?\n\nIron is the metal at the centre of haem, the oxygen-binding group in haemoglobin. Iron also occurs in electron transfer proteins. Zinc is a cofactor for enzymes such as carbonic anhydrase, and some proteins use zinc to stabilise their structure. Iodine is incorporated into thyroid hormones. Copper, manganese and selenium participate in particular enzyme systems.\n\nBe careful with terminology. A trace element is required in small quantities; it is not a synonym for an unimportant element. Essentiality also does not mean that unlimited amounts are beneficial. The body's use of each element depends on regulated chemical forms and biological context.\n\nCrucial insight: a small elemental contribution can have an outsized function when it lies at an active site, binding site or regulatory centre."
+  },
+  {
+   "q": "How can we predict the elemental composition of the major classes of biomolecules?",
+   "body": "Start by asking what subunits make up the molecule. Carbohydrates usually contain carbon, hydrogen and oxygen. Glucose is C₆H₁₂O₆. Many simple sugars have a hydrogen-to-oxygen ratio of approximately 2:1, but this is not a defining rule for every carbohydrate.\n\nMy Socratic question: why can phosphorus be present in the cell membrane even though ordinary storage lipids are mainly carbon, hydrogen and oxygen?\n\nMembranes contain phospholipids with phosphate-containing head groups. Some lipid species also contain nitrogen or other elements, so 'lipid = CHO only' is an oversimplification. Proteins generally contain carbon, hydrogen, oxygen and nitrogen; sulfur is present when sulfur-containing residues occur. Nucleic acids contain carbon, hydrogen, oxygen, nitrogen and phosphorus because every nucleotide includes a sugar, a nitrogenous base and phosphate.\n\nNow classify from structure rather than memorising lists. A molecule consisting of linked amino acids is a protein even if it has no sulfur. A molecule built of nucleotides is a nucleic acid even though its individual subunits also contain carbon and hydrogen.\n\nCrucial insight: elemental composition is a useful clue to molecular identity, but the arrangement of atoms and subunits is the defining feature."
+  },
+  {
+   "q": "Why should a laboratory scientist distinguish wet mass, dry mass and chemical form?",
+   "body": "Suppose two samples contain the same 20 mg of dry cellular material. One has 80 mg of water, the other has 180 mg. Their wet masses are 100 mg and 200 mg, while their dry masses are identical.\n\nMy Socratic question: if each sample contains 2 mg of phosphorus, does the second sample contain less phosphorus simply because phosphorus forms a smaller percentage of its wet mass?\n\nBy wet mass, the figures are 2/100 × 100 = 2% and 2/200 × 100 = 1%. By dry mass, both contain 2/20 × 100 = 10%. The absolute phosphorus content is the same. The denominator changed, not the phosphorus mass.\n\nElemental composition and concentration of a particular chemical species are also different measurements. Total phosphorus, for instance, is not identical to the concentration of inorganic phosphate in a sample. Similarly, the total amount of iron is not the same measurement as the amount of iron bound to a specific protein.\n\nCrucial insight: always record what was measured, in which chemical form, and relative to which mass or volume before comparing samples."
+  },
+  {
+   "q": "Consolidation and your final test: can you connect the elements to cellular function?",
+   "body": "You now have a way to reconstruct the cell's chemical inventory rather than memorise six letters in isolation.\n\nMy Socratic question: a student says that the most abundant element must be the most important, all carbon compounds are organic, and all phosphorus inside a cell is ATP. Which statements survive a careful examination?\n\nNone. Abundance does not determine importance: iron and zinc illustrate why. Carbon dioxide is inorganic. ATP is only one of several phosphorus-containing cellular substances, alongside nucleic acids, phospholipids and inorganic phosphate.\n\nApply the same reasoning to a hypothetical cell preparing to divide. It needs carbon frameworks, amino acids containing nitrogen for new proteins, nitrogenous bases and phosphate for new nucleic acids, membrane lipids, an aqueous environment and regulated ions. A shortage of any essential component can affect a specific part of this process, even if other components are plentiful.\n\nYour final test. A 200 mg cell sample contains 150 mg water and 50 mg dry matter. It contains 5 mg of an element. Calculate its percentage on wet and dry bases. Next, explain why a phosphate signal cannot establish that the molecule is ATP. Finally, name the element in haem that participates in oxygen binding.\n\nMy answers. The wet percentage is 5/200 × 100 = 2.5%; the dry percentage is 5/50 × 100 = 10%. Phosphate also occurs in nucleic acids and phospholipids, so it does not identify ATP alone. Iron is the metal in haem.\n\nCrucial insight: CHONPS gives you a map; chemical form, localisation, molecular structure and function turn that map into understanding. Next, atomic structure explains why elements behave the way they do."
+  }
+ ],
+ "theory": [
+  {
+   "q": "Distinguish an element, atom, compound and mixture, using cellular examples.",
+   "a": "An element is a substance whose atoms have the same proton number; an atom is one unit of an element. A compound is composed of two or more elements chemically combined, such as H₂O. A mixture contains multiple substances that retain their identities, as in cytoplasm."
+  },
+  {
+   "q": "State the six elements especially important in biological macromolecules and explain why CHON contribute so much mass.",
+   "a": "Carbon, hydrogen, oxygen, nitrogen, phosphorus and sulfur (CHONPS). Water and major organic biomolecules contribute abundant oxygen and hydrogen; carbon forms organic frameworks and nitrogen occurs in proteins and nucleic acids. Exact abundances depend on tissue and measurement basis."
+  },
+  {
+   "q": "Explain why carbon is a suitable framework for biomolecules.",
+   "a": "Carbon forms four covalent bonds and can bond to itself, forming long chains, branches and rings. Functional groups attached to those frameworks determine properties such as polarity and reactivity."
+  },
+  {
+   "q": "Calculate the percentage of oxygen by mass in H₂O, taking H = 1 and O = 16.",
+   "a": "Formula mass = 2(1) + 16 = 18. Oxygen fraction = 16/18; percentage is approximately 88.9%. Hydrogen forms approximately 11.1%."
+  },
+  {
+   "q": "Compare the typical elemental composition of carbohydrates, proteins, nucleic acids and phospholipids.",
+   "a": "Carbohydrates usually contain C, H and O. Proteins contain C, H, O and N, often S. Nucleic acids contain C, H, O, N and P. Phospholipids contain P in the head group as well as the organic framework; some contain N."
+  },
+  {
+   "q": "Explain the specific roles of phosphorus and sulfur in biomolecules.",
+   "a": "Phosphorus participates in nucleic-acid backbones, ATP, phospholipids and phosphorylation. Sulfur is present in cysteine and methionine, particular cofactors and some protein-stabilising disulfide bonds."
+  },
+  {
+   "q": "Distinguish physiological sodium ions from elemental sodium and explain why ion gradients matter.",
+   "a": "Na⁺ is the charged species found in biological fluids, not sodium metal. Gradients of Na⁺, K⁺ and other ions contribute to membrane potentials, solute transport and water distribution."
+  },
+  {
+   "q": "Define trace elements and give three examples with their biological functions.",
+   "a": "Trace elements are required in small amounts. Iron is found in haem; zinc supports certain enzymes and protein structures; iodine occurs in thyroid hormones."
+  },
+  {
+   "q": "A sample has wet mass 250 mg, dry mass 50 mg and contains 4 mg phosphorus. Calculate phosphorus percentage on both bases.",
+   "a": "Wet mass: 4/250 × 100 = 1.6%. Dry mass: 4/50 × 100 = 8%. The different percentages arise from the different denominators."
+  },
+  {
+   "q": "Explain why detecting a particular element alone is insufficient to identify a biomolecule.",
+   "a": "Many compounds share an element: for example, phosphorus occurs in nucleic acids, phospholipids and ATP. Molecular structure and chemical form are needed to distinguish them."
+  }
+ ],
+ "videos": [
+  {
+   "channel": "YouTube search",
+   "title": "Elements and compounds in living organisms",
+   "note": "Search for a visual chemistry introduction covering elements, atoms and compounds.",
+   "url": "https://www.youtube.com/results?search_query=elements+and+compounds+in+living+organisms"
+  },
+  {
+   "channel": "YouTube search",
+   "title": "CHONPS and biological macromolecules",
+   "note": "Find an illustrated overview linking major elements to biomolecule classes.",
+   "url": "https://www.youtube.com/results?search_query=CHONPS+biological+macromolecules"
+  },
+  {
+   "channel": "YouTube search",
+   "title": "Mass percent composition worked examples",
+   "note": "Practice mass-fraction calculations with examples; these are search suggestions, not individually verified videos.",
+   "url": "https://www.youtube.com/results?search_query=percent+composition+by+mass+worked+examples"
+  }
+ ],
+ "mcqs": [
+  {
+   "q": "A cell sample contains glucose, water and dissolved sodium chloride. The sample is best described as:",
+   "o": [
+    "An element",
+    "A mixture",
+    "A single compound",
+    "An isotope"
+   ],
+   "a": 1,
+   "w": "The sample contains multiple substances; it is a mixture, not a single chemical compound."
+  },
+  {
+   "q": "The property that defines the identity of an element is its number of:",
+   "o": [
+    "Neutrons",
+    "Electron shells",
+    "Protons",
+    "Covalent bonds"
+   ],
+   "a": 2,
+   "w": "Atomic number is the proton count; changing neutron number gives isotopes of the same element."
+  },
+  {
+   "q": "Which set represents the six elements particularly important in biological macromolecules?",
+   "o": [
+    "C, H, O, N, P, S",
+    "C, H, O, Ca, Na, Cl",
+    "Fe, Zn, Na, K, Mg, Ca",
+    "C, N, O, Fe, I, K"
+   ],
+   "a": 0,
+   "w": "CHONPS includes phosphorus and sulfur in addition to the four dominant organic elements."
+  },
+  {
+   "q": "Using illustrative whole-body mass values, which four elements account for roughly 96% of human body mass?",
+   "o": [
+    "C, P, Ca, Fe",
+    "Na, K, Cl, Mg",
+    "O, Ca, N, P",
+    "O, C, H, N"
+   ],
+   "a": 3,
+   "w": "These percentages describe approximate whole-body mass; individual cell composition varies."
+  },
+  {
+   "q": "A molecule has two hydrogen atoms for every oxygen atom, but most of its mass is oxygen. What explains this?",
+   "o": [
+    "Hydrogen has the greater atomic mass",
+    "Oxygen has the greater atomic mass",
+    "Hydrogen is absent from the compound",
+    "Oxygen has twice as many atoms"
+   ],
+   "a": 1,
+   "w": "One oxygen atom has approximately 16 times the mass of a hydrogen atom."
+  },
+  {
+   "q": "Taking H = 1 and O = 16, hydrogen contributes approximately what percentage of the mass of H₂O?",
+   "o": [
+    "2.0%",
+    "33.3%",
+    "11.1%",
+    "88.9%"
+   ],
+   "a": 2,
+   "w": "Two hydrogen atoms contribute 2 of 18 relative mass units, or approximately 11.1%."
+  },
+  {
+   "q": "An illustrative 50 g sample contains 18% carbon by mass. The carbon mass is:",
+   "o": [
+    "9 g",
+    "18 g",
+    "27.8 g",
+    "32.5 g"
+   ],
+   "a": 0,
+   "w": "50 × 0.18 = 9 g."
+  },
+  {
+   "q": "Carbon's ability to form diverse biological skeletons is best explained by its capacity to:",
+   "o": [
+    "Form only ionic compounds",
+    "Change its atomic number",
+    "Bind exclusively to oxygen",
+    "Form four covalent bonds and bond to itself"
+   ],
+   "a": 3,
+   "w": "Carbon can form stable chains, branches and rings using covalent bonds."
+  },
+  {
+   "q": "Which is a carbon-containing inorganic compound?",
+   "o": [
+    "Glucose",
+    "Carbon dioxide",
+    "Glycine",
+    "Cholesterol"
+   ],
+   "a": 1,
+   "w": "Carbon dioxide is considered inorganic despite containing carbon."
+  },
+  {
+   "q": "Glucose and a storage fat both contain C, H and O but behave differently in water primarily because they differ in:",
+   "o": [
+    "Their atomic numbers",
+    "The existence of carbon isotopes",
+    "Molecular structure and functional groups",
+    "The identity of their oxygen atoms"
+   ],
+   "a": 2,
+   "w": "Glucose has multiple polar hydroxyl groups, whereas fatty regions are relatively hydrophobic."
+  },
+  {
+   "q": "Which biological polymer is built from nitrogen-containing amino acids?",
+   "o": [
+    "Protein",
+    "Glycogen",
+    "DNA",
+    "Cellulose"
+   ],
+   "a": 0,
+   "w": "Amino acids form proteins; glycogen and cellulose are carbohydrates, DNA consists of nucleotides."
+  },
+  {
+   "q": "Which molecule consists of a nitrogenous base and a pentose sugar but has no phosphate group?",
+   "o": [
+    "Phospholipid",
+    "Amino acid",
+    "Nucleotide",
+    "Nucleoside"
+   ],
+   "a": 3,
+   "w": "Nucleosides have a base and sugar; addition of phosphate produces a nucleotide."
+  },
+  {
+   "q": "The repeating backbone of a DNA strand contains which phosphorus-containing group?",
+   "o": [
+    "Amino",
+    "Phosphate",
+    "Sulfhydryl",
+    "Methyl"
+   ],
+   "a": 1,
+   "w": "Phosphate groups bridge adjacent sugars in DNA."
+  },
+  {
+   "q": "Which pair of amino acids contains sulfur?",
+   "o": [
+    "Glycine and alanine",
+    "Lysine and arginine",
+    "Cysteine and methionine",
+    "Serine and threonine"
+   ],
+   "a": 2,
+   "w": "Cysteine and methionine contain sulfur in their side chains."
+  },
+  {
+   "q": "Disulfide bonds in a protein usually form between residues of:",
+   "o": [
+    "Cysteine",
+    "Proline",
+    "Aspartate",
+    "Valine"
+   ],
+   "a": 0,
+   "w": "Oxidation of cysteine thiol groups can form a disulfide link."
+  },
+  {
+   "q": "Sodium dissolved in cellular fluid is ordinarily present chiefly as:",
+   "o": [
+    "Sodium metal",
+    "Neutral sodium atoms",
+    "Na²⁺",
+    "Na⁺"
+   ],
+   "a": 3,
+   "w": "Physiological sodium is predominantly the monovalent cation Na⁺."
+  },
+  {
+   "q": "Which ion is generally present at a greater concentration inside than outside a typical animal cell?",
+   "o": [
+    "Na⁺",
+    "K⁺",
+    "Ca²⁺ (free)",
+    "Cl⁻"
+   ],
+   "a": 1,
+   "w": "Animal cells typically maintain high intracellular potassium and high extracellular sodium."
+  },
+  {
+   "q": "Which ion can act as an intracellular signal when its cytosolic free concentration rises transiently?",
+   "o": [
+    "Cl⁻",
+    "Na⁺",
+    "Ca²⁺",
+    "I⁻"
+   ],
+   "a": 2,
+   "w": "Changes in free cytosolic calcium transmit many intracellular signals, including those involved in contraction."
+  },
+  {
+   "q": "The metal atom at the centre of functional haem in haemoglobin is:",
+   "o": [
+    "Iron",
+    "Zinc",
+    "Calcium",
+    "Sodium"
+   ],
+   "a": 0,
+   "w": "Iron in haem binds oxygen reversibly in haemoglobin."
+  },
+  {
+   "q": "Which trace element is incorporated into thyroid hormones?",
+   "o": [
+    "Phosphorus",
+    "Sodium",
+    "Magnesium",
+    "Iodine"
+   ],
+   "a": 3,
+   "w": "Iodine is incorporated into T3 and T4."
+  },
+  {
+   "q": "Carbonic anhydrase is an example of an enzyme that uses which metal cofactor?",
+   "o": [
+    "Sodium",
+    "Zinc",
+    "Iodine",
+    "Chloride"
+   ],
+   "a": 1,
+   "w": "Carbonic anhydrase uses zinc at its catalytic centre."
+  },
+  {
+   "q": "Which statement about trace elements is most accurate?",
+   "o": [
+    "They are absent from healthy cells",
+    "They always occur as free metals",
+    "They may be essential despite being required in small amounts",
+    "Their biological importance can be ranked solely by mass"
+   ],
+   "a": 2,
+   "w": "Trace elements can have essential functions at enzyme active sites or within regulatory molecules."
+  },
+  {
+   "q": "Phosphorus in a cell membrane is most directly associated with which class of components?",
+   "o": [
+    "Phospholipids",
+    "Triacylglycerols only",
+    "Cellulose",
+    "Glycogen"
+   ],
+   "a": 0,
+   "w": "Phospholipids have phosphate-containing head groups and contribute to membrane structure."
+  },
+  {
+   "q": "A protein consists of amino acids but has no cysteine or methionine residues. Which statement is correct?",
+   "o": [
+    "It must be a carbohydrate",
+    "It must contain phosphorus",
+    "It cannot contain nitrogen",
+    "It can still be a protein without sulfur-containing residues"
+   ],
+   "a": 3,
+   "w": "A protein is identified by its amino-acid chain, not by the presence of sulfur."
+  },
+  {
+   "q": "A sample contains 200 mg of wet material, 40 mg dry material and 2 mg of an element. What percentage of its wet mass is that element?",
+   "o": [
+    "5%",
+    "1%",
+    "10%",
+    "2%"
+   ],
+   "a": 1,
+   "w": "2/200 × 100 = 1%. The dry mass is not the denominator in this question."
+  },
+  {
+   "q": "Using the sample in which dry mass is 40 mg and element mass is 2 mg, what percentage is the element on a dry-mass basis?",
+   "o": [
+    "1%",
+    "2%",
+    "5%",
+    "20%"
+   ],
+   "a": 2,
+   "w": "2/40 × 100 = 5%."
+  },
+  {
+   "q": "Two samples contain the same absolute mass of phosphorus, but the second contains more water. Which comparison is necessarily true?",
+   "o": [
+    "The second has a lower phosphorus percentage by wet mass if its dry mass is unchanged",
+    "The second has less total phosphorus",
+    "The second contains no phosphate",
+    "The phosphorus atoms in the second are lighter"
+   ],
+   "a": 0,
+   "w": "Adding water increases the wet-mass denominator without changing phosphorus content."
+  },
+  {
+   "q": "A molecule contains phosphate, sugar and nitrogenous bases. Which conclusion is best justified?",
+   "o": [
+    "It is necessarily ATP",
+    "It is necessarily a protein",
+    "It contains only carbon, hydrogen and oxygen",
+    "It has nucleotide-related components, but composition alone cannot establish its exact identity"
+   ],
+   "a": 3,
+   "w": "DNA, RNA and free nucleotides share these components; structural information is needed."
+  },
+  {
+   "q": "Which statement correctly distinguishes elemental content from chemical speciation?",
+   "o": [
+    "Total phosphorus is identical to free inorganic phosphate in every sample",
+    "Total iron may include iron bound to different molecules",
+    "Chemical form has no effect on biological function",
+    "An element's atomic number changes when it binds a protein"
+   ],
+   "a": 1,
+   "w": "Total elemental mass may be distributed between several molecular and ionic forms."
+  },
+  {
+   "q": "An expanding cell needs to synthesise new DNA. Which statement connects its chemical composition to this task?",
+   "o": [
+    "Only oxygen and hydrogen are required",
+    "DNA synthesis requires sulfur in every nucleotide",
+    "Nitrogen-containing bases and phosphate groups must be available along with sugars",
+    "Calcium replaces phosphorus in the DNA backbone"
+   ],
+   "a": 2,
+   "w": "The nucleotide precursors contain a sugar, nitrogenous base and phosphate; sulfur is not obligatory in standard DNA nucleotides."
+  }
+ ]
+};
+
 const CONTENT = {
+ "bc1:0": T_BC1_ELEMENTAL_COMPOSITION,
  "ana:0": T_ANA_POSITION,
  "ana:1": T_ANA_HISTO,
  "ana:2": T_ANA_EPI_OVERVIEW,

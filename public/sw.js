@@ -3,7 +3,7 @@
  * HTML: network-first. Stable PWA metadata: network-first.
  * Static assets: stale-while-revalidate. API/auth: network only.
  */
-const CACHE_VERSION = "ascend-v6";
+const CACHE_VERSION = "ascend-v7";
 const SHELL_CACHE = CACHE_VERSION + "-shell";
 const ASSET_CACHE = CACHE_VERSION + "-assets";
 

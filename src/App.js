@@ -11688,13 +11688,13 @@ function WeakTopicCard({ app }) {
   });
   if (!weakest || weakest.avg >= 65) return null;
   return (
-    <div className="card" style={{ marginTop: 16, borderLeft: "3px solid var(--violet)", display: "flex", gap: 12, alignItems: "flex-start" }}>
-      <div style={{ flexShrink: 0, width: 34, height: 34, borderRadius: 10, background: "var(--violet-dim)", color: "var(--violet)", display: "flex", alignItems: "center", justifyContent: "center", marginTop: 2 }}><Ic.target p={18} /></div>
+    <div className="card study-weak-card" style={{ marginTop: 16, borderLeft: "3px solid var(--amber)", display: "flex", gap: 12, alignItems: "flex-start" }}>
+      <div style={{ flexShrink: 0, width: 34, height: 34, borderRadius: 10, background: "var(--amber-dim)", color: "var(--amber-2)", display: "flex", alignItems: "center", justifyContent: "center", marginTop: 2 }}><Ic.target p={18} /></div>
       <div style={{ flex: 1, minWidth: 0 }}>
-        <div className="eyebrow" style={{ color: "var(--violet)", marginBottom: 5 }}>Needs attention</div>
+        <div className="eyebrow" style={{ color: "var(--amber-2)", marginBottom: 5 }}>Needs attention</div>
         <div style={{ fontSize: 14.5, fontWeight: 600 }}>You're averaging {Math.round(weakest.avg)}% in {weakest.code}{weakest.title ? ` (${weakest.title})` : ""}</div>
         <div style={{ color: "var(--text-2)", fontSize: 13, marginTop: 4 }}>Worth another round of practice questions here before your next exam.</div>
-        <button className="btn btn-sm" style={{ marginTop: 10, background: "var(--violet-dim)", color: "var(--violet)", border: "1px solid var(--violet)" }} onClick={() => app.go("papers")}>Practice {weakest.code}</button>
+        <button className="btn btn-sm" style={{ marginTop: 10, background: "var(--amber-dim)", color: "var(--amber-2)", border: "1px solid var(--amber)" }} onClick={() => app.go("papers")}>Practice {weakest.code}</button>
       </div>
     </div>
   );
@@ -11709,13 +11709,13 @@ function ReviewDueCard({ app }) {
   useEffect(() => { setDue(srDueCount(srLoad())); }, []);
   if (due < 1) return null;
   return (
-    <div className="card" style={{ marginTop: 16, borderLeft: "3px solid var(--teal)", display: "flex", gap: 12, alignItems: "center" }}>
-      <div style={{ flexShrink: 0, width: 34, height: 34, borderRadius: 10, background: "var(--teal-dim)", color: "var(--teal)", display: "flex", alignItems: "center", justifyContent: "center" }}><Ic.book p={18} /></div>
+    <div className="card study-review-card" style={{ marginTop: 16, borderLeft: "3px solid var(--live)", gap: 12, alignItems: "center" }}>
+      <div style={{ flexShrink: 0, width: 34, height: 34, borderRadius: 10, background: "var(--live-dim)", color: "var(--live)", display: "flex", alignItems: "center", justifyContent: "center" }}><Ic.book p={18} /></div>
       <div style={{ flex: 1, minWidth: 0 }}>
         <div style={{ fontWeight: 650, fontSize: 14.5 }}>{due} flashcard{due === 1 ? "" : "s"} due for review</div>
         <div style={{ color: "var(--text-2)", fontSize: 13, marginTop: 2 }}>A couple of minutes now beats relearning it from scratch later.</div>
       </div>
-      <button className="btn btn-sm" style={{ flexShrink: 0, background: "var(--teal-dim)", color: "var(--teal)", border: "1px solid var(--teal)" }} onClick={() => app.go("tools")}>Review</button>
+      <button className="btn btn-sm" style={{ flexShrink: 0, background: "var(--live-dim)", color: "var(--live)", border: "1px solid var(--live)" }} onClick={() => app.go("tools")}>Review</button>
     </div>
   );
 }
@@ -11770,9 +11770,9 @@ function CommunityPulseCard({ app }) {
   }, [shownTotal, inView]);
   if (total == null || total < 1) return null;
   return (
-    <div ref={ref} className="card card-feature" style={{ marginTop: 16, textAlign: "center", position: "relative", overflow: "hidden", border: "1px solid var(--rose)", opacity: 1 }}>
-      <div style={{ position: "absolute", inset: 0, background: "radial-gradient(circle at 50% 0%, var(--rose-dim), transparent 70%)", pointerEvents: "none" }} />
-      <div className="eyebrow" style={{ color: "var(--rose)", marginBottom: 6 }}>Community</div>
+    <div ref={ref} className="card card-feature study-community-card" style={{ marginTop: 16, textAlign: "center", position: "relative", overflow: "hidden", border: "1px solid var(--live)", opacity: 1 }}>
+      <div style={{ position: "absolute", inset: 0, background: "radial-gradient(circle at 50% 0%, var(--live-dim), transparent 70%)", pointerEvents: "none" }} />
+      <div className="eyebrow" style={{ color: "var(--live)", marginBottom: 6 }}>Community</div>
       <div className="mono" style={{ fontSize: "clamp(28px,6vw,38px)", fontWeight: 800, color: "var(--text)" }}>{display}+</div>
       <div style={{ color: "var(--text-2)", fontSize: 14, marginTop: 4 }}>students climbing together on ASCEND</div>
     </div>
@@ -11816,18 +11816,20 @@ function DuoStreakCard({ app }) {
   // No pair yet - quiet prompt to opt in.
   if (!pair) {
     return (
-      <div className="card" style={cardStyle}>
+      <div className="card study-duo-card" style={cardStyle}>
         {mode === "choose" && (
-          <div style={{ display: "flex", alignItems: "center", gap: 14 }}>
-            <div style={{ flexShrink: 0, width: 38, height: 38, borderRadius: 10, background: "rgba(46,155,255,.12)", color: "var(--live)", display: "flex", alignItems: "center", justifyContent: "center" }}>
+          <div className="study-duo-choose">
+            <div style={{ flexShrink: 0, width: 38, height: 38, borderRadius: 10, background: "var(--live-dim)", color: "var(--live)", display: "flex", alignItems: "center", justifyContent: "center" }}>
               <Ic.users p={19} />
             </div>
             <div style={{ flex: 1, minWidth: 0 }}>
               <div style={{ fontWeight: 700, fontSize: 14.5 }}>Duo streak</div>
               <div style={{ color: "var(--text-2)", fontSize: 13, marginTop: 2 }}>Pair up with a study partner and keep a shared streak alive together. Optional.</div>
             </div>
-            <button className="btn btn-sm" style={{ flexShrink: 0, background: "var(--bg-3)", color: "var(--text-2)", border: "1px solid var(--line)" }} onClick={() => setMode("create-mode")}>Start</button>
-            <button className="btn btn-sm" style={{ flexShrink: 0, background: "var(--bg-3)", color: "var(--text-2)", border: "1px solid var(--line)" }} onClick={() => { setMode("join"); setErr(""); }}>Join</button>
+            <div className="study-duo-actions">
+              <button className="btn btn-sm" style={{ flexShrink: 0, background: "var(--bg-3)", color: "var(--text-2)", border: "1px solid var(--line)" }} onClick={() => setMode("create-mode")}>Start</button>
+              <button className="btn btn-sm" style={{ flexShrink: 0, background: "var(--bg-3)", color: "var(--text-2)", border: "1px solid var(--line)" }} onClick={() => { setMode("join"); setErr(""); }}>Join</button>
+            </div>
           </div>
         )}
         {mode === "create-mode" && (
@@ -11857,8 +11859,8 @@ function DuoStreakCard({ app }) {
         {mode === "join" && (
           <div>
             <div style={{ fontWeight: 700, fontSize: 14.5, marginBottom: 8 }}>Join with a code</div>
-            <div style={{ display: "flex", gap: 8 }}>
-              <input className="auth-input" style={{ flex: 1 }} placeholder="e.g. AB12CD" value={joinCode}
+            <div className="study-duo-join-row">
+              <input className="auth-input" placeholder="e.g. AB12CD" value={joinCode}
                 onChange={(e) => setJoinCode(e.target.value.toUpperCase())} maxLength={8} />
               <button className="btn btn-a" style={{ padding: "8px 16px", fontSize: 13.5, flexShrink: 0 }} disabled={busy || !joinCode.trim()} onClick={async () => {
                 setBusy(true);
@@ -11884,9 +11886,9 @@ function DuoStreakCard({ app }) {
   // Pending - created but no partner has joined yet.
   if (!pair.user_b) {
     return (
-      <div className="card" style={cardStyle}>
-        <div style={{ display: "flex", alignItems: "center", gap: 14 }}>
-          <div style={{ flexShrink: 0, width: 38, height: 38, borderRadius: 10, background: "rgba(46,155,255,.12)", color: "var(--live)", display: "flex", alignItems: "center", justifyContent: "center" }}>
+      <div className="card study-duo-card" style={cardStyle}>
+        <div className="study-duo-head">
+          <div style={{ flexShrink: 0, width: 38, height: 38, borderRadius: 10, background: "var(--live-dim)", color: "var(--live)", display: "flex", alignItems: "center", justifyContent: "center" }}>
             <Ic.users p={19} />
           </div>
           <div style={{ flex: 1, minWidth: 0 }}>
@@ -11894,7 +11896,7 @@ function DuoStreakCard({ app }) {
             <div style={{ color: "var(--text-2)", fontSize: 13, marginTop: 2 }}>Share this code so they can join:</div>
           </div>
         </div>
-        <div style={{ display: "flex", alignItems: "center", gap: 8, marginTop: 12 }}>
+        <div className="study-duo-code-row">
           <span className="mono" style={{ fontSize: 20, fontWeight: 750, letterSpacing: 2, background: "var(--bg-3)", padding: "8px 14px", borderRadius: 8 }}>{pair.code}</span>
           <button className="btn btn-sm" style={{ background: "var(--bg-3)", color: "var(--text-2)", border: "1px solid var(--line)" }} onClick={() => {
             try { navigator.clipboard.writeText(pair.code); setCopied(true); setTimeout(() => setCopied(false), 1500); } catch {}
@@ -11915,9 +11917,9 @@ function DuoStreakCard({ app }) {
     (pair.last_a === yesterday || pair.last_b === yesterday);
 
   return (
-    <div className="card" style={cardStyle}>
-      <div style={{ display: "flex", alignItems: "center", gap: 14 }}>
-        <div style={{ flexShrink: 0, width: 38, height: 38, borderRadius: 10, background: "rgba(46,155,255,.12)", color: "var(--live)", display: "flex", alignItems: "center", justifyContent: "center" }}>
+    <div className="card study-duo-card" style={cardStyle}>
+      <div className="study-duo-head">
+        <div style={{ flexShrink: 0, width: 38, height: 38, borderRadius: 10, background: "var(--live-dim)", color: "var(--live)", display: "flex", alignItems: "center", justifyContent: "center" }}>
           <Ic.users p={19} />
         </div>
         <div style={{ flex: 1, minWidth: 0 }}>
@@ -11933,7 +11935,7 @@ function DuoStreakCard({ app }) {
           </div>
         </div>
       </div>
-      <div style={{ display: "flex", gap: 16, marginTop: 12, fontSize: 12.5 }}>
+      <div className="study-duo-status-row">
         <div style={{ display: "flex", alignItems: "center", gap: 5, color: myDoneToday ? "var(--live)" : "var(--text-3)" }}>
           {myDoneToday ? <Ic.check p={13} /> : <Ic.x p={13} />} You {myDoneToday ? "studied today" : "haven't studied today"}
         </div>
@@ -11964,7 +11966,7 @@ function WeeklyRecapCard({ app }) {
   };
 
   return (
-    <div className="card" style={{ marginTop: 16, borderLeft: "3px solid var(--amber)", position: "relative" }}>
+    <div className="card study-weekly-card" style={{ marginTop: 16, borderLeft: "3px solid var(--amber)", position: "relative" }}>
       <button
         onClick={dismiss}
         aria-label="Dismiss weekly recap"
@@ -12014,9 +12016,9 @@ function HallOfFameStrip({ app }) {
       <div className="eyebrow" style={{ marginBottom: 10 }}>Last semester's top streaks</div>
       <div style={{ display: "flex", flexDirection: "column", gap: 8 }}>
         {top.map((row, i) => (
-          <div key={row.name + i} style={{ display: "flex", alignItems: "center", gap: 10, fontSize: 14 }}>
+          <div key={row.name + i} className="study-hof-row">
             <span className="mono" style={{ width: 18, color: "var(--amber-2)", fontWeight: 700 }}>{i + 1}</span>
-            <span style={{ flex: 1, color: "var(--text)" }}>{row.name}</span>
+            <span className="study-hof-name">{row.name}</span>
             <span className="chip streakchip"><Ic.flame p={13} /><span className="val">{row.streak}</span></span>
           </div>
         ))}
@@ -12384,8 +12386,19 @@ function HomeView({ app }) {
   ];
   return (
     <div className="view home-view study-ui">
+      <section className="study-brand-banner" aria-labelledby="ascend-home-slogan">
+        <svg className="study-brand-ridge" viewBox="0 0 600 220" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false">
+          <polyline points="0,210 80,185 150,195 230,150 310,160 380,105 460,75 595,25" fill="none" stroke="var(--amber)" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
+          <circle cx="595" cy="25" r="4.5" fill="var(--amber)" />
+        </svg>
+        <div className="study-brand-copy">
+          <div className="study-brand-label">ASCEND</div>
+          <h1 id="ascend-home-slogan">Understand the <span>mechanism</span>, and recall takes care of itself.</h1>
+          <p>Built by Prince, Ansah, Jeffery and Dacosta so every student rises together.</p>
+        </div>
+      </section>
       <header className="study-header">
-        <div><h1>Welcome, {name}.</h1><p>Your study dashboard</p></div>
+        <div><h2 className="study-greeting">Welcome, {name}.</h2><p>Your study dashboard</p></div>
         <button type="button" className="study-switch" onClick={() => app.openLevelPicker()}><Ic.book p={17} /> Level {eff.level} · Semester {eff.semester}<Ic.chevR p={15} /></button>
       </header>
       <div className="study-top-grid">
@@ -12456,7 +12469,7 @@ function HomeView({ app }) {
         <div className="study-widgets"><CommunityPulseCard app={app} /></div>
         <div className="study-two study-widgets"><DuoStreakCard app={app} /><WeeklyRecapCard app={app} /></div>
         <HallOfFameStrip app={app} />
-        <details className="card study-detail"><summary>Study calendar <Ic.chevR p={18} /></summary><div><StudyCalendar progress={app.progress} /></div></details>
+        <details className="card study-detail study-calendar-detail"><summary>Study calendar <Ic.chevR p={18} /></summary><div><StudyCalendar progress={app.progress} /></div></details>
         <div className="card" style={{ borderLeft: "3px solid var(--amber)" }}><span className="study-course-code">Daily fuel</span><p style={{ marginTop: 5, fontWeight: 600 }}>"{mq.q}"</p><p className="study-meta" style={{ marginTop: 5 }}>— {mq.a}</p></div>
       </section>
       <details className="card study-detail">
@@ -15519,7 +15532,6 @@ export default function App() {
     }
   };
 
-  const r = rankOf(progress?.xp || 0);
   const rootCls = "ascend-root" + (effectiveTheme === "light" ? " light" : "");
   const dailyNotDone = !progress?.dailyDone?.[todayKey()];
   // Per-announcement read state (email-style). readAnn holds the ids the student
@@ -15840,14 +15852,14 @@ export default function App() {
           <header className="topbar">
             <div className="topbar-inner">
               <button 
-                className="iconbtn onlymobile" 
+                className="iconbtn onlymobile topbar-menu"
                 onClick={() => setMenuOpen(true)} 
                 aria-label="Open menu"
               >
                 <Ic.menu p={18} />
               </button>
-              <div className="onlymobile" style={{ flex: 1, minWidth: 0 }}><Wordmark /></div>
-              <div style={{ display: "flex", alignItems: "center", gap: 10, marginLeft: "auto" }} className="topbar-icons">
+              <div className="onlymobile topbar-brand"><Wordmark /></div>
+              <div className="topbar-icons">
                 <span className="chip streakchip" data-tour="streak"><Ic.flame p={15} /><span className="val"><AnimatedCounter value={progress?.streak || 0} /></span></span>
                 <button className="iconbtn" onClick={() => go("search")} title="Search all courses"><Ic.search p={17} /></button>
                 {(installAvailable || iosInstallable) && (
@@ -15919,8 +15931,8 @@ export default function App() {
                 <button className="iconbtn" onClick={toggleFontScale} title={"Text size: " + (fontScale === "small" ? "Small" : fontScale === "large" ? "Large" : "Normal") + " (tap to change)"}><Ic.textSize p={17} /></button>
                               <button className="iconbtn" onClick={toggleTheme} title={theme === "light" ? "Theme: Light" : "Theme: Dark"}>{theme === "light" ? <Ic.sun p={17} /> : <Ic.moon p={17} />}</button>
                 <button className="iconbtn" onClick={openNotif} title="Notifications"><Ic.bell p={18} />{unreadCount > 0 && <span className="notif-badge">{unreadCount > 9 ? "9+" : unreadCount}</span>}</button>
-                <span className="chip" data-tour="xp"><span className="val" style={{ color: r.c }}><AnimatedCounter value={progress?.xp || 0} /></span> XP</span>
-                <div style={{ display: "flex", alignItems: "center", gap: 8 }}>
+                <span className="chip" data-tour="xp"><span className="val" style={{ color: "var(--amber-2)" }}><AnimatedCounter value={progress?.xp || 0} /></span> XP</span>
+                <div className="topbar-profile">
                                     <span className="username" style={{ fontSize: 13, color: "var(--text-2)", fontWeight: 500 }}>{progress?.name || ""}</span>
                   <button className="avatar" style={{ padding: 0, border: "none", overflow: "hidden" }} onClick={() => setAvatarPickerOpen(true)} title="Change your avatar">
                     {progress?.avatar ? <Avatar config={progress.avatar} size={33} /> : (progress?.name?.[0]?.toUpperCase() || "?")}
