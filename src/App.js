@@ -7,6 +7,8 @@ import SeasonalExperience from "./SeasonalExperience";
 import dashboardStyles from "./dashboardStyles";
 import learningStyles from "./learningStyles";
 import immersiveStyles from "./immersiveStyles";
+import masteryStyles from "./masteryStyles";
+import { MasteryDashboard, SmartFlashcards } from "./StudyIntelligence";
 import VisualLab, { MechanismPlayer, mechanismForTopic, inlineMechanismStep } from "./VisualLab";
 import { supabase } from "./supabaseClient";
 import { createProgressSync, newAttemptId, readingAwardId, xpNumber } from "./progressSync";
@@ -5903,6 +5905,7 @@ function TopicView({ app, rootCls }) {
       <nav className="learn-jump" aria-label="Lesson sections">
         {notes.length > 0 && <button type="button" onClick={() => scrollToLearning(stepRefs.current[0])}>Read lesson</button>}
         <button type="button" onClick={() => scrollToLearning(document.getElementById("learn-visual"))}>Visualise</button>
+        {t.courseId==="an2"&&t.topicIndex===0&&<button type="button" onClick={()=>app.go("visual-lab",{courseId:"an2",topicId:0})}>3D abdominal lab</button>}
         <button type="button" onClick={() => scrollToLearning(document.getElementById("learn-tutor"))}>AI tutor</button>
         {theory.length > 0 && <button type="button" onClick={() => scrollToLearning(document.getElementById("learn-theory"))}>Active recall</button>}
         <button type="button" onClick={() => scrollToLearning(document.getElementById("learn-assess"))}>Assessment</button>
@@ -5974,6 +5977,7 @@ function TopicView({ app, rootCls }) {
       </div>
       <div className="divider" />
       <div id="learn-visual" className="eyebrow learn-anchor" style={{ marginBottom: 12 }}>Visualise it</div>
+      {t.courseId==="an2"&&t.topicIndex===0&&<div className="vl-home-card"><div><h3>Abdominal wall dissection</h3><p>Inspect actual anatomical surface meshes and peel back the wall layers.</p></div><button type="button" className="btn btn-a" onClick={()=>app.go("visual-lab",{courseId:"an2",topicId:0})}>Open 3D dissection</button></div>}
       {mechanism && mechanismStep < 0 && <MechanismPlayer key={mechanism.id} mechanism={mechanism}/>}
       <div className="vl-home-card"><div><h3>Visual Lab</h3><p>Explore anatomical structures and interactive mechanisms.</p></div><button type="button" className="btn btn-g" onClick={()=>app.go("visual-lab",{courseId:t.courseId,topicId:t.topicIndex})}>Open Visual Lab <Ic.chevR p={15}/></button></div>
       <TopicFlowDiagram title={t.title} context={noteContext} />
@@ -6181,6 +6185,10 @@ function CourseView({ app }) {
         <StudyMeter label={c.name + " progress"} percent={stats.percent} />
         {stats.next && <div className="study-actions"><button className="btn btn-a" onClick={() => app.go("topic", { courseId: c.id, topicId: stats.next.idx })}>{stats.done === stats.live ? "Review a lesson" : "Start next lesson"} <Ic.chevR p={17} /></button><span className="study-meta">{stats.next.title}</span></div>}
       </section>
+      <div className="study-actions" style={{margin:"12px 0"}}>
+        <button type="button" className="btn btn-g" onClick={()=>app.go("flashcards",{courseId:c.id})}>Review course flashcards</button>
+        {c.id==="an2"&&<button type="button" className="btn btn-a" onClick={()=>app.go("visual-lab",{courseId:c.id,topicId:0})}>Abdominal dissection laboratory</button>}
+      </div>
       <StudySearch query={query} setQuery={setQuery} label="Search topics in this course" placeholder="Find a topic in this course..." />
       <StudyFilters label="Filter topics" value={filter} onChange={setFilter} items={[["all","All topics"],["ready","Ready to study"],["done","Completed"],["preview","Preview"]]} />
       <div className="study-section-head"><h2>Topic outline</h2><span className="study-meta">{topics.length} of {stats.topics.length}</span></div>
@@ -12468,8 +12476,12 @@ function HomeView({ app }) {
         <SemesterExamCountdown />
       </div>
       <section className="vl-home-card">
-        <div><span className="vl-kicker">Visual Lab</span><h3>See how the body works.</h3><p>Explore the schematic 3D human, anatomy structures and animated physiological mechanisms.</p></div>
+        <div><span className="vl-kicker">Visual Lab</span><h3>See how the body works.</h3><p>Explore detailed abdominal-wall surface meshes, anatomy structures and animated physiological mechanisms.</p></div>
         <button type="button" className="btn btn-a" onClick={()=>app.go("visual-lab")}>Explore Visual Lab <Ic.chevR p={17}/></button>
+      </section>
+      <section className="vl-home-card">
+        <div><span className="vl-kicker">Adaptive study</span><h3>Know where to focus.</h3><p>Review weak areas, recall theory using smart flashcards and inspect exam preparation evidence.</p></div>
+        <div className="study-actions"><button type="button" className="btn btn-a" onClick={()=>app.go("mastery")}>Course mastery</button><button type="button" className="btn btn-g" onClick={()=>app.go("flashcards")}>Smart flashcards</button></div>
       </section>
       <div className="study-metrics">
         <button className="card hover study-metric" data-tour="cal-streak" onClick={() => app.go("daily")}><span className="study-metric-label"><Ic.flame p={16} /> Study streak</span><span className="study-metric-value"><AnimatedCounter value={app.progress.streak || 0} /> days</span><span className="study-meta">{doneToday ? "Logged today" : "Keep it going"}{app.progress.lifetimeStreak > 0 ? " · Lifetime " + app.progress.lifetimeStreak : ""}</span></button>
@@ -14138,6 +14150,8 @@ const NAV = [
   { key: "resources", label: "Resources", icon: "upload", group: "Learn" },
 
   { key: "review", label: "Review", icon: "target", group: "Practice" },
+  { key: "flashcards", label: "Smart flashcards", icon: "book", group: "Practice" },
+  { key: "mastery", label: "Course mastery", icon: "target", group: "Practice" },
   { key: "tools", label: "Study Tools", icon: "star", group: "Practice" },
   { key: "papers", label: "Passco", icon: "file", group: "Practice" },
   { key: "lamla", label: "LAMLA", icon: "clock", group: "Practice" },
@@ -15598,6 +15612,8 @@ export default function App() {
       case "slides": return <SlidesView app={app} />;
       case "atlas": return <AtlasView app={app} />;
       case "visual-lab": return <VisualLab app={app} />;
+      case "mastery": return <MasteryDashboard app={app} stats={visibleCoursesFor(app.progress).map(c=>studyCourseStats(c,app.progress))}/>;
+      case "flashcards": return <SmartFlashcards key={app.accountId + ":" + (app.courseId || "all")} app={app} stats={visibleCoursesFor(app.progress).map(c=>studyCourseStats(c,app.progress))}/>;
       case "vitro": return <VitroView app={app} />;
       case "askai": return <AskAIView app={app} />;
       case "lamla": return <LAMLAView app={app} />;
@@ -15700,7 +15716,7 @@ export default function App() {
 
   if (!loaded) return (
     <div className={rootCls}>
-      <style>{CSS + dashboardStyles + learningStyles + immersiveStyles}</style>
+      <style>{CSS + dashboardStyles + learningStyles + immersiveStyles + masteryStyles}</style>
       <div className="vl-intro">
         <div className="vl-intro-rings" aria-hidden="true" />
         <div className="vl-intro-inner">
@@ -15716,7 +15732,7 @@ export default function App() {
 
   if (!auth) return (
   <div className={rootCls}>
-    <style>{CSS + dashboardStyles + learningStyles + immersiveStyles}</style>
+    <style>{CSS + dashboardStyles + learningStyles + immersiveStyles + masteryStyles}</style>
 
     <SeasonalExperience />
 
@@ -15865,7 +15881,7 @@ export default function App() {
 
   return (
     <div className={rootCls}>
-      <style>{CSS + dashboardStyles + learningStyles + immersiveStyles}</style>
+      <style>{CSS + dashboardStyles + learningStyles + immersiveStyles + masteryStyles}</style>
       <style>{`@keyframes rankUpPop{0%{transform:scale(.75);opacity:0}60%{transform:scale(1.04);opacity:1}100%{transform:scale(1)}}`}</style>
       <style>{`@keyframes updateToastIn{0%{transform:translateY(-16px);opacity:0}100%{transform:translateY(0);opacity:1}}`}</style>
       <style>{`@keyframes ascendBounceDown { 0%,100% { transform: translateY(0); } 50% { transform: translateY(6px); } } @keyframes ascendBounceUp { 0%,100% { transform: translateY(0) rotate(180deg); } 50% { transform: translateY(-6px) rotate(180deg); } }`}</style>

@@ -1,4 +1,5 @@
 import React, { useEffect, useRef, useState } from "react";
+import AnatomyLab from "./AnatomyLab";
 
 // Local, curated teaching sequences. No network calls, account data or XP.
 export const MECHANISMS = [
@@ -320,12 +321,12 @@ export function HumanExplorer() {
 }
 
 export default function VisualLab({app}) {
-  const [tab,setTab]=useState("body");
+  const [tab,setTab]=useState("anatomy");
   const [mechanism,setMechanism]=useState("circulation");
   return <div className="view vl-lab">
     <button type="button" className="back" onClick={()=>app.courseId!=null&&app.topicId!=null?app.go("topic",{courseId:app.courseId,topicId:app.topicId}):app.go("home")}>← Back</button>
     <header className="vl-lab-header"><span className="vl-kicker">ASCEND Visual Lab</span><h1>See the mechanism in action.</h1><p>Rotate the body, inspect a structure and follow a physiological process one step at a time.</p></header>
-    <div className="vl-tabs" role="group" aria-label="Visual lab mode"><button type="button" aria-pressed={tab==="body"} onClick={()=>setTab("body")}>Human explorer</button><button type="button" aria-pressed={tab==="flows"} onClick={()=>setTab("flows")}>Mechanism animations</button><button type="button" onClick={()=>app.go("atlas")}>Illustrated Atlas →</button></div>
-    {tab==="body"?<HumanExplorer/>:<><div className="vl-tabs" role="group" aria-label="Mechanisms">{MECHANISMS.map(m=><button type="button" key={m.id} aria-pressed={mechanism===m.id} onClick={()=>setMechanism(m.id)}>{m.title}</button>)}</div><MechanismPlayer key={mechanism} mechanism={MECHANISMS.find(m=>m.id===mechanism)}/></>}
+    <div className="vl-tabs" role="group" aria-label="Visual lab mode"><button type="button" aria-pressed={tab==="anatomy"} onClick={()=>setTab("anatomy")}>Abdominal dissection</button><button type="button" aria-pressed={tab==="body"} onClick={()=>setTab("body")}>Body overview</button><button type="button" aria-pressed={tab==="flows"} onClick={()=>setTab("flows")}>Mechanism animations</button><button type="button" onClick={()=>app.go("atlas")}>Illustrated Atlas →</button></div>
+    {tab==="anatomy"?<AnatomyLab app={app}/>:tab==="body"?<HumanExplorer/>:<><div className="vl-tabs" role="group" aria-label="Mechanisms">{MECHANISMS.map(m=><button type="button" key={m.id} aria-pressed={mechanism===m.id} onClick={()=>setMechanism(m.id)}>{m.title}</button>)}</div><MechanismPlayer key={mechanism} mechanism={MECHANISMS.find(m=>m.id===mechanism)}/></>}
   </div>;
 }

@@ -1,0 +1,39 @@
+ASCEND ABDOMINAL DISSECTION LAB — ANATOMICAL MESH ATTRIBUTION
+
+BodyParts3D, (c) The Database Center for Life Science licensed under CC Attribution-Share Alike 2.1 Japan.
+BodyParts3D, Copyrightc 2008 Life Science Integrated Database Center licensed by CC Display-Inheritance 2.1 Japan.
+
+License:
+https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en
+https://creativecommons.org/licenses/by-sa/2.1/jp/legalcode
+See LICENSE.txt in this folder.
+
+Original project: https://dbarchive.biosciencedbc.jp/en/bodyparts3d/desc.html
+Retrieved from:
+https://github.com/Kevin-Mattheus-Moerman/BodyParts3D
+Repository version: BodyParts3D 3.0 (20110915); STL conversion of original OBJ.
+Mesh filenames correspond to Foundation Model of Anatomy concept identifiers.
+Original study: Mitsuhashi et al., BodyParts3D: 3D structure database for anatomical concepts. Nucleic Acids Research, 2009. https://pmc.ncbi.nlm.nih.gov/articles/PMC2686534/
+
+ASCEND modifications (2026-12-22):
+- Binary STL surfaces decoded and triangle-decimated with VTK for mobile delivery.
+- Proximal femora and long great vessels cropped to regional study bounds; no false rescaling or relocation relative to adjacent structures.
+- Shared coordinate system reoriented for WebGL (x=x, y=z, z=-y).
+- Vertex normals computed, geometry encoded in a compact indexed meshpack container.
+- Adapted anatomical mesh data retains CC BY-SA 2.1 Japan. The app code is separate.
+- Source mesh IDs, bounds and triangle counts: mesh-manifest.json.
+- The original download URLs are https://raw.githubusercontent.com/Kevin-Mattheus-Moerman/BodyParts3D/main/assets/BodyParts3D_data/stl/FMA-ID.stl (replace FMA-ID with a manifest ID). 
+- Psoas minor is NOT independently supplied in this dataset.
+
+Psoas minor illustration:
+https://commons.wikimedia.org/wiki/File:Musculus_psoas_minor.png
+Gray's Anatomy 1918 (Henry Gray/Henry Vandyke Carter), annotated crop by Wikimedia contributor Bemoeial. Commons marks this file public domain.
+Downloaded unchanged from https://upload.wikimedia.org/wikipedia/commons/c/c1/Musculus_psoas_minor.png
+
+Educational references (paraphrased descriptions):
+https://teachmeanatomy.info/abdomen/muscles/posterior-wall/
+https://www.ncbi.nlm.nih.gov/books/NBK551649/
+https://www.ncbi.nlm.nih.gov/books/NBK525975/
+https://www.ncbi.nlm.nih.gov/books/NBK557605/
+
+Not intended for diagnostic use. The included model is a single source anatomy, regionally cropped and simplified. Do not assume every anatomical variant or fine fascial/vascular structure is represented.

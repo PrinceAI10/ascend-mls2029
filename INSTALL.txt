@@ -1,52 +1,57 @@
-ASCEND IMMERSIVE LEARNING UPDATE — 22 December 2026
----------------------------------------------------
-Built on the previously supplied ASCEND_Learning_Experience_Update (which was
-built from your latest uploaded App(3).js). This is cumulative; it contains the
-previous lesson reader/CBT update plus this new upgrade.
+ASCEND — ANATOMY DISSECTION, SMART FLASHCARDS & COURSE MASTERY
+22 December 2026
+============================================================
+Cumulative release, based on ASCEND_Immersive_Learning_Update and the last
+uploaded App(3).js. It retains the previous learning and UI improvements.
 
-INSTALL
-1. Back up your currently deployed src/App.js and any modified styles.
-2. Replace src/App.js with the archive's src/App.js.
-3. Add (or replace from this package) src/learningStyles.js.
-4. Add src/immersiveStyles.js and src/VisualLab.jsx alongside App.js.
-5. Retain dashboardStyles.js, SeasonalExperience, contentData.js, diagrams.js,
-   AtlasView.jsx, VitroView.jsx, auth, Supabase, service worker and all other
-   project files. DO NOT replace the notes registry or install a new SQL script.
-6. Run npm run build in the full project; preview desktop and a real phone before
-   deploying. No new dependency.
-7. Home > Visual Lab or the navigation menu opens the explorer. In lessons and
-   assessments choose Enter Focus Mode; Exit Focus Mode or Escape exits it.
+INSTALL (full replacement files)
+1. Back up your existing source and database as usual.
+2. Replace/add the seven files inside src/ from this archive:
+   App.js, VisualLab.jsx, learningStyles.js, immersiveStyles.js,
+   AnatomyLab.jsx, StudyIntelligence.jsx, masteryStyles.js.
+3. Copy the complete included public/anatomy/abdomen/ folder into the existing
+   project's public/anatomy/abdomen/ folder. The meshpack is a required asset.
+   Do not replace the rest of your public folder.
+4. KEEP your current contentData.js, diagrams.js, AtlasView.jsx, VitroView.jsx,
+   dashboardStyles.js, SeasonalExperience, API configuration, Supabase,
+   progressSync, auth, PWA files, and other existing source files unchanged.
+5. Run npm run build in the actual ASCEND project. Preview desktop and mobile.
+   Verify /anatomy/abdomen/abdomen.meshpack is served as a binary file.
+6. Deploy only after confirming the preview. No new npm dependency or SQL.
 
-WHAT'S INCLUDED
-- Animated actual loading screen, ASCEND wordmark/slogan, animated home banner.
-  No forced delay or additional modal.
-- Focus Mode for notes and quizzes (same component remains mounted; exit
-  control stays at top). Normal navigation returns when exiting or leaving the
-  eligible routes. Privacy: no new account or activity data is collected.
-- Rotatable schematic 3D body explorer: major organs, skeleton, cardiovascular,
-  respiratory, nervous, digestive, urinary. Drag/rotate, zoom and select named
-  parts, with short descriptions and linked physiological mechanisms.
-- Six curated mechanism players: circulation, ventilation, chemical synapse,
-  renal filtration/urine formation, digestion/absorption, ionic/covalent bonding.
-  Manual stepping, play/pause, speed, reset, scene and explanatory stages.
-  Respects reduced-motion preference; animation loops stop when offscreen.
-- Inline existing topic illustrations (exact course/topic registry matched),
-  with a link to the original Atlas, and matching local mechanisms in relevant
-  topics. Other topics are unmodified. No remote image fetching.
-- Existing gold/blue theme tokens, dark/light support, responsive controls.
-- Prior learning-reader/CBT controls and previous account/XP/auth preserved.
+FEATURES
+- Home / Visual Lab / Anatomy II course / Abdomen and Abdominal Walls topic:
+  3D dissection viewer with 55 genuinely registered, licensed anatomical surface
+  meshes. Includes seven dissection presets, detailed individually selectable
+  structures, search, rotate, tilt, zoom, hide or isolate. WebGL required;
+  a fallback link to the existing illustrated Atlas is available.
+- Actual source anatomy surfaces (not generated ellipsoids) are used for this
+  region. Source: BodyParts3D, CC BY-SA 2.1 Japan. Attribution, license,
+  manifest and public-domain psoas-minor illustration are included. The original
+  model is one source anatomy; geometry is decimated and regionally cropped.
+  Psoas minor is reference-only because the source lacks a separate mesh.
+  Other body regions still use the earlier schematic explorer and illustrated
+  Atlas; the whole Anatomy II syllabus is not yet a detailed 3D dissection atlas.
+- Smart Flashcards: theory + existing missed questions, due scheduling with
+  Again/Hard/Good/Easy, course filter, priority based on weak/unassessed topics.
+  The new schedule is local to each signed-in account/device; it is not synced
+  across devices. It does not mutate the existing cloud progress, XP, grades
+  or missed-question review deck.
+- Course mastery: separates authored, assessed, unassessed, unpublished and
+  topics with best quiz score >=70%; prioritised repeat study and Jan 25 exam
+  countdown. Historical scores are evidence, not a predicted exam result.
+- Previous focus mode, intro, CBT, site palette and existing content preserved.
 
-LIMITATIONS
-This is a schematic 3D educational model, not an anatomically precise 3D mesh
-or full dissection atlas. The model currently represents seven systems or
-groups, not every structure. The illustrated Atlas remains the detailed source.
-No diagnosis or treatment use is intended. The animated paths are conceptual
-and do not simulate real physiological rates. More verified meshes or visuals
-can be added incrementally.
+QUALITY CHECKS
+Validated all binary mesh records, FMA mapping and triangle indices, finite
+vertices, 3D rotations, JSX transformations, quiz state interactions,
+spaced-repetition scheduling and score/coverage classification. Course/topic
+registry declarations are byte-for-byte identical to the previous release.
+PREVIEWS/ contains independent CPU-rendered previews of the actual included
+geometry (not browser screenshots). The full CRA build, GPU/WebGL interaction
+on target browsers, and live production integration remain to be tested.
 
-Verification: parsed and transformed all changed JSX; checked unchanged course
-and topic registry declarations; simulated player step/reset, layer/structure
-selection, mathematical rotation and canvas rendering calls, and prior quiz
-interaction checks. The complete React project, production deployment, real
-browser appearance and live Supabase integrations were not tested in this
-workspace. Test in your own actual project before deployment.
+LICENSE
+public/anatomy/abdomen/LICENSE.txt + SOURCES.txt: CC BY-SA 2.1 Japan model
+attribution and modifications; public-domain illustration attribution.
+Mesh geometry retains its original share-alike license.
