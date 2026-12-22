@@ -1,57 +1,29 @@
-ASCEND — ANATOMY DISSECTION, SMART FLASHCARDS & COURSE MASTERY
-22 December 2026
-============================================================
-Cumulative release, based on ASCEND_Immersive_Learning_Update and the last
-uploaded App(3).js. It retains the previous learning and UI improvements.
+ASCEND — Level 200 Semester 1 practical completion
+2026-12-22
 
-INSTALL (full replacement files)
-1. Back up your existing source and database as usual.
-2. Replace/add the seven files inside src/ from this archive:
-   App.js, VisualLab.jsx, learningStyles.js, immersiveStyles.js,
-   AnatomyLab.jsx, StudyIntelligence.jsx, masteryStyles.js.
-3. Copy the complete included public/anatomy/abdomen/ folder into the existing
-   project's public/anatomy/abdomen/ folder. The meshpack is a required asset.
-   Do not replace the rest of your public folder.
-4. KEEP your current contentData.js, diagrams.js, AtlasView.jsx, VitroView.jsx,
-   dashboardStyles.js, SeasonalExperience, API configuration, Supabase,
-   progressSync, auth, PWA files, and other existing source files unchanged.
-5. Run npm run build in the actual ASCEND project. Preview desktop and mobile.
-   Verify /anatomy/abdomen/abdomen.meshpack is served as a binary file.
-6. Deploy only after confirming the preview. No new npm dependency or SQL.
+1. Back up the existing src/contentData.js in your project.
+2. Extract this archive and replace only src/contentData.js with the included version.
+3. Do not replace App.js, JSX files, UI styles, authentication or Supabase configuration.
+4. Run your existing build command (typically npm run build), serve the app locally,
+   and open the 21 new topics before deploying.
+5. If your local contentData.js has unpublished changes newer than the supplied
+   ASCEND_BIOL157_10_10_30.zip baseline, compare first to preserve those changes.
 
-FEATURES
-- Home / Visual Lab / Anatomy II course / Abdomen and Abdominal Walls topic:
-  3D dissection viewer with 55 genuinely registered, licensed anatomical surface
-  meshes. Includes seven dissection presets, detailed individually selectable
-  structures, search, rotate, tilt, zoom, hide or isolate. WebGL required;
-  a fallback link to the existing illustrated Atlas is available.
-- Actual source anatomy surfaces (not generated ellipsoids) are used for this
-  region. Source: BodyParts3D, CC BY-SA 2.1 Japan. Attribution, license,
-  manifest and public-domain psoas-minor illustration are included. The original
-  model is one source anatomy; geometry is decimated and regionally cropped.
-  Psoas minor is reference-only because the source lacks a separate mesh.
-  Other body regions still use the earlier schematic explorer and illustrated
-  Atlas; the whole Anatomy II syllabus is not yet a detailed 3D dissection atlas.
-- Smart Flashcards: theory + existing missed questions, due scheduling with
-  Again/Hard/Good/Easy, course filter, priority based on weak/unassessed topics.
-  The new schedule is local to each signed-in account/device; it is not synced
-  across devices. It does not mutate the existing cloud progress, XP, grades
-  or missed-question review deck.
-- Course mastery: separates authored, assessed, unassessed, unpublished and
-  topics with best quiz score >=70%; prioritised repeat study and Jan 25 exam
-  countdown. Historical scores are evidence, not a predicted exam result.
-- Previous focus mode, intro, CBT, site palette and existing content preserved.
+Audit: 117/117 registered Level 200 Semester 1 topics have content.
+21 added topics: Physiology II practicals (7), Microbiology I practicals (9),
+Haematology I practicals (5).
+Each new topic contains 10 Socratic note sections, 10 theory questions and
+30 MCQs with correct option indexes and explanatory answers.
+231 total content registry entries, including 210 prior entries unchanged.
+No earlier Biological Chemistry registry identifiers changed.
+Validated JavaScript evaluation and checked keys, titles for new entries,
+course IDs, topic indexes, counts, and MCQ structure against the supplied App.js.
+Full React production build and browser testing remain to be done in the actual repository.
 
-QUALITY CHECKS
-Validated all binary mesh records, FMA mapping and triangle indices, finite
-vertices, 3D rotations, JSX transformations, quiz state interactions,
-spaced-repetition scheduling and score/coverage classification. Course/topic
-registry declarations are byte-for-byte identical to the previous release.
-PREVIEWS/ contains independent CPU-rendered previews of the actual included
-geometry (not browser screenshots). The full CRA build, GPU/WebGL interaction
-on target browsers, and live production integration remain to be tested.
-
-LICENSE
-public/anatomy/abdomen/LICENSE.txt + SOURCES.txt: CC BY-SA 2.1 Japan model
-attribution and modifications; public-domain illustration attribution.
-Mesh geometry retains its original share-alike license.
+Scope: syllabus titles were taken from ASCEND's current App.js. Detailed
+lecture-specific practical handouts were not supplied for these 21 topics.
+Teaching content is educational, based on standard mechanisms and practical
+interpretation. Not a substitute for KNUST lab SOPs, medical advice or independent
+clinical specimen handling. The new video fields are intentionally empty.
+Question banks include scenario-based items, reasoning, fundamentals and calculations.
+Review the new content and distractors against your lecturer's instructions.

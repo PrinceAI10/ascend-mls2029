@@ -43555,7 +43555,8934 @@ const T_BC1_CHEMICAL_BONDING_I = {
 // CONTENT REGISTRY
 // ============================================================
 
+
+// Level 200 Semester 1: additional practical notes
+const T_L200_PH2P_0 = {
+ "courseId": "ph2p",
+ "topicIndex": 0,
+ "title": "Blood Pressure Measurement",
+ "minutes": 35,
+ "note": [
+  {
+   "q": "Which variable is force per unit area exerted by blood on an arterial wall?",
+   "body": "Arterial pressure is created by ventricular ejection into elastic arteries and maintained during diastole by arterial recoil and peripheral resistance. It varies over the cardiac cycle. Blood pressure is therefore not the same quantity as pulse rate, cardiac output or blood flow.\n\nMy Socratic question: A simulator displays a pressure waveform with maxima of 124 and minima of 76 mmHg. What should be recorded?\n\nThe answer: 124/76 mmHg.\n\nCrucial insight: The peak is systolic pressure; the trough is diastolic pressure."
+  },
+  {
+   "q": "Which measurement represents systolic minus diastolic pressure?",
+   "body": "Pulse pressure expresses the amplitude of the arterial pressure wave, influenced by stroke volume and arterial compliance. A larger stroke volume can widen it, but stiffness also matters. Two measurements may have equal MAP but different pulse pressures.\n\nMy Socratic question: Calculate the pulse pressure for 132/82 mmHg.\n\nThe answer: 50 mmHg.\n\nCrucial insight: 132 − 82 = 50 mmHg; pulse pressure is not mean arterial pressure."
+  },
+  {
+   "q": "Which quantity represents time-averaged arterial pressure over one cardiac cycle?",
+   "body": "At ordinary resting heart rates, estimate MAP as DBP + one third of pulse pressure. This is an approximation because the actual mean is the integral of pressure across time and changes with heart rate and waveform.\n\nMy Socratic question: Estimate MAP for 120/75 mmHg at a normal resting rate.\n\nThe answer: 90 mmHg.\n\nCrucial insight: 75 + (120−75)/3 = 90 mmHg; the estimate weighs diastole more heavily."
+  },
+  {
+   "q": "Which source of error occurs when the inflatable bladder is too small for the arm?",
+   "body": "A pressure cuff transmits external pressure to the underlying artery. It must fit the arm, rather than simply being attached tightly. A too-small cuff commonly overestimates BP; a too-large cuff may underestimate it.\n\nMy Socratic question: A wide upper arm is measured using a narrow cuff and the readings are unexpectedly high. What is the most appropriate check?\n\nThe answer: Repeat using a correctly sized cuff.\n\nCrucial insight: A cuff of inadequate dimensions requires greater pressure to compress the artery."
+  },
+  {
+   "q": "Which technique limits hydrostatic error between arm and heart?",
+   "body": "The cuffed arm needs support near heart level. Unsupported muscles, talking, crossed legs and recent exertion may change observed BP. Allow the participant to settle before a supervised recording; positioning must be consistent across repeated observations.\n\nMy Socratic question: A volunteer holds an unsupported arm well below heart level. Which correction is needed?\n\nThe answer: Support the arm at heart level.\n\nCrucial insight: An arm below heart level can read higher from the hydrostatic pressure difference."
+  },
+  {
+   "q": "Which phenomenon produces Korotkoff sounds during cuff deflation?",
+   "body": "When cuff pressure is between systolic and diastolic pressure, pulsatile arterial opening and disturbed flow generate audible sounds. The first clear sounds correspond to systolic pressure; disappearance generally corresponds to diastolic pressure in adults. Use the supervised device procedure.\n\nMy Socratic question: In a teaching recording, sounds first occur at 118 mmHg and disappear at 74 mmHg. Interpret.\n\nThe answer: 118/74 mmHg.\n\nCrucial insight: The first and disappearance points mark the corresponding pressures for standard adult auscultation."
+  },
+  {
+   "q": "Which automated technique estimates BP from cuff pressure oscillations?",
+   "body": "An electronic oscillometric device detects pulsatile fluctuations in cuff pressure. Its algorithms estimate systolic and diastolic pressure from an oscillation envelope. It is not literally listening for Korotkoff sounds. Device validation and fit still matter.\n\nMy Socratic question: Two unvalidated electronic devices give different readings despite similar positioning. What is the priority?\n\nThe answer: Check device validation and standardized measurement.\n\nCrucial insight: Automated readings remain dependent on algorithm performance, calibration and measurement conditions."
+  },
+  {
+   "q": "Which measurement strategy reduces random variation from a single reading?",
+   "body": "Biological BP fluctuates beat to beat and across time. Repeated standardized observations, recorded transparently and averaged as appropriate, are more informative than selecting a convenient result. One student laboratory measurement does not establish a diagnosis.\n\nMy Socratic question: Two valid resting examples are 122/78 and 118/76. Compute their component-wise mean.\n\nThe answer: 120/77 mmHg.\n\nCrucial insight: Average systolic and diastolic values separately: (122+118)/2 and (78+76)/2."
+  },
+  {
+   "q": "Which physiological mechanism helps restore arterial pressure on standing?",
+   "body": "Standing shifts blood into dependent veins, temporarily reducing venous return and stroke volume. Reduced arterial baroreceptor stretch increases sympathetic activity and decreases parasympathetic activity, supporting heart rate and vascular tone. The response is dynamic.\n\nMy Socratic question: In a simulated postural trace BP briefly decreases and pulse rate rises. What explains this?\n\nThe answer: Baroreceptor-mediated compensation.\n\nCrucial insight: Lower effective arterial stretch triggers compensatory autonomic responses."
+  },
+  {
+   "q": "Which record establishes the conditions under which a practical measurement was obtained?",
+   "body": "Document the device, cuff fit, arm and posture, reading units, relevant rest conditions and repeated readings. Recognize disagreement between methods and escalate questionable results under local procedures. A practical teaches measurement and mechanism, not independent clinical classification.\n\nMy Socratic question: A worksheet gives only the phrase 'normal BP' without numbers or conditions. What is missing?\n\nThe answer: Quantitative readings and measurement context.\n\nCrucial insight: Without actual values and conditions, the measurement cannot be audited or reproduced."
+  }
+ ],
+ "theory": [
+  {
+   "q": "A simulator displays a pressure waveform with maxima of 124 and minima of 76 mmHg. What should be recorded? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "124/76 mmHg. The peak is systolic pressure; the trough is diastolic pressure.\n\nArterial pressure is created by ventricular ejection into elastic arteries and maintained during diastole by arterial recoil and peripheral resistance. It varies over the cardiac cycle. Blood pressure is therefore not the same quantity as pulse rate, cardiac output or blood flow."
+  },
+  {
+   "q": "Calculate the pulse pressure for 132/82 mmHg. Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "50 mmHg. 132 − 82 = 50 mmHg; pulse pressure is not mean arterial pressure.\n\nPulse pressure expresses the amplitude of the arterial pressure wave, influenced by stroke volume and arterial compliance. A larger stroke volume can widen it, but stiffness also matters. Two measurements may have equal MAP but different pulse pressures."
+  },
+  {
+   "q": "Estimate MAP for 120/75 mmHg at a normal resting rate. Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "90 mmHg. 75 + (120−75)/3 = 90 mmHg; the estimate weighs diastole more heavily.\n\nAt ordinary resting heart rates, estimate MAP as DBP + one third of pulse pressure. This is an approximation because the actual mean is the integral of pressure across time and changes with heart rate and waveform."
+  },
+  {
+   "q": "A wide upper arm is measured using a narrow cuff and the readings are unexpectedly high. What is the most appropriate check? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Repeat using a correctly sized cuff. A cuff of inadequate dimensions requires greater pressure to compress the artery.\n\nA pressure cuff transmits external pressure to the underlying artery. It must fit the arm, rather than simply being attached tightly. A too-small cuff commonly overestimates BP; a too-large cuff may underestimate it."
+  },
+  {
+   "q": "A volunteer holds an unsupported arm well below heart level. Which correction is needed? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Support the arm at heart level. An arm below heart level can read higher from the hydrostatic pressure difference.\n\nThe cuffed arm needs support near heart level. Unsupported muscles, talking, crossed legs and recent exertion may change observed BP. Allow the participant to settle before a supervised recording; positioning must be consistent across repeated observations."
+  },
+  {
+   "q": "In a teaching recording, sounds first occur at 118 mmHg and disappear at 74 mmHg. Interpret. Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "118/74 mmHg. The first and disappearance points mark the corresponding pressures for standard adult auscultation.\n\nWhen cuff pressure is between systolic and diastolic pressure, pulsatile arterial opening and disturbed flow generate audible sounds. The first clear sounds correspond to systolic pressure; disappearance generally corresponds to diastolic pressure in adults. Use the supervised device procedure."
+  },
+  {
+   "q": "Two unvalidated electronic devices give different readings despite similar positioning. What is the priority? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Check device validation and standardized measurement. Automated readings remain dependent on algorithm performance, calibration and measurement conditions.\n\nAn electronic oscillometric device detects pulsatile fluctuations in cuff pressure. Its algorithms estimate systolic and diastolic pressure from an oscillation envelope. It is not literally listening for Korotkoff sounds. Device validation and fit still matter."
+  },
+  {
+   "q": "Two valid resting examples are 122/78 and 118/76. Compute their component-wise mean. Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "120/77 mmHg. Average systolic and diastolic values separately: (122+118)/2 and (78+76)/2.\n\nBiological BP fluctuates beat to beat and across time. Repeated standardized observations, recorded transparently and averaged as appropriate, are more informative than selecting a convenient result. One student laboratory measurement does not establish a diagnosis."
+  },
+  {
+   "q": "In a simulated postural trace BP briefly decreases and pulse rate rises. What explains this? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Baroreceptor-mediated compensation. Lower effective arterial stretch triggers compensatory autonomic responses.\n\nStanding shifts blood into dependent veins, temporarily reducing venous return and stroke volume. Reduced arterial baroreceptor stretch increases sympathetic activity and decreases parasympathetic activity, supporting heart rate and vascular tone. The response is dynamic."
+  },
+  {
+   "q": "A worksheet gives only the phrase 'normal BP' without numbers or conditions. What is missing? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Quantitative readings and measurement context. Without actual values and conditions, the measurement cannot be audited or reproduced.\n\nDocument the device, cuff fit, arm and posture, reading units, relevant rest conditions and repeated readings. Recognize disagreement between methods and escalate questionable results under local procedures. A practical teaches measurement and mechanism, not independent clinical classification."
+  }
+ ],
+ "videos": [],
+ "mcqs": [
+  {
+   "q": "Which variable is force per unit area exerted by blood on an arterial wall?",
+   "o": [
+    "Arterial baroreceptor reflex",
+    "Mean arterial pressure",
+    "Pulse pressure",
+    "Arterial pressure"
+   ],
+   "a": 3,
+   "w": "Arterial pressure is created by ventricular ejection into elastic arteries and maintained during diastole by arterial recoil and peripheral resistance. It varies over the cardiac cycle. Blood pressure is therefore not the same quantity as pulse rate, cardiac output or blood flow."
+  },
+  {
+   "q": "A simulator displays a pressure waveform with maxima of 124 and minima of 76 mmHg. What should be recorded?",
+   "o": [
+    "124/76 mmHg",
+    "120/76 mmHg",
+    "76/124 mmHg",
+    "124/80 mmHg"
+   ],
+   "a": 0,
+   "w": "The peak is systolic pressure; the trough is diastolic pressure."
+  },
+  {
+   "q": "Consider this practical scenario: A simulator displays a pressure waveform with maxima of 124 and minima of 76 mmHg. What should be recorded? The proposed interpretation is “124/76 mmHg”. Which explanation best supports it?",
+   "o": [
+    "A cuff of inadequate dimensions requires greater pressure to compress the artery.",
+    "132 − 82 = 50 mmHg; pulse pressure is not mean arterial pressure.",
+    "The peak is systolic pressure; the trough is diastolic pressure.",
+    "Average systolic and diastolic values separately: (122+118)/2 and (78+76)/2."
+   ],
+   "a": 2,
+   "w": "The peak is systolic pressure; the trough is diastolic pressure. Arterial pressure is created by ventricular ejection into elastic arteries and maintained during diastole by arterial recoil and peripheral resistance. It varies over the cardiac cycle. Blood pressure is therefore not the same quantity as pulse rate, cardiac output or blood flow."
+  },
+  {
+   "q": "Which measurement represents systolic minus diastolic pressure?",
+   "o": [
+    "Mean arterial pressure",
+    "Pulse pressure",
+    "Arterial pressure",
+    "A complete measurement record"
+   ],
+   "a": 1,
+   "w": "Pulse pressure expresses the amplitude of the arterial pressure wave, influenced by stroke volume and arterial compliance. A larger stroke volume can widen it, but stiffness also matters. Two measurements may have equal MAP but different pulse pressures."
+  },
+  {
+   "q": "Calculate the pulse pressure for 132/82 mmHg.",
+   "o": [
+    "214 mmHg",
+    "82 mmHg",
+    "50 mmHg",
+    "40 mmHg"
+   ],
+   "a": 2,
+   "w": "132 − 82 = 50 mmHg; pulse pressure is not mean arterial pressure."
+  },
+  {
+   "q": "Consider this practical scenario: Calculate the pulse pressure for 132/82 mmHg. The proposed interpretation is “50 mmHg”. Which explanation best supports it?",
+   "o": [
+    "A cuff of inadequate dimensions requires greater pressure to compress the artery.",
+    "75 + (120−75)/3 = 90 mmHg; the estimate weighs diastole more heavily.",
+    "The peak is systolic pressure; the trough is diastolic pressure.",
+    "132 − 82 = 50 mmHg; pulse pressure is not mean arterial pressure."
+   ],
+   "a": 3,
+   "w": "132 − 82 = 50 mmHg; pulse pressure is not mean arterial pressure. Pulse pressure expresses the amplitude of the arterial pressure wave, influenced by stroke volume and arterial compliance. A larger stroke volume can widen it, but stiffness also matters. Two measurements may have equal MAP but different pulse pressures."
+  },
+  {
+   "q": "Which quantity represents time-averaged arterial pressure over one cardiac cycle?",
+   "o": [
+    "Mean arterial pressure",
+    "Arterial baroreceptor reflex",
+    "Pulse pressure",
+    "Arterial pressure"
+   ],
+   "a": 0,
+   "w": "At ordinary resting heart rates, estimate MAP as DBP + one third of pulse pressure. This is an approximation because the actual mean is the integral of pressure across time and changes with heart rate and waveform."
+  },
+  {
+   "q": "Estimate MAP for 120/75 mmHg at a normal resting rate.",
+   "o": [
+    "75 mmHg",
+    "120 mmHg",
+    "90 mmHg",
+    "97.5 mmHg"
+   ],
+   "a": 2,
+   "w": "75 + (120−75)/3 = 90 mmHg; the estimate weighs diastole more heavily."
+  },
+  {
+   "q": "Consider this practical scenario: Estimate MAP for 120/75 mmHg at a normal resting rate. The proposed interpretation is “90 mmHg”. Which explanation best supports it?",
+   "o": [
+    "75 + (120−75)/3 = 90 mmHg; the estimate weighs diastole more heavily.",
+    "An arm below heart level can read higher from the hydrostatic pressure difference.",
+    "The peak is systolic pressure; the trough is diastolic pressure.",
+    "132 − 82 = 50 mmHg; pulse pressure is not mean arterial pressure."
+   ],
+   "a": 0,
+   "w": "75 + (120−75)/3 = 90 mmHg; the estimate weighs diastole more heavily. At ordinary resting heart rates, estimate MAP as DBP + one third of pulse pressure. This is an approximation because the actual mean is the integral of pressure across time and changes with heart rate and waveform."
+  },
+  {
+   "q": "Which source of error occurs when the inflatable bladder is too small for the arm?",
+   "o": [
+    "Pulsatile arterial opening during cuff deflation",
+    "Measurement repetition",
+    "Incorrect cuff sizing",
+    "Arterial baroreceptor reflex"
+   ],
+   "a": 2,
+   "w": "A pressure cuff transmits external pressure to the underlying artery. It must fit the arm, rather than simply being attached tightly. A too-small cuff commonly overestimates BP; a too-large cuff may underestimate it."
+  },
+  {
+   "q": "A wide upper arm is measured using a narrow cuff and the readings are unexpectedly high. What is the most appropriate check?",
+   "o": [
+    "Repeat using a correctly sized cuff",
+    "Quantitative readings and measurement context",
+    "Baroreceptor-mediated compensation",
+    "Support the arm at heart level"
+   ],
+   "a": 0,
+   "w": "A cuff of inadequate dimensions requires greater pressure to compress the artery."
+  },
+  {
+   "q": "Consider this practical scenario: A wide upper arm is measured using a narrow cuff and the readings are unexpectedly high. What is the most appropriate check? The proposed interpretation is “Repeat using a correctly sized cuff”. Which explanation best supports it?",
+   "o": [
+    "An arm below heart level can read higher from the hydrostatic pressure difference.",
+    "132 − 82 = 50 mmHg; pulse pressure is not mean arterial pressure.",
+    "A cuff of inadequate dimensions requires greater pressure to compress the artery.",
+    "The peak is systolic pressure; the trough is diastolic pressure."
+   ],
+   "a": 2,
+   "w": "A cuff of inadequate dimensions requires greater pressure to compress the artery. A pressure cuff transmits external pressure to the underlying artery. It must fit the arm, rather than simply being attached tightly. A too-small cuff commonly overestimates BP; a too-large cuff may underestimate it."
+  },
+  {
+   "q": "Which technique limits hydrostatic error between arm and heart?",
+   "o": [
+    "Supporting the arm at heart level",
+    "Pulse pressure",
+    "Mean arterial pressure",
+    "Measurement repetition"
+   ],
+   "a": 0,
+   "w": "The cuffed arm needs support near heart level. Unsupported muscles, talking, crossed legs and recent exertion may change observed BP. Allow the participant to settle before a supervised recording; positioning must be consistent across repeated observations."
+  },
+  {
+   "q": "A volunteer holds an unsupported arm well below heart level. Which correction is needed?",
+   "o": [
+    "118/74 mmHg",
+    "Baroreceptor-mediated compensation",
+    "Repeat using a correctly sized cuff",
+    "Support the arm at heart level"
+   ],
+   "a": 3,
+   "w": "An arm below heart level can read higher from the hydrostatic pressure difference."
+  },
+  {
+   "q": "Consider this practical scenario: A volunteer holds an unsupported arm well below heart level. Which correction is needed? The proposed interpretation is “Support the arm at heart level”. Which explanation best supports it?",
+   "o": [
+    "The first and disappearance points mark the corresponding pressures for standard adult auscultation.",
+    "The peak is systolic pressure; the trough is diastolic pressure.",
+    "An arm below heart level can read higher from the hydrostatic pressure difference.",
+    "A cuff of inadequate dimensions requires greater pressure to compress the artery."
+   ],
+   "a": 2,
+   "w": "An arm below heart level can read higher from the hydrostatic pressure difference. The cuffed arm needs support near heart level. Unsupported muscles, talking, crossed legs and recent exertion may change observed BP. Allow the participant to settle before a supervised recording; positioning must be consistent across repeated observations."
+  },
+  {
+   "q": "Which phenomenon produces Korotkoff sounds during cuff deflation?",
+   "o": [
+    "Mean arterial pressure",
+    "Pulsatile arterial opening during cuff deflation",
+    "Arterial pressure",
+    "Arterial baroreceptor reflex"
+   ],
+   "a": 1,
+   "w": "When cuff pressure is between systolic and diastolic pressure, pulsatile arterial opening and disturbed flow generate audible sounds. The first clear sounds correspond to systolic pressure; disappearance generally corresponds to diastolic pressure in adults. Use the supervised device procedure."
+  },
+  {
+   "q": "In a teaching recording, sounds first occur at 118 mmHg and disappear at 74 mmHg. Interpret.",
+   "o": [
+    "118/74 mmHg",
+    "74/118 mmHg",
+    "118/44 mmHg",
+    "96/74 mmHg"
+   ],
+   "a": 0,
+   "w": "The first and disappearance points mark the corresponding pressures for standard adult auscultation."
+  },
+  {
+   "q": "Consider this practical scenario: In a teaching recording, sounds first occur at 118 mmHg and disappear at 74 mmHg. Interpret. The proposed interpretation is “118/74 mmHg”. Which explanation best supports it?",
+   "o": [
+    "Without actual values and conditions, the measurement cannot be audited or reproduced.",
+    "An arm below heart level can read higher from the hydrostatic pressure difference.",
+    "The first and disappearance points mark the corresponding pressures for standard adult auscultation.",
+    "A cuff of inadequate dimensions requires greater pressure to compress the artery."
+   ],
+   "a": 2,
+   "w": "The first and disappearance points mark the corresponding pressures for standard adult auscultation. When cuff pressure is between systolic and diastolic pressure, pulsatile arterial opening and disturbed flow generate audible sounds. The first clear sounds correspond to systolic pressure; disappearance generally corresponds to diastolic pressure in adults. Use the supervised device procedure."
+  },
+  {
+   "q": "Which automated technique estimates BP from cuff pressure oscillations?",
+   "o": [
+    "A complete measurement record",
+    "Measurement repetition",
+    "Pulse pressure",
+    "Oscillometry"
+   ],
+   "a": 3,
+   "w": "An electronic oscillometric device detects pulsatile fluctuations in cuff pressure. Its algorithms estimate systolic and diastolic pressure from an oscillation envelope. It is not literally listening for Korotkoff sounds. Device validation and fit still matter."
+  },
+  {
+   "q": "Two unvalidated electronic devices give different readings despite similar positioning. What is the priority?",
+   "o": [
+    "Repeat using a correctly sized cuff",
+    "Quantitative readings and measurement context",
+    "Check device validation and standardized measurement",
+    "Baroreceptor-mediated compensation"
+   ],
+   "a": 2,
+   "w": "Automated readings remain dependent on algorithm performance, calibration and measurement conditions."
+  },
+  {
+   "q": "Consider this practical scenario: Two unvalidated electronic devices give different readings despite similar positioning. What is the priority? The proposed interpretation is “Check device validation and standardized measurement”. Which explanation best supports it?",
+   "o": [
+    "Without actual values and conditions, the measurement cannot be audited or reproduced.",
+    "The first and disappearance points mark the corresponding pressures for standard adult auscultation.",
+    "Average systolic and diastolic values separately: (122+118)/2 and (78+76)/2.",
+    "Automated readings remain dependent on algorithm performance, calibration and measurement conditions."
+   ],
+   "a": 3,
+   "w": "Automated readings remain dependent on algorithm performance, calibration and measurement conditions. An electronic oscillometric device detects pulsatile fluctuations in cuff pressure. Its algorithms estimate systolic and diastolic pressure from an oscillation envelope. It is not literally listening for Korotkoff sounds. Device validation and fit still matter."
+  },
+  {
+   "q": "Which measurement strategy reduces random variation from a single reading?",
+   "o": [
+    "Incorrect cuff sizing",
+    "A complete measurement record",
+    "Arterial baroreceptor reflex",
+    "Measurement repetition"
+   ],
+   "a": 3,
+   "w": "Biological BP fluctuates beat to beat and across time. Repeated standardized observations, recorded transparently and averaged as appropriate, are more informative than selecting a convenient result. One student laboratory measurement does not establish a diagnosis."
+  },
+  {
+   "q": "Two valid resting examples are 122/78 and 118/76. Compute their component-wise mean.",
+   "o": [
+    "120/77 mmHg",
+    "122/78 mmHg",
+    "118/76 mmHg",
+    "119/78 mmHg"
+   ],
+   "a": 0,
+   "w": "Average systolic and diastolic values separately: (122+118)/2 and (78+76)/2."
+  },
+  {
+   "q": "Consider this practical scenario: Two valid resting examples are 122/78 and 118/76. Compute their component-wise mean. The proposed interpretation is “120/77 mmHg”. Which explanation best supports it?",
+   "o": [
+    "The peak is systolic pressure; the trough is diastolic pressure.",
+    "Average systolic and diastolic values separately: (122+118)/2 and (78+76)/2.",
+    "The first and disappearance points mark the corresponding pressures for standard adult auscultation.",
+    "Without actual values and conditions, the measurement cannot be audited or reproduced."
+   ],
+   "a": 1,
+   "w": "Average systolic and diastolic values separately: (122+118)/2 and (78+76)/2. Biological BP fluctuates beat to beat and across time. Repeated standardized observations, recorded transparently and averaged as appropriate, are more informative than selecting a convenient result. One student laboratory measurement does not establish a diagnosis."
+  },
+  {
+   "q": "Which physiological mechanism helps restore arterial pressure on standing?",
+   "o": [
+    "Pulsatile arterial opening during cuff deflation",
+    "Mean arterial pressure",
+    "Arterial baroreceptor reflex",
+    "Arterial pressure"
+   ],
+   "a": 2,
+   "w": "Standing shifts blood into dependent veins, temporarily reducing venous return and stroke volume. Reduced arterial baroreceptor stretch increases sympathetic activity and decreases parasympathetic activity, supporting heart rate and vascular tone. The response is dynamic."
+  },
+  {
+   "q": "In a simulated postural trace BP briefly decreases and pulse rate rises. What explains this?",
+   "o": [
+    "Repeat using a correctly sized cuff",
+    "Check device validation and standardized measurement",
+    "Baroreceptor-mediated compensation",
+    "Support the arm at heart level"
+   ],
+   "a": 2,
+   "w": "Lower effective arterial stretch triggers compensatory autonomic responses."
+  },
+  {
+   "q": "Consider this practical scenario: In a simulated postural trace BP briefly decreases and pulse rate rises. What explains this? The proposed interpretation is “Baroreceptor-mediated compensation”. Which explanation best supports it?",
+   "o": [
+    "Lower effective arterial stretch triggers compensatory autonomic responses.",
+    "Average systolic and diastolic values separately: (122+118)/2 and (78+76)/2.",
+    "132 − 82 = 50 mmHg; pulse pressure is not mean arterial pressure.",
+    "Without actual values and conditions, the measurement cannot be audited or reproduced."
+   ],
+   "a": 0,
+   "w": "Lower effective arterial stretch triggers compensatory autonomic responses. Standing shifts blood into dependent veins, temporarily reducing venous return and stroke volume. Reduced arterial baroreceptor stretch increases sympathetic activity and decreases parasympathetic activity, supporting heart rate and vascular tone. The response is dynamic."
+  },
+  {
+   "q": "Which record establishes the conditions under which a practical measurement was obtained?",
+   "o": [
+    "Arterial baroreceptor reflex",
+    "A complete measurement record",
+    "Measurement repetition",
+    "Pulse pressure"
+   ],
+   "a": 1,
+   "w": "Document the device, cuff fit, arm and posture, reading units, relevant rest conditions and repeated readings. Recognize disagreement between methods and escalate questionable results under local procedures. A practical teaches measurement and mechanism, not independent clinical classification."
+  },
+  {
+   "q": "A worksheet gives only the phrase 'normal BP' without numbers or conditions. What is missing?",
+   "o": [
+    "Baroreceptor-mediated compensation",
+    "Quantitative readings and measurement context",
+    "Repeat using a correctly sized cuff",
+    "Check device validation and standardized measurement"
+   ],
+   "a": 1,
+   "w": "Without actual values and conditions, the measurement cannot be audited or reproduced."
+  },
+  {
+   "q": "Consider this practical scenario: A worksheet gives only the phrase 'normal BP' without numbers or conditions. What is missing? The proposed interpretation is “Quantitative readings and measurement context”. Which explanation best supports it?",
+   "o": [
+    "The first and disappearance points mark the corresponding pressures for standard adult auscultation.",
+    "Automated readings remain dependent on algorithm performance, calibration and measurement conditions.",
+    "Without actual values and conditions, the measurement cannot be audited or reproduced.",
+    "Average systolic and diastolic values separately: (122+118)/2 and (78+76)/2."
+   ],
+   "a": 2,
+   "w": "Without actual values and conditions, the measurement cannot be audited or reproduced. Document the device, cuff fit, arm and posture, reading units, relevant rest conditions and repeated readings. Recognize disagreement between methods and escalate questionable results under local procedures. A practical teaches measurement and mechanism, not independent clinical classification."
+  }
+ ]
+};
+
+const T_L200_PH2P_1 = {
+ "courseId": "ph2p",
+ "topicIndex": 1,
+ "title": "Pulmonary/Lung Function Tests — Explanation",
+ "minutes": 35,
+ "note": [
+  {
+   "q": "Which quantity is the air moved per quiet respiratory cycle?",
+   "body": "Ventilation is movement of air into and out of lungs. Tidal volume is exchanged during a quiet breath, while inspiratory and expiratory reserves extend beyond that breath. Residual volume remains after maximal expiration; distinguish air movement from gas exchange.\n\nMy Socratic question: A spirogram shows 0.5 L entering during a quiet inspiration. What is this?\n\nThe answer: 0.5 L tidal volume.\n\nCrucial insight: It records the volume displaced in one quiet breath."
+  },
+  {
+   "q": "Which capacity is IRV + TV + ERV?",
+   "body": "Vital capacity is the maximum volume that can be moved between full inspiration and maximal expiration. Forced vital capacity is measured during forced expiration and may differ from slow VC. Residual volume cannot be expelled.\n\nMy Socratic question: For IRV 2.5 L, TV 0.5 L and ERV 1.0 L, calculate VC.\n\nThe answer: 4.0 L.\n\nCrucial insight: Sum the three movable volumes: 2.5 + 0.5 + 1.0."
+  },
+  {
+   "q": "Which volume cannot be measured directly by simple spirometry?",
+   "body": "Residual volume is air remaining after maximal expiration; total lung capacity equals VC plus RV. Since spirometry measures changes at the mouth, it cannot directly measure trapped residual air. Lung-volume methods are needed to measure TLC.\n\nMy Socratic question: A student calls a 3.8 L FVC reading TLC. What is the error?\n\nThe answer: FVC excludes residual volume.\n\nCrucial insight: Total capacity includes the volume remaining after maximum expiration."
+  },
+  {
+   "q": "Which variable is the amount expired during the first second of a forced maneuver?",
+   "body": "FEV1 depends on airway caliber, elastic recoil, lung volume and effort. FVC is total forced expired volume. Both must come from acceptable maneuvers before interpretation.\n\nMy Socratic question: An acceptable trace expels 2.4 L in one second and 3.2 L overall. Identify FEV1.\n\nThe answer: 2.4 L.\n\nCrucial insight: The one-second volume is FEV1; the total is FVC."
+  },
+  {
+   "q": "Which ratio compares early forced expiration with total forced expired volume?",
+   "body": "The ratio expresses the fraction of the FVC expelled in the first second. Airflow obstruction commonly lowers this ratio. Interpretation uses reference limits appropriate to age, sex, height and reference population rather than a universal cutoff.\n\nMy Socratic question: Calculate FEV1/FVC for 1.8 L and 3.0 L.\n\nThe answer: 60%.\n\nCrucial insight: 1.8/3.0 × 100 = 60%; acceptability and reference limits still matter."
+  },
+  {
+   "q": "Which physiological pattern features disproportionate loss of early expiratory flow?",
+   "body": "Narrowed or collapsible airways limit rapid expiration, especially during forced breathing. FEV1 often falls more than FVC, reducing the ratio; an expiratory flow-volume curve may become concave.\n\nMy Socratic question: A valid example shows a reduced ratio relative to the reference lower limit. What pattern is suggested?\n\nThe answer: Airflow obstruction.\n\nCrucial insight: Early expiratory flow is disproportionately impaired relative to the forced volume."
+  },
+  {
+   "q": "Which spirometric pattern can suggest but not confirm reduced total lung capacity?",
+   "body": "A reduced FVC with preserved or increased FEV1/FVC may suggest restriction, but poor effort or air trapping can also reduce FVC. True restriction requires demonstration of reduced TLC with appropriate lung-volume measurement.\n\nMy Socratic question: A participant's FVC is low but ratio is preserved. What is the appropriate interpretation?\n\nThe answer: Possible restriction requiring lung-volume confirmation.\n\nCrucial insight: A low FVC does not itself prove low TLC."
+  },
+  {
+   "q": "Which graph relates instantaneous flow to lung volume during a maneuver?",
+   "body": "A flow-volume loop displays inspiratory and expiratory flow across lung volumes. Its shape helps identify limitations and technical artifacts; peak flow depends strongly on effort. Volume-time plots instead show accumulated expired volume versus time.\n\nMy Socratic question: A recording shows a cough spike early in expiration. What should be evaluated?\n\nThe answer: Maneuver acceptability before using the result.\n\nCrucial insight: An early cough may distort FEV1 and curve shape."
+  },
+  {
+   "q": "Which property describes agreement among independent acceptable efforts?",
+   "body": "Acceptability checks whether an effort meets technical criteria; repeatability checks consistency between acceptable efforts. Repeat testing under a trained operator's guidance helps distinguish an effort-dependent artifact from stable physiology.\n\nMy Socratic question: Two curves differ markedly because one stopped early. What is required?\n\nThe answer: Obtain acceptable reproducible efforts.\n\nCrucial insight: The difference may arise from technique, not a real physiological change."
+  },
+  {
+   "q": "Which approach combines measured values, reference limits and technical quality?",
+   "body": "Interpret lung function sequentially: verify identity and technique, inspect curves, compare measured parameters with reference limits, describe the pattern and acknowledge limitations. Do not assign a disease merely from an isolated classroom value.\n\nMy Socratic question: A report contains only FEV1 without height, FVC or quality information. What is the limitation?\n\nThe answer: Incomplete evidence for pattern interpretation.\n\nCrucial insight: A lone forced volume cannot establish the ratio, predicted limits or test validity."
+  }
+ ],
+ "theory": [
+  {
+   "q": "A spirogram shows 0.5 L entering during a quiet inspiration. What is this? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "0.5 L tidal volume. It records the volume displaced in one quiet breath.\n\nVentilation is movement of air into and out of lungs. Tidal volume is exchanged during a quiet breath, while inspiratory and expiratory reserves extend beyond that breath. Residual volume remains after maximal expiration; distinguish air movement from gas exchange."
+  },
+  {
+   "q": "For IRV 2.5 L, TV 0.5 L and ERV 1.0 L, calculate VC. Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "4.0 L. Sum the three movable volumes: 2.5 + 0.5 + 1.0.\n\nVital capacity is the maximum volume that can be moved between full inspiration and maximal expiration. Forced vital capacity is measured during forced expiration and may differ from slow VC. Residual volume cannot be expelled."
+  },
+  {
+   "q": "A student calls a 3.8 L FVC reading TLC. What is the error? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "FVC excludes residual volume. Total capacity includes the volume remaining after maximum expiration.\n\nResidual volume is air remaining after maximal expiration; total lung capacity equals VC plus RV. Since spirometry measures changes at the mouth, it cannot directly measure trapped residual air. Lung-volume methods are needed to measure TLC."
+  },
+  {
+   "q": "An acceptable trace expels 2.4 L in one second and 3.2 L overall. Identify FEV1. Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "2.4 L. The one-second volume is FEV1; the total is FVC.\n\nFEV1 depends on airway caliber, elastic recoil, lung volume and effort. FVC is total forced expired volume. Both must come from acceptable maneuvers before interpretation."
+  },
+  {
+   "q": "Calculate FEV1/FVC for 1.8 L and 3.0 L. Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "60%. 1.8/3.0 × 100 = 60%; acceptability and reference limits still matter.\n\nThe ratio expresses the fraction of the FVC expelled in the first second. Airflow obstruction commonly lowers this ratio. Interpretation uses reference limits appropriate to age, sex, height and reference population rather than a universal cutoff."
+  },
+  {
+   "q": "A valid example shows a reduced ratio relative to the reference lower limit. What pattern is suggested? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Airflow obstruction. Early expiratory flow is disproportionately impaired relative to the forced volume.\n\nNarrowed or collapsible airways limit rapid expiration, especially during forced breathing. FEV1 often falls more than FVC, reducing the ratio; an expiratory flow-volume curve may become concave."
+  },
+  {
+   "q": "A participant's FVC is low but ratio is preserved. What is the appropriate interpretation? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Possible restriction requiring lung-volume confirmation. A low FVC does not itself prove low TLC.\n\nA reduced FVC with preserved or increased FEV1/FVC may suggest restriction, but poor effort or air trapping can also reduce FVC. True restriction requires demonstration of reduced TLC with appropriate lung-volume measurement."
+  },
+  {
+   "q": "A recording shows a cough spike early in expiration. What should be evaluated? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Maneuver acceptability before using the result. An early cough may distort FEV1 and curve shape.\n\nA flow-volume loop displays inspiratory and expiratory flow across lung volumes. Its shape helps identify limitations and technical artifacts; peak flow depends strongly on effort. Volume-time plots instead show accumulated expired volume versus time."
+  },
+  {
+   "q": "Two curves differ markedly because one stopped early. What is required? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Obtain acceptable reproducible efforts. The difference may arise from technique, not a real physiological change.\n\nAcceptability checks whether an effort meets technical criteria; repeatability checks consistency between acceptable efforts. Repeat testing under a trained operator's guidance helps distinguish an effort-dependent artifact from stable physiology."
+  },
+  {
+   "q": "A report contains only FEV1 without height, FVC or quality information. What is the limitation? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Incomplete evidence for pattern interpretation. A lone forced volume cannot establish the ratio, predicted limits or test validity.\n\nInterpret lung function sequentially: verify identity and technique, inspect curves, compare measured parameters with reference limits, describe the pattern and acknowledge limitations. Do not assign a disease merely from an isolated classroom value."
+  }
+ ],
+ "videos": [],
+ "mcqs": [
+  {
+   "q": "Which quantity is the air moved per quiet respiratory cycle?",
+   "o": [
+    "Tidal volume",
+    "Residual volume",
+    "Vital capacity",
+    "Flow-volume curve"
+   ],
+   "a": 0,
+   "w": "Ventilation is movement of air into and out of lungs. Tidal volume is exchanged during a quiet breath, while inspiratory and expiratory reserves extend beyond that breath. Residual volume remains after maximal expiration; distinguish air movement from gas exchange."
+  },
+  {
+   "q": "A spirogram shows 0.5 L entering during a quiet inspiration. What is this?",
+   "o": [
+    "0.5 L expiratory reserve volume",
+    "0.5 L tidal volume",
+    "0.5 L residual volume",
+    "0.5 L inspiratory reserve volume"
+   ],
+   "a": 1,
+   "w": "It records the volume displaced in one quiet breath."
+  },
+  {
+   "q": "Consider this practical scenario: A spirogram shows 0.5 L entering during a quiet inspiration. What is this? The proposed interpretation is “0.5 L tidal volume”. Which explanation best supports it?",
+   "o": [
+    "Total capacity includes the volume remaining after maximum expiration.",
+    "A lone forced volume cannot establish the ratio, predicted limits or test validity.",
+    "The one-second volume is FEV1; the total is FVC.",
+    "It records the volume displaced in one quiet breath."
+   ],
+   "a": 3,
+   "w": "It records the volume displaced in one quiet breath. Ventilation is movement of air into and out of lungs. Tidal volume is exchanged during a quiet breath, while inspiratory and expiratory reserves extend beyond that breath. Residual volume remains after maximal expiration; distinguish air movement from gas exchange."
+  },
+  {
+   "q": "Which capacity is IRV + TV + ERV?",
+   "o": [
+    "Tidal volume",
+    "Repeatability",
+    "Vital capacity",
+    "Possible restrictive pattern"
+   ],
+   "a": 2,
+   "w": "Vital capacity is the maximum volume that can be moved between full inspiration and maximal expiration. Forced vital capacity is measured during forced expiration and may differ from slow VC. Residual volume cannot be expelled."
+  },
+  {
+   "q": "For IRV 2.5 L, TV 0.5 L and ERV 1.0 L, calculate VC.",
+   "o": [
+    "4.5 L",
+    "3.0 L",
+    "4.0 L",
+    "3.5 L"
+   ],
+   "a": 2,
+   "w": "Sum the three movable volumes: 2.5 + 0.5 + 1.0."
+  },
+  {
+   "q": "Consider this practical scenario: For IRV 2.5 L, TV 0.5 L and ERV 1.0 L, calculate VC. The proposed interpretation is “4.0 L”. Which explanation best supports it?",
+   "o": [
+    "Sum the three movable volumes: 2.5 + 0.5 + 1.0.",
+    "Total capacity includes the volume remaining after maximum expiration.",
+    "It records the volume displaced in one quiet breath.",
+    "The one-second volume is FEV1; the total is FVC."
+   ],
+   "a": 0,
+   "w": "Sum the three movable volumes: 2.5 + 0.5 + 1.0. Vital capacity is the maximum volume that can be moved between full inspiration and maximal expiration. Forced vital capacity is measured during forced expiration and may differ from slow VC. Residual volume cannot be expelled."
+  },
+  {
+   "q": "Which volume cannot be measured directly by simple spirometry?",
+   "o": [
+    "Tidal volume",
+    "Residual volume",
+    "Flow-volume curve",
+    "Vital capacity"
+   ],
+   "a": 1,
+   "w": "Residual volume is air remaining after maximal expiration; total lung capacity equals VC plus RV. Since spirometry measures changes at the mouth, it cannot directly measure trapped residual air. Lung-volume methods are needed to measure TLC."
+  },
+  {
+   "q": "A student calls a 3.8 L FVC reading TLC. What is the error?",
+   "o": [
+    "0.5 L tidal volume",
+    "Possible restriction requiring lung-volume confirmation",
+    "Obtain acceptable reproducible efforts",
+    "FVC excludes residual volume"
+   ],
+   "a": 3,
+   "w": "Total capacity includes the volume remaining after maximum expiration."
+  },
+  {
+   "q": "Consider this practical scenario: A student calls a 3.8 L FVC reading TLC. What is the error? The proposed interpretation is “FVC excludes residual volume”. Which explanation best supports it?",
+   "o": [
+    "The one-second volume is FEV1; the total is FVC.",
+    "A lone forced volume cannot establish the ratio, predicted limits or test validity.",
+    "It records the volume displaced in one quiet breath.",
+    "Total capacity includes the volume remaining after maximum expiration."
+   ],
+   "a": 3,
+   "w": "Total capacity includes the volume remaining after maximum expiration. Residual volume is air remaining after maximal expiration; total lung capacity equals VC plus RV. Since spirometry measures changes at the mouth, it cannot directly measure trapped residual air. Lung-volume methods are needed to measure TLC."
+  },
+  {
+   "q": "Which variable is the amount expired during the first second of a forced maneuver?",
+   "o": [
+    "FEV₁",
+    "FEV1/FVC",
+    "Residual volume",
+    "Flow-volume curve"
+   ],
+   "a": 0,
+   "w": "FEV1 depends on airway caliber, elastic recoil, lung volume and effort. FVC is total forced expired volume. Both must come from acceptable maneuvers before interpretation."
+  },
+  {
+   "q": "An acceptable trace expels 2.4 L in one second and 3.2 L overall. Identify FEV1.",
+   "o": [
+    "2.4 L",
+    "1.0 L",
+    "0.8 L",
+    "3.2 L"
+   ],
+   "a": 0,
+   "w": "The one-second volume is FEV1; the total is FVC."
+  },
+  {
+   "q": "Consider this practical scenario: An acceptable trace expels 2.4 L in one second and 3.2 L overall. Identify FEV1. The proposed interpretation is “2.4 L”. Which explanation best supports it?",
+   "o": [
+    "The one-second volume is FEV1; the total is FVC.",
+    "It records the volume displaced in one quiet breath.",
+    "Total capacity includes the volume remaining after maximum expiration.",
+    "Early expiratory flow is disproportionately impaired relative to the forced volume."
+   ],
+   "a": 0,
+   "w": "The one-second volume is FEV1; the total is FVC. FEV1 depends on airway caliber, elastic recoil, lung volume and effort. FVC is total forced expired volume. Both must come from acceptable maneuvers before interpretation."
+  },
+  {
+   "q": "Which ratio compares early forced expiration with total forced expired volume?",
+   "o": [
+    "Flow-volume curve",
+    "FEV₁",
+    "FEV1/FVC",
+    "Residual volume"
+   ],
+   "a": 2,
+   "w": "The ratio expresses the fraction of the FVC expelled in the first second. Airflow obstruction commonly lowers this ratio. Interpretation uses reference limits appropriate to age, sex, height and reference population rather than a universal cutoff."
+  },
+  {
+   "q": "Calculate FEV1/FVC for 1.8 L and 3.0 L.",
+   "o": [
+    "60%",
+    "80%",
+    "40%",
+    "66.7%"
+   ],
+   "a": 0,
+   "w": "1.8/3.0 × 100 = 60%; acceptability and reference limits still matter."
+  },
+  {
+   "q": "Consider this practical scenario: Calculate FEV1/FVC for 1.8 L and 3.0 L. The proposed interpretation is “60%”. Which explanation best supports it?",
+   "o": [
+    "1.8/3.0 × 100 = 60%; acceptability and reference limits still matter.",
+    "An early cough may distort FEV1 and curve shape.",
+    "Sum the three movable volumes: 2.5 + 0.5 + 1.0.",
+    "A lone forced volume cannot establish the ratio, predicted limits or test validity."
+   ],
+   "a": 0,
+   "w": "1.8/3.0 × 100 = 60%; acceptability and reference limits still matter. The ratio expresses the fraction of the FVC expelled in the first second. Airflow obstruction commonly lowers this ratio. Interpretation uses reference limits appropriate to age, sex, height and reference population rather than a universal cutoff."
+  },
+  {
+   "q": "Which physiological pattern features disproportionate loss of early expiratory flow?",
+   "o": [
+    "Repeatability",
+    "Obstructive pattern",
+    "Possible restrictive pattern",
+    "Integrated interpretation"
+   ],
+   "a": 1,
+   "w": "Narrowed or collapsible airways limit rapid expiration, especially during forced breathing. FEV1 often falls more than FVC, reducing the ratio; an expiratory flow-volume curve may become concave."
+  },
+  {
+   "q": "A valid example shows a reduced ratio relative to the reference lower limit. What pattern is suggested?",
+   "o": [
+    "Confirmed gas-transfer defect",
+    "Confirmed restriction",
+    "Airflow obstruction",
+    "Normal airflow by definition"
+   ],
+   "a": 2,
+   "w": "Early expiratory flow is disproportionately impaired relative to the forced volume."
+  },
+  {
+   "q": "Consider this practical scenario: A valid example shows a reduced ratio relative to the reference lower limit. What pattern is suggested? The proposed interpretation is “Airflow obstruction”. Which explanation best supports it?",
+   "o": [
+    "A lone forced volume cannot establish the ratio, predicted limits or test validity.",
+    "Early expiratory flow is disproportionately impaired relative to the forced volume.",
+    "It records the volume displaced in one quiet breath.",
+    "The one-second volume is FEV1; the total is FVC."
+   ],
+   "a": 1,
+   "w": "Early expiratory flow is disproportionately impaired relative to the forced volume. Narrowed or collapsible airways limit rapid expiration, especially during forced breathing. FEV1 often falls more than FVC, reducing the ratio; an expiratory flow-volume curve may become concave."
+  },
+  {
+   "q": "Which spirometric pattern can suggest but not confirm reduced total lung capacity?",
+   "o": [
+    "Repeatability",
+    "Integrated interpretation",
+    "Possible restrictive pattern",
+    "Obstructive pattern"
+   ],
+   "a": 2,
+   "w": "A reduced FVC with preserved or increased FEV1/FVC may suggest restriction, but poor effort or air trapping can also reduce FVC. True restriction requires demonstration of reduced TLC with appropriate lung-volume measurement."
+  },
+  {
+   "q": "A participant's FVC is low but ratio is preserved. What is the appropriate interpretation?",
+   "o": [
+    "Restriction definitively confirmed without TLC",
+    "Possible restriction requiring lung-volume confirmation",
+    "Obstruction confirmed solely from FVC",
+    "Normal ventilation despite low FVC"
+   ],
+   "a": 1,
+   "w": "A low FVC does not itself prove low TLC."
+  },
+  {
+   "q": "Consider this practical scenario: A participant's FVC is low but ratio is preserved. What is the appropriate interpretation? The proposed interpretation is “Possible restriction requiring lung-volume confirmation”. Which explanation best supports it?",
+   "o": [
+    "A low FVC does not itself prove low TLC.",
+    "An early cough may distort FEV1 and curve shape.",
+    "A lone forced volume cannot establish the ratio, predicted limits or test validity.",
+    "The difference may arise from technique, not a real physiological change."
+   ],
+   "a": 0,
+   "w": "A low FVC does not itself prove low TLC. A reduced FVC with preserved or increased FEV1/FVC may suggest restriction, but poor effort or air trapping can also reduce FVC. True restriction requires demonstration of reduced TLC with appropriate lung-volume measurement."
+  },
+  {
+   "q": "Which graph relates instantaneous flow to lung volume during a maneuver?",
+   "o": [
+    "Residual volume",
+    "Tidal volume",
+    "Flow-volume curve",
+    "Possible restrictive pattern"
+   ],
+   "a": 2,
+   "w": "A flow-volume loop displays inspiratory and expiratory flow across lung volumes. Its shape helps identify limitations and technical artifacts; peak flow depends strongly on effort. Volume-time plots instead show accumulated expired volume versus time."
+  },
+  {
+   "q": "A recording shows a cough spike early in expiration. What should be evaluated?",
+   "o": [
+    "Maneuver acceptability before using the result",
+    "Treat the cough as peak inspiratory flow",
+    "Use first-second data without review",
+    "Infer TLC directly from the spike"
+   ],
+   "a": 0,
+   "w": "An early cough may distort FEV1 and curve shape."
+  },
+  {
+   "q": "Consider this practical scenario: A recording shows a cough spike early in expiration. What should be evaluated? The proposed interpretation is “Maneuver acceptability before using the result”. Which explanation best supports it?",
+   "o": [
+    "An early cough may distort FEV1 and curve shape.",
+    "The one-second volume is FEV1; the total is FVC.",
+    "Early expiratory flow is disproportionately impaired relative to the forced volume.",
+    "The difference may arise from technique, not a real physiological change."
+   ],
+   "a": 0,
+   "w": "An early cough may distort FEV1 and curve shape. A flow-volume loop displays inspiratory and expiratory flow across lung volumes. Its shape helps identify limitations and technical artifacts; peak flow depends strongly on effort. Volume-time plots instead show accumulated expired volume versus time."
+  },
+  {
+   "q": "Which property describes agreement among independent acceptable efforts?",
+   "o": [
+    "Vital capacity",
+    "Repeatability",
+    "Possible restrictive pattern",
+    "Obstructive pattern"
+   ],
+   "a": 1,
+   "w": "Acceptability checks whether an effort meets technical criteria; repeatability checks consistency between acceptable efforts. Repeat testing under a trained operator's guidance helps distinguish an effort-dependent artifact from stable physiology."
+  },
+  {
+   "q": "Two curves differ markedly because one stopped early. What is required?",
+   "o": [
+    "Obtain acceptable reproducible efforts",
+    "Use only the prematurely terminated curve",
+    "Discard every attempt solely because FVC differs",
+    "Average both curves regardless of quality"
+   ],
+   "a": 0,
+   "w": "The difference may arise from technique, not a real physiological change."
+  },
+  {
+   "q": "Consider this practical scenario: Two curves differ markedly because one stopped early. What is required? The proposed interpretation is “Obtain acceptable reproducible efforts”. Which explanation best supports it?",
+   "o": [
+    "A low FVC does not itself prove low TLC.",
+    "A lone forced volume cannot establish the ratio, predicted limits or test validity.",
+    "The one-second volume is FEV1; the total is FVC.",
+    "The difference may arise from technique, not a real physiological change."
+   ],
+   "a": 3,
+   "w": "The difference may arise from technique, not a real physiological change. Acceptability checks whether an effort meets technical criteria; repeatability checks consistency between acceptable efforts. Repeat testing under a trained operator's guidance helps distinguish an effort-dependent artifact from stable physiology."
+  },
+  {
+   "q": "Which approach combines measured values, reference limits and technical quality?",
+   "o": [
+    "Obstructive pattern",
+    "Repeatability",
+    "Possible restrictive pattern",
+    "Integrated interpretation"
+   ],
+   "a": 3,
+   "w": "Interpret lung function sequentially: verify identity and technique, inspect curves, compare measured parameters with reference limits, describe the pattern and acknowledge limitations. Do not assign a disease merely from an isolated classroom value."
+  },
+  {
+   "q": "A report contains only FEV1 without height, FVC or quality information. What is the limitation?",
+   "o": [
+    "Obtain acceptable reproducible efforts",
+    "FVC excludes residual volume",
+    "Maneuver acceptability before using the result",
+    "Incomplete evidence for pattern interpretation"
+   ],
+   "a": 3,
+   "w": "A lone forced volume cannot establish the ratio, predicted limits or test validity."
+  },
+  {
+   "q": "Consider this practical scenario: A report contains only FEV1 without height, FVC or quality information. What is the limitation? The proposed interpretation is “Incomplete evidence for pattern interpretation”. Which explanation best supports it?",
+   "o": [
+    "Early expiratory flow is disproportionately impaired relative to the forced volume.",
+    "The one-second volume is FEV1; the total is FVC.",
+    "It records the volume displaced in one quiet breath.",
+    "A lone forced volume cannot establish the ratio, predicted limits or test validity."
+   ],
+   "a": 3,
+   "w": "A lone forced volume cannot establish the ratio, predicted limits or test validity. Interpret lung function sequentially: verify identity and technique, inspect curves, compare measured parameters with reference limits, describe the pattern and acknowledge limitations. Do not assign a disease merely from an isolated classroom value."
+  }
+ ]
+};
+
+const T_L200_PH2P_2 = {
+ "courseId": "ph2p",
+ "topicIndex": 2,
+ "title": "Estimation of Packed Cell Volume (Haematocrit)",
+ "minutes": 35,
+ "note": [
+  {
+   "q": "Which measurement expresses erythrocyte volume as a fraction of whole blood volume?",
+   "body": "Haematocrit or packed cell volume represents the share of blood occupied by erythrocytes. It may be expressed as a decimal fraction or as percentage. It is not haemoglobin concentration, RBC count or viscosity itself.\n\nMy Socratic question: Packed red cells occupy 18 mm of a 45 mm column. Calculate PCV.\n\nThe answer: 40%.\n\nCrucial insight: 18/45 × 100 = 40%."
+  },
+  {
+   "q": "Which pre-examination check helps ensure representative anticoagulated blood?",
+   "body": "A suitable anticoagulated sample must be properly identified and mixed according to local policy. Clots consume or trap cells and make the tested aliquot unrepresentative; patient identification precedes measurement.\n\nMy Socratic question: A teaching sample contains a visible clot. What should happen?\n\nThe answer: Reject or escalate according to specimen policy.\n\nCrucial insight: A clot invalidates representative measurement rather than providing a reliable low PCV."
+  },
+  {
+   "q": "Which principle separates erythrocytes from plasma in the microhaematocrit method?",
+   "body": "Centrifugal acceleration separates components by density. Erythrocytes pack at one end; a thin buffy coat contains leukocytes and platelets; plasma occupies the remaining space. Follow approved equipment procedures rather than improvising centrifugation settings.\n\nMy Socratic question: A packed sample displays a thin pale layer between plasma and red cells. Identify it.\n\nThe answer: Buffy coat.\n\nCrucial insight: Leukocytes and platelets accumulate at the interface."
+  },
+  {
+   "q": "Which boundary should be excluded from the packed erythrocyte numerator?",
+   "body": "Read the red-cell column relative to the entire blood column, excluding the seal and buffy coat from the red-cell measurement. Position the reader correctly and avoid parallax; trapped plasma means direct PCV is an approximation of true red-cell fraction.\n\nMy Socratic question: Red cells 20 mm, buffy coat 1 mm, plasma 29 mm. Compute PCV.\n\nThe answer: 40%.\n\nCrucial insight: 20/(20+1+29) × 100 = 40%; do not include buffy coat in the numerator."
+  },
+  {
+   "q": "Which quality property is evaluated by comparing two capillaries from the same specimen?",
+   "body": "Duplicates evaluate precision. Consistent but wrong results may still be biased, so appropriate controls and equipment verification are needed. A discrepant pair prompts review rather than arbitrary averaging.\n\nMy Socratic question: Duplicate readings are 38% and 49% for one well-mixed sample. What is the best response?\n\nThe answer: Investigate discrepancy before reporting.\n\nCrucial insight: The large disagreement indicates possible reading, handling or separation error."
+  },
+  {
+   "q": "Which process can raise haematocrit without increasing red-cell mass?",
+   "body": "Loss of plasma water reduces the denominator relative to existing circulating red cells, increasing haematocrit. Expansion of plasma can lower the fraction. Distinguish relative concentration changes from changes in red-cell mass.\n\nMy Socratic question: A teaching model removes plasma water while red-cell volume is unchanged. Predict PCV.\n\nThe answer: PCV increases.\n\nCrucial insight: A smaller total volume with unchanged red-cell volume raises the fraction."
+  },
+  {
+   "q": "Which red-cell index can be estimated from haematocrit and RBC count?",
+   "body": "MCV reflects average cell volume. If Hct is expressed as percent and RBC count as millions/µL, MCV in fL = Hct × 10 / RBC count. Automated instruments may calculate haematocrit from count and mean volume.\n\nMy Socratic question: Hct 36% and RBC count 4.5 million/µL. Calculate MCV.\n\nThe answer: 80 fL.\n\nCrucial insight: 36 × 10/4.5 = 80 fL."
+  },
+  {
+   "q": "Which index relates haemoglobin concentration to packed red-cell volume?",
+   "body": "MCHC estimates average haemoglobin concentration within the red-cell mass. With Hb in g/dL and Hct in percent, MCHC = Hb × 100/Hct. Results require comparison with laboratory-specific limits and specimen quality.\n\nMy Socratic question: Hb 12 g/dL and Hct 36%. Calculate MCHC.\n\nThe answer: 33.3 g/dL.\n\nCrucial insight: 12 × 100/36 ≈ 33.3 g/dL."
+  },
+  {
+   "q": "Which description distinguishes low haematocrit from its underlying cause?",
+   "body": "A low PCV may reflect reduced erythrocyte volume, altered plasma volume or both. Red-cell indices, Hb, clinical context and other tests guide evaluation. PCV alone does not determine the mechanism of anemia.\n\nMy Socratic question: A worksheet identifies iron deficiency from a low PCV alone. What is the flaw?\n\nThe answer: PCV alone cannot identify the etiology.\n\nCrucial insight: Several mechanisms can reduce PCV, so additional evidence is required."
+  },
+  {
+   "q": "Which practice preserves traceability of manual haematocrit results?",
+   "body": "Record specimen identity, method, replicate readings, relevant controls, calculation and final units. Equipment failure, leakage or unreadable boundaries call for investigation under SOP. Separate an educational result from a patient-authorized report.\n\nMy Socratic question: The seal failed and plasma leaked in a practice capillary. What should be recorded?\n\nThe answer: Invalid measurement and repeat under supervision.\n\nCrucial insight: Loss of sample changes the column ratio, so the result is not reliable."
+  }
+ ],
+ "theory": [
+  {
+   "q": "Packed red cells occupy 18 mm of a 45 mm column. Calculate PCV. Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "40%. 18/45 × 100 = 40%.\n\nHaematocrit or packed cell volume represents the share of blood occupied by erythrocytes. It may be expressed as a decimal fraction or as percentage. It is not haemoglobin concentration, RBC count or viscosity itself."
+  },
+  {
+   "q": "A teaching sample contains a visible clot. What should happen? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Reject or escalate according to specimen policy. A clot invalidates representative measurement rather than providing a reliable low PCV.\n\nA suitable anticoagulated sample must be properly identified and mixed according to local policy. Clots consume or trap cells and make the tested aliquot unrepresentative; patient identification precedes measurement."
+  },
+  {
+   "q": "A packed sample displays a thin pale layer between plasma and red cells. Identify it. Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Buffy coat. Leukocytes and platelets accumulate at the interface.\n\nCentrifugal acceleration separates components by density. Erythrocytes pack at one end; a thin buffy coat contains leukocytes and platelets; plasma occupies the remaining space. Follow approved equipment procedures rather than improvising centrifugation settings."
+  },
+  {
+   "q": "Red cells 20 mm, buffy coat 1 mm, plasma 29 mm. Compute PCV. Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "40%. 20/(20+1+29) × 100 = 40%; do not include buffy coat in the numerator.\n\nRead the red-cell column relative to the entire blood column, excluding the seal and buffy coat from the red-cell measurement. Position the reader correctly and avoid parallax; trapped plasma means direct PCV is an approximation of true red-cell fraction."
+  },
+  {
+   "q": "Duplicate readings are 38% and 49% for one well-mixed sample. What is the best response? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Investigate discrepancy before reporting. The large disagreement indicates possible reading, handling or separation error.\n\nDuplicates evaluate precision. Consistent but wrong results may still be biased, so appropriate controls and equipment verification are needed. A discrepant pair prompts review rather than arbitrary averaging."
+  },
+  {
+   "q": "A teaching model removes plasma water while red-cell volume is unchanged. Predict PCV. Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "PCV increases. A smaller total volume with unchanged red-cell volume raises the fraction.\n\nLoss of plasma water reduces the denominator relative to existing circulating red cells, increasing haematocrit. Expansion of plasma can lower the fraction. Distinguish relative concentration changes from changes in red-cell mass."
+  },
+  {
+   "q": "Hct 36% and RBC count 4.5 million/µL. Calculate MCV. Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "80 fL. 36 × 10/4.5 = 80 fL.\n\nMCV reflects average cell volume. If Hct is expressed as percent and RBC count as millions/µL, MCV in fL = Hct × 10 / RBC count. Automated instruments may calculate haematocrit from count and mean volume."
+  },
+  {
+   "q": "Hb 12 g/dL and Hct 36%. Calculate MCHC. Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "33.3 g/dL. 12 × 100/36 ≈ 33.3 g/dL.\n\nMCHC estimates average haemoglobin concentration within the red-cell mass. With Hb in g/dL and Hct in percent, MCHC = Hb × 100/Hct. Results require comparison with laboratory-specific limits and specimen quality."
+  },
+  {
+   "q": "A worksheet identifies iron deficiency from a low PCV alone. What is the flaw? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "PCV alone cannot identify the etiology. Several mechanisms can reduce PCV, so additional evidence is required.\n\nA low PCV may reflect reduced erythrocyte volume, altered plasma volume or both. Red-cell indices, Hb, clinical context and other tests guide evaluation. PCV alone does not determine the mechanism of anemia."
+  },
+  {
+   "q": "The seal failed and plasma leaked in a practice capillary. What should be recorded? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Invalid measurement and repeat under supervision. Loss of sample changes the column ratio, so the result is not reliable.\n\nRecord specimen identity, method, replicate readings, relevant controls, calculation and final units. Equipment failure, leakage or unreadable boundaries call for investigation under SOP. Separate an educational result from a patient-authorized report."
+  }
+ ],
+ "videos": [],
+ "mcqs": [
+  {
+   "q": "Which measurement expresses erythrocyte volume as a fraction of whole blood volume?",
+   "o": [
+    "Haematocrit",
+    "Duplicate agreement",
+    "Specimen suitability",
+    "Low haematocrit is a finding, not an aetiological diagnosis"
+   ],
+   "a": 0,
+   "w": "Haematocrit or packed cell volume represents the share of blood occupied by erythrocytes. It may be expressed as a decimal fraction or as percentage. It is not haemoglobin concentration, RBC count or viscosity itself."
+  },
+  {
+   "q": "Packed red cells occupy 18 mm of a 45 mm column. Calculate PCV.",
+   "o": [
+    "40%",
+    "18%",
+    "45%",
+    "60%"
+   ],
+   "a": 0,
+   "w": "18/45 × 100 = 40%."
+  },
+  {
+   "q": "Consider this practical scenario: Packed red cells occupy 18 mm of a 45 mm column. Calculate PCV. The proposed interpretation is “40%”. Which explanation best supports it?",
+   "o": [
+    "20/(20+1+29) × 100 = 40%; do not include buffy coat in the numerator.",
+    "12 × 100/36 ≈ 33.3 g/dL.",
+    "36 × 10/4.5 = 80 fL.",
+    "18/45 × 100 = 40%."
+   ],
+   "a": 3,
+   "w": "18/45 × 100 = 40%. Haematocrit or packed cell volume represents the share of blood occupied by erythrocytes. It may be expressed as a decimal fraction or as percentage. It is not haemoglobin concentration, RBC count or viscosity itself."
+  },
+  {
+   "q": "Which pre-examination check helps ensure representative anticoagulated blood?",
+   "o": [
+    "Centrifugal separation",
+    "Haematocrit",
+    "Duplicate agreement",
+    "Specimen suitability"
+   ],
+   "a": 3,
+   "w": "A suitable anticoagulated sample must be properly identified and mixed according to local policy. Clots consume or trap cells and make the tested aliquot unrepresentative; patient identification precedes measurement."
+  },
+  {
+   "q": "A teaching sample contains a visible clot. What should happen?",
+   "o": [
+    "PCV alone cannot identify the etiology",
+    "Investigate discrepancy before reporting",
+    "Reject or escalate according to specimen policy",
+    "PCV increases"
+   ],
+   "a": 2,
+   "w": "A clot invalidates representative measurement rather than providing a reliable low PCV."
+  },
+  {
+   "q": "Consider this practical scenario: A teaching sample contains a visible clot. What should happen? The proposed interpretation is “Reject or escalate according to specimen policy”. Which explanation best supports it?",
+   "o": [
+    "A smaller total volume with unchanged red-cell volume raises the fraction.",
+    "A clot invalidates representative measurement rather than providing a reliable low PCV.",
+    "Several mechanisms can reduce PCV, so additional evidence is required.",
+    "Loss of sample changes the column ratio, so the result is not reliable."
+   ],
+   "a": 1,
+   "w": "A clot invalidates representative measurement rather than providing a reliable low PCV. A suitable anticoagulated sample must be properly identified and mixed according to local policy. Clots consume or trap cells and make the tested aliquot unrepresentative; patient identification precedes measurement."
+  },
+  {
+   "q": "Which principle separates erythrocytes from plasma in the microhaematocrit method?",
+   "o": [
+    "Specimen suitability",
+    "Quality and reporting",
+    "Haematocrit",
+    "Centrifugal separation"
+   ],
+   "a": 3,
+   "w": "Centrifugal acceleration separates components by density. Erythrocytes pack at one end; a thin buffy coat contains leukocytes and platelets; plasma occupies the remaining space. Follow approved equipment procedures rather than improvising centrifugation settings."
+  },
+  {
+   "q": "A packed sample displays a thin pale layer between plasma and red cells. Identify it.",
+   "o": [
+    "Reject or escalate according to specimen policy",
+    "Buffy coat",
+    "PCV increases",
+    "PCV alone cannot identify the etiology"
+   ],
+   "a": 1,
+   "w": "Leukocytes and platelets accumulate at the interface."
+  },
+  {
+   "q": "Consider this practical scenario: A packed sample displays a thin pale layer between plasma and red cells. Identify it. The proposed interpretation is “Buffy coat”. Which explanation best supports it?",
+   "o": [
+    "Leukocytes and platelets accumulate at the interface.",
+    "A smaller total volume with unchanged red-cell volume raises the fraction.",
+    "20/(20+1+29) × 100 = 40%; do not include buffy coat in the numerator.",
+    "Loss of sample changes the column ratio, so the result is not reliable."
+   ],
+   "a": 0,
+   "w": "Leukocytes and platelets accumulate at the interface. Centrifugal acceleration separates components by density. Erythrocytes pack at one end; a thin buffy coat contains leukocytes and platelets; plasma occupies the remaining space. Follow approved equipment procedures rather than improvising centrifugation settings."
+  },
+  {
+   "q": "Which boundary should be excluded from the packed erythrocyte numerator?",
+   "o": [
+    "Duplicate agreement",
+    "Buffy coat",
+    "Quality and reporting",
+    "Centrifugal separation"
+   ],
+   "a": 1,
+   "w": "Read the red-cell column relative to the entire blood column, excluding the seal and buffy coat from the red-cell measurement. Position the reader correctly and avoid parallax; trapped plasma means direct PCV is an approximation of true red-cell fraction."
+  },
+  {
+   "q": "Red cells 20 mm, buffy coat 1 mm, plasma 29 mm. Compute PCV.",
+   "o": [
+    "40%",
+    "66.7%",
+    "39.2%",
+    "42%"
+   ],
+   "a": 0,
+   "w": "20/(20+1+29) × 100 = 40%; do not include buffy coat in the numerator."
+  },
+  {
+   "q": "Consider this practical scenario: Red cells 20 mm, buffy coat 1 mm, plasma 29 mm. Compute PCV. The proposed interpretation is “40%”. Which explanation best supports it?",
+   "o": [
+    "18/45 × 100 = 40%.",
+    "20/(20+1+29) × 100 = 40%; do not include buffy coat in the numerator.",
+    "Loss of sample changes the column ratio, so the result is not reliable.",
+    "Leukocytes and platelets accumulate at the interface."
+   ],
+   "a": 1,
+   "w": "20/(20+1+29) × 100 = 40%; do not include buffy coat in the numerator. Read the red-cell column relative to the entire blood column, excluding the seal and buffy coat from the red-cell measurement. Position the reader correctly and avoid parallax; trapped plasma means direct PCV is an approximation of true red-cell fraction."
+  },
+  {
+   "q": "Which quality property is evaluated by comparing two capillaries from the same specimen?",
+   "o": [
+    "Duplicate agreement",
+    "Buffy coat",
+    "Specimen suitability",
+    "Quality and reporting"
+   ],
+   "a": 0,
+   "w": "Duplicates evaluate precision. Consistent but wrong results may still be biased, so appropriate controls and equipment verification are needed. A discrepant pair prompts review rather than arbitrary averaging."
+  },
+  {
+   "q": "Duplicate readings are 38% and 49% for one well-mixed sample. What is the best response?",
+   "o": [
+    "PCV alone cannot identify the etiology",
+    "Investigate discrepancy before reporting",
+    "Invalid measurement and repeat under supervision",
+    "PCV increases"
+   ],
+   "a": 1,
+   "w": "The large disagreement indicates possible reading, handling or separation error."
+  },
+  {
+   "q": "Consider this practical scenario: Duplicate readings are 38% and 49% for one well-mixed sample. What is the best response? The proposed interpretation is “Investigate discrepancy before reporting”. Which explanation best supports it?",
+   "o": [
+    "Leukocytes and platelets accumulate at the interface.",
+    "20/(20+1+29) × 100 = 40%; do not include buffy coat in the numerator.",
+    "Loss of sample changes the column ratio, so the result is not reliable.",
+    "The large disagreement indicates possible reading, handling or separation error."
+   ],
+   "a": 3,
+   "w": "The large disagreement indicates possible reading, handling or separation error. Duplicates evaluate precision. Consistent but wrong results may still be biased, so appropriate controls and equipment verification are needed. A discrepant pair prompts review rather than arbitrary averaging."
+  },
+  {
+   "q": "Which process can raise haematocrit without increasing red-cell mass?",
+   "o": [
+    "Mean corpuscular haemoglobin concentration (MCHC)",
+    "Reduction of plasma volume (haemoconcentration)",
+    "Mean corpuscular volume (MCV)",
+    "Duplicate agreement"
+   ],
+   "a": 1,
+   "w": "Loss of plasma water reduces the denominator relative to existing circulating red cells, increasing haematocrit. Expansion of plasma can lower the fraction. Distinguish relative concentration changes from changes in red-cell mass."
+  },
+  {
+   "q": "A teaching model removes plasma water while red-cell volume is unchanged. Predict PCV.",
+   "o": [
+    "Investigate discrepancy before reporting",
+    "Buffy coat",
+    "PCV alone cannot identify the etiology",
+    "PCV increases"
+   ],
+   "a": 3,
+   "w": "A smaller total volume with unchanged red-cell volume raises the fraction."
+  },
+  {
+   "q": "Consider this practical scenario: A teaching model removes plasma water while red-cell volume is unchanged. Predict PCV. The proposed interpretation is “PCV increases”. Which explanation best supports it?",
+   "o": [
+    "A smaller total volume with unchanged red-cell volume raises the fraction.",
+    "20/(20+1+29) × 100 = 40%; do not include buffy coat in the numerator.",
+    "Loss of sample changes the column ratio, so the result is not reliable.",
+    "Leukocytes and platelets accumulate at the interface."
+   ],
+   "a": 0,
+   "w": "A smaller total volume with unchanged red-cell volume raises the fraction. Loss of plasma water reduces the denominator relative to existing circulating red cells, increasing haematocrit. Expansion of plasma can lower the fraction. Distinguish relative concentration changes from changes in red-cell mass."
+  },
+  {
+   "q": "Which red-cell index can be estimated from haematocrit and RBC count?",
+   "o": [
+    "Specimen suitability",
+    "Reduction of plasma volume (haemoconcentration)",
+    "Mean corpuscular volume (MCV)",
+    "Mean corpuscular haemoglobin concentration (MCHC)"
+   ],
+   "a": 2,
+   "w": "MCV reflects average cell volume. If Hct is expressed as percent and RBC count as millions/µL, MCV in fL = Hct × 10 / RBC count. Automated instruments may calculate haematocrit from count and mean volume."
+  },
+  {
+   "q": "Hct 36% and RBC count 4.5 million/µL. Calculate MCV.",
+   "o": [
+    "100 fL",
+    "90 fL",
+    "8 fL",
+    "80 fL"
+   ],
+   "a": 3,
+   "w": "36 × 10/4.5 = 80 fL."
+  },
+  {
+   "q": "Consider this practical scenario: Hct 36% and RBC count 4.5 million/µL. Calculate MCV. The proposed interpretation is “80 fL”. Which explanation best supports it?",
+   "o": [
+    "12 × 100/36 ≈ 33.3 g/dL.",
+    "20/(20+1+29) × 100 = 40%; do not include buffy coat in the numerator.",
+    "36 × 10/4.5 = 80 fL.",
+    "18/45 × 100 = 40%."
+   ],
+   "a": 2,
+   "w": "36 × 10/4.5 = 80 fL. MCV reflects average cell volume. If Hct is expressed as percent and RBC count as millions/µL, MCV in fL = Hct × 10 / RBC count. Automated instruments may calculate haematocrit from count and mean volume."
+  },
+  {
+   "q": "Which index relates haemoglobin concentration to packed red-cell volume?",
+   "o": [
+    "Reduction of plasma volume (haemoconcentration)",
+    "Mean corpuscular volume (MCV)",
+    "Mean corpuscular haemoglobin concentration (MCHC)",
+    "Low haematocrit is a finding, not an aetiological diagnosis"
+   ],
+   "a": 2,
+   "w": "MCHC estimates average haemoglobin concentration within the red-cell mass. With Hb in g/dL and Hct in percent, MCHC = Hb × 100/Hct. Results require comparison with laboratory-specific limits and specimen quality."
+  },
+  {
+   "q": "Hb 12 g/dL and Hct 36%. Calculate MCHC.",
+   "o": [
+    "33.3 g/dL",
+    "43.2 g/dL",
+    "30 g/dL",
+    "3.33 g/dL"
+   ],
+   "a": 0,
+   "w": "12 × 100/36 ≈ 33.3 g/dL."
+  },
+  {
+   "q": "Consider this practical scenario: Hb 12 g/dL and Hct 36%. Calculate MCHC. The proposed interpretation is “33.3 g/dL”. Which explanation best supports it?",
+   "o": [
+    "18/45 × 100 = 40%.",
+    "20/(20+1+29) × 100 = 40%; do not include buffy coat in the numerator.",
+    "12 × 100/36 ≈ 33.3 g/dL.",
+    "36 × 10/4.5 = 80 fL."
+   ],
+   "a": 2,
+   "w": "12 × 100/36 ≈ 33.3 g/dL. MCHC estimates average haemoglobin concentration within the red-cell mass. With Hb in g/dL and Hct in percent, MCHC = Hb × 100/Hct. Results require comparison with laboratory-specific limits and specimen quality."
+  },
+  {
+   "q": "Which description distinguishes low haematocrit from its underlying cause?",
+   "o": [
+    "Quality and reporting",
+    "Low haematocrit is a finding, not an aetiological diagnosis",
+    "Mean corpuscular haemoglobin concentration (MCHC)",
+    "Haematocrit"
+   ],
+   "a": 1,
+   "w": "A low PCV may reflect reduced erythrocyte volume, altered plasma volume or both. Red-cell indices, Hb, clinical context and other tests guide evaluation. PCV alone does not determine the mechanism of anemia."
+  },
+  {
+   "q": "A worksheet identifies iron deficiency from a low PCV alone. What is the flaw?",
+   "o": [
+    "PCV increases",
+    "PCV alone cannot identify the etiology",
+    "Investigate discrepancy before reporting",
+    "Invalid measurement and repeat under supervision"
+   ],
+   "a": 1,
+   "w": "Several mechanisms can reduce PCV, so additional evidence is required."
+  },
+  {
+   "q": "Consider this practical scenario: A worksheet identifies iron deficiency from a low PCV alone. What is the flaw? The proposed interpretation is “PCV alone cannot identify the etiology”. Which explanation best supports it?",
+   "o": [
+    "A smaller total volume with unchanged red-cell volume raises the fraction.",
+    "Loss of sample changes the column ratio, so the result is not reliable.",
+    "A clot invalidates representative measurement rather than providing a reliable low PCV.",
+    "Several mechanisms can reduce PCV, so additional evidence is required."
+   ],
+   "a": 3,
+   "w": "Several mechanisms can reduce PCV, so additional evidence is required. A low PCV may reflect reduced erythrocyte volume, altered plasma volume or both. Red-cell indices, Hb, clinical context and other tests guide evaluation. PCV alone does not determine the mechanism of anemia."
+  },
+  {
+   "q": "Which practice preserves traceability of manual haematocrit results?",
+   "o": [
+    "Buffy coat",
+    "Duplicate agreement",
+    "Centrifugal separation",
+    "Quality and reporting"
+   ],
+   "a": 3,
+   "w": "Record specimen identity, method, replicate readings, relevant controls, calculation and final units. Equipment failure, leakage or unreadable boundaries call for investigation under SOP. Separate an educational result from a patient-authorized report."
+  },
+  {
+   "q": "The seal failed and plasma leaked in a practice capillary. What should be recorded?",
+   "o": [
+    "PCV alone cannot identify the etiology",
+    "Invalid measurement and repeat under supervision",
+    "PCV increases",
+    "Investigate discrepancy before reporting"
+   ],
+   "a": 1,
+   "w": "Loss of sample changes the column ratio, so the result is not reliable."
+  },
+  {
+   "q": "Consider this practical scenario: The seal failed and plasma leaked in a practice capillary. What should be recorded? The proposed interpretation is “Invalid measurement and repeat under supervision”. Which explanation best supports it?",
+   "o": [
+    "20/(20+1+29) × 100 = 40%; do not include buffy coat in the numerator.",
+    "Loss of sample changes the column ratio, so the result is not reliable.",
+    "A clot invalidates representative measurement rather than providing a reliable low PCV.",
+    "Several mechanisms can reduce PCV, so additional evidence is required."
+   ],
+   "a": 1,
+   "w": "Loss of sample changes the column ratio, so the result is not reliable. Record specimen identity, method, replicate readings, relevant controls, calculation and final units. Equipment failure, leakage or unreadable boundaries call for investigation under SOP. Separate an educational result from a patient-authorized report."
+  }
+ ]
+};
+
+const T_L200_PH2P_3 = {
+ "courseId": "ph2p",
+ "topicIndex": 3,
+ "title": "Pulmonary Activity of the Heart (Effect of Stroke Volume on Pump Activity)",
+ "minutes": 35,
+ "note": [
+  {
+   "q": "Which quantity expresses the volume of blood ejected per ventricular beat?",
+   "body": "The heart generates flow by cyclic contraction and relaxation. Stroke volume equals end-diastolic volume minus end-systolic volume. Cardiac output combines stroke volume and heart rate. The right ventricle supplies pulmonary circulation while the left supplies systemic circulation.\n\nMy Socratic question: A model ventricle fills to 125 mL and retains 55 mL after systole. Calculate SV.\n\nThe answer: 70 mL.\n\nCrucial insight: 125 − 55 = 70 mL."
+  },
+  {
+   "q": "Which formula combines heart rate and stroke volume?",
+   "body": "Cardiac output is flow per unit time, CO = HR × SV. Units must match. Increased pulse rate can increase CO when filling and stroke volume remain adequate; an increase does not guarantee higher output.\n\nMy Socratic question: HR 75 beats/min and SV 80 mL/beat. Determine CO.\n\nThe answer: 6.0 L/min.\n\nCrucial insight: 75 × 80 = 6000 mL/min = 6 L/min."
+  },
+  {
+   "q": "Which variable describes myocardial stretch near end diastole?",
+   "body": "Preload is related to end-diastolic myocardial fiber length and ventricular filling. Increased venous return raises filling within physiological limits. Preload is not equivalent to arterial afterload.\n\nMy Socratic question: In a simulation venous return rises while resistance and inotropy stay fixed. Which initial change is expected?\n\nThe answer: Increased end-diastolic filling.\n\nCrucial insight: Additional returned blood increases the volume available before contraction."
+  },
+  {
+   "q": "Which mechanism links increased filling with stronger ejection at unchanged contractility?",
+   "body": "Within the physiological operating range, greater myocardial stretch enhances force generation, increasing stroke volume. This intrinsic relationship helps balance ventricular output with return without requiring a change in neural drive.\n\nMy Socratic question: A simulator increases EDV from 110 to 130 mL at constant afterload and inotropy. What is expected within its physiological range?\n\nThe answer: Stroke volume tends to increase.\n\nCrucial insight: Length-dependent activation supports stronger contraction as preload rises."
+  },
+  {
+   "q": "Which factor opposes ejection during ventricular contraction?",
+   "body": "Afterload refers to the load/resistance the ventricle must overcome to eject. Higher arterial pressure tends to reduce ejection for a given preload and contractility; the final response depends on compensatory mechanisms.\n\nMy Socratic question: At fixed filling and contractility, a model increases outflow resistance. Predict SV.\n\nThe answer: SV tends to decrease.\n\nCrucial insight: Greater load impedes ejection and can leave a larger end-systolic volume."
+  },
+  {
+   "q": "Which property is intrinsic force generation at a given fiber length?",
+   "body": "Inotropy describes contractile performance independent of loading conditions. Increased sympathetic stimulation can increase calcium availability and contraction force; at similar loading it may reduce end-systolic volume.\n\nMy Socratic question: With unchanged EDV, a model increases contractility and ESV falls. What happens to SV?\n\nThe answer: Stroke volume increases.\n\nCrucial insight: SV = EDV − ESV, so reduced residual ventricular volume means larger ejection."
+  },
+  {
+   "q": "Which ratio expresses the proportion of end-diastolic blood ejected?",
+   "body": "Ejection fraction = SV/EDV × 100. A percentage of filling is not an absolute flow and does not directly measure cardiac output. Loading conditions affect EF.\n\nMy Socratic question: EDV 120 mL, ESV 48 mL. Find EF.\n\nThe answer: 60%.\n\nCrucial insight: SV=72 mL; 72/120 × 100=60%."
+  },
+  {
+   "q": "Which principle maintains long-term balance of right and left ventricular output?",
+   "body": "The circulations are connected in series. Persistent mismatch would accumulate blood in one circuit. Short-term beat-to-beat differences can occur, but average effective outputs must balance over time.\n\nMy Socratic question: A steady-state model reports right output 5 L/min and left output 7 L/min indefinitely. What is inconsistent?\n\nThe answer: Persistent mismatch violates steady-state volume balance.\n\nCrucial insight: In a closed serial system, blood cannot continually leave one circuit faster than it enters."
+  },
+  {
+   "q": "Which mechanism explains why very fast rhythm can reduce stroke volume?",
+   "body": "Diastolic filling time becomes shorter as heart rate rises, especially at very high rates. If filling becomes inadequate, SV can decrease; CO therefore depends on the product, not maximal rate alone.\n\nMy Socratic question: At 100/min SV=60 mL; at 150/min SV=35 mL. Which CO is larger?\n\nThe answer: 100/min state: 6.0 versus 5.25 L/min.\n\nCrucial insight: The increased rate does not offset the reduced stroke volume in the second scenario."
+  },
+  {
+   "q": "Which design supports attribution of pump changes specifically to stroke volume?",
+   "body": "To explore one relationship, compare conditions at controlled or recorded heart rate, outflow resistance, filling and inotropic settings. Record units and repeat observations; conclusions apply to the chosen model rather than all clinical situations.\n\nMy Socratic question: A model changes rate, preload and afterload simultaneously then attributes all CO change to SV. What should be improved?\n\nThe answer: Change or account for confounding variables.\n\nCrucial insight: A multi-variable manipulation cannot isolate the independent effect of one factor."
+  }
+ ],
+ "theory": [
+  {
+   "q": "A model ventricle fills to 125 mL and retains 55 mL after systole. Calculate SV. Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "70 mL. 125 − 55 = 70 mL.\n\nThe heart generates flow by cyclic contraction and relaxation. Stroke volume equals end-diastolic volume minus end-systolic volume. Cardiac output combines stroke volume and heart rate. The right ventricle supplies pulmonary circulation while the left supplies systemic circulation."
+  },
+  {
+   "q": "HR 75 beats/min and SV 80 mL/beat. Determine CO. Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "6.0 L/min. 75 × 80 = 6000 mL/min = 6 L/min.\n\nCardiac output is flow per unit time, CO = HR × SV. Units must match. Increased pulse rate can increase CO when filling and stroke volume remain adequate; an increase does not guarantee higher output."
+  },
+  {
+   "q": "In a simulation venous return rises while resistance and inotropy stay fixed. Which initial change is expected? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Increased end-diastolic filling. Additional returned blood increases the volume available before contraction.\n\nPreload is related to end-diastolic myocardial fiber length and ventricular filling. Increased venous return raises filling within physiological limits. Preload is not equivalent to arterial afterload."
+  },
+  {
+   "q": "A simulator increases EDV from 110 to 130 mL at constant afterload and inotropy. What is expected within its physiological range? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Stroke volume tends to increase. Length-dependent activation supports stronger contraction as preload rises.\n\nWithin the physiological operating range, greater myocardial stretch enhances force generation, increasing stroke volume. This intrinsic relationship helps balance ventricular output with return without requiring a change in neural drive."
+  },
+  {
+   "q": "At fixed filling and contractility, a model increases outflow resistance. Predict SV. Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "SV tends to decrease. Greater load impedes ejection and can leave a larger end-systolic volume.\n\nAfterload refers to the load/resistance the ventricle must overcome to eject. Higher arterial pressure tends to reduce ejection for a given preload and contractility; the final response depends on compensatory mechanisms."
+  },
+  {
+   "q": "With unchanged EDV, a model increases contractility and ESV falls. What happens to SV? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Stroke volume increases. SV = EDV − ESV, so reduced residual ventricular volume means larger ejection.\n\nInotropy describes contractile performance independent of loading conditions. Increased sympathetic stimulation can increase calcium availability and contraction force; at similar loading it may reduce end-systolic volume."
+  },
+  {
+   "q": "EDV 120 mL, ESV 48 mL. Find EF. Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "60%. SV=72 mL; 72/120 × 100=60%.\n\nEjection fraction = SV/EDV × 100. A percentage of filling is not an absolute flow and does not directly measure cardiac output. Loading conditions affect EF."
+  },
+  {
+   "q": "A steady-state model reports right output 5 L/min and left output 7 L/min indefinitely. What is inconsistent? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Persistent mismatch violates steady-state volume balance. In a closed serial system, blood cannot continually leave one circuit faster than it enters.\n\nThe circulations are connected in series. Persistent mismatch would accumulate blood in one circuit. Short-term beat-to-beat differences can occur, but average effective outputs must balance over time."
+  },
+  {
+   "q": "At 100/min SV=60 mL; at 150/min SV=35 mL. Which CO is larger? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "100/min state: 6.0 versus 5.25 L/min. The increased rate does not offset the reduced stroke volume in the second scenario.\n\nDiastolic filling time becomes shorter as heart rate rises, especially at very high rates. If filling becomes inadequate, SV can decrease; CO therefore depends on the product, not maximal rate alone."
+  },
+  {
+   "q": "A model changes rate, preload and afterload simultaneously then attributes all CO change to SV. What should be improved? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Change or account for confounding variables. A multi-variable manipulation cannot isolate the independent effect of one factor.\n\nTo explore one relationship, compare conditions at controlled or recorded heart rate, outflow resistance, filling and inotropic settings. Record units and repeat observations; conclusions apply to the chosen model rather than all clinical situations."
+  }
+ ],
+ "videos": [],
+ "mcqs": [
+  {
+   "q": "Which quantity expresses the volume of blood ejected per ventricular beat?",
+   "o": [
+    "Stroke volume / end-diastolic volume",
+    "Cardiac output = heart rate × stroke volume",
+    "Preload",
+    "Stroke volume"
+   ],
+   "a": 3,
+   "w": "The heart generates flow by cyclic contraction and relaxation. Stroke volume equals end-diastolic volume minus end-systolic volume. Cardiac output combines stroke volume and heart rate. The right ventricle supplies pulmonary circulation while the left supplies systemic circulation."
+  },
+  {
+   "q": "A model ventricle fills to 125 mL and retains 55 mL after systole. Calculate SV.",
+   "o": [
+    "180 mL",
+    "125 mL",
+    "70 mL",
+    "55 mL"
+   ],
+   "a": 2,
+   "w": "125 − 55 = 70 mL."
+  },
+  {
+   "q": "Consider this practical scenario: A model ventricle fills to 125 mL and retains 55 mL after systole. Calculate SV. The proposed interpretation is “70 mL”. Which explanation best supports it?",
+   "o": [
+    "125 − 55 = 70 mL.",
+    "SV = EDV − ESV, so reduced residual ventricular volume means larger ejection.",
+    "SV=72 mL; 72/120 × 100=60%.",
+    "75 × 80 = 6000 mL/min = 6 L/min."
+   ],
+   "a": 0,
+   "w": "125 − 55 = 70 mL. The heart generates flow by cyclic contraction and relaxation. Stroke volume equals end-diastolic volume minus end-systolic volume. Cardiac output combines stroke volume and heart rate. The right ventricle supplies pulmonary circulation while the left supplies systemic circulation."
+  },
+  {
+   "q": "Which formula combines heart rate and stroke volume?",
+   "o": [
+    "Stroke volume / end-diastolic volume",
+    "Cardiac output = heart rate × stroke volume",
+    "Reduced diastolic filling time",
+    "Stroke volume"
+   ],
+   "a": 1,
+   "w": "Cardiac output is flow per unit time, CO = HR × SV. Units must match. Increased pulse rate can increase CO when filling and stroke volume remain adequate; an increase does not guarantee higher output."
+  },
+  {
+   "q": "HR 75 beats/min and SV 80 mL/beat. Determine CO.",
+   "o": [
+    "6.0 L/min",
+    "8 L/min",
+    "0.6 L/min",
+    "60 L/min"
+   ],
+   "a": 0,
+   "w": "75 × 80 = 6000 mL/min = 6 L/min."
+  },
+  {
+   "q": "Consider this practical scenario: HR 75 beats/min and SV 80 mL/beat. Determine CO. The proposed interpretation is “6.0 L/min”. Which explanation best supports it?",
+   "o": [
+    "75 × 80 = 6000 mL/min = 6 L/min.",
+    "SV=72 mL; 72/120 × 100=60%.",
+    "125 − 55 = 70 mL.",
+    "Additional returned blood increases the volume available before contraction."
+   ],
+   "a": 0,
+   "w": "75 × 80 = 6000 mL/min = 6 L/min. Cardiac output is flow per unit time, CO = HR × SV. Units must match. Increased pulse rate can increase CO when filling and stroke volume remain adequate; an increase does not guarantee higher output."
+  },
+  {
+   "q": "Which variable describes myocardial stretch near end diastole?",
+   "o": [
+    "Preload",
+    "Afterload",
+    "Frank–Starling relationship",
+    "Stroke volume"
+   ],
+   "a": 0,
+   "w": "Preload is related to end-diastolic myocardial fiber length and ventricular filling. Increased venous return raises filling within physiological limits. Preload is not equivalent to arterial afterload."
+  },
+  {
+   "q": "In a simulation venous return rises while resistance and inotropy stay fixed. Which initial change is expected?",
+   "o": [
+    "Reduced end-diastolic filling",
+    "Increased afterload despite fixed resistance",
+    "Increased end-diastolic filling",
+    "Immediate loss of myocardial contractility"
+   ],
+   "a": 2,
+   "w": "Additional returned blood increases the volume available before contraction."
+  },
+  {
+   "q": "Consider this practical scenario: In a simulation venous return rises while resistance and inotropy stay fixed. Which initial change is expected? The proposed interpretation is “Increased end-diastolic filling”. Which explanation best supports it?",
+   "o": [
+    "The increased rate does not offset the reduced stroke volume in the second scenario.",
+    "SV = EDV − ESV, so reduced residual ventricular volume means larger ejection.",
+    "Length-dependent activation supports stronger contraction as preload rises.",
+    "Additional returned blood increases the volume available before contraction."
+   ],
+   "a": 3,
+   "w": "Additional returned blood increases the volume available before contraction. Preload is related to end-diastolic myocardial fiber length and ventricular filling. Increased venous return raises filling within physiological limits. Preload is not equivalent to arterial afterload."
+  },
+  {
+   "q": "Which mechanism links increased filling with stronger ejection at unchanged contractility?",
+   "o": [
+    "Reduced diastolic filling time",
+    "Experimental controls",
+    "Steady-state equality of ventricular outputs",
+    "Frank–Starling relationship"
+   ],
+   "a": 3,
+   "w": "Within the physiological operating range, greater myocardial stretch enhances force generation, increasing stroke volume. This intrinsic relationship helps balance ventricular output with return without requiring a change in neural drive."
+  },
+  {
+   "q": "A simulator increases EDV from 110 to 130 mL at constant afterload and inotropy. What is expected within its physiological range?",
+   "o": [
+    "Stroke volume falls to zero",
+    "Stroke volume falls",
+    "Stroke volume tends to increase",
+    "Stroke volume remains unchanged"
+   ],
+   "a": 2,
+   "w": "Length-dependent activation supports stronger contraction as preload rises."
+  },
+  {
+   "q": "Consider this practical scenario: A simulator increases EDV from 110 to 130 mL at constant afterload and inotropy. What is expected within its physiological range? The proposed interpretation is “Stroke volume tends to increase”. Which explanation best supports it?",
+   "o": [
+    "In a closed serial system, blood cannot continually leave one circuit faster than it enters.",
+    "Length-dependent activation supports stronger contraction as preload rises.",
+    "Greater load impedes ejection and can leave a larger end-systolic volume.",
+    "Additional returned blood increases the volume available before contraction."
+   ],
+   "a": 1,
+   "w": "Length-dependent activation supports stronger contraction as preload rises. Within the physiological operating range, greater myocardial stretch enhances force generation, increasing stroke volume. This intrinsic relationship helps balance ventricular output with return without requiring a change in neural drive."
+  },
+  {
+   "q": "Which factor opposes ejection during ventricular contraction?",
+   "o": [
+    "Afterload",
+    "Stroke volume",
+    "Frank–Starling relationship",
+    "Preload"
+   ],
+   "a": 0,
+   "w": "Afterload refers to the load/resistance the ventricle must overcome to eject. Higher arterial pressure tends to reduce ejection for a given preload and contractility; the final response depends on compensatory mechanisms."
+  },
+  {
+   "q": "At fixed filling and contractility, a model increases outflow resistance. Predict SV.",
+   "o": [
+    "SV doubles",
+    "SV stays fixed regardless of resistance",
+    "SV tends to increase",
+    "SV tends to decrease"
+   ],
+   "a": 3,
+   "w": "Greater load impedes ejection and can leave a larger end-systolic volume."
+  },
+  {
+   "q": "Consider this practical scenario: At fixed filling and contractility, a model increases outflow resistance. Predict SV. The proposed interpretation is “SV tends to decrease”. Which explanation best supports it?",
+   "o": [
+    "SV = EDV − ESV, so reduced residual ventricular volume means larger ejection.",
+    "In a closed serial system, blood cannot continually leave one circuit faster than it enters.",
+    "Greater load impedes ejection and can leave a larger end-systolic volume.",
+    "Additional returned blood increases the volume available before contraction."
+   ],
+   "a": 2,
+   "w": "Greater load impedes ejection and can leave a larger end-systolic volume. Afterload refers to the load/resistance the ventricle must overcome to eject. Higher arterial pressure tends to reduce ejection for a given preload and contractility; the final response depends on compensatory mechanisms."
+  },
+  {
+   "q": "Which property is intrinsic force generation at a given fiber length?",
+   "o": [
+    "Experimental controls",
+    "Afterload",
+    "Frank–Starling relationship",
+    "Contractility"
+   ],
+   "a": 3,
+   "w": "Inotropy describes contractile performance independent of loading conditions. Increased sympathetic stimulation can increase calcium availability and contraction force; at similar loading it may reduce end-systolic volume."
+  },
+  {
+   "q": "With unchanged EDV, a model increases contractility and ESV falls. What happens to SV?",
+   "o": [
+    "Stroke volume increases",
+    "Stroke volume becomes equal to ESV",
+    "Stroke volume decreases",
+    "Stroke volume remains unchanged"
+   ],
+   "a": 0,
+   "w": "SV = EDV − ESV, so reduced residual ventricular volume means larger ejection."
+  },
+  {
+   "q": "Consider this practical scenario: With unchanged EDV, a model increases contractility and ESV falls. What happens to SV? The proposed interpretation is “Stroke volume increases”. Which explanation best supports it?",
+   "o": [
+    "Greater load impedes ejection and can leave a larger end-systolic volume.",
+    "The increased rate does not offset the reduced stroke volume in the second scenario.",
+    "SV = EDV − ESV, so reduced residual ventricular volume means larger ejection.",
+    "Additional returned blood increases the volume available before contraction."
+   ],
+   "a": 2,
+   "w": "SV = EDV − ESV, so reduced residual ventricular volume means larger ejection. Inotropy describes contractile performance independent of loading conditions. Increased sympathetic stimulation can increase calcium availability and contraction force; at similar loading it may reduce end-systolic volume."
+  },
+  {
+   "q": "Which ratio expresses the proportion of end-diastolic blood ejected?",
+   "o": [
+    "Stroke volume",
+    "Stroke volume / end-diastolic volume",
+    "Cardiac output = heart rate × stroke volume",
+    "Reduced diastolic filling time"
+   ],
+   "a": 1,
+   "w": "Ejection fraction = SV/EDV × 100. A percentage of filling is not an absolute flow and does not directly measure cardiac output. Loading conditions affect EF."
+  },
+  {
+   "q": "EDV 120 mL, ESV 48 mL. Find EF.",
+   "o": [
+    "72%",
+    "48%",
+    "40%",
+    "60%"
+   ],
+   "a": 3,
+   "w": "SV=72 mL; 72/120 × 100=60%."
+  },
+  {
+   "q": "Consider this practical scenario: EDV 120 mL, ESV 48 mL. Find EF. The proposed interpretation is “60%”. Which explanation best supports it?",
+   "o": [
+    "125 − 55 = 70 mL.",
+    "75 × 80 = 6000 mL/min = 6 L/min.",
+    "SV = EDV − ESV, so reduced residual ventricular volume means larger ejection.",
+    "SV=72 mL; 72/120 × 100=60%."
+   ],
+   "a": 3,
+   "w": "SV=72 mL; 72/120 × 100=60%. Ejection fraction = SV/EDV × 100. A percentage of filling is not an absolute flow and does not directly measure cardiac output. Loading conditions affect EF."
+  },
+  {
+   "q": "Which principle maintains long-term balance of right and left ventricular output?",
+   "o": [
+    "Frank–Starling relationship",
+    "Experimental controls",
+    "Stroke volume / end-diastolic volume",
+    "Steady-state equality of ventricular outputs"
+   ],
+   "a": 3,
+   "w": "The circulations are connected in series. Persistent mismatch would accumulate blood in one circuit. Short-term beat-to-beat differences can occur, but average effective outputs must balance over time."
+  },
+  {
+   "q": "A steady-state model reports right output 5 L/min and left output 7 L/min indefinitely. What is inconsistent?",
+   "o": [
+    "100/min state: 6.0 versus 5.25 L/min",
+    "Stroke volume increases",
+    "Persistent mismatch violates steady-state volume balance",
+    "Stroke volume tends to increase"
+   ],
+   "a": 2,
+   "w": "In a closed serial system, blood cannot continually leave one circuit faster than it enters."
+  },
+  {
+   "q": "Consider this practical scenario: A steady-state model reports right output 5 L/min and left output 7 L/min indefinitely. What is inconsistent? The proposed interpretation is “Persistent mismatch violates steady-state volume balance”. Which explanation best supports it?",
+   "o": [
+    "Greater load impedes ejection and can leave a larger end-systolic volume.",
+    "The increased rate does not offset the reduced stroke volume in the second scenario.",
+    "A multi-variable manipulation cannot isolate the independent effect of one factor.",
+    "In a closed serial system, blood cannot continually leave one circuit faster than it enters."
+   ],
+   "a": 3,
+   "w": "In a closed serial system, blood cannot continually leave one circuit faster than it enters. The circulations are connected in series. Persistent mismatch would accumulate blood in one circuit. Short-term beat-to-beat differences can occur, but average effective outputs must balance over time."
+  },
+  {
+   "q": "Which mechanism explains why very fast rhythm can reduce stroke volume?",
+   "o": [
+    "Reduced diastolic filling time",
+    "Frank–Starling relationship",
+    "Stroke volume / end-diastolic volume",
+    "Stroke volume"
+   ],
+   "a": 0,
+   "w": "Diastolic filling time becomes shorter as heart rate rises, especially at very high rates. If filling becomes inadequate, SV can decrease; CO therefore depends on the product, not maximal rate alone."
+  },
+  {
+   "q": "At 100/min SV=60 mL; at 150/min SV=35 mL. Which CO is larger?",
+   "o": [
+    "Both states yield 6.0 L/min",
+    "150/min state has greater output",
+    "100/min state: 6.0 versus 5.25 L/min",
+    "Both states yield 5.25 L/min"
+   ],
+   "a": 2,
+   "w": "The increased rate does not offset the reduced stroke volume in the second scenario."
+  },
+  {
+   "q": "Consider this practical scenario: At 100/min SV=60 mL; at 150/min SV=35 mL. Which CO is larger? The proposed interpretation is “100/min state: 6.0 versus 5.25 L/min”. Which explanation best supports it?",
+   "o": [
+    "The increased rate does not offset the reduced stroke volume in the second scenario.",
+    "Additional returned blood increases the volume available before contraction.",
+    "SV = EDV − ESV, so reduced residual ventricular volume means larger ejection.",
+    "In a closed serial system, blood cannot continually leave one circuit faster than it enters."
+   ],
+   "a": 0,
+   "w": "The increased rate does not offset the reduced stroke volume in the second scenario. Diastolic filling time becomes shorter as heart rate rises, especially at very high rates. If filling becomes inadequate, SV can decrease; CO therefore depends on the product, not maximal rate alone."
+  },
+  {
+   "q": "Which design supports attribution of pump changes specifically to stroke volume?",
+   "o": [
+    "Frank–Starling relationship",
+    "Contractility",
+    "Experimental controls",
+    "Preload"
+   ],
+   "a": 2,
+   "w": "To explore one relationship, compare conditions at controlled or recorded heart rate, outflow resistance, filling and inotropic settings. Record units and repeat observations; conclusions apply to the chosen model rather than all clinical situations."
+  },
+  {
+   "q": "A model changes rate, preload and afterload simultaneously then attributes all CO change to SV. What should be improved?",
+   "o": [
+    "Change or account for confounding variables",
+    "Stroke volume tends to increase",
+    "Stroke volume increases",
+    "Persistent mismatch violates steady-state volume balance"
+   ],
+   "a": 0,
+   "w": "A multi-variable manipulation cannot isolate the independent effect of one factor."
+  },
+  {
+   "q": "Consider this practical scenario: A model changes rate, preload and afterload simultaneously then attributes all CO change to SV. What should be improved? The proposed interpretation is “Change or account for confounding variables”. Which explanation best supports it?",
+   "o": [
+    "A multi-variable manipulation cannot isolate the independent effect of one factor.",
+    "Additional returned blood increases the volume available before contraction.",
+    "Greater load impedes ejection and can leave a larger end-systolic volume.",
+    "In a closed serial system, blood cannot continually leave one circuit faster than it enters."
+   ],
+   "a": 0,
+   "w": "A multi-variable manipulation cannot isolate the independent effect of one factor. To explore one relationship, compare conditions at controlled or recorded heart rate, outflow resistance, filling and inotropic settings. Record units and repeat observations; conclusions apply to the chosen model rather than all clinical situations."
+  }
+ ]
+};
+
+const T_L200_PH2P_4 = {
+ "courseId": "ph2p",
+ "topicIndex": 4,
+ "title": "Pulmonary Function Tests (Spirometry): Using the Vitalograph",
+ "minutes": 35,
+ "note": [
+  {
+   "q": "Which instrument measures respiratory volume or flow during a spirometry maneuver?",
+   "body": "A Vitalograph is a spirometry instrument family. Some models sense flow and integrate it into volume; others are volume-measuring instruments. Use the local model manual and supervised protocol; do not assume all instruments share identical controls.\n\nMy Socratic question: A worksheet asks for inspired and expired volume changes during a maneuver. Which measurement system is relevant?\n\nThe answer: Calibrated spirometer.\n\nCrucial insight: Spirometry directly measures air passing the mouth, not blood oxygen saturation."
+  },
+  {
+   "q": "Which check establishes that an instrument measures a known volume accurately?",
+   "body": "Calibration verification compares measured and known reference volumes using approved equipment. Environmental conditions and instrument corrections may influence readings. Failure requires troubleshooting under the laboratory procedure before testing.\n\nMy Socratic question: A known reference volume produces a discrepant reading. What should be done?\n\nThe answer: Resolve verification failure before participant testing.\n\nCrucial insight: A biased instrument could distort every subsequent volume measurement."
+  },
+  {
+   "q": "Which step establishes whether forced testing is suitable for a participant?",
+   "body": "Before testing, a trained supervisor screens contraindications, explains the maneuver and follows infection prevention measures and local procedures. Stop if adverse symptoms occur. Height and other relevant reference inputs must be accurately recorded.\n\nMy Socratic question: A volunteer reports a new concerning symptom before forced testing. What is appropriate?\n\nThe answer: Stop and refer to the supervising professional.\n\nCrucial insight: Suitability is a safety decision, not a task to push through for a result."
+  },
+  {
+   "q": "Which technical fault allows air to bypass the measurement pathway?",
+   "body": "A leak around the mouthpiece or nose causes measured flow to diverge from actual flow. A correct interface and position limit leakage; accessories and hygiene procedures follow the device instructions.\n\nMy Socratic question: A participant visibly leaks air around the mouthpiece during expiration. What is the implication?\n\nThe answer: Volume may be underestimated and effort invalid.\n\nCrucial insight: Escaped air is not fully measured by the instrument."
+  },
+  {
+   "q": "Which maneuver condition establishes maximal available starting lung volume?",
+   "body": "For forced vital capacity, maximal inspiration precedes the forced expiratory effort. Submaximal inspiration reduces volume available for expiration and can distort FEV1 and FVC. Coaching and assessment must occur under supervision.\n\nMy Socratic question: A trace begins after incomplete inspiration. Which quality problem exists?\n\nThe answer: Submaximal starting volume.\n\nCrucial insight: The test does not begin from intended full inflation, affecting measured capacities."
+  },
+  {
+   "q": "Which property of a forced expiration influences the first-second measurement?",
+   "body": "A sharp, unobstructed start is needed because the first second is measured from defined time zero. Hesitation or early cough can alter FEV1; instrument software may flag start-of-test errors.\n\nMy Socratic question: A simulated trace hesitates before accelerating. Which variable is especially vulnerable?\n\nThe answer: FEV1.\n\nCrucial insight: The early portion of expiration determines the one-second volume."
+  },
+  {
+   "q": "Which problem can falsely reduce measured FVC when effort ends prematurely?",
+   "body": "During a valid forced maneuver, expiration must satisfy appropriate endpoint criteria or documented circumstances. Stopping early leaves measurable air unrecorded and reduces FVC; the resulting ratio may be misleadingly high.\n\nMy Socratic question: A trace stops before a sufficient expiratory endpoint. Predict the common effect.\n\nThe answer: FVC may be falsely low.\n\nCrucial insight: Unrecorded expired volume reduces the measured denominator."
+  },
+  {
+   "q": "Which plot shows cumulative expired liters against elapsed time?",
+   "body": "Volume-time graphs allow FEV1 and FVC reading; flow-volume loops emphasize peak flow and curve shape. Both support quality review. Do not infer residual volume from a loop's horizontal axis alone.\n\nMy Socratic question: A volume-time trace reaches 2.2 L at 1 s and 3.1 L at its endpoint. Identify FVC.\n\nThe answer: 3.1 L.\n\nCrucial insight: The final acceptable forced expired volume represents FVC."
+  },
+  {
+   "q": "Which property confirms agreement among technically acceptable attempts?",
+   "body": "Technique is evaluated first; only acceptable measurements should be used according to current spirometry criteria and the local validated device workflow. Repeatability reduces random/effort-related error. Report grades and limitations rather than hiding failed attempts.\n\nMy Socratic question: Three efforts differ greatly, and one has a cough in the first second. What is the next step?\n\nThe answer: Review acceptability and repeatability with supervisor.\n\nCrucial insight: Inconsistent or flawed efforts cannot support a confident physiological interpretation."
+  },
+  {
+   "q": "Which information determines whether a measured ratio is below an appropriate reference limit?",
+   "body": "Use age, height, sex and an appropriate reference equation/population, along with quality and clinical context. Compute FEV1/FVC and compare to a lower limit if supplied. A classroom result is not a diagnosis.\n\nMy Socratic question: FEV1 2.4 L, acceptable FVC 3.2 L. Calculate ratio and state limitation.\n\nThe answer: 75%; reference context is needed.\n\nCrucial insight: 2.4/3.2 × 100=75%; isolated ratio does not determine normality for every participant."
+  }
+ ],
+ "theory": [
+  {
+   "q": "A worksheet asks for inspired and expired volume changes during a maneuver. Which measurement system is relevant? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Calibrated spirometer. Spirometry directly measures air passing the mouth, not blood oxygen saturation.\n\nA Vitalograph is a spirometry instrument family. Some models sense flow and integrate it into volume; others are volume-measuring instruments. Use the local model manual and supervised protocol; do not assume all instruments share identical controls."
+  },
+  {
+   "q": "A known reference volume produces a discrepant reading. What should be done? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Resolve verification failure before participant testing. A biased instrument could distort every subsequent volume measurement.\n\nCalibration verification compares measured and known reference volumes using approved equipment. Environmental conditions and instrument corrections may influence readings. Failure requires troubleshooting under the laboratory procedure before testing."
+  },
+  {
+   "q": "A volunteer reports a new concerning symptom before forced testing. What is appropriate? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Stop and refer to the supervising professional. Suitability is a safety decision, not a task to push through for a result.\n\nBefore testing, a trained supervisor screens contraindications, explains the maneuver and follows infection prevention measures and local procedures. Stop if adverse symptoms occur. Height and other relevant reference inputs must be accurately recorded."
+  },
+  {
+   "q": "A participant visibly leaks air around the mouthpiece during expiration. What is the implication? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Volume may be underestimated and effort invalid. Escaped air is not fully measured by the instrument.\n\nA leak around the mouthpiece or nose causes measured flow to diverge from actual flow. A correct interface and position limit leakage; accessories and hygiene procedures follow the device instructions."
+  },
+  {
+   "q": "A trace begins after incomplete inspiration. Which quality problem exists? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Submaximal starting volume. The test does not begin from intended full inflation, affecting measured capacities.\n\nFor forced vital capacity, maximal inspiration precedes the forced expiratory effort. Submaximal inspiration reduces volume available for expiration and can distort FEV1 and FVC. Coaching and assessment must occur under supervision."
+  },
+  {
+   "q": "A simulated trace hesitates before accelerating. Which variable is especially vulnerable? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "FEV1. The early portion of expiration determines the one-second volume.\n\nA sharp, unobstructed start is needed because the first second is measured from defined time zero. Hesitation or early cough can alter FEV1; instrument software may flag start-of-test errors."
+  },
+  {
+   "q": "A trace stops before a sufficient expiratory endpoint. Predict the common effect. Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "FVC may be falsely low. Unrecorded expired volume reduces the measured denominator.\n\nDuring a valid forced maneuver, expiration must satisfy appropriate endpoint criteria or documented circumstances. Stopping early leaves measurable air unrecorded and reduces FVC; the resulting ratio may be misleadingly high."
+  },
+  {
+   "q": "A volume-time trace reaches 2.2 L at 1 s and 3.1 L at its endpoint. Identify FVC. Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "3.1 L. The final acceptable forced expired volume represents FVC.\n\nVolume-time graphs allow FEV1 and FVC reading; flow-volume loops emphasize peak flow and curve shape. Both support quality review. Do not infer residual volume from a loop's horizontal axis alone."
+  },
+  {
+   "q": "Three efforts differ greatly, and one has a cough in the first second. What is the next step? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Review acceptability and repeatability with supervisor. Inconsistent or flawed efforts cannot support a confident physiological interpretation.\n\nTechnique is evaluated first; only acceptable measurements should be used according to current spirometry criteria and the local validated device workflow. Repeatability reduces random/effort-related error. Report grades and limitations rather than hiding failed attempts."
+  },
+  {
+   "q": "FEV1 2.4 L, acceptable FVC 3.2 L. Calculate ratio and state limitation. Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "75%; reference context is needed. 2.4/3.2 × 100=75%; isolated ratio does not determine normality for every participant.\n\nUse age, height, sex and an appropriate reference equation/population, along with quality and clinical context. Compute FEV1/FVC and compare to a lower limit if supplied. A classroom result is not a diagnosis."
+  }
+ ],
+ "videos": [],
+ "mcqs": [
+  {
+   "q": "Which instrument measures respiratory volume or flow during a spirometry maneuver?",
+   "o": [
+    "Repeatability",
+    "Inspiration to total lung capacity",
+    "Spirometer (Vitalograph)",
+    "Premature termination of expiration"
+   ],
+   "a": 2,
+   "w": "A Vitalograph is a spirometry instrument family. Some models sense flow and integrate it into volume; others are volume-measuring instruments. Use the local model manual and supervised protocol; do not assume all instruments share identical controls."
+  },
+  {
+   "q": "A worksheet asks for inspired and expired volume changes during a maneuver. Which measurement system is relevant?",
+   "o": [
+    "Review acceptability and repeatability with supervisor",
+    "Calibrated spirometer",
+    "Submaximal starting volume",
+    "Volume may be underestimated and effort invalid"
+   ],
+   "a": 1,
+   "w": "Spirometry directly measures air passing the mouth, not blood oxygen saturation."
+  },
+  {
+   "q": "Consider this practical scenario: A worksheet asks for inspired and expired volume changes during a maneuver. Which measurement system is relevant? The proposed interpretation is “Calibrated spirometer”. Which explanation best supports it?",
+   "o": [
+    "Spirometry directly measures air passing the mouth, not blood oxygen saturation.",
+    "The test does not begin from intended full inflation, affecting measured capacities.",
+    "Escaped air is not fully measured by the instrument.",
+    "Unrecorded expired volume reduces the measured denominator."
+   ],
+   "a": 0,
+   "w": "Spirometry directly measures air passing the mouth, not blood oxygen saturation. A Vitalograph is a spirometry instrument family. Some models sense flow and integrate it into volume; others are volume-measuring instruments. Use the local model manual and supervised protocol; do not assume all instruments share identical controls."
+  },
+  {
+   "q": "Which check establishes that an instrument measures a known volume accurately?",
+   "o": [
+    "Preparation and safety",
+    "Inspiration to total lung capacity",
+    "Volume–time curve",
+    "Verification with a known volume"
+   ],
+   "a": 3,
+   "w": "Calibration verification compares measured and known reference volumes using approved equipment. Environmental conditions and instrument corrections may influence readings. Failure requires troubleshooting under the laboratory procedure before testing."
+  },
+  {
+   "q": "A known reference volume produces a discrepant reading. What should be done?",
+   "o": [
+    "Resolve verification failure before participant testing",
+    "Volume may be underestimated and effort invalid",
+    "Calibrated spirometer",
+    "75%; reference context is needed"
+   ],
+   "a": 0,
+   "w": "A biased instrument could distort every subsequent volume measurement."
+  },
+  {
+   "q": "Consider this practical scenario: A known reference volume produces a discrepant reading. What should be done? The proposed interpretation is “Resolve verification failure before participant testing”. Which explanation best supports it?",
+   "o": [
+    "A biased instrument could distort every subsequent volume measurement.",
+    "The final acceptable forced expired volume represents FVC.",
+    "Unrecorded expired volume reduces the measured denominator.",
+    "The early portion of expiration determines the one-second volume."
+   ],
+   "a": 0,
+   "w": "A biased instrument could distort every subsequent volume measurement. Calibration verification compares measured and known reference volumes using approved equipment. Environmental conditions and instrument corrections may influence readings. Failure requires troubleshooting under the laboratory procedure before testing."
+  },
+  {
+   "q": "Which step establishes whether forced testing is suitable for a participant?",
+   "o": [
+    "Preparation and safety",
+    "Inspiration to total lung capacity",
+    "Premature termination of expiration",
+    "Appropriate reference equations and lower limit of normal"
+   ],
+   "a": 0,
+   "w": "Before testing, a trained supervisor screens contraindications, explains the maneuver and follows infection prevention measures and local procedures. Stop if adverse symptoms occur. Height and other relevant reference inputs must be accurately recorded."
+  },
+  {
+   "q": "A volunteer reports a new concerning symptom before forced testing. What is appropriate?",
+   "o": [
+    "Review acceptability and repeatability with supervisor",
+    "Stop and refer to the supervising professional",
+    "Resolve verification failure before participant testing",
+    "Volume may be underestimated and effort invalid"
+   ],
+   "a": 1,
+   "w": "Suitability is a safety decision, not a task to push through for a result."
+  },
+  {
+   "q": "Consider this practical scenario: A volunteer reports a new concerning symptom before forced testing. What is appropriate? The proposed interpretation is “Stop and refer to the supervising professional”. Which explanation best supports it?",
+   "o": [
+    "Escaped air is not fully measured by the instrument.",
+    "Suitability is a safety decision, not a task to push through for a result.",
+    "A biased instrument could distort every subsequent volume measurement.",
+    "2.4/3.2 × 100=75%; isolated ratio does not determine normality for every participant."
+   ],
+   "a": 1,
+   "w": "Suitability is a safety decision, not a task to push through for a result. Before testing, a trained supervisor screens contraindications, explains the maneuver and follows infection prevention measures and local procedures. Stop if adverse symptoms occur. Height and other relevant reference inputs must be accurately recorded."
+  },
+  {
+   "q": "Which technical fault allows air to bypass the measurement pathway?",
+   "o": [
+    "Verification with a known volume",
+    "Air leak at the mouthpiece",
+    "Volume–time curve",
+    "Preparation and safety"
+   ],
+   "a": 1,
+   "w": "A leak around the mouthpiece or nose causes measured flow to diverge from actual flow. A correct interface and position limit leakage; accessories and hygiene procedures follow the device instructions."
+  },
+  {
+   "q": "A participant visibly leaks air around the mouthpiece during expiration. What is the implication?",
+   "o": [
+    "Volume may be underestimated and effort invalid",
+    "The leak has no effect on measured volume",
+    "The leak improves calibration",
+    "Expired volume is necessarily overestimated"
+   ],
+   "a": 0,
+   "w": "Escaped air is not fully measured by the instrument."
+  },
+  {
+   "q": "Consider this practical scenario: A participant visibly leaks air around the mouthpiece during expiration. What is the implication? The proposed interpretation is “Volume may be underestimated and effort invalid”. Which explanation best supports it?",
+   "o": [
+    "The test does not begin from intended full inflation, affecting measured capacities.",
+    "Escaped air is not fully measured by the instrument.",
+    "Spirometry directly measures air passing the mouth, not blood oxygen saturation.",
+    "Unrecorded expired volume reduces the measured denominator."
+   ],
+   "a": 1,
+   "w": "Escaped air is not fully measured by the instrument. A leak around the mouthpiece or nose causes measured flow to diverge from actual flow. A correct interface and position limit leakage; accessories and hygiene procedures follow the device instructions."
+  },
+  {
+   "q": "Which maneuver condition establishes maximal available starting lung volume?",
+   "o": [
+    "Inspiration to total lung capacity",
+    "Preparation and safety",
+    "Spirometer (Vitalograph)",
+    "Rapid start"
+   ],
+   "a": 0,
+   "w": "For forced vital capacity, maximal inspiration precedes the forced expiratory effort. Submaximal inspiration reduces volume available for expiration and can distort FEV1 and FVC. Coaching and assessment must occur under supervision."
+  },
+  {
+   "q": "A trace begins after incomplete inspiration. Which quality problem exists?",
+   "o": [
+    "Calibrated spirometer",
+    "Submaximal starting volume",
+    "Volume may be underestimated and effort invalid",
+    "Stop and refer to the supervising professional"
+   ],
+   "a": 1,
+   "w": "The test does not begin from intended full inflation, affecting measured capacities."
+  },
+  {
+   "q": "Consider this practical scenario: A trace begins after incomplete inspiration. Which quality problem exists? The proposed interpretation is “Submaximal starting volume”. Which explanation best supports it?",
+   "o": [
+    "The test does not begin from intended full inflation, affecting measured capacities.",
+    "Spirometry directly measures air passing the mouth, not blood oxygen saturation.",
+    "Unrecorded expired volume reduces the measured denominator.",
+    "Escaped air is not fully measured by the instrument."
+   ],
+   "a": 0,
+   "w": "The test does not begin from intended full inflation, affecting measured capacities. For forced vital capacity, maximal inspiration precedes the forced expiratory effort. Submaximal inspiration reduces volume available for expiration and can distort FEV1 and FVC. Coaching and assessment must occur under supervision."
+  },
+  {
+   "q": "Which property of a forced expiration influences the first-second measurement?",
+   "o": [
+    "Repeatability",
+    "Inspiration to total lung capacity",
+    "Preparation and safety",
+    "Rapid start"
+   ],
+   "a": 3,
+   "w": "A sharp, unobstructed start is needed because the first second is measured from defined time zero. Hesitation or early cough can alter FEV1; instrument software may flag start-of-test errors."
+  },
+  {
+   "q": "A simulated trace hesitates before accelerating. Which variable is especially vulnerable?",
+   "o": [
+    "Total lung capacity",
+    "FEV1",
+    "Functional residual capacity",
+    "Residual volume"
+   ],
+   "a": 1,
+   "w": "The early portion of expiration determines the one-second volume."
+  },
+  {
+   "q": "Consider this practical scenario: A simulated trace hesitates before accelerating. Which variable is especially vulnerable? The proposed interpretation is “FEV1”. Which explanation best supports it?",
+   "o": [
+    "Unrecorded expired volume reduces the measured denominator.",
+    "The early portion of expiration determines the one-second volume.",
+    "Escaped air is not fully measured by the instrument.",
+    "The final acceptable forced expired volume represents FVC."
+   ],
+   "a": 1,
+   "w": "The early portion of expiration determines the one-second volume. A sharp, unobstructed start is needed because the first second is measured from defined time zero. Hesitation or early cough can alter FEV1; instrument software may flag start-of-test errors."
+  },
+  {
+   "q": "Which problem can falsely reduce measured FVC when effort ends prematurely?",
+   "o": [
+    "Verification with a known volume",
+    "Premature termination of expiration",
+    "Appropriate reference equations and lower limit of normal",
+    "Repeatability"
+   ],
+   "a": 1,
+   "w": "During a valid forced maneuver, expiration must satisfy appropriate endpoint criteria or documented circumstances. Stopping early leaves measurable air unrecorded and reduces FVC; the resulting ratio may be misleadingly high."
+  },
+  {
+   "q": "A trace stops before a sufficient expiratory endpoint. Predict the common effect.",
+   "o": [
+    "TLC is measured directly",
+    "FVC is necessarily overestimated",
+    "FVC may be falsely low",
+    "FVC is unaffected by premature termination"
+   ],
+   "a": 2,
+   "w": "Unrecorded expired volume reduces the measured denominator."
+  },
+  {
+   "q": "Consider this practical scenario: A trace stops before a sufficient expiratory endpoint. Predict the common effect. The proposed interpretation is “FVC may be falsely low”. Which explanation best supports it?",
+   "o": [
+    "Unrecorded expired volume reduces the measured denominator.",
+    "The final acceptable forced expired volume represents FVC.",
+    "The early portion of expiration determines the one-second volume.",
+    "Escaped air is not fully measured by the instrument."
+   ],
+   "a": 0,
+   "w": "Unrecorded expired volume reduces the measured denominator. During a valid forced maneuver, expiration must satisfy appropriate endpoint criteria or documented circumstances. Stopping early leaves measurable air unrecorded and reduces FVC; the resulting ratio may be misleadingly high."
+  },
+  {
+   "q": "Which plot shows cumulative expired liters against elapsed time?",
+   "o": [
+    "Verification with a known volume",
+    "Spirometer (Vitalograph)",
+    "Volume–time curve",
+    "Preparation and safety"
+   ],
+   "a": 2,
+   "w": "Volume-time graphs allow FEV1 and FVC reading; flow-volume loops emphasize peak flow and curve shape. Both support quality review. Do not infer residual volume from a loop's horizontal axis alone."
+  },
+  {
+   "q": "A volume-time trace reaches 2.2 L at 1 s and 3.1 L at its endpoint. Identify FVC.",
+   "o": [
+    "0.9 L",
+    "2.2 L",
+    "5.3 L",
+    "3.1 L"
+   ],
+   "a": 3,
+   "w": "The final acceptable forced expired volume represents FVC."
+  },
+  {
+   "q": "Consider this practical scenario: A volume-time trace reaches 2.2 L at 1 s and 3.1 L at its endpoint. Identify FVC. The proposed interpretation is “3.1 L”. Which explanation best supports it?",
+   "o": [
+    "A biased instrument could distort every subsequent volume measurement.",
+    "Unrecorded expired volume reduces the measured denominator.",
+    "The final acceptable forced expired volume represents FVC.",
+    "The early portion of expiration determines the one-second volume."
+   ],
+   "a": 2,
+   "w": "The final acceptable forced expired volume represents FVC. Volume-time graphs allow FEV1 and FVC reading; flow-volume loops emphasize peak flow and curve shape. Both support quality review. Do not infer residual volume from a loop's horizontal axis alone."
+  },
+  {
+   "q": "Which property confirms agreement among technically acceptable attempts?",
+   "o": [
+    "Rapid start",
+    "Inspiration to total lung capacity",
+    "Preparation and safety",
+    "Repeatability"
+   ],
+   "a": 3,
+   "w": "Technique is evaluated first; only acceptable measurements should be used according to current spirometry criteria and the local validated device workflow. Repeatability reduces random/effort-related error. Report grades and limitations rather than hiding failed attempts."
+  },
+  {
+   "q": "Three efforts differ greatly, and one has a cough in the first second. What is the next step?",
+   "o": [
+    "Calibrated spirometer",
+    "Volume may be underestimated and effort invalid",
+    "Review acceptability and repeatability with supervisor",
+    "Stop and refer to the supervising professional"
+   ],
+   "a": 2,
+   "w": "Inconsistent or flawed efforts cannot support a confident physiological interpretation."
+  },
+  {
+   "q": "Consider this practical scenario: Three efforts differ greatly, and one has a cough in the first second. What is the next step? The proposed interpretation is “Review acceptability and repeatability with supervisor”. Which explanation best supports it?",
+   "o": [
+    "Unrecorded expired volume reduces the measured denominator.",
+    "A biased instrument could distort every subsequent volume measurement.",
+    "Inconsistent or flawed efforts cannot support a confident physiological interpretation.",
+    "Suitability is a safety decision, not a task to push through for a result."
+   ],
+   "a": 2,
+   "w": "Inconsistent or flawed efforts cannot support a confident physiological interpretation. Technique is evaluated first; only acceptable measurements should be used according to current spirometry criteria and the local validated device workflow. Repeatability reduces random/effort-related error. Report grades and limitations rather than hiding failed attempts."
+  },
+  {
+   "q": "Which information determines whether a measured ratio is below an appropriate reference limit?",
+   "o": [
+    "Appropriate reference equations and lower limit of normal",
+    "Premature termination of expiration",
+    "Verification with a known volume",
+    "Preparation and safety"
+   ],
+   "a": 0,
+   "w": "Use age, height, sex and an appropriate reference equation/population, along with quality and clinical context. Compute FEV1/FVC and compare to a lower limit if supplied. A classroom result is not a diagnosis."
+  },
+  {
+   "q": "FEV1 2.4 L, acceptable FVC 3.2 L. Calculate ratio and state limitation.",
+   "o": [
+    "133.3%; reference context needed",
+    "75%; automatically normal",
+    "75%; reference context is needed",
+    "25%; automatically obstructive"
+   ],
+   "a": 2,
+   "w": "2.4/3.2 × 100=75%; isolated ratio does not determine normality for every participant."
+  },
+  {
+   "q": "Consider this practical scenario: FEV1 2.4 L, acceptable FVC 3.2 L. Calculate ratio and state limitation. The proposed interpretation is “75%; reference context is needed”. Which explanation best supports it?",
+   "o": [
+    "Suitability is a safety decision, not a task to push through for a result.",
+    "Escaped air is not fully measured by the instrument.",
+    "The test does not begin from intended full inflation, affecting measured capacities.",
+    "2.4/3.2 × 100=75%; isolated ratio does not determine normality for every participant."
+   ],
+   "a": 3,
+   "w": "2.4/3.2 × 100=75%; isolated ratio does not determine normality for every participant. Use age, height, sex and an appropriate reference equation/population, along with quality and clinical context. Compute FEV1/FVC and compare to a lower limit if supplied. A classroom result is not a diagnosis."
+  }
+ ]
+};
+
+const T_L200_PH2P_5 = {
+ "courseId": "ph2p",
+ "topicIndex": 5,
+ "title": "Urinalysis (Practical)",
+ "minutes": 35,
+ "note": [
+  {
+   "q": "Which phase determines whether a urine specimen represents the intended participant and time?",
+   "body": "Urinalysis integrates physical appearance, chemistry and, when indicated, sediment review. Proper identification, collection instructions and handling are essential. Delayed examination can change chemical findings and degrade formed elements.\n\nMy Socratic question: An unlabeled practical specimen arrives. What is the correct action?\n\nThe answer: Resolve identity using specimen policy before analysis.\n\nCrucial insight: Analytical accuracy cannot overcome uncertain sample attribution."
+  },
+  {
+   "q": "Which observation describes urine clarity rather than its chemical content?",
+   "body": "Urine color and turbidity provide preliminary information but are nonspecific. Cloudiness may reflect cells, crystals, microbes or contamination; color can be affected by concentration, pigments and medications.\n\nMy Socratic question: A cloudy specimen has no other information. What is justified?\n\nThe answer: Record turbidity without assigning a diagnosis.\n\nCrucial insight: Appearance alone cannot differentiate all possible causes."
+  },
+  {
+   "q": "Which measurement estimates urine concentration relative to water?",
+   "body": "Specific gravity is density relative to water. Refractometry and reagent strips measure different physical or chemical properties; glucose or protein can influence some methods. Interpret with hydration and method context.\n\nMy Socratic question: A simulated sample has higher specific gravity after water loss. What is the plausible mechanism?\n\nThe answer: Urine becomes more concentrated.\n\nCrucial insight: Reduced water relative to solutes can raise specific gravity."
+  },
+  {
+   "q": "Which strip parameter reflects hydrogen-ion activity?",
+   "body": "Urine acidity varies with metabolic status, diet and handling. Standing specimens can change pH, particularly when bacterial processes alter solutes. Follow timing and method limitations.\n\nMy Socratic question: A specimen left standing is more alkaline than a fresh split. What should be considered?\n\nThe answer: Pre-analytical change during storage.\n\nCrucial insight: Bacterial metabolism and storage effects can shift measured pH away from the initial value."
+  },
+  {
+   "q": "Which routine dipstick pad predominantly detects albumin rather than all proteins equally?",
+   "body": "Protein pads commonly use the protein error of indicators and respond preferentially to albumin. Concentration and pH can influence results. A negative strip does not exclude all proteins, and persistent findings require appropriate confirmation.\n\nMy Socratic question: A strip is negative but the scenario suggests a non-albumin protein. What is the limitation?\n\nThe answer: The protein pad may miss non-albumin proteins.\n\nCrucial insight: Different proteins produce different reagent responses."
+  },
+  {
+   "q": "Which pair reflects glucose excretion and certain products of fat metabolism?",
+   "body": "Glucose pads generally rely on enzymatic reactions; ketone pads mainly detect acetoacetate and do not measure all ketone bodies equally. These findings are screening indicators; interpretation requires context and confirmatory evaluation.\n\nMy Socratic question: A simulated ketone strip is negative but beta-hydroxybutyrate is elevated in blood. Why can this occur?\n\nThe answer: Routine urine ketone pad may not detect beta-hydroxybutyrate.\n\nCrucial insight: The reagent usually responds primarily to acetoacetate, not all ketone species."
+  },
+  {
+   "q": "Which dipstick finding may occur with intact red cells, free haemoglobin or myoglobin?",
+   "body": "The blood pad detects heme-associated peroxidase-like activity. Positive reaction and microscopy do not always agree because free pigments can react even without many intact RBCs. Follow approved confirmatory procedures.\n\nMy Socratic question: The blood pad is positive but sediment contains very few RBCs. What should be considered?\n\nThe answer: Free heme pigment or a technical discrepancy.\n\nCrucial insight: The chemistry is not specific only to intact erythrocytes."
+  },
+  {
+   "q": "Which pad detects bacterial conversion of nitrate to nitrite under appropriate conditions?",
+   "body": "Nitrite positivity can indicate nitrate-reducing organisms. A negative result does not exclude bacteriuria because not all organisms reduce nitrate, and bladder residence time and diet matter. The strip is not a substitute for culture when indicated.\n\nMy Socratic question: Nitrite is negative but leukocyte esterase is positive. What is appropriate interpretation?\n\nThe answer: Negative nitrite does not exclude infection.\n\nCrucial insight: Nitrite formation depends on organism and substrate/time conditions."
+  },
+  {
+   "q": "Which strip reaction suggests granulocyte-associated enzyme activity?",
+   "body": "Leukocyte esterase indicates enzyme activity associated with leukocytes; microscopy may identify cells, casts, crystals and contamination. The combination helps characterize findings but remains subject to preanalytical and analytical limitations.\n\nMy Socratic question: A positive esterase result occurs with many epithelial cells. What should be evaluated?\n\nThe answer: Potential collection contamination and sediment findings.\n\nCrucial insight: Leukocytes may accompany contamination or inflammation; interpret the whole specimen."
+  },
+  {
+   "q": "Which practice supports reliable reagent-strip reading?",
+   "body": "Check expiry, storage, controls and manufacturer-specified read timing. Different pads react at different times; delayed interpretation can be misleading. Report actual parameters, units or qualitative categories and escalate unexpected findings.\n\nMy Socratic question: The strip was read long after the specified window. What is the response?\n\nThe answer: Treat results as unreliable and repeat per SOP.\n\nCrucial insight: Colors can continue changing outside the validated reaction interval."
+  }
+ ],
+ "theory": [
+  {
+   "q": "An unlabeled practical specimen arrives. What is the correct action? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Resolve identity using specimen policy before analysis. Analytical accuracy cannot overcome uncertain sample attribution.\n\nUrinalysis integrates physical appearance, chemistry and, when indicated, sediment review. Proper identification, collection instructions and handling are essential. Delayed examination can change chemical findings and degrade formed elements."
+  },
+  {
+   "q": "A cloudy specimen has no other information. What is justified? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Record turbidity without assigning a diagnosis. Appearance alone cannot differentiate all possible causes.\n\nUrine color and turbidity provide preliminary information but are nonspecific. Cloudiness may reflect cells, crystals, microbes or contamination; color can be affected by concentration, pigments and medications."
+  },
+  {
+   "q": "A simulated sample has higher specific gravity after water loss. What is the plausible mechanism? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Urine becomes more concentrated. Reduced water relative to solutes can raise specific gravity.\n\nSpecific gravity is density relative to water. Refractometry and reagent strips measure different physical or chemical properties; glucose or protein can influence some methods. Interpret with hydration and method context."
+  },
+  {
+   "q": "A specimen left standing is more alkaline than a fresh split. What should be considered? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Pre-analytical change during storage. Bacterial metabolism and storage effects can shift measured pH away from the initial value.\n\nUrine acidity varies with metabolic status, diet and handling. Standing specimens can change pH, particularly when bacterial processes alter solutes. Follow timing and method limitations."
+  },
+  {
+   "q": "A strip is negative but the scenario suggests a non-albumin protein. What is the limitation? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "The protein pad may miss non-albumin proteins. Different proteins produce different reagent responses.\n\nProtein pads commonly use the protein error of indicators and respond preferentially to albumin. Concentration and pH can influence results. A negative strip does not exclude all proteins, and persistent findings require appropriate confirmation."
+  },
+  {
+   "q": "A simulated ketone strip is negative but beta-hydroxybutyrate is elevated in blood. Why can this occur? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Routine urine ketone pad may not detect beta-hydroxybutyrate. The reagent usually responds primarily to acetoacetate, not all ketone species.\n\nGlucose pads generally rely on enzymatic reactions; ketone pads mainly detect acetoacetate and do not measure all ketone bodies equally. These findings are screening indicators; interpretation requires context and confirmatory evaluation."
+  },
+  {
+   "q": "The blood pad is positive but sediment contains very few RBCs. What should be considered? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Free heme pigment or a technical discrepancy. The chemistry is not specific only to intact erythrocytes.\n\nThe blood pad detects heme-associated peroxidase-like activity. Positive reaction and microscopy do not always agree because free pigments can react even without many intact RBCs. Follow approved confirmatory procedures."
+  },
+  {
+   "q": "Nitrite is negative but leukocyte esterase is positive. What is appropriate interpretation? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Negative nitrite does not exclude infection. Nitrite formation depends on organism and substrate/time conditions.\n\nNitrite positivity can indicate nitrate-reducing organisms. A negative result does not exclude bacteriuria because not all organisms reduce nitrate, and bladder residence time and diet matter. The strip is not a substitute for culture when indicated."
+  },
+  {
+   "q": "A positive esterase result occurs with many epithelial cells. What should be evaluated? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Potential collection contamination and sediment findings. Leukocytes may accompany contamination or inflammation; interpret the whole specimen.\n\nLeukocyte esterase indicates enzyme activity associated with leukocytes; microscopy may identify cells, casts, crystals and contamination. The combination helps characterize findings but remains subject to preanalytical and analytical limitations."
+  },
+  {
+   "q": "The strip was read long after the specified window. What is the response? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Treat results as unreliable and repeat per SOP. Colors can continue changing outside the validated reaction interval.\n\nCheck expiry, storage, controls and manufacturer-specified read timing. Different pads react at different times; delayed interpretation can be misleading. Report actual parameters, units or qualitative categories and escalate unexpected findings."
+  }
+ ],
+ "videos": [],
+ "mcqs": [
+  {
+   "q": "Which phase determines whether a urine specimen represents the intended participant and time?",
+   "o": [
+    "Urine pH",
+    "Positive blood reaction",
+    "Protein pad",
+    "Pre-examination phase"
+   ],
+   "a": 3,
+   "w": "Urinalysis integrates physical appearance, chemistry and, when indicated, sediment review. Proper identification, collection instructions and handling are essential. Delayed examination can change chemical findings and degrade formed elements."
+  },
+  {
+   "q": "An unlabeled practical specimen arrives. What is the correct action?",
+   "o": [
+    "Free heme pigment or a technical discrepancy",
+    "Record turbidity without assigning a diagnosis",
+    "Treat results as unreliable and repeat per SOP",
+    "Resolve identity using specimen policy before analysis"
+   ],
+   "a": 3,
+   "w": "Analytical accuracy cannot overcome uncertain sample attribution."
+  },
+  {
+   "q": "Consider this practical scenario: An unlabeled practical specimen arrives. What is the correct action? The proposed interpretation is “Resolve identity using specimen policy before analysis”. Which explanation best supports it?",
+   "o": [
+    "Reduced water relative to solutes can raise specific gravity.",
+    "Colors can continue changing outside the validated reaction interval.",
+    "Appearance alone cannot differentiate all possible causes.",
+    "Analytical accuracy cannot overcome uncertain sample attribution."
+   ],
+   "a": 3,
+   "w": "Analytical accuracy cannot overcome uncertain sample attribution. Urinalysis integrates physical appearance, chemistry and, when indicated, sediment review. Proper identification, collection instructions and handling are essential. Delayed examination can change chemical findings and degrade formed elements."
+  },
+  {
+   "q": "Which observation describes urine clarity rather than its chemical content?",
+   "o": [
+    "Turbidity",
+    "Quality and reporting",
+    "Specific gravity",
+    "Urine pH"
+   ],
+   "a": 0,
+   "w": "Urine color and turbidity provide preliminary information but are nonspecific. Cloudiness may reflect cells, crystals, microbes or contamination; color can be affected by concentration, pigments and medications."
+  },
+  {
+   "q": "A cloudy specimen has no other information. What is justified?",
+   "o": [
+    "Resolve identity using specimen policy before analysis",
+    "Free heme pigment or a technical discrepancy",
+    "Record turbidity without assigning a diagnosis",
+    "Treat results as unreliable and repeat per SOP"
+   ],
+   "a": 2,
+   "w": "Appearance alone cannot differentiate all possible causes."
+  },
+  {
+   "q": "Consider this practical scenario: A cloudy specimen has no other information. What is justified? The proposed interpretation is “Record turbidity without assigning a diagnosis”. Which explanation best supports it?",
+   "o": [
+    "Analytical accuracy cannot overcome uncertain sample attribution.",
+    "Appearance alone cannot differentiate all possible causes.",
+    "Different proteins produce different reagent responses.",
+    "The reagent usually responds primarily to acetoacetate, not all ketone species."
+   ],
+   "a": 1,
+   "w": "Appearance alone cannot differentiate all possible causes. Urine color and turbidity provide preliminary information but are nonspecific. Cloudiness may reflect cells, crystals, microbes or contamination; color can be affected by concentration, pigments and medications."
+  },
+  {
+   "q": "Which measurement estimates urine concentration relative to water?",
+   "o": [
+    "Turbidity",
+    "Pre-examination phase",
+    "Specific gravity",
+    "Leukocyte esterase"
+   ],
+   "a": 2,
+   "w": "Specific gravity is density relative to water. Refractometry and reagent strips measure different physical or chemical properties; glucose or protein can influence some methods. Interpret with hydration and method context."
+  },
+  {
+   "q": "A simulated sample has higher specific gravity after water loss. What is the plausible mechanism?",
+   "o": [
+    "Routine urine ketone pad may not detect beta-hydroxybutyrate",
+    "Urine becomes more concentrated",
+    "Pre-analytical change during storage",
+    "Negative nitrite does not exclude infection"
+   ],
+   "a": 1,
+   "w": "Reduced water relative to solutes can raise specific gravity."
+  },
+  {
+   "q": "Consider this practical scenario: A simulated sample has higher specific gravity after water loss. What is the plausible mechanism? The proposed interpretation is “Urine becomes more concentrated”. Which explanation best supports it?",
+   "o": [
+    "The chemistry is not specific only to intact erythrocytes.",
+    "Reduced water relative to solutes can raise specific gravity.",
+    "The reagent usually responds primarily to acetoacetate, not all ketone species.",
+    "Bacterial metabolism and storage effects can shift measured pH away from the initial value."
+   ],
+   "a": 1,
+   "w": "Reduced water relative to solutes can raise specific gravity. Specific gravity is density relative to water. Refractometry and reagent strips measure different physical or chemical properties; glucose or protein can influence some methods. Interpret with hydration and method context."
+  },
+  {
+   "q": "Which strip parameter reflects hydrogen-ion activity?",
+   "o": [
+    "Protein pad",
+    "Pre-examination phase",
+    "Urine pH",
+    "Nitrite"
+   ],
+   "a": 2,
+   "w": "Urine acidity varies with metabolic status, diet and handling. Standing specimens can change pH, particularly when bacterial processes alter solutes. Follow timing and method limitations."
+  },
+  {
+   "q": "A specimen left standing is more alkaline than a fresh split. What should be considered?",
+   "o": [
+    "Pre-analytical change during storage",
+    "Routine urine ketone pad may not detect beta-hydroxybutyrate",
+    "Potential collection contamination and sediment findings",
+    "Resolve identity using specimen policy before analysis"
+   ],
+   "a": 0,
+   "w": "Bacterial metabolism and storage effects can shift measured pH away from the initial value."
+  },
+  {
+   "q": "Consider this practical scenario: A specimen left standing is more alkaline than a fresh split. What should be considered? The proposed interpretation is “Pre-analytical change during storage”. Which explanation best supports it?",
+   "o": [
+    "Reduced water relative to solutes can raise specific gravity.",
+    "Bacterial metabolism and storage effects can shift measured pH away from the initial value.",
+    "Nitrite formation depends on organism and substrate/time conditions.",
+    "Colors can continue changing outside the validated reaction interval."
+   ],
+   "a": 1,
+   "w": "Bacterial metabolism and storage effects can shift measured pH away from the initial value. Urine acidity varies with metabolic status, diet and handling. Standing specimens can change pH, particularly when bacterial processes alter solutes. Follow timing and method limitations."
+  },
+  {
+   "q": "Which routine dipstick pad predominantly detects albumin rather than all proteins equally?",
+   "o": [
+    "Urine pH",
+    "Protein pad",
+    "Specific gravity",
+    "Pre-examination phase"
+   ],
+   "a": 1,
+   "w": "Protein pads commonly use the protein error of indicators and respond preferentially to albumin. Concentration and pH can influence results. A negative strip does not exclude all proteins, and persistent findings require appropriate confirmation."
+  },
+  {
+   "q": "A strip is negative but the scenario suggests a non-albumin protein. What is the limitation?",
+   "o": [
+    "Routine urine ketone pad may not detect beta-hydroxybutyrate",
+    "Urine becomes more concentrated",
+    "The protein pad may miss non-albumin proteins",
+    "Negative nitrite does not exclude infection"
+   ],
+   "a": 2,
+   "w": "Different proteins produce different reagent responses."
+  },
+  {
+   "q": "Consider this practical scenario: A strip is negative but the scenario suggests a non-albumin protein. What is the limitation? The proposed interpretation is “The protein pad may miss non-albumin proteins”. Which explanation best supports it?",
+   "o": [
+    "Appearance alone cannot differentiate all possible causes.",
+    "Reduced water relative to solutes can raise specific gravity.",
+    "Different proteins produce different reagent responses.",
+    "The reagent usually responds primarily to acetoacetate, not all ketone species."
+   ],
+   "a": 2,
+   "w": "Different proteins produce different reagent responses. Protein pads commonly use the protein error of indicators and respond preferentially to albumin. Concentration and pH can influence results. A negative strip does not exclude all proteins, and persistent findings require appropriate confirmation."
+  },
+  {
+   "q": "Which pair reflects glucose excretion and certain products of fat metabolism?",
+   "o": [
+    "Quality and reporting",
+    "Leukocyte esterase",
+    "Glucose and ketones",
+    "Positive blood reaction"
+   ],
+   "a": 2,
+   "w": "Glucose pads generally rely on enzymatic reactions; ketone pads mainly detect acetoacetate and do not measure all ketone bodies equally. These findings are screening indicators; interpretation requires context and confirmatory evaluation."
+  },
+  {
+   "q": "A simulated ketone strip is negative but beta-hydroxybutyrate is elevated in blood. Why can this occur?",
+   "o": [
+    "Urine becomes more concentrated",
+    "Routine urine ketone pad may not detect beta-hydroxybutyrate",
+    "Negative nitrite does not exclude infection",
+    "The protein pad may miss non-albumin proteins"
+   ],
+   "a": 1,
+   "w": "The reagent usually responds primarily to acetoacetate, not all ketone species."
+  },
+  {
+   "q": "Consider this practical scenario: A simulated ketone strip is negative but beta-hydroxybutyrate is elevated in blood. Why can this occur? The proposed interpretation is “Routine urine ketone pad may not detect beta-hydroxybutyrate”. Which explanation best supports it?",
+   "o": [
+    "Different proteins produce different reagent responses.",
+    "The chemistry is not specific only to intact erythrocytes.",
+    "The reagent usually responds primarily to acetoacetate, not all ketone species.",
+    "Reduced water relative to solutes can raise specific gravity."
+   ],
+   "a": 2,
+   "w": "The reagent usually responds primarily to acetoacetate, not all ketone species. Glucose pads generally rely on enzymatic reactions; ketone pads mainly detect acetoacetate and do not measure all ketone bodies equally. These findings are screening indicators; interpretation requires context and confirmatory evaluation."
+  },
+  {
+   "q": "Which dipstick finding may occur with intact red cells, free haemoglobin or myoglobin?",
+   "o": [
+    "Positive blood reaction",
+    "Glucose and ketones",
+    "Quality and reporting",
+    "Pre-examination phase"
+   ],
+   "a": 0,
+   "w": "The blood pad detects heme-associated peroxidase-like activity. Positive reaction and microscopy do not always agree because free pigments can react even without many intact RBCs. Follow approved confirmatory procedures."
+  },
+  {
+   "q": "The blood pad is positive but sediment contains very few RBCs. What should be considered?",
+   "o": [
+    "Resolve identity using specimen policy before analysis",
+    "Record turbidity without assigning a diagnosis",
+    "Urine becomes more concentrated",
+    "Free heme pigment or a technical discrepancy"
+   ],
+   "a": 3,
+   "w": "The chemistry is not specific only to intact erythrocytes."
+  },
+  {
+   "q": "Consider this practical scenario: The blood pad is positive but sediment contains very few RBCs. What should be considered? The proposed interpretation is “Free heme pigment or a technical discrepancy”. Which explanation best supports it?",
+   "o": [
+    "Reduced water relative to solutes can raise specific gravity.",
+    "The reagent usually responds primarily to acetoacetate, not all ketone species.",
+    "Colors can continue changing outside the validated reaction interval.",
+    "The chemistry is not specific only to intact erythrocytes."
+   ],
+   "a": 3,
+   "w": "The chemistry is not specific only to intact erythrocytes. The blood pad detects heme-associated peroxidase-like activity. Positive reaction and microscopy do not always agree because free pigments can react even without many intact RBCs. Follow approved confirmatory procedures."
+  },
+  {
+   "q": "Which pad detects bacterial conversion of nitrate to nitrite under appropriate conditions?",
+   "o": [
+    "Urine pH",
+    "Positive blood reaction",
+    "Protein pad",
+    "Nitrite"
+   ],
+   "a": 3,
+   "w": "Nitrite positivity can indicate nitrate-reducing organisms. A negative result does not exclude bacteriuria because not all organisms reduce nitrate, and bladder residence time and diet matter. The strip is not a substitute for culture when indicated."
+  },
+  {
+   "q": "Nitrite is negative but leukocyte esterase is positive. What is appropriate interpretation?",
+   "o": [
+    "Urine becomes more concentrated",
+    "The protein pad may miss non-albumin proteins",
+    "Routine urine ketone pad may not detect beta-hydroxybutyrate",
+    "Negative nitrite does not exclude infection"
+   ],
+   "a": 3,
+   "w": "Nitrite formation depends on organism and substrate/time conditions."
+  },
+  {
+   "q": "Consider this practical scenario: Nitrite is negative but leukocyte esterase is positive. What is appropriate interpretation? The proposed interpretation is “Negative nitrite does not exclude infection”. Which explanation best supports it?",
+   "o": [
+    "The reagent usually responds primarily to acetoacetate, not all ketone species.",
+    "Bacterial metabolism and storage effects can shift measured pH away from the initial value.",
+    "Nitrite formation depends on organism and substrate/time conditions.",
+    "Leukocytes may accompany contamination or inflammation; interpret the whole specimen."
+   ],
+   "a": 2,
+   "w": "Nitrite formation depends on organism and substrate/time conditions. Nitrite positivity can indicate nitrate-reducing organisms. A negative result does not exclude bacteriuria because not all organisms reduce nitrate, and bladder residence time and diet matter. The strip is not a substitute for culture when indicated."
+  },
+  {
+   "q": "Which strip reaction suggests granulocyte-associated enzyme activity?",
+   "o": [
+    "Positive blood reaction",
+    "Glucose and ketones",
+    "Leukocyte esterase",
+    "Protein pad"
+   ],
+   "a": 2,
+   "w": "Leukocyte esterase indicates enzyme activity associated with leukocytes; microscopy may identify cells, casts, crystals and contamination. The combination helps characterize findings but remains subject to preanalytical and analytical limitations."
+  },
+  {
+   "q": "A positive esterase result occurs with many epithelial cells. What should be evaluated?",
+   "o": [
+    "Pre-analytical change during storage",
+    "Treat results as unreliable and repeat per SOP",
+    "The protein pad may miss non-albumin proteins",
+    "Potential collection contamination and sediment findings"
+   ],
+   "a": 3,
+   "w": "Leukocytes may accompany contamination or inflammation; interpret the whole specimen."
+  },
+  {
+   "q": "Consider this practical scenario: A positive esterase result occurs with many epithelial cells. What should be evaluated? The proposed interpretation is “Potential collection contamination and sediment findings”. Which explanation best supports it?",
+   "o": [
+    "The reagent usually responds primarily to acetoacetate, not all ketone species.",
+    "The chemistry is not specific only to intact erythrocytes.",
+    "Leukocytes may accompany contamination or inflammation; interpret the whole specimen.",
+    "Colors can continue changing outside the validated reaction interval."
+   ],
+   "a": 2,
+   "w": "Leukocytes may accompany contamination or inflammation; interpret the whole specimen. Leukocyte esterase indicates enzyme activity associated with leukocytes; microscopy may identify cells, casts, crystals and contamination. The combination helps characterize findings but remains subject to preanalytical and analytical limitations."
+  },
+  {
+   "q": "Which practice supports reliable reagent-strip reading?",
+   "o": [
+    "Glucose and ketones",
+    "Positive blood reaction",
+    "Protein pad",
+    "Quality and reporting"
+   ],
+   "a": 3,
+   "w": "Check expiry, storage, controls and manufacturer-specified read timing. Different pads react at different times; delayed interpretation can be misleading. Report actual parameters, units or qualitative categories and escalate unexpected findings."
+  },
+  {
+   "q": "The strip was read long after the specified window. What is the response?",
+   "o": [
+    "Potential collection contamination and sediment findings",
+    "Resolve identity using specimen policy before analysis",
+    "Negative nitrite does not exclude infection",
+    "Treat results as unreliable and repeat per SOP"
+   ],
+   "a": 3,
+   "w": "Colors can continue changing outside the validated reaction interval."
+  },
+  {
+   "q": "Consider this practical scenario: The strip was read long after the specified window. What is the response? The proposed interpretation is “Treat results as unreliable and repeat per SOP”. Which explanation best supports it?",
+   "o": [
+    "Bacterial metabolism and storage effects can shift measured pH away from the initial value.",
+    "Reduced water relative to solutes can raise specific gravity.",
+    "Colors can continue changing outside the validated reaction interval.",
+    "Leukocytes may accompany contamination or inflammation; interpret the whole specimen."
+   ],
+   "a": 2,
+   "w": "Colors can continue changing outside the validated reaction interval. Check expiry, storage, controls and manufacturer-specified read timing. Different pads react at different times; delayed interpretation can be misleading. Report actual parameters, units or qualitative categories and escalate unexpected findings."
+  }
+ ]
+};
+
+const T_L200_PH2P_6 = {
+ "courseId": "ph2p",
+ "topicIndex": 6,
+ "title": "Blood Typing (Practical)",
+ "minutes": 35,
+ "note": [
+  {
+   "q": "Which structures on erythrocytes determine the ABO phenotype?",
+   "body": "A and B are carbohydrate antigens produced by glycosyltransferase modification of precursor structures. Group O usually lacks A and B modification while group AB expresses both. Antigen expression and corresponding plasma antibodies form the basis of serologic grouping.\n\nMy Socratic question: A teaching cell panel expresses A but not B antigens. Which group is suggested?\n\nThe answer: Group A.\n\nCrucial insight: The forward phenotype corresponds to A antigen present, B absent."
+  },
+  {
+   "q": "Which test detects A and B antigens on the participant's erythrocytes?",
+   "body": "Forward grouping challenges red cells with known anti-A and anti-B reagent antibodies. Agglutination indicates corresponding antigen when controls and interpretation are valid. This is distinct from antibody testing in reverse grouping.\n\nMy Socratic question: Anti-A reacts; anti-B does not. Interpret the forward result.\n\nThe answer: A phenotype suggested.\n\nCrucial insight: Reaction with anti-A indicates A antigen on the cells, pending confirmation."
+  },
+  {
+   "q": "Which test uses participant plasma against known reagent A and B red cells?",
+   "body": "Reverse grouping assesses expected ABO antibodies and helps confirm forward typing. Group A plasma typically reacts with B cells; group B plasma with A cells; group O with both; group AB with neither. Age and clinical factors can modify responses.\n\nMy Socratic question: Plasma reacts with reagent A cells but not B cells. What group is suggested by reverse typing?\n\nThe answer: Group B.\n\nCrucial insight: Anti-A is expected in typical group B plasma."
+  },
+  {
+   "q": "Which ABO phenotype ordinarily shows both A and B antigens with neither expected ABO antibody?",
+   "body": "Group AB expresses both A and B determinants and ordinarily lacks anti-A and anti-B in plasma. It should react with both forward reagents and not with corresponding reagent cells in reverse typing, assuming valid testing.\n\nMy Socratic question: Both anti-A and anti-B react; neither reagent A nor B cell reacts in reverse. Interpret.\n\nThe answer: Group AB supported.\n\nCrucial insight: Forward and reverse patterns are concordant with AB."
+  },
+  {
+   "q": "Which phenotype usually lacks A and B antigens but has both expected plasma antibodies?",
+   "body": "Group O red cells ordinarily lack A and B antigens while plasma contains anti-A and anti-B. Forward negative and reverse dual positive reactions support group O only when appropriate controls are valid.\n\nMy Socratic question: Forward anti-A and anti-B are negative; reverse A and B cells positive. Interpret.\n\nThe answer: Group O supported.\n\nCrucial insight: The cells lack A/B antigens and plasma reacts with both reagent cell types."
+  },
+  {
+   "q": "Which clinically important Rh antigen is assessed by anti-D reagent?",
+   "body": "RhD is a red-cell membrane protein distinct from ABO carbohydrate antigens. A validated anti-D reaction can indicate D expression; variant or weak reactions require local algorithm and appropriate controls. D negativity is not an ABO category.\n\nMy Socratic question: Forward group B is supported and valid anti-D is positive. What phenotype is suggested?\n\nThe answer: B RhD positive.\n\nCrucial insight: ABO and RhD findings describe separate antigen systems."
+  },
+  {
+   "q": "Which observation represents antibody-mediated bridging of red cells rather than nonspecific clumping?",
+   "body": "True agglutination depends on antigen-antibody interaction and appropriate conditions. Rouleaux, autoagglutination, drying and contamination may imitate reactions. Controls and method-specific evaluation are essential.\n\nMy Socratic question: All tubes including a required negative control clump. What does this imply?\n\nThe answer: Test validity is compromised.\n\nCrucial insight: A reactive negative control prevents confident attribution to specific antigens."
+  },
+  {
+   "q": "Which event occurs when forward and reverse grouping do not agree?",
+   "body": "A discrepancy may arise from technical mistakes, altered or weak antigen expression, missing antibodies, additional antibodies or mixed cell populations. Do not force a group assignment. Resolve under blood bank SOP and trained supervision.\n\nMy Socratic question: Forward supports A but reverse suggests B. What is required?\n\nThe answer: Hold definitive interpretation and investigate.\n\nCrucial insight: Conflicting independent evidence makes a final group unsafe to report without resolution."
+  },
+  {
+   "q": "Which safety process goes beyond determining ABO and D type?",
+   "body": "Blood grouping contributes to compatibility assessment but does not establish that any particular unit is safe. Antibody screening, compatibility testing, identity checks and institutional policies are separate critical safeguards.\n\nMy Socratic question: A student proposes releasing a unit solely because ABO matches. What is the error?\n\nThe answer: Grouping alone is not full compatibility testing.\n\nCrucial insight: Other antibodies, identification errors and product requirements can affect transfusion safety."
+  },
+  {
+   "q": "Which practice connects observed reactions to a verified specimen and reagent lot?",
+   "body": "Record identity, reaction strengths, controls, reagent details and final interpretation as a supervised educational exercise. Resolve discrepancies before any clinical reporting. Use simulated specimens or approved materials under blood bank policies.\n\nMy Socratic question: A worksheet records B positive without individual reactions or controls. What is missing?\n\nThe answer: Raw reactivity and traceability.\n\nCrucial insight: A final label alone prevents review of concordance and analytical validity."
+  }
+ ],
+ "theory": [
+  {
+   "q": "A teaching cell panel expresses A but not B antigens. Which group is suggested? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Group A. The forward phenotype corresponds to A antigen present, B absent.\n\nA and B are carbohydrate antigens produced by glycosyltransferase modification of precursor structures. Group O usually lacks A and B modification while group AB expresses both. Antigen expression and corresponding plasma antibodies form the basis of serologic grouping."
+  },
+  {
+   "q": "Anti-A reacts; anti-B does not. Interpret the forward result. Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "A phenotype suggested. Reaction with anti-A indicates A antigen on the cells, pending confirmation.\n\nForward grouping challenges red cells with known anti-A and anti-B reagent antibodies. Agglutination indicates corresponding antigen when controls and interpretation are valid. This is distinct from antibody testing in reverse grouping."
+  },
+  {
+   "q": "Plasma reacts with reagent A cells but not B cells. What group is suggested by reverse typing? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Group B. Anti-A is expected in typical group B plasma.\n\nReverse grouping assesses expected ABO antibodies and helps confirm forward typing. Group A plasma typically reacts with B cells; group B plasma with A cells; group O with both; group AB with neither. Age and clinical factors can modify responses."
+  },
+  {
+   "q": "Both anti-A and anti-B react; neither reagent A nor B cell reacts in reverse. Interpret. Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Group AB supported. Forward and reverse patterns are concordant with AB.\n\nGroup AB expresses both A and B determinants and ordinarily lacks anti-A and anti-B in plasma. It should react with both forward reagents and not with corresponding reagent cells in reverse typing, assuming valid testing."
+  },
+  {
+   "q": "Forward anti-A and anti-B are negative; reverse A and B cells positive. Interpret. Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Group O supported. The cells lack A/B antigens and plasma reacts with both reagent cell types.\n\nGroup O red cells ordinarily lack A and B antigens while plasma contains anti-A and anti-B. Forward negative and reverse dual positive reactions support group O only when appropriate controls are valid."
+  },
+  {
+   "q": "Forward group B is supported and valid anti-D is positive. What phenotype is suggested? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "B RhD positive. ABO and RhD findings describe separate antigen systems.\n\nRhD is a red-cell membrane protein distinct from ABO carbohydrate antigens. A validated anti-D reaction can indicate D expression; variant or weak reactions require local algorithm and appropriate controls. D negativity is not an ABO category."
+  },
+  {
+   "q": "All tubes including a required negative control clump. What does this imply? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Test validity is compromised. A reactive negative control prevents confident attribution to specific antigens.\n\nTrue agglutination depends on antigen-antibody interaction and appropriate conditions. Rouleaux, autoagglutination, drying and contamination may imitate reactions. Controls and method-specific evaluation are essential."
+  },
+  {
+   "q": "Forward supports A but reverse suggests B. What is required? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Hold definitive interpretation and investigate. Conflicting independent evidence makes a final group unsafe to report without resolution.\n\nA discrepancy may arise from technical mistakes, altered or weak antigen expression, missing antibodies, additional antibodies or mixed cell populations. Do not force a group assignment. Resolve under blood bank SOP and trained supervision."
+  },
+  {
+   "q": "A student proposes releasing a unit solely because ABO matches. What is the error? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Grouping alone is not full compatibility testing. Other antibodies, identification errors and product requirements can affect transfusion safety.\n\nBlood grouping contributes to compatibility assessment but does not establish that any particular unit is safe. Antibody screening, compatibility testing, identity checks and institutional policies are separate critical safeguards."
+  },
+  {
+   "q": "A worksheet records B positive without individual reactions or controls. What is missing? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Raw reactivity and traceability. A final label alone prevents review of concordance and analytical validity.\n\nRecord identity, reaction strengths, controls, reagent details and final interpretation as a supervised educational exercise. Resolve discrepancies before any clinical reporting. Use simulated specimens or approved materials under blood bank policies."
+  }
+ ],
+ "videos": [],
+ "mcqs": [
+  {
+   "q": "Which structures on erythrocytes determine the ABO phenotype?",
+   "o": [
+    "True agglutination",
+    "Forward grouping",
+    "RhD antigen",
+    "A and B carbohydrate antigens"
+   ],
+   "a": 3,
+   "w": "A and B are carbohydrate antigens produced by glycosyltransferase modification of precursor structures. Group O usually lacks A and B modification while group AB expresses both. Antigen expression and corresponding plasma antibodies form the basis of serologic grouping."
+  },
+  {
+   "q": "A teaching cell panel expresses A but not B antigens. Which group is suggested?",
+   "o": [
+    "Group AB",
+    "Group B",
+    "Group A",
+    "Group O"
+   ],
+   "a": 2,
+   "w": "The forward phenotype corresponds to A antigen present, B absent."
+  },
+  {
+   "q": "Consider this practical scenario: A teaching cell panel expresses A but not B antigens. Which group is suggested? The proposed interpretation is “Group A”. Which explanation best supports it?",
+   "o": [
+    "The forward phenotype corresponds to A antigen present, B absent.",
+    "A reactive negative control prevents confident attribution to specific antigens.",
+    "The cells lack A/B antigens and plasma reacts with both reagent cell types.",
+    "Reaction with anti-A indicates A antigen on the cells, pending confirmation."
+   ],
+   "a": 0,
+   "w": "The forward phenotype corresponds to A antigen present, B absent. A and B are carbohydrate antigens produced by glycosyltransferase modification of precursor structures. Group O usually lacks A and B modification while group AB expresses both. Antigen expression and corresponding plasma antibodies form the basis of serologic grouping."
+  },
+  {
+   "q": "Which test detects A and B antigens on the participant's erythrocytes?",
+   "o": [
+    "Group AB",
+    "Reverse grouping",
+    "Forward grouping",
+    "Group O"
+   ],
+   "a": 2,
+   "w": "Forward grouping challenges red cells with known anti-A and anti-B reagent antibodies. Agglutination indicates corresponding antigen when controls and interpretation are valid. This is distinct from antibody testing in reverse grouping."
+  },
+  {
+   "q": "Anti-A reacts; anti-B does not. Interpret the forward result.",
+   "o": [
+    "O phenotype suggested",
+    "A phenotype suggested",
+    "B phenotype suggested",
+    "AB phenotype suggested"
+   ],
+   "a": 1,
+   "w": "Reaction with anti-A indicates A antigen on the cells, pending confirmation."
+  },
+  {
+   "q": "Consider this practical scenario: Anti-A reacts; anti-B does not. Interpret the forward result. The proposed interpretation is “A phenotype suggested”. Which explanation best supports it?",
+   "o": [
+    "The forward phenotype corresponds to A antigen present, B absent.",
+    "Anti-A is expected in typical group B plasma.",
+    "Reaction with anti-A indicates A antigen on the cells, pending confirmation.",
+    "The cells lack A/B antigens and plasma reacts with both reagent cell types."
+   ],
+   "a": 2,
+   "w": "Reaction with anti-A indicates A antigen on the cells, pending confirmation. Forward grouping challenges red cells with known anti-A and anti-B reagent antibodies. Agglutination indicates corresponding antigen when controls and interpretation are valid. This is distinct from antibody testing in reverse grouping."
+  },
+  {
+   "q": "Which test uses participant plasma against known reagent A and B red cells?",
+   "o": [
+    "Reverse grouping",
+    "Traceable reporting",
+    "Forward grouping",
+    "Group AB"
+   ],
+   "a": 0,
+   "w": "Reverse grouping assesses expected ABO antibodies and helps confirm forward typing. Group A plasma typically reacts with B cells; group B plasma with A cells; group O with both; group AB with neither. Age and clinical factors can modify responses."
+  },
+  {
+   "q": "Plasma reacts with reagent A cells but not B cells. What group is suggested by reverse typing?",
+   "o": [
+    "Group AB",
+    "Group B",
+    "Group O",
+    "Group A"
+   ],
+   "a": 1,
+   "w": "Anti-A is expected in typical group B plasma."
+  },
+  {
+   "q": "Consider this practical scenario: Plasma reacts with reagent A cells but not B cells. What group is suggested by reverse typing? The proposed interpretation is “Group B”. Which explanation best supports it?",
+   "o": [
+    "The cells lack A/B antigens and plasma reacts with both reagent cell types.",
+    "The forward phenotype corresponds to A antigen present, B absent.",
+    "Anti-A is expected in typical group B plasma.",
+    "Reaction with anti-A indicates A antigen on the cells, pending confirmation."
+   ],
+   "a": 2,
+   "w": "Anti-A is expected in typical group B plasma. Reverse grouping assesses expected ABO antibodies and helps confirm forward typing. Group A plasma typically reacts with B cells; group B plasma with A cells; group O with both; group AB with neither. Age and clinical factors can modify responses."
+  },
+  {
+   "q": "Which ABO phenotype ordinarily shows both A and B antigens with neither expected ABO antibody?",
+   "o": [
+    "Reverse grouping",
+    "Group AB",
+    "Group O",
+    "Forward grouping"
+   ],
+   "a": 1,
+   "w": "Group AB expresses both A and B determinants and ordinarily lacks anti-A and anti-B in plasma. It should react with both forward reagents and not with corresponding reagent cells in reverse typing, assuming valid testing."
+  },
+  {
+   "q": "Both anti-A and anti-B react; neither reagent A nor B cell reacts in reverse. Interpret.",
+   "o": [
+    "Group B supported",
+    "Group AB supported",
+    "Group A supported",
+    "Group O supported"
+   ],
+   "a": 1,
+   "w": "Forward and reverse patterns are concordant with AB."
+  },
+  {
+   "q": "Consider this practical scenario: Both anti-A and anti-B react; neither reagent A nor B cell reacts in reverse. Interpret. The proposed interpretation is “Group AB supported”. Which explanation best supports it?",
+   "o": [
+    "The forward phenotype corresponds to A antigen present, B absent.",
+    "Forward and reverse patterns are concordant with AB.",
+    "ABO and RhD findings describe separate antigen systems.",
+    "The cells lack A/B antigens and plasma reacts with both reagent cell types."
+   ],
+   "a": 1,
+   "w": "Forward and reverse patterns are concordant with AB. Group AB expresses both A and B determinants and ordinarily lacks anti-A and anti-B in plasma. It should react with both forward reagents and not with corresponding reagent cells in reverse typing, assuming valid testing."
+  },
+  {
+   "q": "Which phenotype usually lacks A and B antigens but has both expected plasma antibodies?",
+   "o": [
+    "Forward grouping",
+    "Group AB",
+    "Group O",
+    "Reverse grouping"
+   ],
+   "a": 2,
+   "w": "Group O red cells ordinarily lack A and B antigens while plasma contains anti-A and anti-B. Forward negative and reverse dual positive reactions support group O only when appropriate controls are valid."
+  },
+  {
+   "q": "Forward anti-A and anti-B are negative; reverse A and B cells positive. Interpret.",
+   "o": [
+    "Group O supported",
+    "Group AB supported",
+    "Group A supported",
+    "Group B supported"
+   ],
+   "a": 0,
+   "w": "The cells lack A/B antigens and plasma reacts with both reagent cell types."
+  },
+  {
+   "q": "Consider this practical scenario: Forward anti-A and anti-B are negative; reverse A and B cells positive. Interpret. The proposed interpretation is “Group O supported”. Which explanation best supports it?",
+   "o": [
+    "Anti-A is expected in typical group B plasma.",
+    "The forward phenotype corresponds to A antigen present, B absent.",
+    "The cells lack A/B antigens and plasma reacts with both reagent cell types.",
+    "Reaction with anti-A indicates A antigen on the cells, pending confirmation."
+   ],
+   "a": 2,
+   "w": "The cells lack A/B antigens and plasma reacts with both reagent cell types. Group O red cells ordinarily lack A and B antigens while plasma contains anti-A and anti-B. Forward negative and reverse dual positive reactions support group O only when appropriate controls are valid."
+  },
+  {
+   "q": "Which clinically important Rh antigen is assessed by anti-D reagent?",
+   "o": [
+    "RhD antigen",
+    "True agglutination",
+    "Forward grouping",
+    "A and B carbohydrate antigens"
+   ],
+   "a": 0,
+   "w": "RhD is a red-cell membrane protein distinct from ABO carbohydrate antigens. A validated anti-D reaction can indicate D expression; variant or weak reactions require local algorithm and appropriate controls. D negativity is not an ABO category."
+  },
+  {
+   "q": "Forward group B is supported and valid anti-D is positive. What phenotype is suggested?",
+   "o": [
+    "AB RhD positive",
+    "A RhD positive",
+    "B RhD negative",
+    "B RhD positive"
+   ],
+   "a": 3,
+   "w": "ABO and RhD findings describe separate antigen systems."
+  },
+  {
+   "q": "Consider this practical scenario: Forward group B is supported and valid anti-D is positive. What phenotype is suggested? The proposed interpretation is “B RhD positive”. Which explanation best supports it?",
+   "o": [
+    "Reaction with anti-A indicates A antigen on the cells, pending confirmation.",
+    "ABO and RhD findings describe separate antigen systems.",
+    "Forward and reverse patterns are concordant with AB.",
+    "The cells lack A/B antigens and plasma reacts with both reagent cell types."
+   ],
+   "a": 1,
+   "w": "ABO and RhD findings describe separate antigen systems. RhD is a red-cell membrane protein distinct from ABO carbohydrate antigens. A validated anti-D reaction can indicate D expression; variant or weak reactions require local algorithm and appropriate controls. D negativity is not an ABO category."
+  },
+  {
+   "q": "Which observation represents antibody-mediated bridging of red cells rather than nonspecific clumping?",
+   "o": [
+    "True agglutination",
+    "RhD antigen",
+    "Traceable reporting",
+    "Reverse grouping"
+   ],
+   "a": 0,
+   "w": "True agglutination depends on antigen-antibody interaction and appropriate conditions. Rouleaux, autoagglutination, drying and contamination may imitate reactions. Controls and method-specific evaluation are essential."
+  },
+  {
+   "q": "All tubes including a required negative control clump. What does this imply?",
+   "o": [
+    "B RhD positive",
+    "Grouping alone is not full compatibility testing",
+    "Test validity is compromised",
+    "Raw reactivity and traceability"
+   ],
+   "a": 2,
+   "w": "A reactive negative control prevents confident attribution to specific antigens."
+  },
+  {
+   "q": "Consider this practical scenario: All tubes including a required negative control clump. What does this imply? The proposed interpretation is “Test validity is compromised”. Which explanation best supports it?",
+   "o": [
+    "The cells lack A/B antigens and plasma reacts with both reagent cell types.",
+    "A reactive negative control prevents confident attribution to specific antigens.",
+    "A final label alone prevents review of concordance and analytical validity.",
+    "The forward phenotype corresponds to A antigen present, B absent."
+   ],
+   "a": 1,
+   "w": "A reactive negative control prevents confident attribution to specific antigens. True agglutination depends on antigen-antibody interaction and appropriate conditions. Rouleaux, autoagglutination, drying and contamination may imitate reactions. Controls and method-specific evaluation are essential."
+  },
+  {
+   "q": "Which event occurs when forward and reverse grouping do not agree?",
+   "o": [
+    "Pretransfusion compatibility assessment",
+    "Traceable reporting",
+    "True agglutination",
+    "ABO discrepancy"
+   ],
+   "a": 3,
+   "w": "A discrepancy may arise from technical mistakes, altered or weak antigen expression, missing antibodies, additional antibodies or mixed cell populations. Do not force a group assignment. Resolve under blood bank SOP and trained supervision."
+  },
+  {
+   "q": "Forward supports A but reverse suggests B. What is required?",
+   "o": [
+    "Hold definitive interpretation and investigate",
+    "Grouping alone is not full compatibility testing",
+    "Raw reactivity and traceability",
+    "A phenotype suggested"
+   ],
+   "a": 0,
+   "w": "Conflicting independent evidence makes a final group unsafe to report without resolution."
+  },
+  {
+   "q": "Consider this practical scenario: Forward supports A but reverse suggests B. What is required? The proposed interpretation is “Hold definitive interpretation and investigate”. Which explanation best supports it?",
+   "o": [
+    "Conflicting independent evidence makes a final group unsafe to report without resolution.",
+    "A reactive negative control prevents confident attribution to specific antigens.",
+    "The forward phenotype corresponds to A antigen present, B absent.",
+    "Anti-A is expected in typical group B plasma."
+   ],
+   "a": 0,
+   "w": "Conflicting independent evidence makes a final group unsafe to report without resolution. A discrepancy may arise from technical mistakes, altered or weak antigen expression, missing antibodies, additional antibodies or mixed cell populations. Do not force a group assignment. Resolve under blood bank SOP and trained supervision."
+  },
+  {
+   "q": "Which safety process goes beyond determining ABO and D type?",
+   "o": [
+    "ABO discrepancy",
+    "Pretransfusion compatibility assessment",
+    "True agglutination",
+    "Traceable reporting"
+   ],
+   "a": 1,
+   "w": "Blood grouping contributes to compatibility assessment but does not establish that any particular unit is safe. Antibody screening, compatibility testing, identity checks and institutional policies are separate critical safeguards."
+  },
+  {
+   "q": "A student proposes releasing a unit solely because ABO matches. What is the error?",
+   "o": [
+    "Test validity is compromised",
+    "Group O supported",
+    "Grouping alone is not full compatibility testing",
+    "Hold definitive interpretation and investigate"
+   ],
+   "a": 2,
+   "w": "Other antibodies, identification errors and product requirements can affect transfusion safety."
+  },
+  {
+   "q": "Consider this practical scenario: A student proposes releasing a unit solely because ABO matches. What is the error? The proposed interpretation is “Grouping alone is not full compatibility testing”. Which explanation best supports it?",
+   "o": [
+    "Other antibodies, identification errors and product requirements can affect transfusion safety.",
+    "The cells lack A/B antigens and plasma reacts with both reagent cell types.",
+    "A final label alone prevents review of concordance and analytical validity.",
+    "ABO and RhD findings describe separate antigen systems."
+   ],
+   "a": 0,
+   "w": "Other antibodies, identification errors and product requirements can affect transfusion safety. Blood grouping contributes to compatibility assessment but does not establish that any particular unit is safe. Antibody screening, compatibility testing, identity checks and institutional policies are separate critical safeguards."
+  },
+  {
+   "q": "Which practice connects observed reactions to a verified specimen and reagent lot?",
+   "o": [
+    "RhD antigen",
+    "Traceable reporting",
+    "ABO discrepancy",
+    "True agglutination"
+   ],
+   "a": 1,
+   "w": "Record identity, reaction strengths, controls, reagent details and final interpretation as a supervised educational exercise. Resolve discrepancies before any clinical reporting. Use simulated specimens or approved materials under blood bank policies."
+  },
+  {
+   "q": "A worksheet records B positive without individual reactions or controls. What is missing?",
+   "o": [
+    "Grouping alone is not full compatibility testing",
+    "Test validity is compromised",
+    "Hold definitive interpretation and investigate",
+    "Raw reactivity and traceability"
+   ],
+   "a": 3,
+   "w": "A final label alone prevents review of concordance and analytical validity."
+  },
+  {
+   "q": "Consider this practical scenario: A worksheet records B positive without individual reactions or controls. What is missing? The proposed interpretation is “Raw reactivity and traceability”. Which explanation best supports it?",
+   "o": [
+    "The cells lack A/B antigens and plasma reacts with both reagent cell types.",
+    "A reactive negative control prevents confident attribution to specific antigens.",
+    "A final label alone prevents review of concordance and analytical validity.",
+    "Conflicting independent evidence makes a final group unsafe to report without resolution."
+   ],
+   "a": 2,
+   "w": "A final label alone prevents review of concordance and analytical validity. Record identity, reaction strengths, controls, reagent details and final interpretation as a supervised educational exercise. Resolve discrepancies before any clinical reporting. Use simulated specimens or approved materials under blood bank policies."
+  }
+ ]
+};
+
+const T_L200_MICP_3 = {
+ "courseId": "micp",
+ "topicIndex": 3,
+ "title": "Bacterial Genetics — Practical Approach",
+ "minutes": 35,
+ "note": [
+  {
+   "q": "Which term refers to inherited nucleotide information rather than observable traits?",
+   "body": "Bacterial genomes encode functions that may or may not be expressed in a particular environment. A genetic variant can be present without producing a detectable phenotype. Practical genetics examines the relationship between sequence, expression and observed test results.\n\nMy Socratic question: A simulated isolate carries a resistance gene but tests phenotypically susceptible. What is the cautious interpretation?\n\nThe answer: Genotype and phenotype may be discordant.\n\nCrucial insight: Gene presence does not prove expression or functional resistance in the tested condition."
+  },
+  {
+   "q": "Which DNA element can replicate independently from a bacterial chromosome?",
+   "body": "Many bacteria contain extrachromosomal plasmids that may encode accessory functions, including resistance. Not every bacterium carries a plasmid; chromosomal genes also contribute to resistance and metabolism.\n\nMy Socratic question: A nonessential circular DNA element is detected apart from the chromosome. Identify it.\n\nThe answer: Plasmid.\n\nCrucial insight: Independent replicons can carry accessory genes without constituting the main chromosome."
+  },
+  {
+   "q": "Which process creates a change in the nucleotide sequence of existing DNA?",
+   "body": "Mutations can change proteins, regulation or gene function. Some have no measurable effect; others alter traits. Selection changes relative abundance of preexisting or newly arisen variants; it does not intentionally direct mutations.\n\nMy Socratic question: Two related simulated isolates differ by one nucleotide in a target gene. What event is demonstrated?\n\nThe answer: Sequence mutation.\n\nCrucial insight: A nucleotide substitution alters genotype; its biological effect needs evidence."
+  },
+  {
+   "q": "Which horizontal transfer mechanism involves uptake of free DNA?",
+   "body": "Naturally competent bacteria can acquire extracellular DNA, with subsequent retention or recombination determining inheritance. This differs from direct cell-to-cell transfer and phage-mediated transfer. Use only approved nonpathogenic teaching datasets.\n\nMy Socratic question: A diagram depicts naked environmental DNA entering a recipient cell without donor contact. Identify the process.\n\nThe answer: Transformation.\n\nCrucial insight: Extracellular DNA uptake is the defining route of transfer."
+  },
+  {
+   "q": "Which transfer route is mediated by bacteriophages?",
+   "body": "Bacteriophages infect bacteria. During some phage life cycles, bacterial DNA can be transferred to other cells. Generalized and specialized transduction differ in the DNA transferred; this does not mean every phage carries bacterial genes.\n\nMy Socratic question: A teaching diagram shows a phage transporting donor DNA into another bacterium. Identify it.\n\nThe answer: Transduction.\n\nCrucial insight: The bacteriophage is the vehicle of genetic transfer."
+  },
+  {
+   "q": "Which transfer route generally requires donor-recipient contact?",
+   "body": "Conjugative elements can transfer genetic material via cell-associated machinery. A plasmid may carry transfer functions and accessory determinants. Recipient phenotype depends on acquisition, maintenance and expression of transferred DNA.\n\nMy Socratic question: A diagram shows DNA crossing directly between contacting bacterial cells. Which process is represented?\n\nThe answer: Conjugation.\n\nCrucial insight: Direct contact-dependent genetic transfer differs from environmental DNA uptake or phage transfer."
+  },
+  {
+   "q": "Which class of DNA elements can move within or between replicons?",
+   "body": "Transposons and related elements can move genetic sequences; integrons capture gene cassettes using site-specific recombination. They may be carried on plasmids or chromosomes. These mechanisms help explain the distribution of accessory genes.\n\nMy Socratic question: A sequence diagram shows a resistance determinant linked to a mobile DNA element in different genomic contexts. What is the implication?\n\nThe answer: Potential movement of accessory DNA.\n\nCrucial insight: Mobile elements can redistribute genes without requiring identical chromosomal lineages."
+  },
+  {
+   "q": "Which test approach detects a selected nucleic-acid target rather than its expressed product?",
+   "body": "A validated amplification-based assay detects a chosen target sequence if controls are valid. A positive signal indicates detection of that target, not necessarily live cells or expressed resistance. False positives and negatives can arise from contamination, inhibition or sequence variation.\n\nMy Socratic question: A simulated assay has a failed internal amplification control. What is the interpretation?\n\nThe answer: Result is not valid until resolved.\n\nCrucial insight: Inhibition or assay failure could conceal the target; a negative result is not trustworthy."
+  },
+  {
+   "q": "Which laboratory measurement assesses response to an antimicrobial under validated test conditions?",
+   "body": "Phenotypic susceptibility tests measure growth inhibition or another validated response. Interpret against current method-specific breakpoints. Resistance mechanisms include target alteration, drug inactivation, reduced entry and efflux; do not infer treatment from a teaching example.\n\nMy Socratic question: A validated teaching report shows a resistance phenotype but no targeted gene detected. What is possible?\n\nThe answer: A different resistance mechanism or missed genetic target.\n\nCrucial insight: A limited molecular panel does not rule out all biological mechanisms."
+  },
+  {
+   "q": "Which principle distinguishes association from causal proof in bacterial genetics?",
+   "body": "Compare related isolates, assay controls, sequence context and phenotype before drawing a causal inference. Genetic similarity supports relatedness but is not proof of identical transmission histories. Practical reports should separate observed evidence from hypotheses.\n\nMy Socratic question: Two unrelated isolates share one resistance gene. Does that prove they are the same strain?\n\nThe answer: No; additional typing evidence is needed.\n\nCrucial insight: Mobile genes may occur in distinct lineages, so a single shared marker is insufficient."
+  }
+ ],
+ "theory": [
+  {
+   "q": "A simulated isolate carries a resistance gene but tests phenotypically susceptible. What is the cautious interpretation? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Genotype and phenotype may be discordant. Gene presence does not prove expression or functional resistance in the tested condition.\n\nBacterial genomes encode functions that may or may not be expressed in a particular environment. A genetic variant can be present without producing a detectable phenotype. Practical genetics examines the relationship between sequence, expression and observed test results."
+  },
+  {
+   "q": "A nonessential circular DNA element is detected apart from the chromosome. Identify it. Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Plasmid. Independent replicons can carry accessory genes without constituting the main chromosome.\n\nMany bacteria contain extrachromosomal plasmids that may encode accessory functions, including resistance. Not every bacterium carries a plasmid; chromosomal genes also contribute to resistance and metabolism."
+  },
+  {
+   "q": "Two related simulated isolates differ by one nucleotide in a target gene. What event is demonstrated? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Sequence mutation. A nucleotide substitution alters genotype; its biological effect needs evidence.\n\nMutations can change proteins, regulation or gene function. Some have no measurable effect; others alter traits. Selection changes relative abundance of preexisting or newly arisen variants; it does not intentionally direct mutations."
+  },
+  {
+   "q": "A diagram depicts naked environmental DNA entering a recipient cell without donor contact. Identify the process. Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Transformation. Extracellular DNA uptake is the defining route of transfer.\n\nNaturally competent bacteria can acquire extracellular DNA, with subsequent retention or recombination determining inheritance. This differs from direct cell-to-cell transfer and phage-mediated transfer. Use only approved nonpathogenic teaching datasets."
+  },
+  {
+   "q": "A teaching diagram shows a phage transporting donor DNA into another bacterium. Identify it. Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Transduction. The bacteriophage is the vehicle of genetic transfer.\n\nBacteriophages infect bacteria. During some phage life cycles, bacterial DNA can be transferred to other cells. Generalized and specialized transduction differ in the DNA transferred; this does not mean every phage carries bacterial genes."
+  },
+  {
+   "q": "A diagram shows DNA crossing directly between contacting bacterial cells. Which process is represented? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Conjugation. Direct contact-dependent genetic transfer differs from environmental DNA uptake or phage transfer.\n\nConjugative elements can transfer genetic material via cell-associated machinery. A plasmid may carry transfer functions and accessory determinants. Recipient phenotype depends on acquisition, maintenance and expression of transferred DNA."
+  },
+  {
+   "q": "A sequence diagram shows a resistance determinant linked to a mobile DNA element in different genomic contexts. What is the implication? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Potential movement of accessory DNA. Mobile elements can redistribute genes without requiring identical chromosomal lineages.\n\nTransposons and related elements can move genetic sequences; integrons capture gene cassettes using site-specific recombination. They may be carried on plasmids or chromosomes. These mechanisms help explain the distribution of accessory genes."
+  },
+  {
+   "q": "A simulated assay has a failed internal amplification control. What is the interpretation? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Result is not valid until resolved. Inhibition or assay failure could conceal the target; a negative result is not trustworthy.\n\nA validated amplification-based assay detects a chosen target sequence if controls are valid. A positive signal indicates detection of that target, not necessarily live cells or expressed resistance. False positives and negatives can arise from contamination, inhibition or sequence variation."
+  },
+  {
+   "q": "A validated teaching report shows a resistance phenotype but no targeted gene detected. What is possible? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "A different resistance mechanism or missed genetic target. A limited molecular panel does not rule out all biological mechanisms.\n\nPhenotypic susceptibility tests measure growth inhibition or another validated response. Interpret against current method-specific breakpoints. Resistance mechanisms include target alteration, drug inactivation, reduced entry and efflux; do not infer treatment from a teaching example."
+  },
+  {
+   "q": "Two unrelated isolates share one resistance gene. Does that prove they are the same strain? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "No; additional typing evidence is needed. Mobile genes may occur in distinct lineages, so a single shared marker is insufficient.\n\nCompare related isolates, assay controls, sequence context and phenotype before drawing a causal inference. Genetic similarity supports relatedness but is not proof of identical transmission histories. Practical reports should separate observed evidence from hypotheses."
+  }
+ ],
+ "videos": [],
+ "mcqs": [
+  {
+   "q": "Which term refers to inherited nucleotide information rather than observable traits?",
+   "o": [
+    "Antimicrobial susceptibility testing",
+    "Conjugation",
+    "Corroboration of genetic and phenotypic evidence",
+    "Genotype"
+   ],
+   "a": 3,
+   "w": "Bacterial genomes encode functions that may or may not be expressed in a particular environment. A genetic variant can be present without producing a detectable phenotype. Practical genetics examines the relationship between sequence, expression and observed test results."
+  },
+  {
+   "q": "A simulated isolate carries a resistance gene but tests phenotypically susceptible. What is the cautious interpretation?",
+   "o": [
+    "Genotype and phenotype may be discordant",
+    "Transformation",
+    "Result is not valid until resolved",
+    "No; additional typing evidence is needed"
+   ],
+   "a": 0,
+   "w": "Gene presence does not prove expression or functional resistance in the tested condition."
+  },
+  {
+   "q": "Consider this practical scenario: A simulated isolate carries a resistance gene but tests phenotypically susceptible. What is the cautious interpretation? The proposed interpretation is “Genotype and phenotype may be discordant”. Which explanation best supports it?",
+   "o": [
+    "Gene presence does not prove expression or functional resistance in the tested condition.",
+    "A limited molecular panel does not rule out all biological mechanisms.",
+    "Extracellular DNA uptake is the defining route of transfer.",
+    "Inhibition or assay failure could conceal the target; a negative result is not trustworthy."
+   ],
+   "a": 0,
+   "w": "Gene presence does not prove expression or functional resistance in the tested condition. Bacterial genomes encode functions that may or may not be expressed in a particular environment. A genetic variant can be present without producing a detectable phenotype. Practical genetics examines the relationship between sequence, expression and observed test results."
+  },
+  {
+   "q": "Which DNA element can replicate independently from a bacterial chromosome?",
+   "o": [
+    "Plasmid",
+    "Transformation",
+    "Transduction",
+    "Mutation"
+   ],
+   "a": 0,
+   "w": "Many bacteria contain extrachromosomal plasmids that may encode accessory functions, including resistance. Not every bacterium carries a plasmid; chromosomal genes also contribute to resistance and metabolism."
+  },
+  {
+   "q": "A nonessential circular DNA element is detected apart from the chromosome. Identify it.",
+   "o": [
+    "Plasmid",
+    "Sequence mutation",
+    "Transformation",
+    "Transduction"
+   ],
+   "a": 0,
+   "w": "Independent replicons can carry accessory genes without constituting the main chromosome."
+  },
+  {
+   "q": "Consider this practical scenario: A nonessential circular DNA element is detected apart from the chromosome. Identify it. The proposed interpretation is “Plasmid”. Which explanation best supports it?",
+   "o": [
+    "Extracellular DNA uptake is the defining route of transfer.",
+    "Mobile elements can redistribute genes without requiring identical chromosomal lineages.",
+    "Independent replicons can carry accessory genes without constituting the main chromosome.",
+    "Gene presence does not prove expression or functional resistance in the tested condition."
+   ],
+   "a": 2,
+   "w": "Independent replicons can carry accessory genes without constituting the main chromosome. Many bacteria contain extrachromosomal plasmids that may encode accessory functions, including resistance. Not every bacterium carries a plasmid; chromosomal genes also contribute to resistance and metabolism."
+  },
+  {
+   "q": "Which process creates a change in the nucleotide sequence of existing DNA?",
+   "o": [
+    "Mutation",
+    "Conjugation",
+    "Transformation",
+    "Transduction"
+   ],
+   "a": 0,
+   "w": "Mutations can change proteins, regulation or gene function. Some have no measurable effect; others alter traits. Selection changes relative abundance of preexisting or newly arisen variants; it does not intentionally direct mutations."
+  },
+  {
+   "q": "Two related simulated isolates differ by one nucleotide in a target gene. What event is demonstrated?",
+   "o": [
+    "Transformation",
+    "Transduction",
+    "Conjugation",
+    "Sequence mutation"
+   ],
+   "a": 3,
+   "w": "A nucleotide substitution alters genotype; its biological effect needs evidence."
+  },
+  {
+   "q": "Consider this practical scenario: Two related simulated isolates differ by one nucleotide in a target gene. What event is demonstrated? The proposed interpretation is “Sequence mutation”. Which explanation best supports it?",
+   "o": [
+    "A nucleotide substitution alters genotype; its biological effect needs evidence.",
+    "Mobile genes may occur in distinct lineages, so a single shared marker is insufficient.",
+    "A limited molecular panel does not rule out all biological mechanisms.",
+    "Inhibition or assay failure could conceal the target; a negative result is not trustworthy."
+   ],
+   "a": 0,
+   "w": "A nucleotide substitution alters genotype; its biological effect needs evidence. Mutations can change proteins, regulation or gene function. Some have no measurable effect; others alter traits. Selection changes relative abundance of preexisting or newly arisen variants; it does not intentionally direct mutations."
+  },
+  {
+   "q": "Which horizontal transfer mechanism involves uptake of free DNA?",
+   "o": [
+    "Mutation",
+    "Transformation",
+    "Conjugation",
+    "Transduction"
+   ],
+   "a": 1,
+   "w": "Naturally competent bacteria can acquire extracellular DNA, with subsequent retention or recombination determining inheritance. This differs from direct cell-to-cell transfer and phage-mediated transfer. Use only approved nonpathogenic teaching datasets."
+  },
+  {
+   "q": "A diagram depicts naked environmental DNA entering a recipient cell without donor contact. Identify the process.",
+   "o": [
+    "Conjugation",
+    "Transduction",
+    "Sequence mutation",
+    "Transformation"
+   ],
+   "a": 3,
+   "w": "Extracellular DNA uptake is the defining route of transfer."
+  },
+  {
+   "q": "Consider this practical scenario: A diagram depicts naked environmental DNA entering a recipient cell without donor contact. Identify the process. The proposed interpretation is “Transformation”. Which explanation best supports it?",
+   "o": [
+    "Inhibition or assay failure could conceal the target; a negative result is not trustworthy.",
+    "Extracellular DNA uptake is the defining route of transfer.",
+    "The bacteriophage is the vehicle of genetic transfer.",
+    "Direct contact-dependent genetic transfer differs from environmental DNA uptake or phage transfer."
+   ],
+   "a": 1,
+   "w": "Extracellular DNA uptake is the defining route of transfer. Naturally competent bacteria can acquire extracellular DNA, with subsequent retention or recombination determining inheritance. This differs from direct cell-to-cell transfer and phage-mediated transfer. Use only approved nonpathogenic teaching datasets."
+  },
+  {
+   "q": "Which transfer route is mediated by bacteriophages?",
+   "o": [
+    "Mutation",
+    "Transduction",
+    "Transformation",
+    "Conjugation"
+   ],
+   "a": 1,
+   "w": "Bacteriophages infect bacteria. During some phage life cycles, bacterial DNA can be transferred to other cells. Generalized and specialized transduction differ in the DNA transferred; this does not mean every phage carries bacterial genes."
+  },
+  {
+   "q": "A teaching diagram shows a phage transporting donor DNA into another bacterium. Identify it.",
+   "o": [
+    "Transformation",
+    "Transduction",
+    "Conjugation",
+    "Sequence mutation"
+   ],
+   "a": 1,
+   "w": "The bacteriophage is the vehicle of genetic transfer."
+  },
+  {
+   "q": "Consider this practical scenario: A teaching diagram shows a phage transporting donor DNA into another bacterium. Identify it. The proposed interpretation is “Transduction”. Which explanation best supports it?",
+   "o": [
+    "Direct contact-dependent genetic transfer differs from environmental DNA uptake or phage transfer.",
+    "Inhibition or assay failure could conceal the target; a negative result is not trustworthy.",
+    "The bacteriophage is the vehicle of genetic transfer.",
+    "Extracellular DNA uptake is the defining route of transfer."
+   ],
+   "a": 2,
+   "w": "The bacteriophage is the vehicle of genetic transfer. Bacteriophages infect bacteria. During some phage life cycles, bacterial DNA can be transferred to other cells. Generalized and specialized transduction differ in the DNA transferred; this does not mean every phage carries bacterial genes."
+  },
+  {
+   "q": "Which transfer route generally requires donor-recipient contact?",
+   "o": [
+    "Mutation",
+    "Transformation",
+    "Conjugation",
+    "Transduction"
+   ],
+   "a": 2,
+   "w": "Conjugative elements can transfer genetic material via cell-associated machinery. A plasmid may carry transfer functions and accessory determinants. Recipient phenotype depends on acquisition, maintenance and expression of transferred DNA."
+  },
+  {
+   "q": "A diagram shows DNA crossing directly between contacting bacterial cells. Which process is represented?",
+   "o": [
+    "Conjugation",
+    "Sequence mutation",
+    "Transduction",
+    "Transformation"
+   ],
+   "a": 0,
+   "w": "Direct contact-dependent genetic transfer differs from environmental DNA uptake or phage transfer."
+  },
+  {
+   "q": "Consider this practical scenario: A diagram shows DNA crossing directly between contacting bacterial cells. Which process is represented? The proposed interpretation is “Conjugation”. Which explanation best supports it?",
+   "o": [
+    "Extracellular DNA uptake is the defining route of transfer.",
+    "Direct contact-dependent genetic transfer differs from environmental DNA uptake or phage transfer.",
+    "The bacteriophage is the vehicle of genetic transfer.",
+    "Gene presence does not prove expression or functional resistance in the tested condition."
+   ],
+   "a": 1,
+   "w": "Direct contact-dependent genetic transfer differs from environmental DNA uptake or phage transfer. Conjugative elements can transfer genetic material via cell-associated machinery. A plasmid may carry transfer functions and accessory determinants. Recipient phenotype depends on acquisition, maintenance and expression of transferred DNA."
+  },
+  {
+   "q": "Which class of DNA elements can move within or between replicons?",
+   "o": [
+    "Corroboration of genetic and phenotypic evidence",
+    "Antimicrobial susceptibility testing",
+    "Mobile genetic elements such as transposons",
+    "Targeted nucleic-acid testing"
+   ],
+   "a": 2,
+   "w": "Transposons and related elements can move genetic sequences; integrons capture gene cassettes using site-specific recombination. They may be carried on plasmids or chromosomes. These mechanisms help explain the distribution of accessory genes."
+  },
+  {
+   "q": "A sequence diagram shows a resistance determinant linked to a mobile DNA element in different genomic contexts. What is the implication?",
+   "o": [
+    "No; additional typing evidence is needed",
+    "A different resistance mechanism or missed genetic target",
+    "Result is not valid until resolved",
+    "Potential movement of accessory DNA"
+   ],
+   "a": 3,
+   "w": "Mobile elements can redistribute genes without requiring identical chromosomal lineages."
+  },
+  {
+   "q": "Consider this practical scenario: A sequence diagram shows a resistance determinant linked to a mobile DNA element in different genomic contexts. What is the implication? The proposed interpretation is “Potential movement of accessory DNA”. Which explanation best supports it?",
+   "o": [
+    "A limited molecular panel does not rule out all biological mechanisms.",
+    "Independent replicons can carry accessory genes without constituting the main chromosome.",
+    "Mobile elements can redistribute genes without requiring identical chromosomal lineages.",
+    "Mobile genes may occur in distinct lineages, so a single shared marker is insufficient."
+   ],
+   "a": 2,
+   "w": "Mobile elements can redistribute genes without requiring identical chromosomal lineages. Transposons and related elements can move genetic sequences; integrons capture gene cassettes using site-specific recombination. They may be carried on plasmids or chromosomes. These mechanisms help explain the distribution of accessory genes."
+  },
+  {
+   "q": "Which test approach detects a selected nucleic-acid target rather than its expressed product?",
+   "o": [
+    "Transduction",
+    "Targeted nucleic-acid testing",
+    "Transformation",
+    "Antimicrobial susceptibility testing"
+   ],
+   "a": 1,
+   "w": "A validated amplification-based assay detects a chosen target sequence if controls are valid. A positive signal indicates detection of that target, not necessarily live cells or expressed resistance. False positives and negatives can arise from contamination, inhibition or sequence variation."
+  },
+  {
+   "q": "A simulated assay has a failed internal amplification control. What is the interpretation?",
+   "o": [
+    "Result is not valid until resolved",
+    "Sequence mutation",
+    "Potential movement of accessory DNA",
+    "No; additional typing evidence is needed"
+   ],
+   "a": 0,
+   "w": "Inhibition or assay failure could conceal the target; a negative result is not trustworthy."
+  },
+  {
+   "q": "Consider this practical scenario: A simulated assay has a failed internal amplification control. What is the interpretation? The proposed interpretation is “Result is not valid until resolved”. Which explanation best supports it?",
+   "o": [
+    "Gene presence does not prove expression or functional resistance in the tested condition.",
+    "Mobile genes may occur in distinct lineages, so a single shared marker is insufficient.",
+    "Inhibition or assay failure could conceal the target; a negative result is not trustworthy.",
+    "The bacteriophage is the vehicle of genetic transfer."
+   ],
+   "a": 2,
+   "w": "Inhibition or assay failure could conceal the target; a negative result is not trustworthy. A validated amplification-based assay detects a chosen target sequence if controls are valid. A positive signal indicates detection of that target, not necessarily live cells or expressed resistance. False positives and negatives can arise from contamination, inhibition or sequence variation."
+  },
+  {
+   "q": "Which laboratory measurement assesses response to an antimicrobial under validated test conditions?",
+   "o": [
+    "Antimicrobial susceptibility testing",
+    "Corroboration of genetic and phenotypic evidence",
+    "Targeted nucleic-acid testing",
+    "Mobile genetic elements such as transposons"
+   ],
+   "a": 0,
+   "w": "Phenotypic susceptibility tests measure growth inhibition or another validated response. Interpret against current method-specific breakpoints. Resistance mechanisms include target alteration, drug inactivation, reduced entry and efflux; do not infer treatment from a teaching example."
+  },
+  {
+   "q": "A validated teaching report shows a resistance phenotype but no targeted gene detected. What is possible?",
+   "o": [
+    "Result is not valid until resolved",
+    "Transformation",
+    "No; additional typing evidence is needed",
+    "A different resistance mechanism or missed genetic target"
+   ],
+   "a": 3,
+   "w": "A limited molecular panel does not rule out all biological mechanisms."
+  },
+  {
+   "q": "Consider this practical scenario: A validated teaching report shows a resistance phenotype but no targeted gene detected. What is possible? The proposed interpretation is “A different resistance mechanism or missed genetic target”. Which explanation best supports it?",
+   "o": [
+    "A nucleotide substitution alters genotype; its biological effect needs evidence.",
+    "A limited molecular panel does not rule out all biological mechanisms.",
+    "Gene presence does not prove expression or functional resistance in the tested condition.",
+    "Inhibition or assay failure could conceal the target; a negative result is not trustworthy."
+   ],
+   "a": 1,
+   "w": "A limited molecular panel does not rule out all biological mechanisms. Phenotypic susceptibility tests measure growth inhibition or another validated response. Interpret against current method-specific breakpoints. Resistance mechanisms include target alteration, drug inactivation, reduced entry and efflux; do not infer treatment from a teaching example."
+  },
+  {
+   "q": "Which principle distinguishes association from causal proof in bacterial genetics?",
+   "o": [
+    "Mobile genetic elements such as transposons",
+    "Corroboration of genetic and phenotypic evidence",
+    "Genotype",
+    "Targeted nucleic-acid testing"
+   ],
+   "a": 1,
+   "w": "Compare related isolates, assay controls, sequence context and phenotype before drawing a causal inference. Genetic similarity supports relatedness but is not proof of identical transmission histories. Practical reports should separate observed evidence from hypotheses."
+  },
+  {
+   "q": "Two unrelated isolates share one resistance gene. Does that prove they are the same strain?",
+   "o": [
+    "Result is not valid until resolved",
+    "No; additional typing evidence is needed",
+    "A different resistance mechanism or missed genetic target",
+    "Potential movement of accessory DNA"
+   ],
+   "a": 1,
+   "w": "Mobile genes may occur in distinct lineages, so a single shared marker is insufficient."
+  },
+  {
+   "q": "Consider this practical scenario: Two unrelated isolates share one resistance gene. Does that prove they are the same strain? The proposed interpretation is “No; additional typing evidence is needed”. Which explanation best supports it?",
+   "o": [
+    "Independent replicons can carry accessory genes without constituting the main chromosome.",
+    "Mobile elements can redistribute genes without requiring identical chromosomal lineages.",
+    "Inhibition or assay failure could conceal the target; a negative result is not trustworthy.",
+    "Mobile genes may occur in distinct lineages, so a single shared marker is insufficient."
+   ],
+   "a": 3,
+   "w": "Mobile genes may occur in distinct lineages, so a single shared marker is insufficient. Compare related isolates, assay controls, sequence context and phenotype before drawing a causal inference. Genetic similarity supports relatedness but is not proof of identical transmission histories. Practical reports should separate observed evidence from hypotheses."
+  }
+ ]
+};
+
+const T_L200_MICP_4 = {
+ "courseId": "micp",
+ "topicIndex": 4,
+ "title": "Gram Positive Cocci — Practical Approach",
+ "minutes": 35,
+ "note": [
+  {
+   "q": "Which initial microscopic category describes purple spherical bacteria in a valid Gram stain?",
+   "body": "Gram-positive cell walls retain the crystal violet-iodine complex under appropriate staining conditions. Cocci may occur in clusters, pairs or chains. Morphology guides the next tests but does not identify a species alone.\n\nMy Socratic question: A valid image shows purple cocci in irregular clusters. Which initial category is suggested?\n\nThe answer: Gram-positive cocci, staphylococcal-like arrangement.\n\nCrucial insight: Cluster morphology is compatible with staphylococci but requires further testing."
+  },
+  {
+   "q": "Which biochemical activity breaks down hydrogen peroxide into water and oxygen?",
+   "body": "Catalase distinguishes many staphylococci (usually positive) from streptococci and enterococci (usually negative). Method performance and source material can cause misleading observations; use validated controls and existing teaching results.\n\nMy Socratic question: An approved result shows Gram-positive cocci with catalase positivity. Which branch is suggested?\n\nThe answer: Staphylococcus-like branch.\n\nCrucial insight: Catalase activity is characteristic of most staphylococci, not a species-level identification."
+  },
+  {
+   "q": "Which activity is commonly associated with Staphylococcus aureus identification?",
+   "body": "Coagulase and validated clumping-factor/protein detection assays are useful in distinguishing S. aureus from many coagulase-negative staphylococci. Different test formats measure different reactions; atypical results need confirmation.\n\nMy Socratic question: A known teaching report says catalase positive and validated coagulase positive. Which species is strongly suggested?\n\nThe answer: Staphylococcus aureus.\n\nCrucial insight: The combination is characteristic of S. aureus, subject to confirmatory identification."
+  },
+  {
+   "q": "Which category includes species that typically lack the coagulase reaction of S. aureus?",
+   "body": "Coagulase-negative staphylococci are diverse and may be normal skin flora or clinically significant in particular contexts. A single coagulase-negative result does not distinguish all species or prove contamination.\n\nMy Socratic question: A report identifies coagulase-negative staphylococci from a simulated sample. What is the limitation?\n\nThe answer: Clinical significance and species need further context.\n\nCrucial insight: Multiple species share this phenotype; result significance depends on specimen and other evidence."
+  },
+  {
+   "q": "Which observation distinguishes partial, complete and absent erythrocyte alteration on a blood agar image?",
+   "body": "Alpha haemolysis appears greenish, beta shows clearer zones and gamma indicates no haemolysis. These patterns support differentiation of streptococci but are not independently definitive. Interpret only approved images or reported observations.\n\nMy Socratic question: A teaching photograph shows a clear zone around colonies. Which pattern is indicated?\n\nThe answer: Beta haemolysis.\n\nCrucial insight: Complete red-cell lysis produces a clearer region around colonies."
+  },
+  {
+   "q": "Which paired features help differentiate typical pneumococci from viridans streptococci?",
+   "body": "Streptococcus pneumoniae is usually alpha haemolytic and often optochin susceptible and bile soluble; viridans streptococci typically differ. Confirmatory assays are needed for atypical results.\n\nMy Socratic question: An approved alpha-haemolytic result is bile soluble. Which organism is suggested?\n\nThe answer: Streptococcus pneumoniae.\n\nCrucial insight: Bile solubility supports pneumococcal identification in the correct context."
+  },
+  {
+   "q": "Which organism is classically associated with group A antigen and beta haemolysis?",
+   "body": "Streptococcus pyogenes often shows beta haemolysis and group A carbohydrate antigen. A validated antigen or molecular result supports identification; haemolysis by itself cannot establish group A status.\n\nMy Socratic question: A simulated beta-haemolytic coccal isolate has a validated group A antigen result. Identify the likely organism.\n\nThe answer: Streptococcus pyogenes.\n\nCrucial insight: Group A antigen with compatible morphology strongly supports this identification."
+  },
+  {
+   "q": "Which genus commonly shows catalase negativity with bile-esculin positivity and tolerance of high salt in conventional identification?",
+   "body": "Enterococci and other catalase-negative cocci overlap in appearance. Bile-esculin reactions, validated salt tolerance results and definitive identification may distinguish enterococci from other organisms. Never rely on one test alone.\n\nMy Socratic question: A teaching panel reports bile-esculin positive and salt tolerant catalase-negative cocci. Which group is suggested?\n\nThe answer: Enterococcus species.\n\nCrucial insight: The combination is compatible with enterococci and requires validated confirmation."
+  },
+  {
+   "q": "Which report distinguishes methicillin resistance phenotype from species identification?",
+   "body": "Resistance testing evaluates antimicrobial response separately from organism identity. Marker tests and susceptibility patterns can disagree or need confirmation under current standards; no treatment should be selected from an isolated teaching assay.\n\nMy Socratic question: An identified S. aureus example has a validated methicillin-resistance marker. What additional statement is justified?\n\nThe answer: Resistance marker detected; interpret under laboratory policy.\n\nCrucial insight: Species and resistance are distinct evidence streams and require appropriate reporting."
+  },
+  {
+   "q": "Which diagnostic approach combines morphology, biochemical reactions, controls and confirmatory evidence?",
+   "body": "A coherent identification uses multiple compatible observations, checks for mixed specimens and validates test controls. An unexpected pattern triggers review rather than choosing a familiar species. Specimen relevance is a separate question.\n\nMy Socratic question: A worksheet reports S. aureus solely from purple cocci in clusters. What is missing?\n\nThe answer: Confirmatory identification evidence.\n\nCrucial insight: Microscopic arrangement narrows a differential but cannot establish species alone."
+  }
+ ],
+ "theory": [
+  {
+   "q": "A valid image shows purple cocci in irregular clusters. Which initial category is suggested? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Gram-positive cocci, staphylococcal-like arrangement. Cluster morphology is compatible with staphylococci but requires further testing.\n\nGram-positive cell walls retain the crystal violet-iodine complex under appropriate staining conditions. Cocci may occur in clusters, pairs or chains. Morphology guides the next tests but does not identify a species alone."
+  },
+  {
+   "q": "An approved result shows Gram-positive cocci with catalase positivity. Which branch is suggested? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Staphylococcus-like branch. Catalase activity is characteristic of most staphylococci, not a species-level identification.\n\nCatalase distinguishes many staphylococci (usually positive) from streptococci and enterococci (usually negative). Method performance and source material can cause misleading observations; use validated controls and existing teaching results."
+  },
+  {
+   "q": "A known teaching report says catalase positive and validated coagulase positive. Which species is strongly suggested? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Staphylococcus aureus. The combination is characteristic of S. aureus, subject to confirmatory identification.\n\nCoagulase and validated clumping-factor/protein detection assays are useful in distinguishing S. aureus from many coagulase-negative staphylococci. Different test formats measure different reactions; atypical results need confirmation."
+  },
+  {
+   "q": "A report identifies coagulase-negative staphylococci from a simulated sample. What is the limitation? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Clinical significance and species need further context. Multiple species share this phenotype; result significance depends on specimen and other evidence.\n\nCoagulase-negative staphylococci are diverse and may be normal skin flora or clinically significant in particular contexts. A single coagulase-negative result does not distinguish all species or prove contamination."
+  },
+  {
+   "q": "A teaching photograph shows a clear zone around colonies. Which pattern is indicated? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Beta haemolysis. Complete red-cell lysis produces a clearer region around colonies.\n\nAlpha haemolysis appears greenish, beta shows clearer zones and gamma indicates no haemolysis. These patterns support differentiation of streptococci but are not independently definitive. Interpret only approved images or reported observations."
+  },
+  {
+   "q": "An approved alpha-haemolytic result is bile soluble. Which organism is suggested? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Streptococcus pneumoniae. Bile solubility supports pneumococcal identification in the correct context.\n\nStreptococcus pneumoniae is usually alpha haemolytic and often optochin susceptible and bile soluble; viridans streptococci typically differ. Confirmatory assays are needed for atypical results."
+  },
+  {
+   "q": "A simulated beta-haemolytic coccal isolate has a validated group A antigen result. Identify the likely organism. Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Streptococcus pyogenes. Group A antigen with compatible morphology strongly supports this identification.\n\nStreptococcus pyogenes often shows beta haemolysis and group A carbohydrate antigen. A validated antigen or molecular result supports identification; haemolysis by itself cannot establish group A status."
+  },
+  {
+   "q": "A teaching panel reports bile-esculin positive and salt tolerant catalase-negative cocci. Which group is suggested? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Enterococcus species. The combination is compatible with enterococci and requires validated confirmation.\n\nEnterococci and other catalase-negative cocci overlap in appearance. Bile-esculin reactions, validated salt tolerance results and definitive identification may distinguish enterococci from other organisms. Never rely on one test alone."
+  },
+  {
+   "q": "An identified S. aureus example has a validated methicillin-resistance marker. What additional statement is justified? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Resistance marker detected; interpret under laboratory policy. Species and resistance are distinct evidence streams and require appropriate reporting.\n\nResistance testing evaluates antimicrobial response separately from organism identity. Marker tests and susceptibility patterns can disagree or need confirmation under current standards; no treatment should be selected from an isolated teaching assay."
+  },
+  {
+   "q": "A worksheet reports S. aureus solely from purple cocci in clusters. What is missing? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Confirmatory identification evidence. Microscopic arrangement narrows a differential but cannot establish species alone.\n\nA coherent identification uses multiple compatible observations, checks for mixed specimens and validates test controls. An unexpected pattern triggers review rather than choosing a familiar species. Specimen relevance is a separate question."
+  }
+ ],
+ "videos": [],
+ "mcqs": [
+  {
+   "q": "Which initial microscopic category describes purple spherical bacteria in a valid Gram stain?",
+   "o": [
+    "Streptococcus pyogenes",
+    "Gram-positive coccal morphology",
+    "Coagulase-negative staphylococci",
+    "Coagulase activity"
+   ],
+   "a": 1,
+   "w": "Gram-positive cell walls retain the crystal violet-iodine complex under appropriate staining conditions. Cocci may occur in clusters, pairs or chains. Morphology guides the next tests but does not identify a species alone."
+  },
+  {
+   "q": "A valid image shows purple cocci in irregular clusters. Which initial category is suggested?",
+   "o": [
+    "Staphylococcus-like branch",
+    "Gram-positive cocci, staphylococcal-like arrangement",
+    "Streptococcus pneumoniae",
+    "Staphylococcus aureus"
+   ],
+   "a": 1,
+   "w": "Cluster morphology is compatible with staphylococci but requires further testing."
+  },
+  {
+   "q": "Consider this practical scenario: A valid image shows purple cocci in irregular clusters. Which initial category is suggested? The proposed interpretation is “Gram-positive cocci, staphylococcal-like arrangement”. Which explanation best supports it?",
+   "o": [
+    "Catalase activity is characteristic of most staphylococci, not a species-level identification.",
+    "Cluster morphology is compatible with staphylococci but requires further testing.",
+    "The combination is compatible with enterococci and requires validated confirmation.",
+    "Group A antigen with compatible morphology strongly supports this identification."
+   ],
+   "a": 1,
+   "w": "Cluster morphology is compatible with staphylococci but requires further testing. Gram-positive cell walls retain the crystal violet-iodine complex under appropriate staining conditions. Cocci may occur in clusters, pairs or chains. Morphology guides the next tests but does not identify a species alone."
+  },
+  {
+   "q": "Which biochemical activity breaks down hydrogen peroxide into water and oxygen?",
+   "o": [
+    "Haemolysis patterns",
+    "Catalase",
+    "Coagulase activity",
+    "Coagulase-negative staphylococci"
+   ],
+   "a": 1,
+   "w": "Catalase distinguishes many staphylococci (usually positive) from streptococci and enterococci (usually negative). Method performance and source material can cause misleading observations; use validated controls and existing teaching results."
+  },
+  {
+   "q": "An approved result shows Gram-positive cocci with catalase positivity. Which branch is suggested?",
+   "o": [
+    "Staphylococcus-like branch",
+    "Gram-positive cocci, staphylococcal-like arrangement",
+    "Staphylococcus aureus",
+    "Streptococcus pyogenes"
+   ],
+   "a": 0,
+   "w": "Catalase activity is characteristic of most staphylococci, not a species-level identification."
+  },
+  {
+   "q": "Consider this practical scenario: An approved result shows Gram-positive cocci with catalase positivity. Which branch is suggested? The proposed interpretation is “Staphylococcus-like branch”. Which explanation best supports it?",
+   "o": [
+    "Cluster morphology is compatible with staphylococci but requires further testing.",
+    "Catalase activity is characteristic of most staphylococci, not a species-level identification.",
+    "The combination is characteristic of S. aureus, subject to confirmatory identification.",
+    "Microscopic arrangement narrows a differential but cannot establish species alone."
+   ],
+   "a": 1,
+   "w": "Catalase activity is characteristic of most staphylococci, not a species-level identification. Catalase distinguishes many staphylococci (usually positive) from streptococci and enterococci (usually negative). Method performance and source material can cause misleading observations; use validated controls and existing teaching results."
+  },
+  {
+   "q": "Which activity is commonly associated with Staphylococcus aureus identification?",
+   "o": [
+    "Coagulase-negative staphylococci",
+    "Gram-positive coccal morphology",
+    "Coagulase activity",
+    "Catalase"
+   ],
+   "a": 2,
+   "w": "Coagulase and validated clumping-factor/protein detection assays are useful in distinguishing S. aureus from many coagulase-negative staphylococci. Different test formats measure different reactions; atypical results need confirmation."
+  },
+  {
+   "q": "A known teaching report says catalase positive and validated coagulase positive. Which species is strongly suggested?",
+   "o": [
+    "Staphylococcus aureus",
+    "Streptococcus pneumoniae",
+    "Streptococcus pyogenes",
+    "Staphylococcus-like branch"
+   ],
+   "a": 0,
+   "w": "The combination is characteristic of S. aureus, subject to confirmatory identification."
+  },
+  {
+   "q": "Consider this practical scenario: A known teaching report says catalase positive and validated coagulase positive. Which species is strongly suggested? The proposed interpretation is “Staphylococcus aureus”. Which explanation best supports it?",
+   "o": [
+    "The combination is compatible with enterococci and requires validated confirmation.",
+    "Catalase activity is characteristic of most staphylococci, not a species-level identification.",
+    "Bile solubility supports pneumococcal identification in the correct context.",
+    "The combination is characteristic of S. aureus, subject to confirmatory identification."
+   ],
+   "a": 3,
+   "w": "The combination is characteristic of S. aureus, subject to confirmatory identification. Coagulase and validated clumping-factor/protein detection assays are useful in distinguishing S. aureus from many coagulase-negative staphylococci. Different test formats measure different reactions; atypical results need confirmation."
+  },
+  {
+   "q": "Which category includes species that typically lack the coagulase reaction of S. aureus?",
+   "o": [
+    "Coagulase-negative staphylococci",
+    "Gram-positive coccal morphology",
+    "Coagulase activity",
+    "Enterococci"
+   ],
+   "a": 0,
+   "w": "Coagulase-negative staphylococci are diverse and may be normal skin flora or clinically significant in particular contexts. A single coagulase-negative result does not distinguish all species or prove contamination."
+  },
+  {
+   "q": "A report identifies coagulase-negative staphylococci from a simulated sample. What is the limitation?",
+   "o": [
+    "Resistance marker detected; interpret under laboratory policy",
+    "Clinical significance and species need further context",
+    "Enterococcus species",
+    "Confirmatory identification evidence"
+   ],
+   "a": 1,
+   "w": "Multiple species share this phenotype; result significance depends on specimen and other evidence."
+  },
+  {
+   "q": "Consider this practical scenario: A report identifies coagulase-negative staphylococci from a simulated sample. What is the limitation? The proposed interpretation is “Clinical significance and species need further context”. Which explanation best supports it?",
+   "o": [
+    "Group A antigen with compatible morphology strongly supports this identification.",
+    "Species and resistance are distinct evidence streams and require appropriate reporting.",
+    "Multiple species share this phenotype; result significance depends on specimen and other evidence.",
+    "The combination is compatible with enterococci and requires validated confirmation."
+   ],
+   "a": 2,
+   "w": "Multiple species share this phenotype; result significance depends on specimen and other evidence. Coagulase-negative staphylococci are diverse and may be normal skin flora or clinically significant in particular contexts. A single coagulase-negative result does not distinguish all species or prove contamination."
+  },
+  {
+   "q": "Which observation distinguishes partial, complete and absent erythrocyte alteration on a blood agar image?",
+   "o": [
+    "Gram-positive coccal morphology",
+    "Synthesis of results",
+    "Streptococcus pyogenes",
+    "Haemolysis patterns"
+   ],
+   "a": 3,
+   "w": "Alpha haemolysis appears greenish, beta shows clearer zones and gamma indicates no haemolysis. These patterns support differentiation of streptococci but are not independently definitive. Interpret only approved images or reported observations."
+  },
+  {
+   "q": "A teaching photograph shows a clear zone around colonies. Which pattern is indicated?",
+   "o": [
+    "Streptococcus pneumoniae",
+    "Enterococcus species",
+    "Staphylococcus aureus",
+    "Beta haemolysis"
+   ],
+   "a": 3,
+   "w": "Complete red-cell lysis produces a clearer region around colonies."
+  },
+  {
+   "q": "Consider this practical scenario: A teaching photograph shows a clear zone around colonies. Which pattern is indicated? The proposed interpretation is “Beta haemolysis”. Which explanation best supports it?",
+   "o": [
+    "Microscopic arrangement narrows a differential but cannot establish species alone.",
+    "Group A antigen with compatible morphology strongly supports this identification.",
+    "Catalase activity is characteristic of most staphylococci, not a species-level identification.",
+    "Complete red-cell lysis produces a clearer region around colonies."
+   ],
+   "a": 3,
+   "w": "Complete red-cell lysis produces a clearer region around colonies. Alpha haemolysis appears greenish, beta shows clearer zones and gamma indicates no haemolysis. These patterns support differentiation of streptococci but are not independently definitive. Interpret only approved images or reported observations."
+  },
+  {
+   "q": "Which paired features help differentiate typical pneumococci from viridans streptococci?",
+   "o": [
+    "Optochin susceptibility and bile solubility",
+    "Coagulase-negative staphylococci",
+    "Coagulase activity",
+    "Methicillin susceptibility testing"
+   ],
+   "a": 0,
+   "w": "Streptococcus pneumoniae is usually alpha haemolytic and often optochin susceptible and bile soluble; viridans streptococci typically differ. Confirmatory assays are needed for atypical results."
+  },
+  {
+   "q": "An approved alpha-haemolytic result is bile soluble. Which organism is suggested?",
+   "o": [
+    "Streptococcus pneumoniae",
+    "Streptococcus pyogenes",
+    "Enterococcus species",
+    "Staphylococcus aureus"
+   ],
+   "a": 0,
+   "w": "Bile solubility supports pneumococcal identification in the correct context."
+  },
+  {
+   "q": "Consider this practical scenario: An approved alpha-haemolytic result is bile soluble. Which organism is suggested? The proposed interpretation is “Streptococcus pneumoniae”. Which explanation best supports it?",
+   "o": [
+    "Group A antigen with compatible morphology strongly supports this identification.",
+    "The combination is characteristic of S. aureus, subject to confirmatory identification.",
+    "Bile solubility supports pneumococcal identification in the correct context.",
+    "Catalase activity is characteristic of most staphylococci, not a species-level identification."
+   ],
+   "a": 2,
+   "w": "Bile solubility supports pneumococcal identification in the correct context. Streptococcus pneumoniae is usually alpha haemolytic and often optochin susceptible and bile soluble; viridans streptococci typically differ. Confirmatory assays are needed for atypical results."
+  },
+  {
+   "q": "Which organism is classically associated with group A antigen and beta haemolysis?",
+   "o": [
+    "Gram-positive coccal morphology",
+    "Haemolysis patterns",
+    "Streptococcus pyogenes",
+    "Enterococci"
+   ],
+   "a": 2,
+   "w": "Streptococcus pyogenes often shows beta haemolysis and group A carbohydrate antigen. A validated antigen or molecular result supports identification; haemolysis by itself cannot establish group A status."
+  },
+  {
+   "q": "A simulated beta-haemolytic coccal isolate has a validated group A antigen result. Identify the likely organism.",
+   "o": [
+    "Streptococcus pneumoniae",
+    "Staphylococcus aureus",
+    "Enterococcus species",
+    "Streptococcus pyogenes"
+   ],
+   "a": 3,
+   "w": "Group A antigen with compatible morphology strongly supports this identification."
+  },
+  {
+   "q": "Consider this practical scenario: A simulated beta-haemolytic coccal isolate has a validated group A antigen result. Identify the likely organism. The proposed interpretation is “Streptococcus pyogenes”. Which explanation best supports it?",
+   "o": [
+    "The combination is compatible with enterococci and requires validated confirmation.",
+    "Bile solubility supports pneumococcal identification in the correct context.",
+    "Group A antigen with compatible morphology strongly supports this identification.",
+    "Cluster morphology is compatible with staphylococci but requires further testing."
+   ],
+   "a": 2,
+   "w": "Group A antigen with compatible morphology strongly supports this identification. Streptococcus pyogenes often shows beta haemolysis and group A carbohydrate antigen. A validated antigen or molecular result supports identification; haemolysis by itself cannot establish group A status."
+  },
+  {
+   "q": "Which genus commonly shows catalase negativity with bile-esculin positivity and tolerance of high salt in conventional identification?",
+   "o": [
+    "Enterococci",
+    "Streptococcus pyogenes",
+    "Coagulase-negative staphylococci",
+    "Synthesis of results"
+   ],
+   "a": 0,
+   "w": "Enterococci and other catalase-negative cocci overlap in appearance. Bile-esculin reactions, validated salt tolerance results and definitive identification may distinguish enterococci from other organisms. Never rely on one test alone."
+  },
+  {
+   "q": "A teaching panel reports bile-esculin positive and salt tolerant catalase-negative cocci. Which group is suggested?",
+   "o": [
+    "Streptococcus pyogenes",
+    "Clinical significance and species need further context",
+    "Streptococcus pneumoniae",
+    "Enterococcus species"
+   ],
+   "a": 3,
+   "w": "The combination is compatible with enterococci and requires validated confirmation."
+  },
+  {
+   "q": "Consider this practical scenario: A teaching panel reports bile-esculin positive and salt tolerant catalase-negative cocci. Which group is suggested? The proposed interpretation is “Enterococcus species”. Which explanation best supports it?",
+   "o": [
+    "Cluster morphology is compatible with staphylococci but requires further testing.",
+    "The combination is characteristic of S. aureus, subject to confirmatory identification.",
+    "Group A antigen with compatible morphology strongly supports this identification.",
+    "The combination is compatible with enterococci and requires validated confirmation."
+   ],
+   "a": 3,
+   "w": "The combination is compatible with enterococci and requires validated confirmation. Enterococci and other catalase-negative cocci overlap in appearance. Bile-esculin reactions, validated salt tolerance results and definitive identification may distinguish enterococci from other organisms. Never rely on one test alone."
+  },
+  {
+   "q": "Which report distinguishes methicillin resistance phenotype from species identification?",
+   "o": [
+    "Coagulase activity",
+    "Haemolysis patterns",
+    "Optochin susceptibility and bile solubility",
+    "Methicillin susceptibility testing"
+   ],
+   "a": 3,
+   "w": "Resistance testing evaluates antimicrobial response separately from organism identity. Marker tests and susceptibility patterns can disagree or need confirmation under current standards; no treatment should be selected from an isolated teaching assay."
+  },
+  {
+   "q": "An identified S. aureus example has a validated methicillin-resistance marker. What additional statement is justified?",
+   "o": [
+    "Confirmatory identification evidence",
+    "Resistance marker detected; interpret under laboratory policy",
+    "Clinical significance and species need further context",
+    "Streptococcus pneumoniae"
+   ],
+   "a": 1,
+   "w": "Species and resistance are distinct evidence streams and require appropriate reporting."
+  },
+  {
+   "q": "Consider this practical scenario: An identified S. aureus example has a validated methicillin-resistance marker. What additional statement is justified? The proposed interpretation is “Resistance marker detected; interpret under laboratory policy”. Which explanation best supports it?",
+   "o": [
+    "Cluster morphology is compatible with staphylococci but requires further testing.",
+    "Species and resistance are distinct evidence streams and require appropriate reporting.",
+    "Multiple species share this phenotype; result significance depends on specimen and other evidence.",
+    "The combination is compatible with enterococci and requires validated confirmation."
+   ],
+   "a": 1,
+   "w": "Species and resistance are distinct evidence streams and require appropriate reporting. Resistance testing evaluates antimicrobial response separately from organism identity. Marker tests and susceptibility patterns can disagree or need confirmation under current standards; no treatment should be selected from an isolated teaching assay."
+  },
+  {
+   "q": "Which diagnostic approach combines morphology, biochemical reactions, controls and confirmatory evidence?",
+   "o": [
+    "Streptococcus pyogenes",
+    "Synthesis of results",
+    "Haemolysis patterns",
+    "Methicillin susceptibility testing"
+   ],
+   "a": 1,
+   "w": "A coherent identification uses multiple compatible observations, checks for mixed specimens and validates test controls. An unexpected pattern triggers review rather than choosing a familiar species. Specimen relevance is a separate question."
+  },
+  {
+   "q": "A worksheet reports S. aureus solely from purple cocci in clusters. What is missing?",
+   "o": [
+    "Resistance marker detected; interpret under laboratory policy",
+    "Streptococcus pyogenes",
+    "Confirmatory identification evidence",
+    "Streptococcus pneumoniae"
+   ],
+   "a": 2,
+   "w": "Microscopic arrangement narrows a differential but cannot establish species alone."
+  },
+  {
+   "q": "Consider this practical scenario: A worksheet reports S. aureus solely from purple cocci in clusters. What is missing? The proposed interpretation is “Confirmatory identification evidence”. Which explanation best supports it?",
+   "o": [
+    "Group A antigen with compatible morphology strongly supports this identification.",
+    "Complete red-cell lysis produces a clearer region around colonies.",
+    "Microscopic arrangement narrows a differential but cannot establish species alone.",
+    "Catalase activity is characteristic of most staphylococci, not a species-level identification."
+   ],
+   "a": 2,
+   "w": "Microscopic arrangement narrows a differential but cannot establish species alone. A coherent identification uses multiple compatible observations, checks for mixed specimens and validates test controls. An unexpected pattern triggers review rather than choosing a familiar species. Specimen relevance is a separate question."
+  }
+ ]
+};
+
+const T_L200_MICP_5 = {
+ "courseId": "micp",
+ "topicIndex": 5,
+ "title": "Gram Negative Cocci — Practical Approach",
+ "minutes": 35,
+ "note": [
+  {
+   "q": "Which microscopic category describes pink spherical bacteria in an interpretable Gram stain?",
+   "body": "Gram-negative organisms lose the primary stain during controlled decolorization and take the counterstain. Paired cocci can suggest Neisseria or other genera, but cell shape, specimen quality and background matter.\n\nMy Socratic question: A validated image shows pink paired cocci with flattened adjacent surfaces. Which category is supported?\n\nThe answer: Gram-negative diplococci.\n\nCrucial insight: Paired cocci are a morphology description, not a definitive species result."
+  },
+  {
+   "q": "Which observation describes diplococci situated inside leukocytes?",
+   "body": "Intracellular bacteria may be seen in certain clinical specimens. In appropriate contexts, intracellular gram-negative diplococci suggest gonococcal infection, but diagnostic performance depends on specimen type and population. Confirmatory testing is often needed.\n\nMy Socratic question: A teaching slide shows diplococci within neutrophils. What is the cautious conclusion?\n\nThe answer: Morphology is suggestive, not definitive.\n\nCrucial insight: The visual pattern needs context and validated confirmatory testing."
+  },
+  {
+   "q": "Which enzyme-associated test detects cytochrome c oxidase activity?",
+   "body": "Oxidase testing helps differentiate certain bacteria using a color reaction. Neisseria and Moraxella are commonly oxidase positive; other organisms can share it. Interpret only valid recorded reactions; method timing affects results.\n\nMy Socratic question: A reported Gram-negative diplococcus is oxidase positive. What is justified?\n\nThe answer: Oxidase-positive diplococcus requiring further identification.\n\nCrucial insight: Several genera share the oxidase phenotype."
+  },
+  {
+   "q": "Which species is classically glucose-utilizing but not maltose-utilizing in traditional differentiation?",
+   "body": "Traditional carbohydrate utilization patterns may distinguish gonococci from meningococci. Contemporary laboratories use validated molecular or identification systems; atypical biochemical patterns occur. Interpret provided datasets, not live pathogen handling.\n\nMy Socratic question: A teaching Neisseria panel shows glucose utilization without maltose utilization. Which species is suggested?\n\nThe answer: Neisseria gonorrhoeae.\n\nCrucial insight: This traditional pattern is characteristic but requires method-appropriate confirmation."
+  },
+  {
+   "q": "Which species classically utilizes both glucose and maltose?",
+   "body": "Meningococci can be distinguished from gonococci by compatible biochemical and validated identification results. Capsular polysaccharide groups relate to epidemiology, not the carbohydrate pattern itself. Suspected material requires appropriate clinical biosafety procedures.\n\nMy Socratic question: A simulated Neisseria report shows glucose and maltose utilization. Which organism is suggested?\n\nThe answer: Neisseria meningitidis.\n\nCrucial insight: The typical carbohydrate profile differs from gonococci."
+  },
+  {
+   "q": "Which oxidase-positive diplococcus characteristically lacks carbohydrate utilization in conventional teaching schemes?",
+   "body": "Moraxella catarrhalis may appear as Gram-negative diplococci and is commonly oxidase positive. Its traditional asaccharolytic pattern differs from many Neisseria; modern species identification uses validated systems.\n\nMy Socratic question: A teaching diplococcus is oxidase positive and asaccharolytic on the supplied panel. Which organism is suggested?\n\nThe answer: Moraxella catarrhalis.\n\nCrucial insight: This profile narrows the differential when morphology and controls agree."
+  },
+  {
+   "q": "Which approach detects a selected nucleic-acid sequence rather than microscopic shape?",
+   "body": "NAATs are useful for many gonococcal diagnostic indications and may help identify other agents according to method. Performance depends on specimen, target and controls; a positive target does not independently establish every resistance phenotype.\n\nMy Socratic question: A validated positive organism-specific NAAT is accompanied by no visible bacteria on a smear. How can this occur?\n\nThe answer: Molecular testing may detect targets below microscopy sensitivity.\n\nCrucial insight: Different methods measure different features and have different detection limits."
+  },
+  {
+   "q": "Which variable determines the predictive value of a diplococcal microscopic finding?",
+   "body": "Site, specimen quality, clinical information and prevalence affect interpretation. Similar morphology can appear in commensal species. Laboratory findings must be verified using authorized methods; do not extrapolate one specimen type's performance to another.\n\nMy Socratic question: A Gram stain from a nonsterile site contains mixed diplococci. What is needed?\n\nThe answer: Site-appropriate confirmatory testing.\n\nCrucial insight: Mixed flora and similar morphology limit specificity."
+  },
+  {
+   "q": "Which requirement makes an expected biochemical or molecular reaction interpretable?",
+   "body": "Positive and negative controls verify expected performance and help detect reagent or procedural errors. If controls fail, the specimen reaction cannot be accepted as reliable. Use supervised simulation and current SOP.\n\nMy Socratic question: A negative control shows an unexpected positive reaction. What is indicated?\n\nThe answer: Invalid run requiring investigation.\n\nCrucial insight: Unexpected control reactivity undermines specificity of specimen results."
+  },
+  {
+   "q": "Which reasoning distinguishes a preliminary category from definitive organism identification?",
+   "body": "Combine Gram reaction, morphology, biochemical profiles and validated confirmation. Report uncertainty, relevant resistance findings and specimen limitations separately. No single oxidase or appearance reading is enough for species-level conclusions.\n\nMy Socratic question: A report labels all oxidase-positive diplococci meningococci. What is wrong?\n\nThe answer: Oxidase cannot distinguish all candidate species.\n\nCrucial insight: Gonococci and Moraxella can also be oxidase positive; further evidence is necessary."
+  }
+ ],
+ "theory": [
+  {
+   "q": "A validated image shows pink paired cocci with flattened adjacent surfaces. Which category is supported? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Gram-negative diplococci. Paired cocci are a morphology description, not a definitive species result.\n\nGram-negative organisms lose the primary stain during controlled decolorization and take the counterstain. Paired cocci can suggest Neisseria or other genera, but cell shape, specimen quality and background matter."
+  },
+  {
+   "q": "A teaching slide shows diplococci within neutrophils. What is the cautious conclusion? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Morphology is suggestive, not definitive. The visual pattern needs context and validated confirmatory testing.\n\nIntracellular bacteria may be seen in certain clinical specimens. In appropriate contexts, intracellular gram-negative diplococci suggest gonococcal infection, but diagnostic performance depends on specimen type and population. Confirmatory testing is often needed."
+  },
+  {
+   "q": "A reported Gram-negative diplococcus is oxidase positive. What is justified? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Oxidase-positive diplococcus requiring further identification. Several genera share the oxidase phenotype.\n\nOxidase testing helps differentiate certain bacteria using a color reaction. Neisseria and Moraxella are commonly oxidase positive; other organisms can share it. Interpret only valid recorded reactions; method timing affects results."
+  },
+  {
+   "q": "A teaching Neisseria panel shows glucose utilization without maltose utilization. Which species is suggested? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Neisseria gonorrhoeae. This traditional pattern is characteristic but requires method-appropriate confirmation.\n\nTraditional carbohydrate utilization patterns may distinguish gonococci from meningococci. Contemporary laboratories use validated molecular or identification systems; atypical biochemical patterns occur. Interpret provided datasets, not live pathogen handling."
+  },
+  {
+   "q": "A simulated Neisseria report shows glucose and maltose utilization. Which organism is suggested? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Neisseria meningitidis. The typical carbohydrate profile differs from gonococci.\n\nMeningococci can be distinguished from gonococci by compatible biochemical and validated identification results. Capsular polysaccharide groups relate to epidemiology, not the carbohydrate pattern itself. Suspected material requires appropriate clinical biosafety procedures."
+  },
+  {
+   "q": "A teaching diplococcus is oxidase positive and asaccharolytic on the supplied panel. Which organism is suggested? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Moraxella catarrhalis. This profile narrows the differential when morphology and controls agree.\n\nMoraxella catarrhalis may appear as Gram-negative diplococci and is commonly oxidase positive. Its traditional asaccharolytic pattern differs from many Neisseria; modern species identification uses validated systems."
+  },
+  {
+   "q": "A validated positive organism-specific NAAT is accompanied by no visible bacteria on a smear. How can this occur? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Molecular testing may detect targets below microscopy sensitivity. Different methods measure different features and have different detection limits.\n\nNAATs are useful for many gonococcal diagnostic indications and may help identify other agents according to method. Performance depends on specimen, target and controls; a positive target does not independently establish every resistance phenotype."
+  },
+  {
+   "q": "A Gram stain from a nonsterile site contains mixed diplococci. What is needed? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Site-appropriate confirmatory testing. Mixed flora and similar morphology limit specificity.\n\nSite, specimen quality, clinical information and prevalence affect interpretation. Similar morphology can appear in commensal species. Laboratory findings must be verified using authorized methods; do not extrapolate one specimen type's performance to another."
+  },
+  {
+   "q": "A negative control shows an unexpected positive reaction. What is indicated? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Invalid run requiring investigation. Unexpected control reactivity undermines specificity of specimen results.\n\nPositive and negative controls verify expected performance and help detect reagent or procedural errors. If controls fail, the specimen reaction cannot be accepted as reliable. Use supervised simulation and current SOP."
+  },
+  {
+   "q": "A report labels all oxidase-positive diplococci meningococci. What is wrong? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Oxidase cannot distinguish all candidate species. Gonococci and Moraxella can also be oxidase positive; further evidence is necessary.\n\nCombine Gram reaction, morphology, biochemical profiles and validated confirmation. Report uncertainty, relevant resistance findings and specimen limitations separately. No single oxidase or appearance reading is enough for species-level conclusions."
+  }
+ ],
+ "videos": [],
+ "mcqs": [
+  {
+   "q": "Which microscopic category describes pink spherical bacteria in an interpretable Gram stain?",
+   "o": [
+    "Intracellular diplococci",
+    "Neisseria gonorrhoeae",
+    "Oxidase activity",
+    "Gram-negative coccal morphology"
+   ],
+   "a": 3,
+   "w": "Gram-negative organisms lose the primary stain during controlled decolorization and take the counterstain. Paired cocci can suggest Neisseria or other genera, but cell shape, specimen quality and background matter."
+  },
+  {
+   "q": "A validated image shows pink paired cocci with flattened adjacent surfaces. Which category is supported?",
+   "o": [
+    "Oxidase-positive diplococcus requiring further identification",
+    "Morphology is suggestive, not definitive",
+    "Neisseria gonorrhoeae",
+    "Gram-negative diplococci"
+   ],
+   "a": 3,
+   "w": "Paired cocci are a morphology description, not a definitive species result."
+  },
+  {
+   "q": "Consider this practical scenario: A validated image shows pink paired cocci with flattened adjacent surfaces. Which category is supported? The proposed interpretation is “Gram-negative diplococci”. Which explanation best supports it?",
+   "o": [
+    "Paired cocci are a morphology description, not a definitive species result.",
+    "This profile narrows the differential when morphology and controls agree.",
+    "Unexpected control reactivity undermines specificity of specimen results.",
+    "Mixed flora and similar morphology limit specificity."
+   ],
+   "a": 0,
+   "w": "Paired cocci are a morphology description, not a definitive species result. Gram-negative organisms lose the primary stain during controlled decolorization and take the counterstain. Paired cocci can suggest Neisseria or other genera, but cell shape, specimen quality and background matter."
+  },
+  {
+   "q": "Which observation describes diplococci situated inside leukocytes?",
+   "o": [
+    "Moraxella catarrhalis",
+    "Intracellular diplococci",
+    "Gram-negative coccal morphology",
+    "Integrated identification"
+   ],
+   "a": 1,
+   "w": "Intracellular bacteria may be seen in certain clinical specimens. In appropriate contexts, intracellular gram-negative diplococci suggest gonococcal infection, but diagnostic performance depends on specimen type and population. Confirmatory testing is often needed."
+  },
+  {
+   "q": "A teaching slide shows diplococci within neutrophils. What is the cautious conclusion?",
+   "o": [
+    "Gram-negative diplococci",
+    "Neisseria gonorrhoeae",
+    "Morphology is suggestive, not definitive",
+    "Neisseria meningitidis"
+   ],
+   "a": 2,
+   "w": "The visual pattern needs context and validated confirmatory testing."
+  },
+  {
+   "q": "Consider this practical scenario: A teaching slide shows diplococci within neutrophils. What is the cautious conclusion? The proposed interpretation is “Morphology is suggestive, not definitive”. Which explanation best supports it?",
+   "o": [
+    "This profile narrows the differential when morphology and controls agree.",
+    "The typical carbohydrate profile differs from gonococci.",
+    "This traditional pattern is characteristic but requires method-appropriate confirmation.",
+    "The visual pattern needs context and validated confirmatory testing."
+   ],
+   "a": 3,
+   "w": "The visual pattern needs context and validated confirmatory testing. Intracellular bacteria may be seen in certain clinical specimens. In appropriate contexts, intracellular gram-negative diplococci suggest gonococcal infection, but diagnostic performance depends on specimen type and population. Confirmatory testing is often needed."
+  },
+  {
+   "q": "Which enzyme-associated test detects cytochrome c oxidase activity?",
+   "o": [
+    "Neisseria meningitidis",
+    "Moraxella catarrhalis",
+    "Valid quality controls",
+    "Oxidase activity"
+   ],
+   "a": 3,
+   "w": "Oxidase testing helps differentiate certain bacteria using a color reaction. Neisseria and Moraxella are commonly oxidase positive; other organisms can share it. Interpret only valid recorded reactions; method timing affects results."
+  },
+  {
+   "q": "A reported Gram-negative diplococcus is oxidase positive. What is justified?",
+   "o": [
+    "Invalid run requiring investigation",
+    "Oxidase cannot distinguish all candidate species",
+    "Oxidase-positive diplococcus requiring further identification",
+    "Gram-negative diplococci"
+   ],
+   "a": 2,
+   "w": "Several genera share the oxidase phenotype."
+  },
+  {
+   "q": "Consider this practical scenario: A reported Gram-negative diplococcus is oxidase positive. What is justified? The proposed interpretation is “Oxidase-positive diplococcus requiring further identification”. Which explanation best supports it?",
+   "o": [
+    "Gonococci and Moraxella can also be oxidase positive; further evidence is necessary.",
+    "This profile narrows the differential when morphology and controls agree.",
+    "Several genera share the oxidase phenotype.",
+    "The visual pattern needs context and validated confirmatory testing."
+   ],
+   "a": 2,
+   "w": "Several genera share the oxidase phenotype. Oxidase testing helps differentiate certain bacteria using a color reaction. Neisseria and Moraxella are commonly oxidase positive; other organisms can share it. Interpret only valid recorded reactions; method timing affects results."
+  },
+  {
+   "q": "Which species is classically glucose-utilizing but not maltose-utilizing in traditional differentiation?",
+   "o": [
+    "Moraxella catarrhalis",
+    "Oxidase activity",
+    "Neisseria gonorrhoeae",
+    "Neisseria meningitidis"
+   ],
+   "a": 2,
+   "w": "Traditional carbohydrate utilization patterns may distinguish gonococci from meningococci. Contemporary laboratories use validated molecular or identification systems; atypical biochemical patterns occur. Interpret provided datasets, not live pathogen handling."
+  },
+  {
+   "q": "A teaching Neisseria panel shows glucose utilization without maltose utilization. Which species is suggested?",
+   "o": [
+    "Moraxella catarrhalis",
+    "Site-appropriate confirmatory testing",
+    "Neisseria meningitidis",
+    "Neisseria gonorrhoeae"
+   ],
+   "a": 3,
+   "w": "This traditional pattern is characteristic but requires method-appropriate confirmation."
+  },
+  {
+   "q": "Consider this practical scenario: A teaching Neisseria panel shows glucose utilization without maltose utilization. Which species is suggested? The proposed interpretation is “Neisseria gonorrhoeae”. Which explanation best supports it?",
+   "o": [
+    "The visual pattern needs context and validated confirmatory testing.",
+    "This traditional pattern is characteristic but requires method-appropriate confirmation.",
+    "Gonococci and Moraxella can also be oxidase positive; further evidence is necessary.",
+    "This profile narrows the differential when morphology and controls agree."
+   ],
+   "a": 1,
+   "w": "This traditional pattern is characteristic but requires method-appropriate confirmation. Traditional carbohydrate utilization patterns may distinguish gonococci from meningococci. Contemporary laboratories use validated molecular or identification systems; atypical biochemical patterns occur. Interpret provided datasets, not live pathogen handling."
+  },
+  {
+   "q": "Which species classically utilizes both glucose and maltose?",
+   "o": [
+    "Nucleic-acid amplification testing",
+    "Specimen source and clinical context",
+    "Neisseria meningitidis",
+    "Neisseria gonorrhoeae"
+   ],
+   "a": 2,
+   "w": "Meningococci can be distinguished from gonococci by compatible biochemical and validated identification results. Capsular polysaccharide groups relate to epidemiology, not the carbohydrate pattern itself. Suspected material requires appropriate clinical biosafety procedures."
+  },
+  {
+   "q": "A simulated Neisseria report shows glucose and maltose utilization. Which organism is suggested?",
+   "o": [
+    "Neisseria gonorrhoeae",
+    "Neisseria meningitidis",
+    "Morphology is suggestive, not definitive",
+    "Site-appropriate confirmatory testing"
+   ],
+   "a": 1,
+   "w": "The typical carbohydrate profile differs from gonococci."
+  },
+  {
+   "q": "Consider this practical scenario: A simulated Neisseria report shows glucose and maltose utilization. Which organism is suggested? The proposed interpretation is “Neisseria meningitidis”. Which explanation best supports it?",
+   "o": [
+    "This profile narrows the differential when morphology and controls agree.",
+    "The typical carbohydrate profile differs from gonococci.",
+    "Several genera share the oxidase phenotype.",
+    "The visual pattern needs context and validated confirmatory testing."
+   ],
+   "a": 1,
+   "w": "The typical carbohydrate profile differs from gonococci. Meningococci can be distinguished from gonococci by compatible biochemical and validated identification results. Capsular polysaccharide groups relate to epidemiology, not the carbohydrate pattern itself. Suspected material requires appropriate clinical biosafety procedures."
+  },
+  {
+   "q": "Which oxidase-positive diplococcus characteristically lacks carbohydrate utilization in conventional teaching schemes?",
+   "o": [
+    "Integrated identification",
+    "Moraxella catarrhalis",
+    "Intracellular diplococci",
+    "Neisseria gonorrhoeae"
+   ],
+   "a": 1,
+   "w": "Moraxella catarrhalis may appear as Gram-negative diplococci and is commonly oxidase positive. Its traditional asaccharolytic pattern differs from many Neisseria; modern species identification uses validated systems."
+  },
+  {
+   "q": "A teaching diplococcus is oxidase positive and asaccharolytic on the supplied panel. Which organism is suggested?",
+   "o": [
+    "Neisseria gonorrhoeae",
+    "Molecular testing may detect targets below microscopy sensitivity",
+    "Moraxella catarrhalis",
+    "Gram-negative diplococci"
+   ],
+   "a": 2,
+   "w": "This profile narrows the differential when morphology and controls agree."
+  },
+  {
+   "q": "Consider this practical scenario: A teaching diplococcus is oxidase positive and asaccharolytic on the supplied panel. Which organism is suggested? The proposed interpretation is “Moraxella catarrhalis”. Which explanation best supports it?",
+   "o": [
+    "The typical carbohydrate profile differs from gonococci.",
+    "Mixed flora and similar morphology limit specificity.",
+    "The visual pattern needs context and validated confirmatory testing.",
+    "This profile narrows the differential when morphology and controls agree."
+   ],
+   "a": 3,
+   "w": "This profile narrows the differential when morphology and controls agree. Moraxella catarrhalis may appear as Gram-negative diplococci and is commonly oxidase positive. Its traditional asaccharolytic pattern differs from many Neisseria; modern species identification uses validated systems."
+  },
+  {
+   "q": "Which approach detects a selected nucleic-acid sequence rather than microscopic shape?",
+   "o": [
+    "Integrated identification",
+    "Valid quality controls",
+    "Nucleic-acid amplification testing",
+    "Specimen source and clinical context"
+   ],
+   "a": 2,
+   "w": "NAATs are useful for many gonococcal diagnostic indications and may help identify other agents according to method. Performance depends on specimen, target and controls; a positive target does not independently establish every resistance phenotype."
+  },
+  {
+   "q": "A validated positive organism-specific NAAT is accompanied by no visible bacteria on a smear. How can this occur?",
+   "o": [
+    "Site-appropriate confirmatory testing",
+    "Morphology is suggestive, not definitive",
+    "Molecular testing may detect targets below microscopy sensitivity",
+    "Oxidase cannot distinguish all candidate species"
+   ],
+   "a": 2,
+   "w": "Different methods measure different features and have different detection limits."
+  },
+  {
+   "q": "Consider this practical scenario: A validated positive organism-specific NAAT is accompanied by no visible bacteria on a smear. How can this occur? The proposed interpretation is “Molecular testing may detect targets below microscopy sensitivity”. Which explanation best supports it?",
+   "o": [
+    "Different methods measure different features and have different detection limits.",
+    "The visual pattern needs context and validated confirmatory testing.",
+    "Mixed flora and similar morphology limit specificity.",
+    "This profile narrows the differential when morphology and controls agree."
+   ],
+   "a": 0,
+   "w": "Different methods measure different features and have different detection limits. NAATs are useful for many gonococcal diagnostic indications and may help identify other agents according to method. Performance depends on specimen, target and controls; a positive target does not independently establish every resistance phenotype."
+  },
+  {
+   "q": "Which variable determines the predictive value of a diplococcal microscopic finding?",
+   "o": [
+    "Neisseria gonorrhoeae",
+    "Nucleic-acid amplification testing",
+    "Specimen source and clinical context",
+    "Neisseria meningitidis"
+   ],
+   "a": 2,
+   "w": "Site, specimen quality, clinical information and prevalence affect interpretation. Similar morphology can appear in commensal species. Laboratory findings must be verified using authorized methods; do not extrapolate one specimen type's performance to another."
+  },
+  {
+   "q": "A Gram stain from a nonsterile site contains mixed diplococci. What is needed?",
+   "o": [
+    "Oxidase cannot distinguish all candidate species",
+    "Molecular testing may detect targets below microscopy sensitivity",
+    "Neisseria meningitidis",
+    "Site-appropriate confirmatory testing"
+   ],
+   "a": 3,
+   "w": "Mixed flora and similar morphology limit specificity."
+  },
+  {
+   "q": "Consider this practical scenario: A Gram stain from a nonsterile site contains mixed diplococci. What is needed? The proposed interpretation is “Site-appropriate confirmatory testing”. Which explanation best supports it?",
+   "o": [
+    "Mixed flora and similar morphology limit specificity.",
+    "This profile narrows the differential when morphology and controls agree.",
+    "Paired cocci are a morphology description, not a definitive species result.",
+    "Unexpected control reactivity undermines specificity of specimen results."
+   ],
+   "a": 0,
+   "w": "Mixed flora and similar morphology limit specificity. Site, specimen quality, clinical information and prevalence affect interpretation. Similar morphology can appear in commensal species. Laboratory findings must be verified using authorized methods; do not extrapolate one specimen type's performance to another."
+  },
+  {
+   "q": "Which requirement makes an expected biochemical or molecular reaction interpretable?",
+   "o": [
+    "Valid quality controls",
+    "Specimen source and clinical context",
+    "Nucleic-acid amplification testing",
+    "Gram-negative coccal morphology"
+   ],
+   "a": 0,
+   "w": "Positive and negative controls verify expected performance and help detect reagent or procedural errors. If controls fail, the specimen reaction cannot be accepted as reliable. Use supervised simulation and current SOP."
+  },
+  {
+   "q": "A negative control shows an unexpected positive reaction. What is indicated?",
+   "o": [
+    "Oxidase-positive diplococcus requiring further identification",
+    "Neisseria meningitidis",
+    "Invalid run requiring investigation",
+    "Site-appropriate confirmatory testing"
+   ],
+   "a": 2,
+   "w": "Unexpected control reactivity undermines specificity of specimen results."
+  },
+  {
+   "q": "Consider this practical scenario: A negative control shows an unexpected positive reaction. What is indicated? The proposed interpretation is “Invalid run requiring investigation”. Which explanation best supports it?",
+   "o": [
+    "Paired cocci are a morphology description, not a definitive species result.",
+    "Gonococci and Moraxella can also be oxidase positive; further evidence is necessary.",
+    "Unexpected control reactivity undermines specificity of specimen results.",
+    "Mixed flora and similar morphology limit specificity."
+   ],
+   "a": 2,
+   "w": "Unexpected control reactivity undermines specificity of specimen results. Positive and negative controls verify expected performance and help detect reagent or procedural errors. If controls fail, the specimen reaction cannot be accepted as reliable. Use supervised simulation and current SOP."
+  },
+  {
+   "q": "Which reasoning distinguishes a preliminary category from definitive organism identification?",
+   "o": [
+    "Specimen source and clinical context",
+    "Nucleic-acid amplification testing",
+    "Intracellular diplococci",
+    "Integrated identification"
+   ],
+   "a": 3,
+   "w": "Combine Gram reaction, morphology, biochemical profiles and validated confirmation. Report uncertainty, relevant resistance findings and specimen limitations separately. No single oxidase or appearance reading is enough for species-level conclusions."
+  },
+  {
+   "q": "A report labels all oxidase-positive diplococci meningococci. What is wrong?",
+   "o": [
+    "Oxidase cannot distinguish all candidate species",
+    "Oxidase-positive diplococcus requiring further identification",
+    "Invalid run requiring investigation",
+    "Molecular testing may detect targets below microscopy sensitivity"
+   ],
+   "a": 0,
+   "w": "Gonococci and Moraxella can also be oxidase positive; further evidence is necessary."
+  },
+  {
+   "q": "Consider this practical scenario: A report labels all oxidase-positive diplococci meningococci. What is wrong? The proposed interpretation is “Oxidase cannot distinguish all candidate species”. Which explanation best supports it?",
+   "o": [
+    "Several genera share the oxidase phenotype.",
+    "The visual pattern needs context and validated confirmatory testing.",
+    "Gonococci and Moraxella can also be oxidase positive; further evidence is necessary.",
+    "Mixed flora and similar morphology limit specificity."
+   ],
+   "a": 2,
+   "w": "Gonococci and Moraxella can also be oxidase positive; further evidence is necessary. Combine Gram reaction, morphology, biochemical profiles and validated confirmation. Report uncertainty, relevant resistance findings and specimen limitations separately. No single oxidase or appearance reading is enough for species-level conclusions."
+  }
+ ]
+};
+
+const T_L200_MICP_6 = {
+ "courseId": "micp",
+ "topicIndex": 6,
+ "title": "Gram Positive Rods: Bacillus, Corynebacterium and Listeria — Practical Approach",
+ "minutes": 35,
+ "note": [
+  {
+   "q": "Which microscopic category describes purple elongated cells in a valid Gram stain?",
+   "body": "Gram-positive rods display diverse lengths, arrangements and staining appearances. Spores, clubbed ends and short coccobacilli can guide differential identification. Morphology alone does not determine species or pathogenicity.\n\nMy Socratic question: A teaching slide shows purple elongated organisms. Which initial report is appropriate?\n\nThe answer: Gram-positive rods.\n\nCrucial insight: The broad class accurately describes observed staining and shape."
+  },
+  {
+   "q": "Which structures allow certain rod-shaped bacteria to survive unfavorable conditions?",
+   "body": "Bacillus species and related spore-forming rods may produce endospores. They are dormant survival structures, not reproductive offspring. Conventional microscopy and specialized stains can illustrate their position; use supplied images only.\n\nMy Socratic question: A prepared teaching image shows refractile intracellular oval structures. What is suggested?\n\nThe answer: Endospore formation.\n\nCrucial insight: The structures support a spore-forming organism when confirmed by appropriate staining."
+  },
+  {
+   "q": "Which genus contains many aerobic or facultatively anaerobic spore-forming Gram-positive rods?",
+   "body": "Bacillus-like organisms share spore-forming morphology but display different traits. Some are harmless environmental organisms; others may be important pathogens. Uncertain or concerning clinical isolates require established professional referral and biosafety procedures.\n\nMy Socratic question: A simulated report identifies an aerobic Gram-positive spore-forming rod. What is the broad branch?\n\nThe answer: Bacillus-like organism.\n\nCrucial insight: The combined morphology and provided oxygen relationship support the branch without proving species."
+  },
+  {
+   "q": "Which typical appearance consists of irregular clubbed rods in angular arrangements?",
+   "body": "Corynebacteria may show unequal staining and palisades or angular forms because of division patterns. Metachromatic granules can be seen in appropriate preparations but do not alone establish toxigenic diphtheria.\n\nMy Socratic question: A prepared image shows clubbed rods arranged at angles. Which morphology is suggested?\n\nThe answer: Coryneform rods.\n\nCrucial insight: Angular and clubbed appearance supports a coryneform differential."
+  },
+  {
+   "q": "Which property must be distinguished from the identity of Corynebacterium diphtheriae?",
+   "body": "Not every C. diphtheriae isolate produces diphtheria toxin. Species identification and toxin gene or expression evidence are distinct; toxin production assessment belongs to validated specialist workflows. Do not infer pathogenic potential from morphology.\n\nMy Socratic question: A simulated result identifies C. diphtheriae but gives no toxin assessment. What is missing?\n\nThe answer: Evidence of toxigenicity.\n\nCrucial insight: Species identity alone does not establish toxin production."
+  },
+  {
+   "q": "Which genus classically comprises short nonspore-forming Gram-positive rods that may be mistaken for cocci?",
+   "body": "Listeria are small rods and may show characteristic motility in approved diagnostic results. Their morphology can overlap with other organisms. Use combined validated identification rather than a single appearance.\n\nMy Socratic question: A teaching panel reports short catalase-positive rods with compatible Listeria identification. Which genus is suggested?\n\nThe answer: Listeria.\n\nCrucial insight: The combined reported phenotype and identification support the genus."
+  },
+  {
+   "q": "Which observations provide additional differentiation among Gram-positive rods?",
+   "body": "Recorded motility and haemolysis observations may help differentiate common organisms, but both traits vary across species and methods. The practical skill is interpreting supplied panels and quality data, not culturing unknown organisms.\n\nMy Socratic question: Two Gram-positive rod reports share cell shape but differ on a validated motility panel. What does this mean?\n\nThe answer: Further phenotypic differentiation is possible.\n\nCrucial insight: Motility contributes additional evidence independent of basic morphology."
+  },
+  {
+   "q": "Which enzyme test can support but not independently establish identification of these genera?",
+   "body": "Many Bacillus, Corynebacterium and Listeria species yield catalase activity. Because results overlap, catalase alone has limited discriminatory power. Always combine with other findings and controls.\n\nMy Socratic question: Three candidate organisms are all catalase positive. Can the result identify one genus?\n\nThe answer: No; overlapping phenotype.\n\nCrucial insight: Shared catalase activity is not a species-specific marker."
+  },
+  {
+   "q": "Which variable helps distinguish an environmental isolate from clinically meaningful recovery?",
+   "body": "Specimen type, repeat recovery, host factors, burden and validated identification influence significance. Environmental and skin-associated rods are not automatically contaminants, especially in normally sterile specimens.\n\nMy Socratic question: An isolate appears in a simulated sterile-site sample and is initially called a contaminant. What is required?\n\nThe answer: Review clinical/specimen context and confirm identity.\n\nCrucial insight: Contamination cannot be assumed solely because a genus is often environmental."
+  },
+  {
+   "q": "Which approach avoids unsafe over-identification of Gram-positive rods?",
+   "body": "Start with observed Gram reaction and morphology; incorporate reported spore, motility and biochemical evidence; use appropriate confirmatory and referral pathways. Explicitly record uncertain results and avoid unapproved handling.\n\nMy Socratic question: A report equates a spore-forming rod with a particular high-risk species. What is the flaw?\n\nThe answer: Species identification needs verified evidence and referral if indicated.\n\nCrucial insight: Several organisms have overlapping morphology; unsafe assumptions are not diagnostic."
+  }
+ ],
+ "theory": [
+  {
+   "q": "A teaching slide shows purple elongated organisms. Which initial report is appropriate? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Gram-positive rods. The broad class accurately describes observed staining and shape.\n\nGram-positive rods display diverse lengths, arrangements and staining appearances. Spores, clubbed ends and short coccobacilli can guide differential identification. Morphology alone does not determine species or pathogenicity."
+  },
+  {
+   "q": "A prepared teaching image shows refractile intracellular oval structures. What is suggested? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Endospore formation. The structures support a spore-forming organism when confirmed by appropriate staining.\n\nBacillus species and related spore-forming rods may produce endospores. They are dormant survival structures, not reproductive offspring. Conventional microscopy and specialized stains can illustrate their position; use supplied images only."
+  },
+  {
+   "q": "A simulated report identifies an aerobic Gram-positive spore-forming rod. What is the broad branch? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Bacillus-like organism. The combined morphology and provided oxygen relationship support the branch without proving species.\n\nBacillus-like organisms share spore-forming morphology but display different traits. Some are harmless environmental organisms; others may be important pathogens. Uncertain or concerning clinical isolates require established professional referral and biosafety procedures."
+  },
+  {
+   "q": "A prepared image shows clubbed rods arranged at angles. Which morphology is suggested? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Coryneform rods. Angular and clubbed appearance supports a coryneform differential.\n\nCorynebacteria may show unequal staining and palisades or angular forms because of division patterns. Metachromatic granules can be seen in appropriate preparations but do not alone establish toxigenic diphtheria."
+  },
+  {
+   "q": "A simulated result identifies C. diphtheriae but gives no toxin assessment. What is missing? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Evidence of toxigenicity. Species identity alone does not establish toxin production.\n\nNot every C. diphtheriae isolate produces diphtheria toxin. Species identification and toxin gene or expression evidence are distinct; toxin production assessment belongs to validated specialist workflows. Do not infer pathogenic potential from morphology."
+  },
+  {
+   "q": "A teaching panel reports short catalase-positive rods with compatible Listeria identification. Which genus is suggested? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Listeria. The combined reported phenotype and identification support the genus.\n\nListeria are small rods and may show characteristic motility in approved diagnostic results. Their morphology can overlap with other organisms. Use combined validated identification rather than a single appearance."
+  },
+  {
+   "q": "Two Gram-positive rod reports share cell shape but differ on a validated motility panel. What does this mean? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Further phenotypic differentiation is possible. Motility contributes additional evidence independent of basic morphology.\n\nRecorded motility and haemolysis observations may help differentiate common organisms, but both traits vary across species and methods. The practical skill is interpreting supplied panels and quality data, not culturing unknown organisms."
+  },
+  {
+   "q": "Three candidate organisms are all catalase positive. Can the result identify one genus? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "No; overlapping phenotype. Shared catalase activity is not a species-specific marker.\n\nMany Bacillus, Corynebacterium and Listeria species yield catalase activity. Because results overlap, catalase alone has limited discriminatory power. Always combine with other findings and controls."
+  },
+  {
+   "q": "An isolate appears in a simulated sterile-site sample and is initially called a contaminant. What is required? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Review clinical/specimen context and confirm identity. Contamination cannot be assumed solely because a genus is often environmental.\n\nSpecimen type, repeat recovery, host factors, burden and validated identification influence significance. Environmental and skin-associated rods are not automatically contaminants, especially in normally sterile specimens."
+  },
+  {
+   "q": "A report equates a spore-forming rod with a particular high-risk species. What is the flaw? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Species identification needs verified evidence and referral if indicated. Several organisms have overlapping morphology; unsafe assumptions are not diagnostic.\n\nStart with observed Gram reaction and morphology; incorporate reported spore, motility and biochemical evidence; use appropriate confirmatory and referral pathways. Explicitly record uncertain results and avoid unapproved handling."
+  }
+ ],
+ "videos": [],
+ "mcqs": [
+  {
+   "q": "Which microscopic category describes purple elongated cells in a valid Gram stain?",
+   "o": [
+    "Rod morphology",
+    "Contaminant versus pathogen",
+    "Integrated report",
+    "Motility and haemolysis"
+   ],
+   "a": 0,
+   "w": "Gram-positive rods display diverse lengths, arrangements and staining appearances. Spores, clubbed ends and short coccobacilli can guide differential identification. Morphology alone does not determine species or pathogenicity."
+  },
+  {
+   "q": "A teaching slide shows purple elongated organisms. Which initial report is appropriate?",
+   "o": [
+    "Endospore formation",
+    "Bacillus-like organism",
+    "Gram-positive rods",
+    "Coryneform rods"
+   ],
+   "a": 2,
+   "w": "The broad class accurately describes observed staining and shape."
+  },
+  {
+   "q": "Consider this practical scenario: A teaching slide shows purple elongated organisms. Which initial report is appropriate? The proposed interpretation is “Gram-positive rods”. Which explanation best supports it?",
+   "o": [
+    "The combined morphology and provided oxygen relationship support the branch without proving species.",
+    "The structures support a spore-forming organism when confirmed by appropriate staining.",
+    "The combined reported phenotype and identification support the genus.",
+    "The broad class accurately describes observed staining and shape."
+   ],
+   "a": 3,
+   "w": "The broad class accurately describes observed staining and shape. Gram-positive rods display diverse lengths, arrangements and staining appearances. Spores, clubbed ends and short coccobacilli can guide differential identification. Morphology alone does not determine species or pathogenicity."
+  },
+  {
+   "q": "Which structures allow certain rod-shaped bacteria to survive unfavorable conditions?",
+   "o": [
+    "Integrated report",
+    "Rod morphology",
+    "Toxin production",
+    "Endospores"
+   ],
+   "a": 3,
+   "w": "Bacillus species and related spore-forming rods may produce endospores. They are dormant survival structures, not reproductive offspring. Conventional microscopy and specialized stains can illustrate their position; use supplied images only."
+  },
+  {
+   "q": "A prepared teaching image shows refractile intracellular oval structures. What is suggested?",
+   "o": [
+    "Coryneform rods",
+    "Evidence of toxigenicity",
+    "Bacillus-like organism",
+    "Endospore formation"
+   ],
+   "a": 3,
+   "w": "The structures support a spore-forming organism when confirmed by appropriate staining."
+  },
+  {
+   "q": "Consider this practical scenario: A prepared teaching image shows refractile intracellular oval structures. What is suggested? The proposed interpretation is “Endospore formation”. Which explanation best supports it?",
+   "o": [
+    "The broad class accurately describes observed staining and shape.",
+    "The combined reported phenotype and identification support the genus.",
+    "The structures support a spore-forming organism when confirmed by appropriate staining.",
+    "The combined morphology and provided oxygen relationship support the branch without proving species."
+   ],
+   "a": 2,
+   "w": "The structures support a spore-forming organism when confirmed by appropriate staining. Bacillus species and related spore-forming rods may produce endospores. They are dormant survival structures, not reproductive offspring. Conventional microscopy and specialized stains can illustrate their position; use supplied images only."
+  },
+  {
+   "q": "Which genus contains many aerobic or facultatively anaerobic spore-forming Gram-positive rods?",
+   "o": [
+    "Listeria",
+    "Catalase",
+    "Bacillus",
+    "Motility and haemolysis"
+   ],
+   "a": 2,
+   "w": "Bacillus-like organisms share spore-forming morphology but display different traits. Some are harmless environmental organisms; others may be important pathogens. Uncertain or concerning clinical isolates require established professional referral and biosafety procedures."
+  },
+  {
+   "q": "A simulated report identifies an aerobic Gram-positive spore-forming rod. What is the broad branch?",
+   "o": [
+    "Evidence of toxigenicity",
+    "Coryneform rods",
+    "Gram-positive rods",
+    "Bacillus-like organism"
+   ],
+   "a": 3,
+   "w": "The combined morphology and provided oxygen relationship support the branch without proving species."
+  },
+  {
+   "q": "Consider this practical scenario: A simulated report identifies an aerobic Gram-positive spore-forming rod. What is the broad branch? The proposed interpretation is “Bacillus-like organism”. Which explanation best supports it?",
+   "o": [
+    "The combined morphology and provided oxygen relationship support the branch without proving species.",
+    "The broad class accurately describes observed staining and shape.",
+    "The combined reported phenotype and identification support the genus.",
+    "The structures support a spore-forming organism when confirmed by appropriate staining."
+   ],
+   "a": 0,
+   "w": "The combined morphology and provided oxygen relationship support the branch without proving species. Bacillus-like organisms share spore-forming morphology but display different traits. Some are harmless environmental organisms; others may be important pathogens. Uncertain or concerning clinical isolates require established professional referral and biosafety procedures."
+  },
+  {
+   "q": "Which typical appearance consists of irregular clubbed rods in angular arrangements?",
+   "o": [
+    "Motility and haemolysis",
+    "Catalase",
+    "Coryneform arrangement",
+    "Rod morphology"
+   ],
+   "a": 2,
+   "w": "Corynebacteria may show unequal staining and palisades or angular forms because of division patterns. Metachromatic granules can be seen in appropriate preparations but do not alone establish toxigenic diphtheria."
+  },
+  {
+   "q": "A prepared image shows clubbed rods arranged at angles. Which morphology is suggested?",
+   "o": [
+    "Gram-positive rods",
+    "Coryneform rods",
+    "Endospore formation",
+    "Bacillus-like organism"
+   ],
+   "a": 1,
+   "w": "Angular and clubbed appearance supports a coryneform differential."
+  },
+  {
+   "q": "Consider this practical scenario: A prepared image shows clubbed rods arranged at angles. Which morphology is suggested? The proposed interpretation is “Coryneform rods”. Which explanation best supports it?",
+   "o": [
+    "The combined reported phenotype and identification support the genus.",
+    "Contamination cannot be assumed solely because a genus is often environmental.",
+    "The structures support a spore-forming organism when confirmed by appropriate staining.",
+    "Angular and clubbed appearance supports a coryneform differential."
+   ],
+   "a": 3,
+   "w": "Angular and clubbed appearance supports a coryneform differential. Corynebacteria may show unequal staining and palisades or angular forms because of division patterns. Metachromatic granules can be seen in appropriate preparations but do not alone establish toxigenic diphtheria."
+  },
+  {
+   "q": "Which property must be distinguished from the identity of Corynebacterium diphtheriae?",
+   "o": [
+    "Rod morphology",
+    "Endospores",
+    "Listeria",
+    "Toxin production"
+   ],
+   "a": 3,
+   "w": "Not every C. diphtheriae isolate produces diphtheria toxin. Species identification and toxin gene or expression evidence are distinct; toxin production assessment belongs to validated specialist workflows. Do not infer pathogenic potential from morphology."
+  },
+  {
+   "q": "A simulated result identifies C. diphtheriae but gives no toxin assessment. What is missing?",
+   "o": [
+    "No; overlapping phenotype",
+    "Endospore formation",
+    "Evidence of toxigenicity",
+    "Species identification needs verified evidence and referral if indicated"
+   ],
+   "a": 2,
+   "w": "Species identity alone does not establish toxin production."
+  },
+  {
+   "q": "Consider this practical scenario: A simulated result identifies C. diphtheriae but gives no toxin assessment. What is missing? The proposed interpretation is “Evidence of toxigenicity”. Which explanation best supports it?",
+   "o": [
+    "Several organisms have overlapping morphology; unsafe assumptions are not diagnostic.",
+    "Shared catalase activity is not a species-specific marker.",
+    "The combined morphology and provided oxygen relationship support the branch without proving species.",
+    "Species identity alone does not establish toxin production."
+   ],
+   "a": 3,
+   "w": "Species identity alone does not establish toxin production. Not every C. diphtheriae isolate produces diphtheria toxin. Species identification and toxin gene or expression evidence are distinct; toxin production assessment belongs to validated specialist workflows. Do not infer pathogenic potential from morphology."
+  },
+  {
+   "q": "Which genus classically comprises short nonspore-forming Gram-positive rods that may be mistaken for cocci?",
+   "o": [
+    "Motility and haemolysis",
+    "Listeria",
+    "Contaminant versus pathogen",
+    "Integrated report"
+   ],
+   "a": 1,
+   "w": "Listeria are small rods and may show characteristic motility in approved diagnostic results. Their morphology can overlap with other organisms. Use combined validated identification rather than a single appearance."
+  },
+  {
+   "q": "A teaching panel reports short catalase-positive rods with compatible Listeria identification. Which genus is suggested?",
+   "o": [
+    "Endospore formation",
+    "Further phenotypic differentiation is possible",
+    "Bacillus-like organism",
+    "Listeria"
+   ],
+   "a": 3,
+   "w": "The combined reported phenotype and identification support the genus."
+  },
+  {
+   "q": "Consider this practical scenario: A teaching panel reports short catalase-positive rods with compatible Listeria identification. Which genus is suggested? The proposed interpretation is “Listeria”. Which explanation best supports it?",
+   "o": [
+    "The broad class accurately describes observed staining and shape.",
+    "The combined morphology and provided oxygen relationship support the branch without proving species.",
+    "The combined reported phenotype and identification support the genus.",
+    "The structures support a spore-forming organism when confirmed by appropriate staining."
+   ],
+   "a": 2,
+   "w": "The combined reported phenotype and identification support the genus. Listeria are small rods and may show characteristic motility in approved diagnostic results. Their morphology can overlap with other organisms. Use combined validated identification rather than a single appearance."
+  },
+  {
+   "q": "Which observations provide additional differentiation among Gram-positive rods?",
+   "o": [
+    "Rod morphology",
+    "Coryneform arrangement",
+    "Contaminant versus pathogen",
+    "Motility and haemolysis"
+   ],
+   "a": 3,
+   "w": "Recorded motility and haemolysis observations may help differentiate common organisms, but both traits vary across species and methods. The practical skill is interpreting supplied panels and quality data, not culturing unknown organisms."
+  },
+  {
+   "q": "Two Gram-positive rod reports share cell shape but differ on a validated motility panel. What does this mean?",
+   "o": [
+    "Species identification needs verified evidence and referral if indicated",
+    "Endospore formation",
+    "Further phenotypic differentiation is possible",
+    "No; overlapping phenotype"
+   ],
+   "a": 2,
+   "w": "Motility contributes additional evidence independent of basic morphology."
+  },
+  {
+   "q": "Consider this practical scenario: Two Gram-positive rod reports share cell shape but differ on a validated motility panel. What does this mean? The proposed interpretation is “Further phenotypic differentiation is possible”. Which explanation best supports it?",
+   "o": [
+    "Motility contributes additional evidence independent of basic morphology.",
+    "The combined reported phenotype and identification support the genus.",
+    "Several organisms have overlapping morphology; unsafe assumptions are not diagnostic.",
+    "The combined morphology and provided oxygen relationship support the branch without proving species."
+   ],
+   "a": 0,
+   "w": "Motility contributes additional evidence independent of basic morphology. Recorded motility and haemolysis observations may help differentiate common organisms, but both traits vary across species and methods. The practical skill is interpreting supplied panels and quality data, not culturing unknown organisms."
+  },
+  {
+   "q": "Which enzyme test can support but not independently establish identification of these genera?",
+   "o": [
+    "Contaminant versus pathogen",
+    "Catalase",
+    "Listeria",
+    "Bacillus"
+   ],
+   "a": 1,
+   "w": "Many Bacillus, Corynebacterium and Listeria species yield catalase activity. Because results overlap, catalase alone has limited discriminatory power. Always combine with other findings and controls."
+  },
+  {
+   "q": "Three candidate organisms are all catalase positive. Can the result identify one genus?",
+   "o": [
+    "Evidence of toxigenicity",
+    "Species identification needs verified evidence and referral if indicated",
+    "Further phenotypic differentiation is possible",
+    "No; overlapping phenotype"
+   ],
+   "a": 3,
+   "w": "Shared catalase activity is not a species-specific marker."
+  },
+  {
+   "q": "Consider this practical scenario: Three candidate organisms are all catalase positive. Can the result identify one genus? The proposed interpretation is “No; overlapping phenotype”. Which explanation best supports it?",
+   "o": [
+    "Species identity alone does not establish toxin production.",
+    "Contamination cannot be assumed solely because a genus is often environmental.",
+    "Shared catalase activity is not a species-specific marker.",
+    "Angular and clubbed appearance supports a coryneform differential."
+   ],
+   "a": 2,
+   "w": "Shared catalase activity is not a species-specific marker. Many Bacillus, Corynebacterium and Listeria species yield catalase activity. Because results overlap, catalase alone has limited discriminatory power. Always combine with other findings and controls."
+  },
+  {
+   "q": "Which variable helps distinguish an environmental isolate from clinically meaningful recovery?",
+   "o": [
+    "Toxin production",
+    "Integrated report",
+    "Coryneform arrangement",
+    "Contaminant versus pathogen"
+   ],
+   "a": 3,
+   "w": "Specimen type, repeat recovery, host factors, burden and validated identification influence significance. Environmental and skin-associated rods are not automatically contaminants, especially in normally sterile specimens."
+  },
+  {
+   "q": "An isolate appears in a simulated sterile-site sample and is initially called a contaminant. What is required?",
+   "o": [
+    "No; overlapping phenotype",
+    "Review clinical/specimen context and confirm identity",
+    "Species identification needs verified evidence and referral if indicated",
+    "Further phenotypic differentiation is possible"
+   ],
+   "a": 1,
+   "w": "Contamination cannot be assumed solely because a genus is often environmental."
+  },
+  {
+   "q": "Consider this practical scenario: An isolate appears in a simulated sterile-site sample and is initially called a contaminant. What is required? The proposed interpretation is “Review clinical/specimen context and confirm identity”. Which explanation best supports it?",
+   "o": [
+    "Shared catalase activity is not a species-specific marker.",
+    "Contamination cannot be assumed solely because a genus is often environmental.",
+    "Angular and clubbed appearance supports a coryneform differential.",
+    "The combined reported phenotype and identification support the genus."
+   ],
+   "a": 1,
+   "w": "Contamination cannot be assumed solely because a genus is often environmental. Specimen type, repeat recovery, host factors, burden and validated identification influence significance. Environmental and skin-associated rods are not automatically contaminants, especially in normally sterile specimens."
+  },
+  {
+   "q": "Which approach avoids unsafe over-identification of Gram-positive rods?",
+   "o": [
+    "Integrated report",
+    "Listeria",
+    "Contaminant versus pathogen",
+    "Toxin production"
+   ],
+   "a": 0,
+   "w": "Start with observed Gram reaction and morphology; incorporate reported spore, motility and biochemical evidence; use appropriate confirmatory and referral pathways. Explicitly record uncertain results and avoid unapproved handling."
+  },
+  {
+   "q": "A report equates a spore-forming rod with a particular high-risk species. What is the flaw?",
+   "o": [
+    "Review clinical/specimen context and confirm identity",
+    "Further phenotypic differentiation is possible",
+    "Evidence of toxigenicity",
+    "Species identification needs verified evidence and referral if indicated"
+   ],
+   "a": 3,
+   "w": "Several organisms have overlapping morphology; unsafe assumptions are not diagnostic."
+  },
+  {
+   "q": "Consider this practical scenario: A report equates a spore-forming rod with a particular high-risk species. What is the flaw? The proposed interpretation is “Species identification needs verified evidence and referral if indicated”. Which explanation best supports it?",
+   "o": [
+    "Species identity alone does not establish toxin production.",
+    "Motility contributes additional evidence independent of basic morphology.",
+    "Several organisms have overlapping morphology; unsafe assumptions are not diagnostic.",
+    "The combined morphology and provided oxygen relationship support the branch without proving species."
+   ],
+   "a": 2,
+   "w": "Several organisms have overlapping morphology; unsafe assumptions are not diagnostic. Start with observed Gram reaction and morphology; incorporate reported spore, motility and biochemical evidence; use appropriate confirmatory and referral pathways. Explicitly record uncertain results and avoid unapproved handling."
+  }
+ ]
+};
+
+const T_L200_MICP_7 = {
+ "courseId": "micp",
+ "topicIndex": 7,
+ "title": "Gram Positive Rods: Clostridium — Practical Approach",
+ "minutes": 35,
+ "note": [
+  {
+   "q": "Which broad category describes many clinically important clostridia?",
+   "body": "Clostridia include endospore-forming rods with anaerobic growth characteristics. Gram appearance may vary with specimen and cell age. Morphology and reported oxygen relationships provide a broad category, not proof of species.\n\nMy Socratic question: A prepared microscopy report describes spore-forming Gram-positive rods with a validated anaerobic identification profile. Which group is suggested?\n\nThe answer: Clostridial-like rods.\n\nCrucial insight: Spore formation and anaerobic phenotype support a group-level differential."
+  },
+  {
+   "q": "Which morphological feature describes where an endospore sits in a vegetative rod?",
+   "body": "Spores can appear central, subterminal or terminal and may distort the rod shape. Position is helpful in teaching but not sufficient to identify pathogens. Spores support survival rather than ordinary multiplication.\n\nMy Socratic question: A supplied image shows a spore at one end of a rod. How is its location described?\n\nThe answer: Terminal spore.\n\nCrucial insight: Terminal refers to the end position in the cell."
+  },
+  {
+   "q": "Which distinction separates organisms that are inhibited by oxygen from organisms capable of aerobic growth?",
+   "body": "Many clostridia favor anaerobic conditions, while Bacillus-like organisms commonly grow aerobically or facultatively. The practical interpretation uses pre-recorded results; unknown specimens must be handled under validated biosafety practices.\n\nMy Socratic question: Two teaching profiles differ in their reported oxygen tolerance. Which finding supports a clostridial branch?\n\nThe answer: Anaerobic profile in a spore-forming rod.\n\nCrucial insight: Oxygen relation plus morphology narrows, but does not definitively identify, the organism."
+  },
+  {
+   "q": "Which mechanism results from bacterial toxin action rather than merely bacterial cell presence?",
+   "body": "Some clostridial species cause disease through potent toxins. Organism identity, toxin genes, expressed toxin and symptomatic disease are separate questions. Use authorized diagnostic summaries rather than experimental toxin procedures.\n\nMy Socratic question: A hypothetical organism-specific result detects a clostridial species without toxin information. What is not established?\n\nThe answer: Toxin expression or toxin-mediated illness.\n\nCrucial insight: Presence or identity alone is not proof of active toxin production or symptoms."
+  },
+  {
+   "q": "Which organism is commonly associated with antibiotic-associated diarrheal disease and toxin-mediated colitis?",
+   "body": "Clostridioides difficile can colonize asymptomatic persons. Laboratory algorithms evaluate clinically appropriate samples and may combine toxin-related and nucleic acid tests. A positive molecular target must be interpreted with symptoms and the local algorithm.\n\nMy Socratic question: A simulated positive toxigenic-target test occurs in an asymptomatic context. What is a limitation?\n\nThe answer: Detection may reflect colonization.\n\nCrucial insight: A gene signal does not alone establish symptomatic disease."
+  },
+  {
+   "q": "Which species is associated with certain toxin-mediated foodborne and tissue-invasive syndromes?",
+   "body": "C. perfringens is an anaerobic rod often discussed in food-associated disease and tissue infection. Laboratory species, toxin profile and clinical setting matter; broad morphology cannot distinguish disease mechanism or toxin type.\n\nMy Socratic question: A teaching report identifies C. perfringens without toxin characterization. What remains unknown?\n\nThe answer: Specific toxin-associated mechanism.\n\nCrucial insight: Different toxin types and disease contexts cannot be inferred from genus alone."
+  },
+  {
+   "q": "Which toxin-associated clinical mechanism involves disruption of inhibitory neurotransmission?",
+   "body": "Tetanus is associated with a neurotoxin that disrupts release of inhibitory transmitters, leading to disinhibition of motor pathways. Clinical assessment and specialist laboratory evidence are distinct from a slide's spore morphology.\n\nMy Socratic question: A case describes stimulus-triggered spasms from loss of inhibitory signaling. Which conceptual mechanism is relevant?\n\nThe answer: Disinhibition of motor neurons.\n\nCrucial insight: Reduced inhibitory neurotransmission produces excessive motor activity."
+  },
+  {
+   "q": "Which toxin-associated mechanism interferes with acetylcholine release at peripheral nerve terminals?",
+   "body": "Botulism involves neurotoxin-mediated impairment of cholinergic transmission, producing flaccid weakness. Do not confuse its mechanism with the loss of spinal inhibition in tetanus. Identification and toxin assessment require specialist procedures.\n\nMy Socratic question: A conceptual exam case describes impaired motor endplate excitation due to blocked transmitter release. Which effect is expected?\n\nThe answer: Reduced acetylcholine-mediated neuromuscular activation.\n\nCrucial insight: Impaired presynaptic release reduces stimulation of skeletal muscle."
+  },
+  {
+   "q": "Which action is needed when an unknown specimen suggests a high-consequence pathogen or toxin concern?",
+   "body": "Do not conduct independent manipulations. Follow risk assessment, appropriate containment, supervised approved SOP and referral pathways. Interpret inert teaching images or validated results. A faulty control or uncertain specimen requires escalation.\n\nMy Socratic question: A practical dataset contains an unusual high-risk clostridial pattern. What is appropriate?\n\nThe answer: Escalate to authorized supervisor or specialist pathway.\n\nCrucial insight: Risk control and confirmed identification take priority over improvised testing."
+  },
+  {
+   "q": "Which report separates a morphological finding, species confirmation and toxin evidence?",
+   "body": "Describe the level of evidence explicitly: Gram reaction/spores, validated identification result, toxin-related result if applicable, and limitations. Clinical disease requires appropriate context. Avoid treating all clostridia as the same pathogen.\n\nMy Socratic question: A worksheet uses 'toxin positive' simply because spores are visible. What is the error?\n\nThe answer: Spore morphology does not establish toxin production.\n\nCrucial insight: Survival structures and toxin expression are different biological characteristics."
+  }
+ ],
+ "theory": [
+  {
+   "q": "A prepared microscopy report describes spore-forming Gram-positive rods with a validated anaerobic identification profile. Which group is suggested? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Clostridial-like rods. Spore formation and anaerobic phenotype support a group-level differential.\n\nClostridia include endospore-forming rods with anaerobic growth characteristics. Gram appearance may vary with specimen and cell age. Morphology and reported oxygen relationships provide a broad category, not proof of species."
+  },
+  {
+   "q": "A supplied image shows a spore at one end of a rod. How is its location described? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Terminal spore. Terminal refers to the end position in the cell.\n\nSpores can appear central, subterminal or terminal and may distort the rod shape. Position is helpful in teaching but not sufficient to identify pathogens. Spores support survival rather than ordinary multiplication."
+  },
+  {
+   "q": "Two teaching profiles differ in their reported oxygen tolerance. Which finding supports a clostridial branch? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Anaerobic profile in a spore-forming rod. Oxygen relation plus morphology narrows, but does not definitively identify, the organism.\n\nMany clostridia favor anaerobic conditions, while Bacillus-like organisms commonly grow aerobically or facultatively. The practical interpretation uses pre-recorded results; unknown specimens must be handled under validated biosafety practices."
+  },
+  {
+   "q": "A hypothetical organism-specific result detects a clostridial species without toxin information. What is not established? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Toxin expression or toxin-mediated illness. Presence or identity alone is not proof of active toxin production or symptoms.\n\nSome clostridial species cause disease through potent toxins. Organism identity, toxin genes, expressed toxin and symptomatic disease are separate questions. Use authorized diagnostic summaries rather than experimental toxin procedures."
+  },
+  {
+   "q": "A simulated positive toxigenic-target test occurs in an asymptomatic context. What is a limitation? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Detection may reflect colonization. A gene signal does not alone establish symptomatic disease.\n\nClostridioides difficile can colonize asymptomatic persons. Laboratory algorithms evaluate clinically appropriate samples and may combine toxin-related and nucleic acid tests. A positive molecular target must be interpreted with symptoms and the local algorithm."
+  },
+  {
+   "q": "A teaching report identifies C. perfringens without toxin characterization. What remains unknown? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Specific toxin-associated mechanism. Different toxin types and disease contexts cannot be inferred from genus alone.\n\nC. perfringens is an anaerobic rod often discussed in food-associated disease and tissue infection. Laboratory species, toxin profile and clinical setting matter; broad morphology cannot distinguish disease mechanism or toxin type."
+  },
+  {
+   "q": "A case describes stimulus-triggered spasms from loss of inhibitory signaling. Which conceptual mechanism is relevant? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Disinhibition of motor neurons. Reduced inhibitory neurotransmission produces excessive motor activity.\n\nTetanus is associated with a neurotoxin that disrupts release of inhibitory transmitters, leading to disinhibition of motor pathways. Clinical assessment and specialist laboratory evidence are distinct from a slide's spore morphology."
+  },
+  {
+   "q": "A conceptual exam case describes impaired motor endplate excitation due to blocked transmitter release. Which effect is expected? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Reduced acetylcholine-mediated neuromuscular activation. Impaired presynaptic release reduces stimulation of skeletal muscle.\n\nBotulism involves neurotoxin-mediated impairment of cholinergic transmission, producing flaccid weakness. Do not confuse its mechanism with the loss of spinal inhibition in tetanus. Identification and toxin assessment require specialist procedures."
+  },
+  {
+   "q": "A practical dataset contains an unusual high-risk clostridial pattern. What is appropriate? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Escalate to authorized supervisor or specialist pathway. Risk control and confirmed identification take priority over improvised testing.\n\nDo not conduct independent manipulations. Follow risk assessment, appropriate containment, supervised approved SOP and referral pathways. Interpret inert teaching images or validated results. A faulty control or uncertain specimen requires escalation."
+  },
+  {
+   "q": "A worksheet uses 'toxin positive' simply because spores are visible. What is the error? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Spore morphology does not establish toxin production. Survival structures and toxin expression are different biological characteristics.\n\nDescribe the level of evidence explicitly: Gram reaction/spores, validated identification result, toxin-related result if applicable, and limitations. Clinical disease requires appropriate context. Avoid treating all clostridia as the same pathogen."
+  }
+ ],
+ "videos": [],
+ "mcqs": [
+  {
+   "q": "Which broad category describes many clinically important clostridia?",
+   "o": [
+    "Final reporting",
+    "Anaerobic spore-forming rods",
+    "Spore position",
+    "Clostridium perfringens"
+   ],
+   "a": 1,
+   "w": "Clostridia include endospore-forming rods with anaerobic growth characteristics. Gram appearance may vary with specimen and cell age. Morphology and reported oxygen relationships provide a broad category, not proof of species."
+  },
+  {
+   "q": "A prepared microscopy report describes spore-forming Gram-positive rods with a validated anaerobic identification profile. Which group is suggested?",
+   "o": [
+    "Disinhibition of motor neurons",
+    "Clostridial-like rods",
+    "Terminal spore",
+    "Toxin expression or toxin-mediated illness"
+   ],
+   "a": 1,
+   "w": "Spore formation and anaerobic phenotype support a group-level differential."
+  },
+  {
+   "q": "Consider this practical scenario: A prepared microscopy report describes spore-forming Gram-positive rods with a validated anaerobic identification profile. Which group is suggested? The proposed interpretation is “Clostridial-like rods”. Which explanation best supports it?",
+   "o": [
+    "A gene signal does not alone establish symptomatic disease.",
+    "Spore formation and anaerobic phenotype support a group-level differential.",
+    "Risk control and confirmed identification take priority over improvised testing.",
+    "Survival structures and toxin expression are different biological characteristics."
+   ],
+   "a": 1,
+   "w": "Spore formation and anaerobic phenotype support a group-level differential. Clostridia include endospore-forming rods with anaerobic growth characteristics. Gram appearance may vary with specimen and cell age. Morphology and reported oxygen relationships provide a broad category, not proof of species."
+  },
+  {
+   "q": "Which morphological feature describes where an endospore sits in a vegetative rod?",
+   "o": [
+    "Final reporting",
+    "Spore position",
+    "Anaerobic spore-forming rods",
+    "Oxygen relationship"
+   ],
+   "a": 1,
+   "w": "Spores can appear central, subterminal or terminal and may distort the rod shape. Position is helpful in teaching but not sufficient to identify pathogens. Spores support survival rather than ordinary multiplication."
+  },
+  {
+   "q": "A supplied image shows a spore at one end of a rod. How is its location described?",
+   "o": [
+    "Clostridial-like rods",
+    "Terminal spore",
+    "Spore morphology does not establish toxin production",
+    "Anaerobic profile in a spore-forming rod"
+   ],
+   "a": 1,
+   "w": "Terminal refers to the end position in the cell."
+  },
+  {
+   "q": "Consider this practical scenario: A supplied image shows a spore at one end of a rod. How is its location described? The proposed interpretation is “Terminal spore”. Which explanation best supports it?",
+   "o": [
+    "Oxygen relation plus morphology narrows, but does not definitively identify, the organism.",
+    "Survival structures and toxin expression are different biological characteristics.",
+    "A gene signal does not alone establish symptomatic disease.",
+    "Terminal refers to the end position in the cell."
+   ],
+   "a": 3,
+   "w": "Terminal refers to the end position in the cell. Spores can appear central, subterminal or terminal and may distort the rod shape. Position is helpful in teaching but not sufficient to identify pathogens. Spores support survival rather than ordinary multiplication."
+  },
+  {
+   "q": "Which distinction separates organisms that are inhibited by oxygen from organisms capable of aerobic growth?",
+   "o": [
+    "Final reporting",
+    "Spore position",
+    "Oxygen relationship",
+    "Toxin-mediated disease"
+   ],
+   "a": 2,
+   "w": "Many clostridia favor anaerobic conditions, while Bacillus-like organisms commonly grow aerobically or facultatively. The practical interpretation uses pre-recorded results; unknown specimens must be handled under validated biosafety practices."
+  },
+  {
+   "q": "Two teaching profiles differ in their reported oxygen tolerance. Which finding supports a clostridial branch?",
+   "o": [
+    "Anaerobic profile in a spore-forming rod",
+    "Toxin expression or toxin-mediated illness",
+    "Terminal spore",
+    "Spore morphology does not establish toxin production"
+   ],
+   "a": 0,
+   "w": "Oxygen relation plus morphology narrows, but does not definitively identify, the organism."
+  },
+  {
+   "q": "Consider this practical scenario: Two teaching profiles differ in their reported oxygen tolerance. Which finding supports a clostridial branch? The proposed interpretation is “Anaerobic profile in a spore-forming rod”. Which explanation best supports it?",
+   "o": [
+    "Oxygen relation plus morphology narrows, but does not definitively identify, the organism.",
+    "Terminal refers to the end position in the cell.",
+    "Presence or identity alone is not proof of active toxin production or symptoms.",
+    "A gene signal does not alone establish symptomatic disease."
+   ],
+   "a": 0,
+   "w": "Oxygen relation plus morphology narrows, but does not definitively identify, the organism. Many clostridia favor anaerobic conditions, while Bacillus-like organisms commonly grow aerobically or facultatively. The practical interpretation uses pre-recorded results; unknown specimens must be handled under validated biosafety practices."
+  },
+  {
+   "q": "Which mechanism results from bacterial toxin action rather than merely bacterial cell presence?",
+   "o": [
+    "Toxin-mediated disease",
+    "Botulinum toxin-mediated inhibition of acetylcholine release",
+    "Clostridioides difficile",
+    "Tetanus toxin-mediated loss of inhibition"
+   ],
+   "a": 0,
+   "w": "Some clostridial species cause disease through potent toxins. Organism identity, toxin genes, expressed toxin and symptomatic disease are separate questions. Use authorized diagnostic summaries rather than experimental toxin procedures."
+  },
+  {
+   "q": "A hypothetical organism-specific result detects a clostridial species without toxin information. What is not established?",
+   "o": [
+    "Specific toxin-associated mechanism",
+    "Reduced acetylcholine-mediated neuromuscular activation",
+    "Toxin expression or toxin-mediated illness",
+    "Spore morphology does not establish toxin production"
+   ],
+   "a": 2,
+   "w": "Presence or identity alone is not proof of active toxin production or symptoms."
+  },
+  {
+   "q": "Consider this practical scenario: A hypothetical organism-specific result detects a clostridial species without toxin information. What is not established? The proposed interpretation is “Toxin expression or toxin-mediated illness”. Which explanation best supports it?",
+   "o": [
+    "A gene signal does not alone establish symptomatic disease.",
+    "Different toxin types and disease contexts cannot be inferred from genus alone.",
+    "Presence or identity alone is not proof of active toxin production or symptoms.",
+    "Impaired presynaptic release reduces stimulation of skeletal muscle."
+   ],
+   "a": 2,
+   "w": "Presence or identity alone is not proof of active toxin production or symptoms. Some clostridial species cause disease through potent toxins. Organism identity, toxin genes, expressed toxin and symptomatic disease are separate questions. Use authorized diagnostic summaries rather than experimental toxin procedures."
+  },
+  {
+   "q": "Which organism is commonly associated with antibiotic-associated diarrheal disease and toxin-mediated colitis?",
+   "o": [
+    "Clostridioides difficile",
+    "Toxin-mediated disease",
+    "Oxygen relationship",
+    "Clostridium perfringens"
+   ],
+   "a": 0,
+   "w": "Clostridioides difficile can colonize asymptomatic persons. Laboratory algorithms evaluate clinically appropriate samples and may combine toxin-related and nucleic acid tests. A positive molecular target must be interpreted with symptoms and the local algorithm."
+  },
+  {
+   "q": "A simulated positive toxigenic-target test occurs in an asymptomatic context. What is a limitation?",
+   "o": [
+    "Disinhibition of motor neurons",
+    "Terminal spore",
+    "Detection may reflect colonization",
+    "Toxin expression or toxin-mediated illness"
+   ],
+   "a": 2,
+   "w": "A gene signal does not alone establish symptomatic disease."
+  },
+  {
+   "q": "Consider this practical scenario: A simulated positive toxigenic-target test occurs in an asymptomatic context. What is a limitation? The proposed interpretation is “Detection may reflect colonization”. Which explanation best supports it?",
+   "o": [
+    "Oxygen relation plus morphology narrows, but does not definitively identify, the organism.",
+    "Different toxin types and disease contexts cannot be inferred from genus alone.",
+    "Presence or identity alone is not proof of active toxin production or symptoms.",
+    "A gene signal does not alone establish symptomatic disease."
+   ],
+   "a": 3,
+   "w": "A gene signal does not alone establish symptomatic disease. Clostridioides difficile can colonize asymptomatic persons. Laboratory algorithms evaluate clinically appropriate samples and may combine toxin-related and nucleic acid tests. A positive molecular target must be interpreted with symptoms and the local algorithm."
+  },
+  {
+   "q": "Which species is associated with certain toxin-mediated foodborne and tissue-invasive syndromes?",
+   "o": [
+    "Tetanus toxin-mediated loss of inhibition",
+    "Clostridioides difficile",
+    "Clostridium perfringens",
+    "Botulinum toxin-mediated inhibition of acetylcholine release"
+   ],
+   "a": 2,
+   "w": "C. perfringens is an anaerobic rod often discussed in food-associated disease and tissue infection. Laboratory species, toxin profile and clinical setting matter; broad morphology cannot distinguish disease mechanism or toxin type."
+  },
+  {
+   "q": "A teaching report identifies C. perfringens without toxin characterization. What remains unknown?",
+   "o": [
+    "Reduced acetylcholine-mediated neuromuscular activation",
+    "Specific toxin-associated mechanism",
+    "Spore morphology does not establish toxin production",
+    "Toxin expression or toxin-mediated illness"
+   ],
+   "a": 1,
+   "w": "Different toxin types and disease contexts cannot be inferred from genus alone."
+  },
+  {
+   "q": "Consider this practical scenario: A teaching report identifies C. perfringens without toxin characterization. What remains unknown? The proposed interpretation is “Specific toxin-associated mechanism”. Which explanation best supports it?",
+   "o": [
+    "Presence or identity alone is not proof of active toxin production or symptoms.",
+    "Survival structures and toxin expression are different biological characteristics.",
+    "Different toxin types and disease contexts cannot be inferred from genus alone.",
+    "A gene signal does not alone establish symptomatic disease."
+   ],
+   "a": 2,
+   "w": "Different toxin types and disease contexts cannot be inferred from genus alone. C. perfringens is an anaerobic rod often discussed in food-associated disease and tissue infection. Laboratory species, toxin profile and clinical setting matter; broad morphology cannot distinguish disease mechanism or toxin type."
+  },
+  {
+   "q": "Which toxin-associated clinical mechanism involves disruption of inhibitory neurotransmission?",
+   "o": [
+    "Tetanus toxin-mediated loss of inhibition",
+    "Toxin-mediated disease",
+    "Botulinum toxin-mediated inhibition of acetylcholine release",
+    "Spore position"
+   ],
+   "a": 0,
+   "w": "Tetanus is associated with a neurotoxin that disrupts release of inhibitory transmitters, leading to disinhibition of motor pathways. Clinical assessment and specialist laboratory evidence are distinct from a slide's spore morphology."
+  },
+  {
+   "q": "A case describes stimulus-triggered spasms from loss of inhibitory signaling. Which conceptual mechanism is relevant?",
+   "o": [
+    "Toxin expression or toxin-mediated illness",
+    "Reduced acetylcholine-mediated neuromuscular activation",
+    "Detection may reflect colonization",
+    "Disinhibition of motor neurons"
+   ],
+   "a": 3,
+   "w": "Reduced inhibitory neurotransmission produces excessive motor activity."
+  },
+  {
+   "q": "Consider this practical scenario: A case describes stimulus-triggered spasms from loss of inhibitory signaling. Which conceptual mechanism is relevant? The proposed interpretation is “Disinhibition of motor neurons”. Which explanation best supports it?",
+   "o": [
+    "Presence or identity alone is not proof of active toxin production or symptoms.",
+    "Reduced inhibitory neurotransmission produces excessive motor activity.",
+    "Different toxin types and disease contexts cannot be inferred from genus alone.",
+    "Impaired presynaptic release reduces stimulation of skeletal muscle."
+   ],
+   "a": 1,
+   "w": "Reduced inhibitory neurotransmission produces excessive motor activity. Tetanus is associated with a neurotoxin that disrupts release of inhibitory transmitters, leading to disinhibition of motor pathways. Clinical assessment and specialist laboratory evidence are distinct from a slide's spore morphology."
+  },
+  {
+   "q": "Which toxin-associated mechanism interferes with acetylcholine release at peripheral nerve terminals?",
+   "o": [
+    "Toxin-mediated disease",
+    "Stop routine work and refer under biosafety policy",
+    "Tetanus toxin-mediated loss of inhibition",
+    "Botulinum toxin-mediated inhibition of acetylcholine release"
+   ],
+   "a": 3,
+   "w": "Botulism involves neurotoxin-mediated impairment of cholinergic transmission, producing flaccid weakness. Do not confuse its mechanism with the loss of spinal inhibition in tetanus. Identification and toxin assessment require specialist procedures."
+  },
+  {
+   "q": "A conceptual exam case describes impaired motor endplate excitation due to blocked transmitter release. Which effect is expected?",
+   "o": [
+    "Spore morphology does not establish toxin production",
+    "Toxin expression or toxin-mediated illness",
+    "Reduced acetylcholine-mediated neuromuscular activation",
+    "Specific toxin-associated mechanism"
+   ],
+   "a": 2,
+   "w": "Impaired presynaptic release reduces stimulation of skeletal muscle."
+  },
+  {
+   "q": "Consider this practical scenario: A conceptual exam case describes impaired motor endplate excitation due to blocked transmitter release. Which effect is expected? The proposed interpretation is “Reduced acetylcholine-mediated neuromuscular activation”. Which explanation best supports it?",
+   "o": [
+    "Terminal refers to the end position in the cell.",
+    "Impaired presynaptic release reduces stimulation of skeletal muscle.",
+    "Presence or identity alone is not proof of active toxin production or symptoms.",
+    "Different toxin types and disease contexts cannot be inferred from genus alone."
+   ],
+   "a": 1,
+   "w": "Impaired presynaptic release reduces stimulation of skeletal muscle. Botulism involves neurotoxin-mediated impairment of cholinergic transmission, producing flaccid weakness. Do not confuse its mechanism with the loss of spinal inhibition in tetanus. Identification and toxin assessment require specialist procedures."
+  },
+  {
+   "q": "Which action is needed when an unknown specimen suggests a high-consequence pathogen or toxin concern?",
+   "o": [
+    "Final reporting",
+    "Toxin-mediated disease",
+    "Oxygen relationship",
+    "Stop routine work and refer under biosafety policy"
+   ],
+   "a": 3,
+   "w": "Do not conduct independent manipulations. Follow risk assessment, appropriate containment, supervised approved SOP and referral pathways. Interpret inert teaching images or validated results. A faulty control or uncertain specimen requires escalation."
+  },
+  {
+   "q": "A practical dataset contains an unusual high-risk clostridial pattern. What is appropriate?",
+   "o": [
+    "Toxin expression or toxin-mediated illness",
+    "Clostridial-like rods",
+    "Anaerobic profile in a spore-forming rod",
+    "Escalate to authorized supervisor or specialist pathway"
+   ],
+   "a": 3,
+   "w": "Risk control and confirmed identification take priority over improvised testing."
+  },
+  {
+   "q": "Consider this practical scenario: A practical dataset contains an unusual high-risk clostridial pattern. What is appropriate? The proposed interpretation is “Escalate to authorized supervisor or specialist pathway”. Which explanation best supports it?",
+   "o": [
+    "Different toxin types and disease contexts cannot be inferred from genus alone.",
+    "Spore formation and anaerobic phenotype support a group-level differential.",
+    "Risk control and confirmed identification take priority over improvised testing.",
+    "Survival structures and toxin expression are different biological characteristics."
+   ],
+   "a": 2,
+   "w": "Risk control and confirmed identification take priority over improvised testing. Do not conduct independent manipulations. Follow risk assessment, appropriate containment, supervised approved SOP and referral pathways. Interpret inert teaching images or validated results. A faulty control or uncertain specimen requires escalation."
+  },
+  {
+   "q": "Which report separates a morphological finding, species confirmation and toxin evidence?",
+   "o": [
+    "Final reporting",
+    "Oxygen relationship",
+    "Spore position",
+    "Anaerobic spore-forming rods"
+   ],
+   "a": 0,
+   "w": "Describe the level of evidence explicitly: Gram reaction/spores, validated identification result, toxin-related result if applicable, and limitations. Clinical disease requires appropriate context. Avoid treating all clostridia as the same pathogen."
+  },
+  {
+   "q": "A worksheet uses 'toxin positive' simply because spores are visible. What is the error?",
+   "o": [
+    "Specific toxin-associated mechanism",
+    "Toxin expression or toxin-mediated illness",
+    "Terminal spore",
+    "Spore morphology does not establish toxin production"
+   ],
+   "a": 3,
+   "w": "Survival structures and toxin expression are different biological characteristics."
+  },
+  {
+   "q": "Consider this practical scenario: A worksheet uses 'toxin positive' simply because spores are visible. What is the error? The proposed interpretation is “Spore morphology does not establish toxin production”. Which explanation best supports it?",
+   "o": [
+    "Different toxin types and disease contexts cannot be inferred from genus alone.",
+    "Survival structures and toxin expression are different biological characteristics.",
+    "Risk control and confirmed identification take priority over improvised testing.",
+    "Spore formation and anaerobic phenotype support a group-level differential."
+   ],
+   "a": 1,
+   "w": "Survival structures and toxin expression are different biological characteristics. Describe the level of evidence explicitly: Gram reaction/spores, validated identification result, toxin-related result if applicable, and limitations. Clinical disease requires appropriate context. Avoid treating all clostridia as the same pathogen."
+  }
+ ]
+};
+
+const T_L200_MICP_8 = {
+ "courseId": "micp",
+ "topicIndex": 8,
+ "title": "Enterobacteriaceae — Practical Approach",
+ "minutes": 35,
+ "note": [
+  {
+   "q": "Which initial microscopy category describes pink bacilli in a valid Gram stain?",
+   "body": "Many Enterobacterales are Gram-negative rods. Their cell envelope includes an outer membrane, and morphology is nonspecific. The practical task proceeds from broad grouping to compatible biochemical and validated identification data.\n\nMy Socratic question: An approved image shows pink rods. What can be reported directly?\n\nThe answer: Gram-negative bacilli.\n\nCrucial insight: Staining and shape provide a preliminary category, not species identity."
+  },
+  {
+   "q": "Which test is commonly negative among conventional Enterobacteriaceae identification profiles?",
+   "body": "Enterobacteriaceae are typically oxidase negative; oxidase-positive Gram-negative rods may direct attention elsewhere. Exceptions, sampling artifacts and quality failures require consideration. Use provided records rather than independently testing unknown pathogens.\n\nMy Socratic question: A teaching Gram-negative rod is oxidase negative and has an enteric profile. What broad branch is suggested?\n\nThe answer: Enterobacterales-like enteric branch.\n\nCrucial insight: Compatible biochemical grouping is narrower than morphology but still not species-level."
+  },
+  {
+   "q": "Which differential characteristic separates typical lactose-fermenting from non-lactose-fermenting enteric profiles?",
+   "body": "Lactose metabolism on appropriate differential media yields acid-associated color changes. E. coli and Klebsiella commonly ferment lactose; Salmonella, Shigella and Proteus typically do not, with exceptions. Use recorded images and validated interpretation.\n\nMy Socratic question: A simulated enteric result shows a strong lactose-positive reaction. Which conclusion is justified?\n\nThe answer: Lactose-fermenting enteric profile.\n\nCrucial insight: The response is shared by multiple genera, so additional tests are necessary."
+  },
+  {
+   "q": "Which test detects a product of tryptophan metabolism?",
+   "body": "Indole production reflects tryptophanase-associated breakdown in certain organisms. E. coli is commonly indole positive, but other enteric organisms may share this trait. Combine with other reactions and approved identification.\n\nMy Socratic question: A lactose-fermenting isolate in a teaching panel is indole positive. Which species is suggested but not proven?\n\nThe answer: Escherichia coli.\n\nCrucial insight: The combined classic pattern is compatible with E. coli but not uniquely definitive."
+  },
+  {
+   "q": "Which reactions assess an organism's ability to use citrate or hydrolyze urea respectively?",
+   "body": "Citrate utilization and urease activity differentiate enteric species when interpreted under the proper method. Proteus often exhibits strong urease activity; Klebsiella species can also show urease positivity. No single reaction identifies all strains.\n\nMy Socratic question: A panel shows marked urease positivity in a non-lactose-fermenting enteric rod. Which genus becomes plausible?\n\nThe answer: Proteus.\n\nCrucial insight: Urease is a useful component of the classical Proteus profile, not standalone proof."
+  },
+  {
+   "q": "Which test pattern describes glucose-only fermentation with an alkaline slant and acid butt?",
+   "body": "Triple sugar iron differential interpretation reflects fermentation of the sugars and other reactions involving gas or hydrogen sulfide. A K/A result conventionally means glucose-only fermentation; A/A suggests fermentation of glucose plus lactose and/or sucrose. Interpret pre-recorded validated panels.\n\nMy Socratic question: A supplied TSI pattern is alkaline slant, acid butt, no gas. How is it written?\n\nThe answer: K/A, gas negative.\n\nCrucial insight: The notation records the slant and butt responses separately."
+  },
+  {
+   "q": "Which observation in a suitable differential system indicates a sulfur-containing precipitate?",
+   "body": "Some enteric organisms produce hydrogen sulfide, producing dark precipitate in suitable indicators. Salmonella and Proteus commonly show positive reactions in certain systems, with exceptions. Blackening can obscure an underlying acid butt.\n\nMy Socratic question: A supplied TSI photo has a blackened butt. What should be considered?\n\nThe answer: H2S production with acid butt.\n\nCrucial insight: The precipitate forms in the reaction environment; blackening may obscure yellow color."
+  },
+  {
+   "q": "Which phenotypic attribute distinguishes many motile enteric rods from typically nonmotile Shigella or Klebsiella?",
+   "body": "Motility reflects functional movement and depends on the trait and testing conditions. Most E. coli and Salmonella are motile, while Shigella and Klebsiella are generally nonmotile. Exceptions mean confirmatory testing is necessary.\n\nMy Socratic question: A teaching enteric profile is nonmotile and non-lactose fermenting. Which genus could fit?\n\nThe answer: Shigella.\n\nCrucial insight: This pattern supports but does not establish Shigella identification."
+  },
+  {
+   "q": "Which approach combines several biochemical results into a coherent differential?",
+   "body": "Compare multiple validated reactions against reliable identification systems. For example lactose-positive, indole-positive, oxidase-negative rods support one branch; urease or H2S data alter the differential. Do not guess species from one reaction.\n\nMy Socratic question: A worksheet gives only H2S positivity and labels Salmonella. What is missing?\n\nThe answer: Additional differentiating and confirmatory evidence.\n\nCrucial insight: Other organisms, including Proteus, may share H2S production."
+  },
+  {
+   "q": "Which separate testing domain assesses antimicrobial response after appropriate identification?",
+   "body": "Susceptibility testing requires validated methods, controls and current breakpoints. The presence of resistance markers or phenotypes does not itself identify an organism, and no therapy should be chosen from a classroom table.\n\nMy Socratic question: A QC strain falls outside the accepted range on a teaching susceptibility report. What is appropriate?\n\nThe answer: Investigate run validity before reporting.\n\nCrucial insight: Results cannot be trusted if the test's performance controls fail."
+  }
+ ],
+ "theory": [
+  {
+   "q": "An approved image shows pink rods. What can be reported directly? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Gram-negative bacilli. Staining and shape provide a preliminary category, not species identity.\n\nMany Enterobacterales are Gram-negative rods. Their cell envelope includes an outer membrane, and morphology is nonspecific. The practical task proceeds from broad grouping to compatible biochemical and validated identification data."
+  },
+  {
+   "q": "A teaching Gram-negative rod is oxidase negative and has an enteric profile. What broad branch is suggested? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Enterobacterales-like enteric branch. Compatible biochemical grouping is narrower than morphology but still not species-level.\n\nEnterobacteriaceae are typically oxidase negative; oxidase-positive Gram-negative rods may direct attention elsewhere. Exceptions, sampling artifacts and quality failures require consideration. Use provided records rather than independently testing unknown pathogens."
+  },
+  {
+   "q": "A simulated enteric result shows a strong lactose-positive reaction. Which conclusion is justified? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Lactose-fermenting enteric profile. The response is shared by multiple genera, so additional tests are necessary.\n\nLactose metabolism on appropriate differential media yields acid-associated color changes. E. coli and Klebsiella commonly ferment lactose; Salmonella, Shigella and Proteus typically do not, with exceptions. Use recorded images and validated interpretation."
+  },
+  {
+   "q": "A lactose-fermenting isolate in a teaching panel is indole positive. Which species is suggested but not proven? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Escherichia coli. The combined classic pattern is compatible with E. coli but not uniquely definitive.\n\nIndole production reflects tryptophanase-associated breakdown in certain organisms. E. coli is commonly indole positive, but other enteric organisms may share this trait. Combine with other reactions and approved identification."
+  },
+  {
+   "q": "A panel shows marked urease positivity in a non-lactose-fermenting enteric rod. Which genus becomes plausible? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Proteus. Urease is a useful component of the classical Proteus profile, not standalone proof.\n\nCitrate utilization and urease activity differentiate enteric species when interpreted under the proper method. Proteus often exhibits strong urease activity; Klebsiella species can also show urease positivity. No single reaction identifies all strains."
+  },
+  {
+   "q": "A supplied TSI pattern is alkaline slant, acid butt, no gas. How is it written? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "K/A, gas negative. The notation records the slant and butt responses separately.\n\nTriple sugar iron differential interpretation reflects fermentation of the sugars and other reactions involving gas or hydrogen sulfide. A K/A result conventionally means glucose-only fermentation; A/A suggests fermentation of glucose plus lactose and/or sucrose. Interpret pre-recorded validated panels."
+  },
+  {
+   "q": "A supplied TSI photo has a blackened butt. What should be considered? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "H2S production with acid butt. The precipitate forms in the reaction environment; blackening may obscure yellow color.\n\nSome enteric organisms produce hydrogen sulfide, producing dark precipitate in suitable indicators. Salmonella and Proteus commonly show positive reactions in certain systems, with exceptions. Blackening can obscure an underlying acid butt."
+  },
+  {
+   "q": "A teaching enteric profile is nonmotile and non-lactose fermenting. Which genus could fit? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Shigella. This pattern supports but does not establish Shigella identification.\n\nMotility reflects functional movement and depends on the trait and testing conditions. Most E. coli and Salmonella are motile, while Shigella and Klebsiella are generally nonmotile. Exceptions mean confirmatory testing is necessary."
+  },
+  {
+   "q": "A worksheet gives only H2S positivity and labels Salmonella. What is missing? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Additional differentiating and confirmatory evidence. Other organisms, including Proteus, may share H2S production.\n\nCompare multiple validated reactions against reliable identification systems. For example lactose-positive, indole-positive, oxidase-negative rods support one branch; urease or H2S data alter the differential. Do not guess species from one reaction."
+  },
+  {
+   "q": "A QC strain falls outside the accepted range on a teaching susceptibility report. What is appropriate? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Investigate run validity before reporting. Results cannot be trusted if the test's performance controls fail.\n\nSusceptibility testing requires validated methods, controls and current breakpoints. The presence of resistance markers or phenotypes does not itself identify an organism, and no therapy should be chosen from a classroom table."
+  }
+ ],
+ "videos": [],
+ "mcqs": [
+  {
+   "q": "Which initial microscopy category describes pink bacilli in a valid Gram stain?",
+   "o": [
+    "Gram-negative rods",
+    "Citrate and urease",
+    "Lactose reaction",
+    "Oxidase differentiation"
+   ],
+   "a": 0,
+   "w": "Many Enterobacterales are Gram-negative rods. Their cell envelope includes an outer membrane, and morphology is nonspecific. The practical task proceeds from broad grouping to compatible biochemical and validated identification data."
+  },
+  {
+   "q": "An approved image shows pink rods. What can be reported directly?",
+   "o": [
+    "Investigate run validity before reporting",
+    "K/A, gas negative",
+    "Gram-negative bacilli",
+    "Enterobacterales-like enteric branch"
+   ],
+   "a": 2,
+   "w": "Staining and shape provide a preliminary category, not species identity."
+  },
+  {
+   "q": "Consider this practical scenario: An approved image shows pink rods. What can be reported directly? The proposed interpretation is “Gram-negative bacilli”. Which explanation best supports it?",
+   "o": [
+    "This pattern supports but does not establish Shigella identification.",
+    "Staining and shape provide a preliminary category, not species identity.",
+    "Urease is a useful component of the classical Proteus profile, not standalone proof.",
+    "Compatible biochemical grouping is narrower than morphology but still not species-level."
+   ],
+   "a": 1,
+   "w": "Staining and shape provide a preliminary category, not species identity. Many Enterobacterales are Gram-negative rods. Their cell envelope includes an outer membrane, and morphology is nonspecific. The practical task proceeds from broad grouping to compatible biochemical and validated identification data."
+  },
+  {
+   "q": "Which test is commonly negative among conventional Enterobacteriaceae identification profiles?",
+   "o": [
+    "Oxidase differentiation",
+    "Species pattern integration",
+    "Lactose reaction",
+    "Indole test"
+   ],
+   "a": 0,
+   "w": "Enterobacteriaceae are typically oxidase negative; oxidase-positive Gram-negative rods may direct attention elsewhere. Exceptions, sampling artifacts and quality failures require consideration. Use provided records rather than independently testing unknown pathogens."
+  },
+  {
+   "q": "A teaching Gram-negative rod is oxidase negative and has an enteric profile. What broad branch is suggested?",
+   "o": [
+    "Enterobacterales-like enteric branch",
+    "Investigate run validity before reporting",
+    "H2S production with acid butt",
+    "Lactose-fermenting enteric profile"
+   ],
+   "a": 0,
+   "w": "Compatible biochemical grouping is narrower than morphology but still not species-level."
+  },
+  {
+   "q": "Consider this practical scenario: A teaching Gram-negative rod is oxidase negative and has an enteric profile. What broad branch is suggested? The proposed interpretation is “Enterobacterales-like enteric branch”. Which explanation best supports it?",
+   "o": [
+    "This pattern supports but does not establish Shigella identification.",
+    "Staining and shape provide a preliminary category, not species identity.",
+    "The combined classic pattern is compatible with E. coli but not uniquely definitive.",
+    "Compatible biochemical grouping is narrower than morphology but still not species-level."
+   ],
+   "a": 3,
+   "w": "Compatible biochemical grouping is narrower than morphology but still not species-level. Enterobacteriaceae are typically oxidase negative; oxidase-positive Gram-negative rods may direct attention elsewhere. Exceptions, sampling artifacts and quality failures require consideration. Use provided records rather than independently testing unknown pathogens."
+  },
+  {
+   "q": "Which differential characteristic separates typical lactose-fermenting from non-lactose-fermenting enteric profiles?",
+   "o": [
+    "Gram-negative rods",
+    "Citrate and urease",
+    "Lactose reaction",
+    "Oxidase differentiation"
+   ],
+   "a": 2,
+   "w": "Lactose metabolism on appropriate differential media yields acid-associated color changes. E. coli and Klebsiella commonly ferment lactose; Salmonella, Shigella and Proteus typically do not, with exceptions. Use recorded images and validated interpretation."
+  },
+  {
+   "q": "A simulated enteric result shows a strong lactose-positive reaction. Which conclusion is justified?",
+   "o": [
+    "Additional differentiating and confirmatory evidence",
+    "Lactose-fermenting enteric profile",
+    "Gram-negative bacilli",
+    "Enterobacterales-like enteric branch"
+   ],
+   "a": 1,
+   "w": "The response is shared by multiple genera, so additional tests are necessary."
+  },
+  {
+   "q": "Consider this practical scenario: A simulated enteric result shows a strong lactose-positive reaction. Which conclusion is justified? The proposed interpretation is “Lactose-fermenting enteric profile”. Which explanation best supports it?",
+   "o": [
+    "The response is shared by multiple genera, so additional tests are necessary.",
+    "Urease is a useful component of the classical Proteus profile, not standalone proof.",
+    "The combined classic pattern is compatible with E. coli but not uniquely definitive.",
+    "The notation records the slant and butt responses separately."
+   ],
+   "a": 0,
+   "w": "The response is shared by multiple genera, so additional tests are necessary. Lactose metabolism on appropriate differential media yields acid-associated color changes. E. coli and Klebsiella commonly ferment lactose; Salmonella, Shigella and Proteus typically do not, with exceptions. Use recorded images and validated interpretation."
+  },
+  {
+   "q": "Which test detects a product of tryptophan metabolism?",
+   "o": [
+    "Indole test",
+    "Lactose reaction",
+    "Antimicrobial susceptibility testing",
+    "Motility pattern"
+   ],
+   "a": 0,
+   "w": "Indole production reflects tryptophanase-associated breakdown in certain organisms. E. coli is commonly indole positive, but other enteric organisms may share this trait. Combine with other reactions and approved identification."
+  },
+  {
+   "q": "A lactose-fermenting isolate in a teaching panel is indole positive. Which species is suggested but not proven?",
+   "o": [
+    "Escherichia coli",
+    "Lactose-fermenting enteric profile",
+    "Gram-negative bacilli",
+    "Shigella"
+   ],
+   "a": 0,
+   "w": "The combined classic pattern is compatible with E. coli but not uniquely definitive."
+  },
+  {
+   "q": "Consider this practical scenario: A lactose-fermenting isolate in a teaching panel is indole positive. Which species is suggested but not proven? The proposed interpretation is “Escherichia coli”. Which explanation best supports it?",
+   "o": [
+    "The combined classic pattern is compatible with E. coli but not uniquely definitive.",
+    "This pattern supports but does not establish Shigella identification.",
+    "Urease is a useful component of the classical Proteus profile, not standalone proof.",
+    "Compatible biochemical grouping is narrower than morphology but still not species-level."
+   ],
+   "a": 0,
+   "w": "The combined classic pattern is compatible with E. coli but not uniquely definitive. Indole production reflects tryptophanase-associated breakdown in certain organisms. E. coli is commonly indole positive, but other enteric organisms may share this trait. Combine with other reactions and approved identification."
+  },
+  {
+   "q": "Which reactions assess an organism's ability to use citrate or hydrolyze urea respectively?",
+   "o": [
+    "Indole test",
+    "Lactose reaction",
+    "Citrate and urease",
+    "Gram-negative rods"
+   ],
+   "a": 2,
+   "w": "Citrate utilization and urease activity differentiate enteric species when interpreted under the proper method. Proteus often exhibits strong urease activity; Klebsiella species can also show urease positivity. No single reaction identifies all strains."
+  },
+  {
+   "q": "A panel shows marked urease positivity in a non-lactose-fermenting enteric rod. Which genus becomes plausible?",
+   "o": [
+    "Lactose-fermenting enteric profile",
+    "Escherichia coli",
+    "H2S production with acid butt",
+    "Proteus"
+   ],
+   "a": 3,
+   "w": "Urease is a useful component of the classical Proteus profile, not standalone proof."
+  },
+  {
+   "q": "Consider this practical scenario: A panel shows marked urease positivity in a non-lactose-fermenting enteric rod. Which genus becomes plausible? The proposed interpretation is “Proteus”. Which explanation best supports it?",
+   "o": [
+    "The combined classic pattern is compatible with E. coli but not uniquely definitive.",
+    "Staining and shape provide a preliminary category, not species identity.",
+    "Urease is a useful component of the classical Proteus profile, not standalone proof.",
+    "The response is shared by multiple genera, so additional tests are necessary."
+   ],
+   "a": 2,
+   "w": "Urease is a useful component of the classical Proteus profile, not standalone proof. Citrate utilization and urease activity differentiate enteric species when interpreted under the proper method. Proteus often exhibits strong urease activity; Klebsiella species can also show urease positivity. No single reaction identifies all strains."
+  },
+  {
+   "q": "Which test pattern describes glucose-only fermentation with an alkaline slant and acid butt?",
+   "o": [
+    "K/A (alkaline slant, acid butt)",
+    "Lactose reaction",
+    "Motility pattern",
+    "Indole test"
+   ],
+   "a": 0,
+   "w": "Triple sugar iron differential interpretation reflects fermentation of the sugars and other reactions involving gas or hydrogen sulfide. A K/A result conventionally means glucose-only fermentation; A/A suggests fermentation of glucose plus lactose and/or sucrose. Interpret pre-recorded validated panels."
+  },
+  {
+   "q": "A supplied TSI pattern is alkaline slant, acid butt, no gas. How is it written?",
+   "o": [
+    "Shigella",
+    "K/A, gas negative",
+    "Gram-negative bacilli",
+    "Lactose-fermenting enteric profile"
+   ],
+   "a": 1,
+   "w": "The notation records the slant and butt responses separately."
+  },
+  {
+   "q": "Consider this practical scenario: A supplied TSI pattern is alkaline slant, acid butt, no gas. How is it written? The proposed interpretation is “K/A, gas negative”. Which explanation best supports it?",
+   "o": [
+    "The precipitate forms in the reaction environment; blackening may obscure yellow color.",
+    "The combined classic pattern is compatible with E. coli but not uniquely definitive.",
+    "Urease is a useful component of the classical Proteus profile, not standalone proof.",
+    "The notation records the slant and butt responses separately."
+   ],
+   "a": 3,
+   "w": "The notation records the slant and butt responses separately. Triple sugar iron differential interpretation reflects fermentation of the sugars and other reactions involving gas or hydrogen sulfide. A K/A result conventionally means glucose-only fermentation; A/A suggests fermentation of glucose plus lactose and/or sucrose. Interpret pre-recorded validated panels."
+  },
+  {
+   "q": "Which observation in a suitable differential system indicates a sulfur-containing precipitate?",
+   "o": [
+    "Species pattern integration",
+    "Citrate and urease",
+    "K/A (alkaline slant, acid butt)",
+    "Black precipitate in an appropriate H₂S indicator system"
+   ],
+   "a": 3,
+   "w": "Some enteric organisms produce hydrogen sulfide, producing dark precipitate in suitable indicators. Salmonella and Proteus commonly show positive reactions in certain systems, with exceptions. Blackening can obscure an underlying acid butt."
+  },
+  {
+   "q": "A supplied TSI photo has a blackened butt. What should be considered?",
+   "o": [
+    "Proteus",
+    "Investigate run validity before reporting",
+    "Additional differentiating and confirmatory evidence",
+    "H2S production with acid butt"
+   ],
+   "a": 3,
+   "w": "The precipitate forms in the reaction environment; blackening may obscure yellow color."
+  },
+  {
+   "q": "Consider this practical scenario: A supplied TSI photo has a blackened butt. What should be considered? The proposed interpretation is “H2S production with acid butt”. Which explanation best supports it?",
+   "o": [
+    "The precipitate forms in the reaction environment; blackening may obscure yellow color.",
+    "Other organisms, including Proteus, may share H2S production.",
+    "The notation records the slant and butt responses separately.",
+    "Results cannot be trusted if the test's performance controls fail."
+   ],
+   "a": 0,
+   "w": "The precipitate forms in the reaction environment; blackening may obscure yellow color. Some enteric organisms produce hydrogen sulfide, producing dark precipitate in suitable indicators. Salmonella and Proteus commonly show positive reactions in certain systems, with exceptions. Blackening can obscure an underlying acid butt."
+  },
+  {
+   "q": "Which phenotypic attribute distinguishes many motile enteric rods from typically nonmotile Shigella or Klebsiella?",
+   "o": [
+    "Antimicrobial susceptibility testing",
+    "Species pattern integration",
+    "Indole test",
+    "Motility pattern"
+   ],
+   "a": 3,
+   "w": "Motility reflects functional movement and depends on the trait and testing conditions. Most E. coli and Salmonella are motile, while Shigella and Klebsiella are generally nonmotile. Exceptions mean confirmatory testing is necessary."
+  },
+  {
+   "q": "A teaching enteric profile is nonmotile and non-lactose fermenting. Which genus could fit?",
+   "o": [
+    "Shigella",
+    "Escherichia coli",
+    "Gram-negative bacilli",
+    "H2S production with acid butt"
+   ],
+   "a": 0,
+   "w": "This pattern supports but does not establish Shigella identification."
+  },
+  {
+   "q": "Consider this practical scenario: A teaching enteric profile is nonmotile and non-lactose fermenting. Which genus could fit? The proposed interpretation is “Shigella”. Which explanation best supports it?",
+   "o": [
+    "Staining and shape provide a preliminary category, not species identity.",
+    "The combined classic pattern is compatible with E. coli but not uniquely definitive.",
+    "This pattern supports but does not establish Shigella identification.",
+    "Compatible biochemical grouping is narrower than morphology but still not species-level."
+   ],
+   "a": 2,
+   "w": "This pattern supports but does not establish Shigella identification. Motility reflects functional movement and depends on the trait and testing conditions. Most E. coli and Salmonella are motile, while Shigella and Klebsiella are generally nonmotile. Exceptions mean confirmatory testing is necessary."
+  },
+  {
+   "q": "Which approach combines several biochemical results into a coherent differential?",
+   "o": [
+    "Motility pattern",
+    "Oxidase differentiation",
+    "Lactose reaction",
+    "Species pattern integration"
+   ],
+   "a": 3,
+   "w": "Compare multiple validated reactions against reliable identification systems. For example lactose-positive, indole-positive, oxidase-negative rods support one branch; urease or H2S data alter the differential. Do not guess species from one reaction."
+  },
+  {
+   "q": "A worksheet gives only H2S positivity and labels Salmonella. What is missing?",
+   "o": [
+    "H2S production with acid butt",
+    "Additional differentiating and confirmatory evidence",
+    "Lactose-fermenting enteric profile",
+    "Investigate run validity before reporting"
+   ],
+   "a": 1,
+   "w": "Other organisms, including Proteus, may share H2S production."
+  },
+  {
+   "q": "Consider this practical scenario: A worksheet gives only H2S positivity and labels Salmonella. What is missing? The proposed interpretation is “Additional differentiating and confirmatory evidence”. Which explanation best supports it?",
+   "o": [
+    "Urease is a useful component of the classical Proteus profile, not standalone proof.",
+    "The precipitate forms in the reaction environment; blackening may obscure yellow color.",
+    "Other organisms, including Proteus, may share H2S production.",
+    "The response is shared by multiple genera, so additional tests are necessary."
+   ],
+   "a": 2,
+   "w": "Other organisms, including Proteus, may share H2S production. Compare multiple validated reactions against reliable identification systems. For example lactose-positive, indole-positive, oxidase-negative rods support one branch; urease or H2S data alter the differential. Do not guess species from one reaction."
+  },
+  {
+   "q": "Which separate testing domain assesses antimicrobial response after appropriate identification?",
+   "o": [
+    "Antimicrobial susceptibility testing",
+    "Motility pattern",
+    "Indole test",
+    "Species pattern integration"
+   ],
+   "a": 0,
+   "w": "Susceptibility testing requires validated methods, controls and current breakpoints. The presence of resistance markers or phenotypes does not itself identify an organism, and no therapy should be chosen from a classroom table."
+  },
+  {
+   "q": "A QC strain falls outside the accepted range on a teaching susceptibility report. What is appropriate?",
+   "o": [
+    "Gram-negative bacilli",
+    "Additional differentiating and confirmatory evidence",
+    "Investigate run validity before reporting",
+    "H2S production with acid butt"
+   ],
+   "a": 2,
+   "w": "Results cannot be trusted if the test's performance controls fail."
+  },
+  {
+   "q": "Consider this practical scenario: A QC strain falls outside the accepted range on a teaching susceptibility report. What is appropriate? The proposed interpretation is “Investigate run validity before reporting”. Which explanation best supports it?",
+   "o": [
+    "The precipitate forms in the reaction environment; blackening may obscure yellow color.",
+    "Results cannot be trusted if the test's performance controls fail.",
+    "The notation records the slant and butt responses separately.",
+    "Urease is a useful component of the classical Proteus profile, not standalone proof."
+   ],
+   "a": 1,
+   "w": "Results cannot be trusted if the test's performance controls fail. Susceptibility testing requires validated methods, controls and current breakpoints. The presence of resistance markers or phenotypes does not itself identify an organism, and no therapy should be chosen from a classroom table."
+  }
+ ]
+};
+
+const T_L200_MICP_9 = {
+ "courseId": "micp",
+ "topicIndex": 9,
+ "title": "Pseudomonas Species — Practical Approach",
+ "minutes": 35,
+ "note": [
+  {
+   "q": "Which broad category describes many Pseudomonas identification profiles?",
+   "body": "Pseudomonas species are Gram-negative rods with oxidative respiratory metabolism rather than typical enteric carbohydrate fermentation. A nonfermenting profile includes other genera, so an initial result is not definitive. Use supplied teaching records.\n\nMy Socratic question: A simulated Gram-negative rod has a nonfermenting profile. What is supported?\n\nThe answer: Nonfermenting Gram-negative rod differential.\n\nCrucial insight: Several organisms share this broad metabolic category."
+  },
+  {
+   "q": "Which test is typically positive in Pseudomonas aeruginosa?",
+   "body": "P. aeruginosa commonly has cytochrome c oxidase activity. Oxidase positivity helps distinguish it from many enteric rods, while other nonfermenters may also be positive. Validate timing and controls in supplied test records.\n\nMy Socratic question: An approved profile is oxidase positive and nonfermenting. Which genus becomes plausible?\n\nThe answer: Pseudomonas.\n\nCrucial insight: The combination fits the genus but does not independently prove it."
+  },
+  {
+   "q": "Which interpretation distinguishes glucose oxidation from glucose fermentation?",
+   "body": "An oxidative organism uses a substrate through respiratory pathways and may show acidity primarily under oxygenated conditions; fermentative metabolism can produce acid without oxygen. Interpret existing comparative reports rather than manipulating live organisms.\n\nMy Socratic question: A pre-recorded comparative result shows acid only in the aerobic condition. What pattern is suggested?\n\nThe answer: Oxidative utilization.\n\nCrucial insight: The given difference supports oxidation rather than anaerobic fermentation."
+  },
+  {
+   "q": "Which pigment is characteristically blue-green in P. aeruginosa?",
+   "body": "Pyocyanin is a blue phenazine pigment often associated with P. aeruginosa; pyoverdine contributes fluorescent yellow-green appearance in some settings. Pigment production varies, and pigments alone are not definitive.\n\nMy Socratic question: A supplied colony image is described as blue-green due to pyocyanin. Which species is suggested?\n\nThe answer: Pseudomonas aeruginosa.\n\nCrucial insight: Pyocyanin is characteristic of this species in a compatible identification profile."
+  },
+  {
+   "q": "Which principle explains why a nonpigmented isolate is not automatically excluded from a species?",
+   "body": "Phenotypic expression varies with strain, physiological state and conditions. A typical characteristic may be absent; identification systems integrate other features. Do not rely only on odor or color.\n\nMy Socratic question: A validated organism identification indicates P. aeruginosa but pigment is absent. What is the conclusion?\n\nThe answer: Pigment absence alone does not exclude the species.\n\nCrucial insight: A variable phenotype can differ while the organism identity is supported by other evidence."
+  },
+  {
+   "q": "Which organized microbial state associates cells with a protective extracellular matrix?",
+   "body": "Biofilms are communities associated with surfaces and matrix components. They change nutrient gradients and physiological activity, contributing to persistence and altered tolerance. Biofilm persistence is not identical to a heritable resistance mechanism.\n\nMy Socratic question: A teaching image shows surface-associated cells embedded in extracellular material. Identify the organization.\n\nThe answer: Biofilm.\n\nCrucial insight: Matrix-associated organization differs from isolated free-swimming cells."
+  },
+  {
+   "q": "Which distinction separates baseline species characteristics from newly obtained or evolved resistance?",
+   "body": "Pseudomonas may display reduced permeability, efflux and other intrinsic mechanisms; acquired changes can further modify susceptibility. A valid susceptibility report is required, with contemporary interpretation standards. Do not select treatment from classroom profiles.\n\nMy Socratic question: Two confirmed isolates show different susceptibility patterns. Why is species identity insufficient?\n\nThe answer: Resistance varies among strains.\n\nCrucial insight: Intrinsic and acquired mechanisms differ and must be evaluated individually."
+  },
+  {
+   "q": "Which comparison distinguishes an oxidase-negative nonfermenting rod from typical oxidase-positive Pseudomonas?",
+   "body": "Acinetobacter and other nonfermenters can overlap in Gram morphology but differ in selected biochemical features. Reliable identification integrates morphology and validated phenotypic or molecular methods.\n\nMy Socratic question: A nonfermenting result is repeatedly oxidase negative with valid controls. How does this affect the differential?\n\nThe answer: Consider other nonfermenting genera.\n\nCrucial insight: The finding is less typical of P. aeruginosa and warrants additional confirmation."
+  },
+  {
+   "q": "Which contextual variable helps distinguish colonization from clinically important isolation?",
+   "body": "Pseudomonas may colonize or cause disease depending on site, host and specimen quality. Recovery from a sample does not alone establish invasive disease. Interpretation requires appropriate clinical and laboratory context.\n\nMy Socratic question: A simulated nonsterile-site isolate is detected without other evidence of infection. What is the limitation?\n\nThe answer: Isolation does not prove disease.\n\nCrucial insight: Colonization and contamination are possible; context and confirmation matter."
+  },
+  {
+   "q": "Which type of evidence is required beyond pigment and oxidase findings for a confident species report?",
+   "body": "A validated species identification system, coherent phenotype, sample traceability and appropriate controls support the report. Resistance interpretation is a distinct task. Atypical patterns must be escalated rather than guessed.\n\nMy Socratic question: A worksheet identifies Pseudomonas from green pigment alone. What improvement is necessary?\n\nThe answer: Use combined validated identification evidence.\n\nCrucial insight: Visible pigment is suggestive but neither universally present nor independently definitive."
+  }
+ ],
+ "theory": [
+  {
+   "q": "A simulated Gram-negative rod has a nonfermenting profile. What is supported? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Nonfermenting Gram-negative rod differential. Several organisms share this broad metabolic category.\n\nPseudomonas species are Gram-negative rods with oxidative respiratory metabolism rather than typical enteric carbohydrate fermentation. A nonfermenting profile includes other genera, so an initial result is not definitive. Use supplied teaching records."
+  },
+  {
+   "q": "An approved profile is oxidase positive and nonfermenting. Which genus becomes plausible? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Pseudomonas. The combination fits the genus but does not independently prove it.\n\nP. aeruginosa commonly has cytochrome c oxidase activity. Oxidase positivity helps distinguish it from many enteric rods, while other nonfermenters may also be positive. Validate timing and controls in supplied test records."
+  },
+  {
+   "q": "A pre-recorded comparative result shows acid only in the aerobic condition. What pattern is suggested? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Oxidative utilization. The given difference supports oxidation rather than anaerobic fermentation.\n\nAn oxidative organism uses a substrate through respiratory pathways and may show acidity primarily under oxygenated conditions; fermentative metabolism can produce acid without oxygen. Interpret existing comparative reports rather than manipulating live organisms."
+  },
+  {
+   "q": "A supplied colony image is described as blue-green due to pyocyanin. Which species is suggested? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Pseudomonas aeruginosa. Pyocyanin is characteristic of this species in a compatible identification profile.\n\nPyocyanin is a blue phenazine pigment often associated with P. aeruginosa; pyoverdine contributes fluorescent yellow-green appearance in some settings. Pigment production varies, and pigments alone are not definitive."
+  },
+  {
+   "q": "A validated organism identification indicates P. aeruginosa but pigment is absent. What is the conclusion? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Pigment absence alone does not exclude the species. A variable phenotype can differ while the organism identity is supported by other evidence.\n\nPhenotypic expression varies with strain, physiological state and conditions. A typical characteristic may be absent; identification systems integrate other features. Do not rely only on odor or color."
+  },
+  {
+   "q": "A teaching image shows surface-associated cells embedded in extracellular material. Identify the organization. Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Biofilm. Matrix-associated organization differs from isolated free-swimming cells.\n\nBiofilms are communities associated with surfaces and matrix components. They change nutrient gradients and physiological activity, contributing to persistence and altered tolerance. Biofilm persistence is not identical to a heritable resistance mechanism."
+  },
+  {
+   "q": "Two confirmed isolates show different susceptibility patterns. Why is species identity insufficient? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Resistance varies among strains. Intrinsic and acquired mechanisms differ and must be evaluated individually.\n\nPseudomonas may display reduced permeability, efflux and other intrinsic mechanisms; acquired changes can further modify susceptibility. A valid susceptibility report is required, with contemporary interpretation standards. Do not select treatment from classroom profiles."
+  },
+  {
+   "q": "A nonfermenting result is repeatedly oxidase negative with valid controls. How does this affect the differential? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Consider other nonfermenting genera. The finding is less typical of P. aeruginosa and warrants additional confirmation.\n\nAcinetobacter and other nonfermenters can overlap in Gram morphology but differ in selected biochemical features. Reliable identification integrates morphology and validated phenotypic or molecular methods."
+  },
+  {
+   "q": "A simulated nonsterile-site isolate is detected without other evidence of infection. What is the limitation? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Isolation does not prove disease. Colonization and contamination are possible; context and confirmation matter.\n\nPseudomonas may colonize or cause disease depending on site, host and specimen quality. Recovery from a sample does not alone establish invasive disease. Interpretation requires appropriate clinical and laboratory context."
+  },
+  {
+   "q": "A worksheet identifies Pseudomonas from green pigment alone. What improvement is necessary? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Use combined validated identification evidence. Visible pigment is suggestive but neither universally present nor independently definitive.\n\nA validated species identification system, coherent phenotype, sample traceability and appropriate controls support the report. Resistance interpretation is a distinct task. Atypical patterns must be escalated rather than guessed."
+  }
+ ],
+ "videos": [],
+ "mcqs": [
+  {
+   "q": "Which broad category describes many Pseudomonas identification profiles?",
+   "o": [
+    "Phenotypic variation",
+    "Oxidative metabolism",
+    "Nonfermenting Gram-negative rods",
+    "Oxidase-negative Acinetobacter vs typical oxidase-positive Pseudomonas"
+   ],
+   "a": 2,
+   "w": "Pseudomonas species are Gram-negative rods with oxidative respiratory metabolism rather than typical enteric carbohydrate fermentation. A nonfermenting profile includes other genera, so an initial result is not definitive. Use supplied teaching records."
+  },
+  {
+   "q": "A simulated Gram-negative rod has a nonfermenting profile. What is supported?",
+   "o": [
+    "Oxidative utilization",
+    "Use combined validated identification evidence",
+    "Consider other nonfermenting genera",
+    "Nonfermenting Gram-negative rod differential"
+   ],
+   "a": 3,
+   "w": "Several organisms share this broad metabolic category."
+  },
+  {
+   "q": "Consider this practical scenario: A simulated Gram-negative rod has a nonfermenting profile. What is supported? The proposed interpretation is “Nonfermenting Gram-negative rod differential”. Which explanation best supports it?",
+   "o": [
+    "The given difference supports oxidation rather than anaerobic fermentation.",
+    "Intrinsic and acquired mechanisms differ and must be evaluated individually.",
+    "Several organisms share this broad metabolic category.",
+    "Pyocyanin is characteristic of this species in a compatible identification profile."
+   ],
+   "a": 2,
+   "w": "Several organisms share this broad metabolic category. Pseudomonas species are Gram-negative rods with oxidative respiratory metabolism rather than typical enteric carbohydrate fermentation. A nonfermenting profile includes other genera, so an initial result is not definitive. Use supplied teaching records."
+  },
+  {
+   "q": "Which test is typically positive in Pseudomonas aeruginosa?",
+   "o": [
+    "Oxidative metabolism",
+    "Oxidase reaction",
+    "Oxidase-negative Acinetobacter vs typical oxidase-positive Pseudomonas",
+    "Phenotypic variation"
+   ],
+   "a": 1,
+   "w": "P. aeruginosa commonly has cytochrome c oxidase activity. Oxidase positivity helps distinguish it from many enteric rods, while other nonfermenters may also be positive. Validate timing and controls in supplied test records."
+  },
+  {
+   "q": "An approved profile is oxidase positive and nonfermenting. Which genus becomes plausible?",
+   "o": [
+    "Pseudomonas aeruginosa",
+    "Resistance varies among strains",
+    "Isolation does not prove disease",
+    "Pseudomonas"
+   ],
+   "a": 3,
+   "w": "The combination fits the genus but does not independently prove it."
+  },
+  {
+   "q": "Consider this practical scenario: An approved profile is oxidase positive and nonfermenting. Which genus becomes plausible? The proposed interpretation is “Pseudomonas”. Which explanation best supports it?",
+   "o": [
+    "The combination fits the genus but does not independently prove it.",
+    "Visible pigment is suggestive but neither universally present nor independently definitive.",
+    "The given difference supports oxidation rather than anaerobic fermentation.",
+    "A variable phenotype can differ while the organism identity is supported by other evidence."
+   ],
+   "a": 0,
+   "w": "The combination fits the genus but does not independently prove it. P. aeruginosa commonly has cytochrome c oxidase activity. Oxidase positivity helps distinguish it from many enteric rods, while other nonfermenters may also be positive. Validate timing and controls in supplied test records."
+  },
+  {
+   "q": "Which interpretation distinguishes glucose oxidation from glucose fermentation?",
+   "o": [
+    "Oxidase-negative Acinetobacter vs typical oxidase-positive Pseudomonas",
+    "Nonfermenting Gram-negative rods",
+    "Oxidative metabolism",
+    "Oxidase reaction"
+   ],
+   "a": 2,
+   "w": "An oxidative organism uses a substrate through respiratory pathways and may show acidity primarily under oxygenated conditions; fermentative metabolism can produce acid without oxygen. Interpret existing comparative reports rather than manipulating live organisms."
+  },
+  {
+   "q": "A pre-recorded comparative result shows acid only in the aerobic condition. What pattern is suggested?",
+   "o": [
+    "Nonfermenting Gram-negative rod differential",
+    "Oxidative utilization",
+    "Resistance varies among strains",
+    "Use combined validated identification evidence"
+   ],
+   "a": 1,
+   "w": "The given difference supports oxidation rather than anaerobic fermentation."
+  },
+  {
+   "q": "Consider this practical scenario: A pre-recorded comparative result shows acid only in the aerobic condition. What pattern is suggested? The proposed interpretation is “Oxidative utilization”. Which explanation best supports it?",
+   "o": [
+    "A variable phenotype can differ while the organism identity is supported by other evidence.",
+    "The given difference supports oxidation rather than anaerobic fermentation.",
+    "The finding is less typical of P. aeruginosa and warrants additional confirmation.",
+    "The combination fits the genus but does not independently prove it."
+   ],
+   "a": 1,
+   "w": "The given difference supports oxidation rather than anaerobic fermentation. An oxidative organism uses a substrate through respiratory pathways and may show acidity primarily under oxygenated conditions; fermentative metabolism can produce acid without oxygen. Interpret existing comparative reports rather than manipulating live organisms."
+  },
+  {
+   "q": "Which pigment is characteristically blue-green in P. aeruginosa?",
+   "o": [
+    "Phenotypic variation",
+    "Pyocyanin",
+    "Oxidase reaction",
+    "Specimen significance"
+   ],
+   "a": 1,
+   "w": "Pyocyanin is a blue phenazine pigment often associated with P. aeruginosa; pyoverdine contributes fluorescent yellow-green appearance in some settings. Pigment production varies, and pigments alone are not definitive."
+  },
+  {
+   "q": "A supplied colony image is described as blue-green due to pyocyanin. Which species is suggested?",
+   "o": [
+    "Pseudomonas",
+    "Pseudomonas aeruginosa",
+    "Resistance varies among strains",
+    "Isolation does not prove disease"
+   ],
+   "a": 1,
+   "w": "Pyocyanin is characteristic of this species in a compatible identification profile."
+  },
+  {
+   "q": "Consider this practical scenario: A supplied colony image is described as blue-green due to pyocyanin. Which species is suggested? The proposed interpretation is “Pseudomonas aeruginosa”. Which explanation best supports it?",
+   "o": [
+    "Several organisms share this broad metabolic category.",
+    "Pyocyanin is characteristic of this species in a compatible identification profile.",
+    "The finding is less typical of P. aeruginosa and warrants additional confirmation.",
+    "A variable phenotype can differ while the organism identity is supported by other evidence."
+   ],
+   "a": 1,
+   "w": "Pyocyanin is characteristic of this species in a compatible identification profile. Pyocyanin is a blue phenazine pigment often associated with P. aeruginosa; pyoverdine contributes fluorescent yellow-green appearance in some settings. Pigment production varies, and pigments alone are not definitive."
+  },
+  {
+   "q": "Which principle explains why a nonpigmented isolate is not automatically excluded from a species?",
+   "o": [
+    "Phenotypic variation",
+    "Specimen significance",
+    "Biofilm phenotype",
+    "Oxidase reaction"
+   ],
+   "a": 0,
+   "w": "Phenotypic expression varies with strain, physiological state and conditions. A typical characteristic may be absent; identification systems integrate other features. Do not rely only on odor or color."
+  },
+  {
+   "q": "A validated organism identification indicates P. aeruginosa but pigment is absent. What is the conclusion?",
+   "o": [
+    "Nonfermenting Gram-negative rod differential",
+    "Isolation does not prove disease",
+    "Pigment absence alone does not exclude the species",
+    "Pseudomonas aeruginosa"
+   ],
+   "a": 2,
+   "w": "A variable phenotype can differ while the organism identity is supported by other evidence."
+  },
+  {
+   "q": "Consider this practical scenario: A validated organism identification indicates P. aeruginosa but pigment is absent. What is the conclusion? The proposed interpretation is “Pigment absence alone does not exclude the species”. Which explanation best supports it?",
+   "o": [
+    "The given difference supports oxidation rather than anaerobic fermentation.",
+    "Pyocyanin is characteristic of this species in a compatible identification profile.",
+    "The finding is less typical of P. aeruginosa and warrants additional confirmation.",
+    "A variable phenotype can differ while the organism identity is supported by other evidence."
+   ],
+   "a": 3,
+   "w": "A variable phenotype can differ while the organism identity is supported by other evidence. Phenotypic expression varies with strain, physiological state and conditions. A typical characteristic may be absent; identification systems integrate other features. Do not rely only on odor or color."
+  },
+  {
+   "q": "Which organized microbial state associates cells with a protective extracellular matrix?",
+   "o": [
+    "Phenotypic variation",
+    "Biofilm phenotype",
+    "Oxidative metabolism",
+    "Oxidase-negative Acinetobacter vs typical oxidase-positive Pseudomonas"
+   ],
+   "a": 1,
+   "w": "Biofilms are communities associated with surfaces and matrix components. They change nutrient gradients and physiological activity, contributing to persistence and altered tolerance. Biofilm persistence is not identical to a heritable resistance mechanism."
+  },
+  {
+   "q": "A teaching image shows surface-associated cells embedded in extracellular material. Identify the organization.",
+   "o": [
+    "Biofilm",
+    "Resistance varies among strains",
+    "Pseudomonas",
+    "Oxidative utilization"
+   ],
+   "a": 0,
+   "w": "Matrix-associated organization differs from isolated free-swimming cells."
+  },
+  {
+   "q": "Consider this practical scenario: A teaching image shows surface-associated cells embedded in extracellular material. Identify the organization. The proposed interpretation is “Biofilm”. Which explanation best supports it?",
+   "o": [
+    "Several organisms share this broad metabolic category.",
+    "A variable phenotype can differ while the organism identity is supported by other evidence.",
+    "Matrix-associated organization differs from isolated free-swimming cells.",
+    "Intrinsic and acquired mechanisms differ and must be evaluated individually."
+   ],
+   "a": 2,
+   "w": "Matrix-associated organization differs from isolated free-swimming cells. Biofilms are communities associated with surfaces and matrix components. They change nutrient gradients and physiological activity, contributing to persistence and altered tolerance. Biofilm persistence is not identical to a heritable resistance mechanism."
+  },
+  {
+   "q": "Which distinction separates baseline species characteristics from newly obtained or evolved resistance?",
+   "o": [
+    "Specimen significance",
+    "Quality and integrated reporting",
+    "Phenotypic variation",
+    "Intrinsic and acquired resistance"
+   ],
+   "a": 3,
+   "w": "Pseudomonas may display reduced permeability, efflux and other intrinsic mechanisms; acquired changes can further modify susceptibility. A valid susceptibility report is required, with contemporary interpretation standards. Do not select treatment from classroom profiles."
+  },
+  {
+   "q": "Two confirmed isolates show different susceptibility patterns. Why is species identity insufficient?",
+   "o": [
+    "Consider other nonfermenting genera",
+    "Pigment absence alone does not exclude the species",
+    "Resistance varies among strains",
+    "Isolation does not prove disease"
+   ],
+   "a": 2,
+   "w": "Intrinsic and acquired mechanisms differ and must be evaluated individually."
+  },
+  {
+   "q": "Consider this practical scenario: Two confirmed isolates show different susceptibility patterns. Why is species identity insufficient? The proposed interpretation is “Resistance varies among strains”. Which explanation best supports it?",
+   "o": [
+    "The finding is less typical of P. aeruginosa and warrants additional confirmation.",
+    "A variable phenotype can differ while the organism identity is supported by other evidence.",
+    "Intrinsic and acquired mechanisms differ and must be evaluated individually.",
+    "Colonization and contamination are possible; context and confirmation matter."
+   ],
+   "a": 2,
+   "w": "Intrinsic and acquired mechanisms differ and must be evaluated individually. Pseudomonas may display reduced permeability, efflux and other intrinsic mechanisms; acquired changes can further modify susceptibility. A valid susceptibility report is required, with contemporary interpretation standards. Do not select treatment from classroom profiles."
+  },
+  {
+   "q": "Which comparison distinguishes an oxidase-negative nonfermenting rod from typical oxidase-positive Pseudomonas?",
+   "o": [
+    "Oxidase-negative Acinetobacter vs typical oxidase-positive Pseudomonas",
+    "Nonfermenting Gram-negative rods",
+    "Oxidase reaction",
+    "Oxidative metabolism"
+   ],
+   "a": 0,
+   "w": "Acinetobacter and other nonfermenters can overlap in Gram morphology but differ in selected biochemical features. Reliable identification integrates morphology and validated phenotypic or molecular methods."
+  },
+  {
+   "q": "A nonfermenting result is repeatedly oxidase negative with valid controls. How does this affect the differential?",
+   "o": [
+    "Consider other nonfermenting genera",
+    "Use combined validated identification evidence",
+    "Nonfermenting Gram-negative rod differential",
+    "Resistance varies among strains"
+   ],
+   "a": 0,
+   "w": "The finding is less typical of P. aeruginosa and warrants additional confirmation."
+  },
+  {
+   "q": "Consider this practical scenario: A nonfermenting result is repeatedly oxidase negative with valid controls. How does this affect the differential? The proposed interpretation is “Consider other nonfermenting genera”. Which explanation best supports it?",
+   "o": [
+    "The given difference supports oxidation rather than anaerobic fermentation.",
+    "Colonization and contamination are possible; context and confirmation matter.",
+    "Pyocyanin is characteristic of this species in a compatible identification profile.",
+    "The finding is less typical of P. aeruginosa and warrants additional confirmation."
+   ],
+   "a": 3,
+   "w": "The finding is less typical of P. aeruginosa and warrants additional confirmation. Acinetobacter and other nonfermenters can overlap in Gram morphology but differ in selected biochemical features. Reliable identification integrates morphology and validated phenotypic or molecular methods."
+  },
+  {
+   "q": "Which contextual variable helps distinguish colonization from clinically important isolation?",
+   "o": [
+    "Phenotypic variation",
+    "Specimen significance",
+    "Intrinsic and acquired resistance",
+    "Nonfermenting Gram-negative rods"
+   ],
+   "a": 1,
+   "w": "Pseudomonas may colonize or cause disease depending on site, host and specimen quality. Recovery from a sample does not alone establish invasive disease. Interpretation requires appropriate clinical and laboratory context."
+  },
+  {
+   "q": "A simulated nonsterile-site isolate is detected without other evidence of infection. What is the limitation?",
+   "o": [
+    "Resistance varies among strains",
+    "Isolation does not prove disease",
+    "Use combined validated identification evidence",
+    "Pigment absence alone does not exclude the species"
+   ],
+   "a": 1,
+   "w": "Colonization and contamination are possible; context and confirmation matter."
+  },
+  {
+   "q": "Consider this practical scenario: A simulated nonsterile-site isolate is detected without other evidence of infection. What is the limitation? The proposed interpretation is “Isolation does not prove disease”. Which explanation best supports it?",
+   "o": [
+    "Several organisms share this broad metabolic category.",
+    "The finding is less typical of P. aeruginosa and warrants additional confirmation.",
+    "Intrinsic and acquired mechanisms differ and must be evaluated individually.",
+    "Colonization and contamination are possible; context and confirmation matter."
+   ],
+   "a": 3,
+   "w": "Colonization and contamination are possible; context and confirmation matter. Pseudomonas may colonize or cause disease depending on site, host and specimen quality. Recovery from a sample does not alone establish invasive disease. Interpretation requires appropriate clinical and laboratory context."
+  },
+  {
+   "q": "Which type of evidence is required beyond pigment and oxidase findings for a confident species report?",
+   "o": [
+    "Quality and integrated reporting",
+    "Oxidase reaction",
+    "Phenotypic variation",
+    "Intrinsic and acquired resistance"
+   ],
+   "a": 0,
+   "w": "A validated species identification system, coherent phenotype, sample traceability and appropriate controls support the report. Resistance interpretation is a distinct task. Atypical patterns must be escalated rather than guessed."
+  },
+  {
+   "q": "A worksheet identifies Pseudomonas from green pigment alone. What improvement is necessary?",
+   "o": [
+    "Oxidative utilization",
+    "Use combined validated identification evidence",
+    "Isolation does not prove disease",
+    "Consider other nonfermenting genera"
+   ],
+   "a": 1,
+   "w": "Visible pigment is suggestive but neither universally present nor independently definitive."
+  },
+  {
+   "q": "Consider this practical scenario: A worksheet identifies Pseudomonas from green pigment alone. What improvement is necessary? The proposed interpretation is “Use combined validated identification evidence”. Which explanation best supports it?",
+   "o": [
+    "The finding is less typical of P. aeruginosa and warrants additional confirmation.",
+    "The combination fits the genus but does not independently prove it.",
+    "A variable phenotype can differ while the organism identity is supported by other evidence.",
+    "Visible pigment is suggestive but neither universally present nor independently definitive."
+   ],
+   "a": 3,
+   "w": "Visible pigment is suggestive but neither universally present nor independently definitive. A validated species identification system, coherent phenotype, sample traceability and appropriate controls support the report. Resistance interpretation is a distinct task. Atypical patterns must be escalated rather than guessed."
+  }
+ ]
+};
+
+const T_L200_MICP_10 = {
+ "courseId": "micp",
+ "topicIndex": 10,
+ "title": "Gram Negative Rods: Parvobacteria — Practical Approach",
+ "minutes": 35,
+ "note": [
+  {
+   "q": "Which broad teaching concept describes microbes needing additional nutrients or special laboratory conditions for reliable detection?",
+   "body": "The course's parvobacteria grouping is a historical teaching umbrella for small or fastidious Gram-negative organisms. Modern classifications differ. Specimen selection, timing and specialized validated methods are often important; use simulated profiles, not live culture.\n\nMy Socratic question: A teaching report describes a small Gram-negative coccobacillus requiring specialized identification. Which broad description fits?\n\nThe answer: Fastidious Gram-negative organism.\n\nCrucial insight: Nutritional requirements and shape narrow the teaching category but not species identity."
+  },
+  {
+   "q": "Which genus includes small pleomorphic Gram-negative coccobacilli with defined growth-factor needs?",
+   "body": "Haemophilus species may show tiny, variably shaped cells and dependence on growth factors. The name reflects their nutrient association. Morphology alone overlaps with other small rods.\n\nMy Socratic question: A prepared image shows tiny pleomorphic Gram-negative coccobacilli and a compatible factor-dependence report. Which genus is suggested?\n\nThe answer: Haemophilus.\n\nCrucial insight: Combining morphology with factor requirements supports the genus."
+  },
+  {
+   "q": "Which pair represents hemin and NAD-related growth requirements in classical Haemophilus differentiation?",
+   "body": "Factor X refers to hemin; factor V refers to NAD or related compounds. Traditional recorded dependence patterns can discriminate species: H. influenzae generally requires both X and V. Modern validated identification is preferred.\n\nMy Socratic question: A supplied H. influenzae-like profile requires both factors. What are they?\n\nThe answer: X and V factors.\n\nCrucial insight: Hemin and NAD-associated requirements characterize the conventional profile."
+  },
+  {
+   "q": "Which Haemophilus species classically needs V factor but not X?",
+   "body": "H. parainfluenzae often requires V without X, contrasting with H. influenzae. Atypical strains and method-specific limitations mean the result should be integrated with confirmed species identification.\n\nMy Socratic question: A teaching panel shows V dependence without X dependence. Which species is suggested?\n\nThe answer: Haemophilus parainfluenzae.\n\nCrucial insight: This conventional factor pattern differs from H. influenzae."
+  },
+  {
+   "q": "Which structural feature differentiates encapsulated strains from unencapsulated variants within some Haemophilus species?",
+   "body": "Capsular polysaccharide can influence virulence and typing. H. influenzae includes encapsulated types and nontypeable strains. Species identification and capsular typing are separate laboratory outputs.\n\nMy Socratic question: A validated species report identifies H. influenzae but omits type. Can type b be assumed?\n\nThe answer: No; capsular typing is separate.\n\nCrucial insight: Not all strains possess the type b capsule."
+  },
+  {
+   "q": "Which genus is classically associated with pertussis and often requires specialized molecular diagnosis?",
+   "body": "Bordetella pertussis is a small Gram-negative coccobacillus. Timing and specimen type affect molecular and other diagnostic methods; documentation and validated controls are essential. Avoid extrapolating generic enteric testing schemes.\n\nMy Socratic question: A simulated pertussis investigation uses a validated organism-specific nucleic-acid assay. What does a detected target establish?\n\nThe answer: Detection of the selected organism-associated target.\n\nCrucial insight: The assay detects nucleic acid, with clinical meaning dependent on validity and context."
+  },
+  {
+   "q": "Which category requires heightened awareness of laboratory exposure risk and authorized referral?",
+   "body": "Brucella species are small Gram-negative coccobacilli of significant occupational laboratory risk. Suspected material should be managed by trained professionals using appropriate risk-assessed pathways; diagnostic reasoning can use inert educational data.\n\nMy Socratic question: A supplied pattern raises suspicion of Brucella. What is the appropriate student action?\n\nThe answer: Notify supervisor and follow specialist referral policy.\n\nCrucial insight: Unapproved manipulations can create exposure risks; classification is not authorization to work with an isolate."
+  },
+  {
+   "q": "Which genus is commonly associated with animal exposure and small Gram-negative coccobacilli?",
+   "body": "Pasteurella species may be associated with animal bites or scratches. Morphology and exposure context suggest a differential, not confirmation; reliable identification and specimen relevance are required.\n\nMy Socratic question: A simulated animal-associated wound report describes compatible coccobacilli. Which genus is a possibility?\n\nThe answer: Pasteurella.\n\nCrucial insight: Exposure and morphology support a differential that requires confirmation."
+  },
+  {
+   "q": "Which measurement detects a host antibody response rather than direct bacterial genetic material?",
+   "body": "Serology assesses antibodies or antigens depending on assay design; NAAT detects nucleic acid. Their usefulness varies with organism, timing and validation. A single result is not interchangeable across diseases.\n\nMy Socratic question: A recorded antibody result is positive but an organism-specific NAAT result is unavailable. What can be inferred?\n\nThe answer: Evidence of an antibody reaction, not direct sequence detection.\n\nCrucial insight: The assays measure different targets and have different interpretive limitations."
+  },
+  {
+   "q": "Which workflow is appropriate for uncertain fastidious bacterial identification?",
+   "body": "Verify specimen identity, clinical context and existing report; interpret morphology and validated factor or molecular results; check controls and seek specialist guidance where needed. The historical teaching category is not a fixed modern taxonomic family.\n\nMy Socratic question: A worksheet identifies all small Gram-negative rods as Haemophilus. What is missing?\n\nThe answer: Group-specific and confirmatory evidence.\n\nCrucial insight: Multiple fastidious and nonfastidious organisms share small-rod morphology."
+  }
+ ],
+ "theory": [
+  {
+   "q": "A teaching report describes a small Gram-negative coccobacillus requiring specialized identification. Which broad description fits? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Fastidious Gram-negative organism. Nutritional requirements and shape narrow the teaching category but not species identity.\n\nThe course's parvobacteria grouping is a historical teaching umbrella for small or fastidious Gram-negative organisms. Modern classifications differ. Specimen selection, timing and specialized validated methods are often important; use simulated profiles, not live culture."
+  },
+  {
+   "q": "A prepared image shows tiny pleomorphic Gram-negative coccobacilli and a compatible factor-dependence report. Which genus is suggested? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Haemophilus. Combining morphology with factor requirements supports the genus.\n\nHaemophilus species may show tiny, variably shaped cells and dependence on growth factors. The name reflects their nutrient association. Morphology alone overlaps with other small rods."
+  },
+  {
+   "q": "A supplied H. influenzae-like profile requires both factors. What are they? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "X and V factors. Hemin and NAD-associated requirements characterize the conventional profile.\n\nFactor X refers to hemin; factor V refers to NAD or related compounds. Traditional recorded dependence patterns can discriminate species: H. influenzae generally requires both X and V. Modern validated identification is preferred."
+  },
+  {
+   "q": "A teaching panel shows V dependence without X dependence. Which species is suggested? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Haemophilus parainfluenzae. This conventional factor pattern differs from H. influenzae.\n\nH. parainfluenzae often requires V without X, contrasting with H. influenzae. Atypical strains and method-specific limitations mean the result should be integrated with confirmed species identification."
+  },
+  {
+   "q": "A validated species report identifies H. influenzae but omits type. Can type b be assumed? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "No; capsular typing is separate. Not all strains possess the type b capsule.\n\nCapsular polysaccharide can influence virulence and typing. H. influenzae includes encapsulated types and nontypeable strains. Species identification and capsular typing are separate laboratory outputs."
+  },
+  {
+   "q": "A simulated pertussis investigation uses a validated organism-specific nucleic-acid assay. What does a detected target establish? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Detection of the selected organism-associated target. The assay detects nucleic acid, with clinical meaning dependent on validity and context.\n\nBordetella pertussis is a small Gram-negative coccobacillus. Timing and specimen type affect molecular and other diagnostic methods; documentation and validated controls are essential. Avoid extrapolating generic enteric testing schemes."
+  },
+  {
+   "q": "A supplied pattern raises suspicion of Brucella. What is the appropriate student action? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Notify supervisor and follow specialist referral policy. Unapproved manipulations can create exposure risks; classification is not authorization to work with an isolate.\n\nBrucella species are small Gram-negative coccobacilli of significant occupational laboratory risk. Suspected material should be managed by trained professionals using appropriate risk-assessed pathways; diagnostic reasoning can use inert educational data."
+  },
+  {
+   "q": "A simulated animal-associated wound report describes compatible coccobacilli. Which genus is a possibility? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Pasteurella. Exposure and morphology support a differential that requires confirmation.\n\nPasteurella species may be associated with animal bites or scratches. Morphology and exposure context suggest a differential, not confirmation; reliable identification and specimen relevance are required."
+  },
+  {
+   "q": "A recorded antibody result is positive but an organism-specific NAAT result is unavailable. What can be inferred? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Evidence of an antibody reaction, not direct sequence detection. The assays measure different targets and have different interpretive limitations.\n\nSerology assesses antibodies or antigens depending on assay design; NAAT detects nucleic acid. Their usefulness varies with organism, timing and validation. A single result is not interchangeable across diseases."
+  },
+  {
+   "q": "A worksheet identifies all small Gram-negative rods as Haemophilus. What is missing? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Group-specific and confirmatory evidence. Multiple fastidious and nonfastidious organisms share small-rod morphology.\n\nVerify specimen identity, clinical context and existing report; interpret morphology and validated factor or molecular results; check controls and seek specialist guidance where needed. The historical teaching category is not a fixed modern taxonomic family."
+  }
+ ],
+ "videos": [],
+ "mcqs": [
+  {
+   "q": "Which broad teaching concept describes microbes needing additional nutrients or special laboratory conditions for reliable detection?",
+   "o": [
+    "Haemophilus parainfluenzae",
+    "Pasteurella",
+    "Fastidious organisms",
+    "Encapsulation"
+   ],
+   "a": 2,
+   "w": "The course's parvobacteria grouping is a historical teaching umbrella for small or fastidious Gram-negative organisms. Modern classifications differ. Specimen selection, timing and specialized validated methods are often important; use simulated profiles, not live culture."
+  },
+  {
+   "q": "A teaching report describes a small Gram-negative coccobacillus requiring specialized identification. Which broad description fits?",
+   "o": [
+    "Fastidious Gram-negative organism",
+    "Detection of the selected organism-associated target",
+    "Haemophilus parainfluenzae",
+    "Pasteurella"
+   ],
+   "a": 0,
+   "w": "Nutritional requirements and shape narrow the teaching category but not species identity."
+  },
+  {
+   "q": "Consider this practical scenario: A teaching report describes a small Gram-negative coccobacillus requiring specialized identification. Which broad description fits? The proposed interpretation is “Fastidious Gram-negative organism”. Which explanation best supports it?",
+   "o": [
+    "Hemin and NAD-associated requirements characterize the conventional profile.",
+    "Nutritional requirements and shape narrow the teaching category but not species identity.",
+    "Combining morphology with factor requirements supports the genus.",
+    "Not all strains possess the type b capsule."
+   ],
+   "a": 1,
+   "w": "Nutritional requirements and shape narrow the teaching category but not species identity. The course's parvobacteria grouping is a historical teaching umbrella for small or fastidious Gram-negative organisms. Modern classifications differ. Specimen selection, timing and specialized validated methods are often important; use simulated profiles, not live culture."
+  },
+  {
+   "q": "Which genus includes small pleomorphic Gram-negative coccobacilli with defined growth-factor needs?",
+   "o": [
+    "Fastidious organisms",
+    "Haemophilus parainfluenzae",
+    "X and V factors",
+    "Haemophilus"
+   ],
+   "a": 3,
+   "w": "Haemophilus species may show tiny, variably shaped cells and dependence on growth factors. The name reflects their nutrient association. Morphology alone overlaps with other small rods."
+  },
+  {
+   "q": "A prepared image shows tiny pleomorphic Gram-negative coccobacilli and a compatible factor-dependence report. Which genus is suggested?",
+   "o": [
+    "X and V factors",
+    "Haemophilus parainfluenzae",
+    "Fastidious Gram-negative organism",
+    "Haemophilus"
+   ],
+   "a": 3,
+   "w": "Combining morphology with factor requirements supports the genus."
+  },
+  {
+   "q": "Consider this practical scenario: A prepared image shows tiny pleomorphic Gram-negative coccobacilli and a compatible factor-dependence report. Which genus is suggested? The proposed interpretation is “Haemophilus”. Which explanation best supports it?",
+   "o": [
+    "Combining morphology with factor requirements supports the genus.",
+    "Nutritional requirements and shape narrow the teaching category but not species identity.",
+    "Hemin and NAD-associated requirements characterize the conventional profile.",
+    "Exposure and morphology support a differential that requires confirmation."
+   ],
+   "a": 0,
+   "w": "Combining morphology with factor requirements supports the genus. Haemophilus species may show tiny, variably shaped cells and dependence on growth factors. The name reflects their nutrient association. Morphology alone overlaps with other small rods."
+  },
+  {
+   "q": "Which pair represents hemin and NAD-related growth requirements in classical Haemophilus differentiation?",
+   "o": [
+    "Integrated practical approach",
+    "Fastidious organisms",
+    "Haemophilus",
+    "X and V factors"
+   ],
+   "a": 3,
+   "w": "Factor X refers to hemin; factor V refers to NAD or related compounds. Traditional recorded dependence patterns can discriminate species: H. influenzae generally requires both X and V. Modern validated identification is preferred."
+  },
+  {
+   "q": "A supplied H. influenzae-like profile requires both factors. What are they?",
+   "o": [
+    "Group-specific and confirmatory evidence",
+    "Haemophilus",
+    "Notify supervisor and follow specialist referral policy",
+    "X and V factors"
+   ],
+   "a": 3,
+   "w": "Hemin and NAD-associated requirements characterize the conventional profile."
+  },
+  {
+   "q": "Consider this practical scenario: A supplied H. influenzae-like profile requires both factors. What are they? The proposed interpretation is “X and V factors”. Which explanation best supports it?",
+   "o": [
+    "Nutritional requirements and shape narrow the teaching category but not species identity.",
+    "The assays measure different targets and have different interpretive limitations.",
+    "Hemin and NAD-associated requirements characterize the conventional profile.",
+    "Combining morphology with factor requirements supports the genus."
+   ],
+   "a": 2,
+   "w": "Hemin and NAD-associated requirements characterize the conventional profile. Factor X refers to hemin; factor V refers to NAD or related compounds. Traditional recorded dependence patterns can discriminate species: H. influenzae generally requires both X and V. Modern validated identification is preferred."
+  },
+  {
+   "q": "Which Haemophilus species classically needs V factor but not X?",
+   "o": [
+    "Haemophilus parainfluenzae",
+    "Fastidious organisms",
+    "X and V factors",
+    "Haemophilus"
+   ],
+   "a": 0,
+   "w": "H. parainfluenzae often requires V without X, contrasting with H. influenzae. Atypical strains and method-specific limitations mean the result should be integrated with confirmed species identification."
+  },
+  {
+   "q": "A teaching panel shows V dependence without X dependence. Which species is suggested?",
+   "o": [
+    "Fastidious Gram-negative organism",
+    "Haemophilus",
+    "No; capsular typing is separate",
+    "Haemophilus parainfluenzae"
+   ],
+   "a": 3,
+   "w": "This conventional factor pattern differs from H. influenzae."
+  },
+  {
+   "q": "Consider this practical scenario: A teaching panel shows V dependence without X dependence. Which species is suggested? The proposed interpretation is “Haemophilus parainfluenzae”. Which explanation best supports it?",
+   "o": [
+    "This conventional factor pattern differs from H. influenzae.",
+    "The assays measure different targets and have different interpretive limitations.",
+    "Combining morphology with factor requirements supports the genus.",
+    "Hemin and NAD-associated requirements characterize the conventional profile."
+   ],
+   "a": 0,
+   "w": "This conventional factor pattern differs from H. influenzae. H. parainfluenzae often requires V without X, contrasting with H. influenzae. Atypical strains and method-specific limitations mean the result should be integrated with confirmed species identification."
+  },
+  {
+   "q": "Which structural feature differentiates encapsulated strains from unencapsulated variants within some Haemophilus species?",
+   "o": [
+    "Encapsulation",
+    "Bordetella",
+    "Fastidious organisms",
+    "Pasteurella"
+   ],
+   "a": 0,
+   "w": "Capsular polysaccharide can influence virulence and typing. H. influenzae includes encapsulated types and nontypeable strains. Species identification and capsular typing are separate laboratory outputs."
+  },
+  {
+   "q": "A validated species report identifies H. influenzae but omits type. Can type b be assumed?",
+   "o": [
+    "No; capsular typing is separate",
+    "Fastidious Gram-negative organism",
+    "X and V factors",
+    "Haemophilus parainfluenzae"
+   ],
+   "a": 0,
+   "w": "Not all strains possess the type b capsule."
+  },
+  {
+   "q": "Consider this practical scenario: A validated species report identifies H. influenzae but omits type. Can type b be assumed? The proposed interpretation is “No; capsular typing is separate”. Which explanation best supports it?",
+   "o": [
+    "Nutritional requirements and shape narrow the teaching category but not species identity.",
+    "Combining morphology with factor requirements supports the genus.",
+    "Hemin and NAD-associated requirements characterize the conventional profile.",
+    "Not all strains possess the type b capsule."
+   ],
+   "a": 3,
+   "w": "Not all strains possess the type b capsule. Capsular polysaccharide can influence virulence and typing. H. influenzae includes encapsulated types and nontypeable strains. Species identification and capsular typing are separate laboratory outputs."
+  },
+  {
+   "q": "Which genus is classically associated with pertussis and often requires specialized molecular diagnosis?",
+   "o": [
+    "Suspected Brucella",
+    "Pasteurella",
+    "Bordetella",
+    "Encapsulation"
+   ],
+   "a": 2,
+   "w": "Bordetella pertussis is a small Gram-negative coccobacillus. Timing and specimen type affect molecular and other diagnostic methods; documentation and validated controls are essential. Avoid extrapolating generic enteric testing schemes."
+  },
+  {
+   "q": "A simulated pertussis investigation uses a validated organism-specific nucleic-acid assay. What does a detected target establish?",
+   "o": [
+    "Notify supervisor and follow specialist referral policy",
+    "Detection of the selected organism-associated target",
+    "Fastidious Gram-negative organism",
+    "Evidence of an antibody reaction, not direct sequence detection"
+   ],
+   "a": 1,
+   "w": "The assay detects nucleic acid, with clinical meaning dependent on validity and context."
+  },
+  {
+   "q": "Consider this practical scenario: A simulated pertussis investigation uses a validated organism-specific nucleic-acid assay. What does a detected target establish? The proposed interpretation is “Detection of the selected organism-associated target”. Which explanation best supports it?",
+   "o": [
+    "Combining morphology with factor requirements supports the genus.",
+    "The assays measure different targets and have different interpretive limitations.",
+    "Nutritional requirements and shape narrow the teaching category but not species identity.",
+    "The assay detects nucleic acid, with clinical meaning dependent on validity and context."
+   ],
+   "a": 3,
+   "w": "The assay detects nucleic acid, with clinical meaning dependent on validity and context. Bordetella pertussis is a small Gram-negative coccobacillus. Timing and specimen type affect molecular and other diagnostic methods; documentation and validated controls are essential. Avoid extrapolating generic enteric testing schemes."
+  },
+  {
+   "q": "Which category requires heightened awareness of laboratory exposure risk and authorized referral?",
+   "o": [
+    "Serology",
+    "Suspected Brucella",
+    "Bordetella",
+    "Pasteurella"
+   ],
+   "a": 1,
+   "w": "Brucella species are small Gram-negative coccobacilli of significant occupational laboratory risk. Suspected material should be managed by trained professionals using appropriate risk-assessed pathways; diagnostic reasoning can use inert educational data."
+  },
+  {
+   "q": "A supplied pattern raises suspicion of Brucella. What is the appropriate student action?",
+   "o": [
+    "Group-specific and confirmatory evidence",
+    "X and V factors",
+    "Notify supervisor and follow specialist referral policy",
+    "No; capsular typing is separate"
+   ],
+   "a": 2,
+   "w": "Unapproved manipulations can create exposure risks; classification is not authorization to work with an isolate."
+  },
+  {
+   "q": "Consider this practical scenario: A supplied pattern raises suspicion of Brucella. What is the appropriate student action? The proposed interpretation is “Notify supervisor and follow specialist referral policy”. Which explanation best supports it?",
+   "o": [
+    "Exposure and morphology support a differential that requires confirmation.",
+    "The assay detects nucleic acid, with clinical meaning dependent on validity and context.",
+    "Not all strains possess the type b capsule.",
+    "Unapproved manipulations can create exposure risks; classification is not authorization to work with an isolate."
+   ],
+   "a": 3,
+   "w": "Unapproved manipulations can create exposure risks; classification is not authorization to work with an isolate. Brucella species are small Gram-negative coccobacilli of significant occupational laboratory risk. Suspected material should be managed by trained professionals using appropriate risk-assessed pathways; diagnostic reasoning can use inert educational data."
+  },
+  {
+   "q": "Which genus is commonly associated with animal exposure and small Gram-negative coccobacilli?",
+   "o": [
+    "Serology",
+    "Pasteurella",
+    "Bordetella",
+    "Suspected Brucella"
+   ],
+   "a": 1,
+   "w": "Pasteurella species may be associated with animal bites or scratches. Morphology and exposure context suggest a differential, not confirmation; reliable identification and specimen relevance are required."
+  },
+  {
+   "q": "A simulated animal-associated wound report describes compatible coccobacilli. Which genus is a possibility?",
+   "o": [
+    "Haemophilus",
+    "Pasteurella",
+    "Fastidious Gram-negative organism",
+    "No; capsular typing is separate"
+   ],
+   "a": 1,
+   "w": "Exposure and morphology support a differential that requires confirmation."
+  },
+  {
+   "q": "Consider this practical scenario: A simulated animal-associated wound report describes compatible coccobacilli. Which genus is a possibility? The proposed interpretation is “Pasteurella”. Which explanation best supports it?",
+   "o": [
+    "The assays measure different targets and have different interpretive limitations.",
+    "Multiple fastidious and nonfastidious organisms share small-rod morphology.",
+    "Combining morphology with factor requirements supports the genus.",
+    "Exposure and morphology support a differential that requires confirmation."
+   ],
+   "a": 3,
+   "w": "Exposure and morphology support a differential that requires confirmation. Pasteurella species may be associated with animal bites or scratches. Morphology and exposure context suggest a differential, not confirmation; reliable identification and specimen relevance are required."
+  },
+  {
+   "q": "Which measurement detects a host antibody response rather than direct bacterial genetic material?",
+   "o": [
+    "Haemophilus",
+    "Suspected Brucella",
+    "Serology",
+    "Pasteurella"
+   ],
+   "a": 2,
+   "w": "Serology assesses antibodies or antigens depending on assay design; NAAT detects nucleic acid. Their usefulness varies with organism, timing and validation. A single result is not interchangeable across diseases."
+  },
+  {
+   "q": "A recorded antibody result is positive but an organism-specific NAAT result is unavailable. What can be inferred?",
+   "o": [
+    "Detection of the selected organism-associated target",
+    "Group-specific and confirmatory evidence",
+    "Evidence of an antibody reaction, not direct sequence detection",
+    "X and V factors"
+   ],
+   "a": 2,
+   "w": "The assays measure different targets and have different interpretive limitations."
+  },
+  {
+   "q": "Consider this practical scenario: A recorded antibody result is positive but an organism-specific NAAT result is unavailable. What can be inferred? The proposed interpretation is “Evidence of an antibody reaction, not direct sequence detection”. Which explanation best supports it?",
+   "o": [
+    "Exposure and morphology support a differential that requires confirmation.",
+    "Hemin and NAD-associated requirements characterize the conventional profile.",
+    "The assay detects nucleic acid, with clinical meaning dependent on validity and context.",
+    "The assays measure different targets and have different interpretive limitations."
+   ],
+   "a": 3,
+   "w": "The assays measure different targets and have different interpretive limitations. Serology assesses antibodies or antigens depending on assay design; NAAT detects nucleic acid. Their usefulness varies with organism, timing and validation. A single result is not interchangeable across diseases."
+  },
+  {
+   "q": "Which workflow is appropriate for uncertain fastidious bacterial identification?",
+   "o": [
+    "Suspected Brucella",
+    "Integrated practical approach",
+    "Haemophilus parainfluenzae",
+    "Pasteurella"
+   ],
+   "a": 1,
+   "w": "Verify specimen identity, clinical context and existing report; interpret morphology and validated factor or molecular results; check controls and seek specialist guidance where needed. The historical teaching category is not a fixed modern taxonomic family."
+  },
+  {
+   "q": "A worksheet identifies all small Gram-negative rods as Haemophilus. What is missing?",
+   "o": [
+    "Evidence of an antibody reaction, not direct sequence detection",
+    "X and V factors",
+    "Group-specific and confirmatory evidence",
+    "Notify supervisor and follow specialist referral policy"
+   ],
+   "a": 2,
+   "w": "Multiple fastidious and nonfastidious organisms share small-rod morphology."
+  },
+  {
+   "q": "Consider this practical scenario: A worksheet identifies all small Gram-negative rods as Haemophilus. What is missing? The proposed interpretation is “Group-specific and confirmatory evidence”. Which explanation best supports it?",
+   "o": [
+    "Multiple fastidious and nonfastidious organisms share small-rod morphology.",
+    "Hemin and NAD-associated requirements characterize the conventional profile.",
+    "The assays measure different targets and have different interpretive limitations.",
+    "Exposure and morphology support a differential that requires confirmation."
+   ],
+   "a": 0,
+   "w": "Multiple fastidious and nonfastidious organisms share small-rod morphology. Verify specimen identity, clinical context and existing report; interpret morphology and validated factor or molecular results; check controls and seek specialist guidance where needed. The historical teaching category is not a fixed modern taxonomic family."
+  }
+ ]
+};
+
+const T_L200_MICP_11 = {
+ "courseId": "micp",
+ "topicIndex": 11,
+ "title": "Mycobacterial Pathogenesis and Diagnosis — Practical Approach",
+ "minutes": 35,
+ "note": [
+  {
+   "q": "Which property of the lipid-rich cell envelope underlies acid-fast staining?",
+   "body": "Mycobacteria possess mycolic-acid-rich cell envelopes that influence retention of specific stains and permeability. Acid-fastness is a staining property, not a complete species identification. Teaching uses approved images and validated reports.\n\nMy Socratic question: An inert teaching micrograph shows red acid-fast rods against contrasting background. What is the broad finding?\n\nThe answer: Acid-fast bacilli.\n\nCrucial insight: The staining reaction supports an acid-fast morphology; species needs additional evidence."
+  },
+  {
+   "q": "Which method demonstrates acid-fast organisms microscopically but cannot establish all species and resistance traits?",
+   "body": "Smear microscopy detects visible acid-fast bacilli in an appropriately prepared specimen. It has limited sensitivity and specificity compared with species-targeted tests; organisms may be nonviable. A negative smear does not exclude tuberculosis.\n\nMy Socratic question: A smear is negative but another validated assay detects M. tuberculosis complex. Is this inherently contradictory?\n\nThe answer: No; methods have different detection limits.\n\nCrucial insight: Smear requires visible organisms, while molecular assays detect selected nucleic-acid targets."
+  },
+  {
+   "q": "Which distinction separates immunologic evidence of exposure/infection from active symptomatic disease?",
+   "body": "Infection and active disease are distinct. Tests reflecting immune sensitization can support TB infection but do not by themselves distinguish active disease from latent infection. Clinical, imaging and microbiologic findings are integrated by trained clinicians.\n\nMy Socratic question: A simulated immune-based TB test is positive without microbiologic or clinical disease evidence. What is the limitation?\n\nThe answer: It does not independently establish active TB.\n\nCrucial insight: Immune sensitization is not direct proof of active replicating disease."
+  },
+  {
+   "q": "Which host response organizes macrophages and lymphocytes around persistent antigenic stimuli?",
+   "body": "Mycobacteria interact with macrophages and can induce cellular immune responses. Granulomatous inflammation helps contain persistent agents but is not unique to TB. Tissue morphology needs clinical and microbiologic correlation.\n\nMy Socratic question: A histology teaching image displays granulomatous inflammation. Does this prove TB?\n\nThe answer: No; granulomas have multiple etiologies.\n\nCrucial insight: A tissue response is not organism-specific; further validated evidence is required."
+  },
+  {
+   "q": "Which approach detects M. tuberculosis complex-associated genetic targets?",
+   "body": "Validated molecular diagnostic assays detect selected nucleic-acid targets, often alongside selected resistance markers. They can provide rapid evidence, but target detection, viability, disease activity and complete susceptibility are different questions.\n\nMy Socratic question: A simulated organism-specific NAAT is positive for M. tuberculosis complex. What does it directly show?\n\nThe answer: Target nucleic acid detected.\n\nCrucial insight: The assay measures a genetic target rather than direct organism viability."
+  },
+  {
+   "q": "Which distinction separates a detected resistance-associated mutation from full susceptibility testing?",
+   "body": "Some validated molecular assays report selected resistance-associated regions. A negative marker result does not exclude resistance mechanisms outside the panel; phenotype and further testing may be needed under national policy.\n\nMy Socratic question: An assay reports no resistance marker in its limited target region. What is not justified?\n\nThe answer: Assuming susceptibility to every drug.\n\nCrucial insight: The assay cannot assess resistance mechanisms beyond its validated targets."
+  },
+  {
+   "q": "Which diagnostic approach can demonstrate recovery of viable organisms in authorized facilities?",
+   "body": "Mycobacterial culture and subsequent identification can provide evidence of viability and support additional susceptibility work. These activities require specialized containment, trained personnel and validated procedures. This lesson interprets reported results only.\n\nMy Socratic question: A specialist report confirms growth and identifies M. tuberculosis complex. What extra property does recovery support?\n\nThe answer: Viable organism recovery under the validated method.\n\nCrucial insight: Culture evidence differs from detection of nucleic acid alone."
+  },
+  {
+   "q": "Which category includes mycobacteria outside the M. tuberculosis complex that may also be acid-fast?",
+   "body": "Nontuberculous mycobacteria are diverse and may occur in the environment or cause disease in appropriate contexts. Acid-fast microscopy does not differentiate them from M. tuberculosis. Clinical criteria and definitive identification matter.\n\nMy Socratic question: An acid-fast smear is positive but the M. tuberculosis-complex target is negative. What is possible?\n\nThe answer: Nontuberculous mycobacteria or another test limitation.\n\nCrucial insight: Acid-fastness is not specific to the tuberculosis complex."
+  },
+  {
+   "q": "Which safety principle governs handling of suspected infectious mycobacterial specimens?",
+   "body": "Mycobacteria, especially suspected TB specimens, present occupational risks. Work must occur only within approved risk-assessed clinical pathways. Verify identity, specimen suitability, transport and controls; this practical uses simulations and authorised results.\n\nMy Socratic question: A student receives an unlabelled potentially infectious TB specimen. What should happen?\n\nThe answer: Escalate and follow specimen rejection and safety policies.\n\nCrucial insight: Unknown identity and infectious risk make improvised processing unacceptable."
+  },
+  {
+   "q": "Which reporting approach integrates smear, molecular and specialist identification results without overclaiming?",
+   "body": "Record the actual assay outcomes, method limitations, controls and any discordance. Clinical assessment is needed for disease and management; trained reference services address complex results. Avoid using a single negative result to rule out disease.\n\nMy Socratic question: A simulated positive smear and negative TB-complex assay do not agree at species level. What is next?\n\nThe answer: Investigate discrepancy through validated pathway.\n\nCrucial insight: Smear detects acid-fast organisms broadly; assay targets and performance differ."
+  }
+ ],
+ "theory": [
+  {
+   "q": "An inert teaching micrograph shows red acid-fast rods against contrasting background. What is the broad finding? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Acid-fast bacilli. The staining reaction supports an acid-fast morphology; species needs additional evidence.\n\nMycobacteria possess mycolic-acid-rich cell envelopes that influence retention of specific stains and permeability. Acid-fastness is a staining property, not a complete species identification. Teaching uses approved images and validated reports."
+  },
+  {
+   "q": "A smear is negative but another validated assay detects M. tuberculosis complex. Is this inherently contradictory? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "No; methods have different detection limits. Smear requires visible organisms, while molecular assays detect selected nucleic-acid targets.\n\nSmear microscopy detects visible acid-fast bacilli in an appropriately prepared specimen. It has limited sensitivity and specificity compared with species-targeted tests; organisms may be nonviable. A negative smear does not exclude tuberculosis."
+  },
+  {
+   "q": "A simulated immune-based TB test is positive without microbiologic or clinical disease evidence. What is the limitation? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "It does not independently establish active TB. Immune sensitization is not direct proof of active replicating disease.\n\nInfection and active disease are distinct. Tests reflecting immune sensitization can support TB infection but do not by themselves distinguish active disease from latent infection. Clinical, imaging and microbiologic findings are integrated by trained clinicians."
+  },
+  {
+   "q": "A histology teaching image displays granulomatous inflammation. Does this prove TB? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "No; granulomas have multiple etiologies. A tissue response is not organism-specific; further validated evidence is required.\n\nMycobacteria interact with macrophages and can induce cellular immune responses. Granulomatous inflammation helps contain persistent agents but is not unique to TB. Tissue morphology needs clinical and microbiologic correlation."
+  },
+  {
+   "q": "A simulated organism-specific NAAT is positive for M. tuberculosis complex. What does it directly show? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Target nucleic acid detected. The assay measures a genetic target rather than direct organism viability.\n\nValidated molecular diagnostic assays detect selected nucleic-acid targets, often alongside selected resistance markers. They can provide rapid evidence, but target detection, viability, disease activity and complete susceptibility are different questions."
+  },
+  {
+   "q": "An assay reports no resistance marker in its limited target region. What is not justified? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Assuming susceptibility to every drug. The assay cannot assess resistance mechanisms beyond its validated targets.\n\nSome validated molecular assays report selected resistance-associated regions. A negative marker result does not exclude resistance mechanisms outside the panel; phenotype and further testing may be needed under national policy."
+  },
+  {
+   "q": "A specialist report confirms growth and identifies M. tuberculosis complex. What extra property does recovery support? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Viable organism recovery under the validated method. Culture evidence differs from detection of nucleic acid alone.\n\nMycobacterial culture and subsequent identification can provide evidence of viability and support additional susceptibility work. These activities require specialized containment, trained personnel and validated procedures. This lesson interprets reported results only."
+  },
+  {
+   "q": "An acid-fast smear is positive but the M. tuberculosis-complex target is negative. What is possible? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Nontuberculous mycobacteria or another test limitation. Acid-fastness is not specific to the tuberculosis complex.\n\nNontuberculous mycobacteria are diverse and may occur in the environment or cause disease in appropriate contexts. Acid-fast microscopy does not differentiate them from M. tuberculosis. Clinical criteria and definitive identification matter."
+  },
+  {
+   "q": "A student receives an unlabelled potentially infectious TB specimen. What should happen? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Escalate and follow specimen rejection and safety policies. Unknown identity and infectious risk make improvised processing unacceptable.\n\nMycobacteria, especially suspected TB specimens, present occupational risks. Work must occur only within approved risk-assessed clinical pathways. Verify identity, specimen suitability, transport and controls; this practical uses simulations and authorised results."
+  },
+  {
+   "q": "A simulated positive smear and negative TB-complex assay do not agree at species level. What is next? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Investigate discrepancy through validated pathway. Smear detects acid-fast organisms broadly; assay targets and performance differ.\n\nRecord the actual assay outcomes, method limitations, controls and any discordance. Clinical assessment is needed for disease and management; trained reference services address complex results. Avoid using a single negative result to rule out disease."
+  }
+ ],
+ "videos": [],
+ "mcqs": [
+  {
+   "q": "Which property of the lipid-rich cell envelope underlies acid-fast staining?",
+   "o": [
+    "Acid-fastness conferred by the mycolic-acid-rich envelope",
+    "Acid-fast smear microscopy",
+    "Integrated report and discordance",
+    "Nontuberculous mycobacteria"
+   ],
+   "a": 0,
+   "w": "Mycobacteria possess mycolic-acid-rich cell envelopes that influence retention of specific stains and permeability. Acid-fastness is a staining property, not a complete species identification. Teaching uses approved images and validated reports."
+  },
+  {
+   "q": "An inert teaching micrograph shows red acid-fast rods against contrasting background. What is the broad finding?",
+   "o": [
+    "No; granulomas have multiple etiologies",
+    "Acid-fast bacilli",
+    "Target nucleic acid detected",
+    "No; methods have different detection limits"
+   ],
+   "a": 1,
+   "w": "The staining reaction supports an acid-fast morphology; species needs additional evidence."
+  },
+  {
+   "q": "Consider this practical scenario: An inert teaching micrograph shows red acid-fast rods against contrasting background. What is the broad finding? The proposed interpretation is “Acid-fast bacilli”. Which explanation best supports it?",
+   "o": [
+    "Smear detects acid-fast organisms broadly; assay targets and performance differ.",
+    "The staining reaction supports an acid-fast morphology; species needs additional evidence.",
+    "A tissue response is not organism-specific; further validated evidence is required.",
+    "Acid-fastness is not specific to the tuberculosis complex."
+   ],
+   "a": 1,
+   "w": "The staining reaction supports an acid-fast morphology; species needs additional evidence. Mycobacteria possess mycolic-acid-rich cell envelopes that influence retention of specific stains and permeability. Acid-fastness is a staining property, not a complete species identification. Teaching uses approved images and validated reports."
+  },
+  {
+   "q": "Which method demonstrates acid-fast organisms microscopically but cannot establish all species and resistance traits?",
+   "o": [
+    "Acid-fastness conferred by the mycolic-acid-rich envelope",
+    "Resistance-marker limitation",
+    "Integrated report and discordance",
+    "Acid-fast smear microscopy"
+   ],
+   "a": 3,
+   "w": "Smear microscopy detects visible acid-fast bacilli in an appropriately prepared specimen. It has limited sensitivity and specificity compared with species-targeted tests; organisms may be nonviable. A negative smear does not exclude tuberculosis."
+  },
+  {
+   "q": "A smear is negative but another validated assay detects M. tuberculosis complex. Is this inherently contradictory?",
+   "o": [
+    "Acid-fast bacilli",
+    "No; methods have different detection limits",
+    "No; granulomas have multiple etiologies",
+    "Escalate and follow specimen rejection and safety policies"
+   ],
+   "a": 1,
+   "w": "Smear requires visible organisms, while molecular assays detect selected nucleic-acid targets."
+  },
+  {
+   "q": "Consider this practical scenario: A smear is negative but another validated assay detects M. tuberculosis complex. Is this inherently contradictory? The proposed interpretation is “No; methods have different detection limits”. Which explanation best supports it?",
+   "o": [
+    "Smear detects acid-fast organisms broadly; assay targets and performance differ.",
+    "Culture evidence differs from detection of nucleic acid alone.",
+    "The assay cannot assess resistance mechanisms beyond its validated targets.",
+    "Smear requires visible organisms, while molecular assays detect selected nucleic-acid targets."
+   ],
+   "a": 3,
+   "w": "Smear requires visible organisms, while molecular assays detect selected nucleic-acid targets. Smear microscopy detects visible acid-fast bacilli in an appropriately prepared specimen. It has limited sensitivity and specificity compared with species-targeted tests; organisms may be nonviable. A negative smear does not exclude tuberculosis."
+  },
+  {
+   "q": "Which distinction separates immunologic evidence of exposure/infection from active symptomatic disease?",
+   "o": [
+    "Integrated report and discordance",
+    "Molecular testing targeting MTBC",
+    "Nontuberculous mycobacteria",
+    "TB infection versus active TB disease"
+   ],
+   "a": 3,
+   "w": "Infection and active disease are distinct. Tests reflecting immune sensitization can support TB infection but do not by themselves distinguish active disease from latent infection. Clinical, imaging and microbiologic findings are integrated by trained clinicians."
+  },
+  {
+   "q": "A simulated immune-based TB test is positive without microbiologic or clinical disease evidence. What is the limitation?",
+   "o": [
+    "No; granulomas have multiple etiologies",
+    "It does not independently establish active TB",
+    "Target nucleic acid detected",
+    "No; methods have different detection limits"
+   ],
+   "a": 1,
+   "w": "Immune sensitization is not direct proof of active replicating disease."
+  },
+  {
+   "q": "Consider this practical scenario: A simulated immune-based TB test is positive without microbiologic or clinical disease evidence. What is the limitation? The proposed interpretation is “It does not independently establish active TB”. Which explanation best supports it?",
+   "o": [
+    "Acid-fastness is not specific to the tuberculosis complex.",
+    "A tissue response is not organism-specific; further validated evidence is required.",
+    "Immune sensitization is not direct proof of active replicating disease.",
+    "Culture evidence differs from detection of nucleic acid alone."
+   ],
+   "a": 2,
+   "w": "Immune sensitization is not direct proof of active replicating disease. Infection and active disease are distinct. Tests reflecting immune sensitization can support TB infection but do not by themselves distinguish active disease from latent infection. Clinical, imaging and microbiologic findings are integrated by trained clinicians."
+  },
+  {
+   "q": "Which host response organizes macrophages and lymphocytes around persistent antigenic stimuli?",
+   "o": [
+    "Nontuberculous mycobacteria",
+    "Granuloma formation",
+    "Molecular testing targeting MTBC",
+    "Resistance-marker limitation"
+   ],
+   "a": 1,
+   "w": "Mycobacteria interact with macrophages and can induce cellular immune responses. Granulomatous inflammation helps contain persistent agents but is not unique to TB. Tissue morphology needs clinical and microbiologic correlation."
+  },
+  {
+   "q": "A histology teaching image displays granulomatous inflammation. Does this prove TB?",
+   "o": [
+    "No; methods have different detection limits",
+    "No; granulomas have multiple etiologies",
+    "Acid-fast bacilli",
+    "Nontuberculous mycobacteria or another test limitation"
+   ],
+   "a": 1,
+   "w": "A tissue response is not organism-specific; further validated evidence is required."
+  },
+  {
+   "q": "Consider this practical scenario: A histology teaching image displays granulomatous inflammation. Does this prove TB? The proposed interpretation is “No; granulomas have multiple etiologies”. Which explanation best supports it?",
+   "o": [
+    "Acid-fastness is not specific to the tuberculosis complex.",
+    "A tissue response is not organism-specific; further validated evidence is required.",
+    "The assay measures a genetic target rather than direct organism viability.",
+    "Immune sensitization is not direct proof of active replicating disease."
+   ],
+   "a": 1,
+   "w": "A tissue response is not organism-specific; further validated evidence is required. Mycobacteria interact with macrophages and can induce cellular immune responses. Granulomatous inflammation helps contain persistent agents but is not unique to TB. Tissue morphology needs clinical and microbiologic correlation."
+  },
+  {
+   "q": "Which approach detects M. tuberculosis complex-associated genetic targets?",
+   "o": [
+    "Molecular testing targeting MTBC",
+    "Risk assessment and authorized containment",
+    "Culture",
+    "Resistance-marker limitation"
+   ],
+   "a": 0,
+   "w": "Validated molecular diagnostic assays detect selected nucleic-acid targets, often alongside selected resistance markers. They can provide rapid evidence, but target detection, viability, disease activity and complete susceptibility are different questions."
+  },
+  {
+   "q": "A simulated organism-specific NAAT is positive for M. tuberculosis complex. What does it directly show?",
+   "o": [
+    "Acid-fast bacilli",
+    "Target nucleic acid detected",
+    "No; granulomas have multiple etiologies",
+    "Viable organism recovery under the validated method"
+   ],
+   "a": 1,
+   "w": "The assay measures a genetic target rather than direct organism viability."
+  },
+  {
+   "q": "Consider this practical scenario: A simulated organism-specific NAAT is positive for M. tuberculosis complex. What does it directly show? The proposed interpretation is “Target nucleic acid detected”. Which explanation best supports it?",
+   "o": [
+    "Immune sensitization is not direct proof of active replicating disease.",
+    "A tissue response is not organism-specific; further validated evidence is required.",
+    "The assay measures a genetic target rather than direct organism viability.",
+    "The assay cannot assess resistance mechanisms beyond its validated targets."
+   ],
+   "a": 2,
+   "w": "The assay measures a genetic target rather than direct organism viability. Validated molecular diagnostic assays detect selected nucleic-acid targets, often alongside selected resistance markers. They can provide rapid evidence, but target detection, viability, disease activity and complete susceptibility are different questions."
+  },
+  {
+   "q": "Which distinction separates a detected resistance-associated mutation from full susceptibility testing?",
+   "o": [
+    "Granuloma formation",
+    "Acid-fast smear microscopy",
+    "Risk assessment and authorized containment",
+    "Resistance-marker limitation"
+   ],
+   "a": 3,
+   "w": "Some validated molecular assays report selected resistance-associated regions. A negative marker result does not exclude resistance mechanisms outside the panel; phenotype and further testing may be needed under national policy."
+  },
+  {
+   "q": "An assay reports no resistance marker in its limited target region. What is not justified?",
+   "o": [
+    "Acid-fast bacilli",
+    "Viable organism recovery under the validated method",
+    "Investigate discrepancy through validated pathway",
+    "Assuming susceptibility to every drug"
+   ],
+   "a": 3,
+   "w": "The assay cannot assess resistance mechanisms beyond its validated targets."
+  },
+  {
+   "q": "Consider this practical scenario: An assay reports no resistance marker in its limited target region. What is not justified? The proposed interpretation is “Assuming susceptibility to every drug”. Which explanation best supports it?",
+   "o": [
+    "The assay measures a genetic target rather than direct organism viability.",
+    "The assay cannot assess resistance mechanisms beyond its validated targets.",
+    "A tissue response is not organism-specific; further validated evidence is required.",
+    "Smear detects acid-fast organisms broadly; assay targets and performance differ."
+   ],
+   "a": 1,
+   "w": "The assay cannot assess resistance mechanisms beyond its validated targets. Some validated molecular assays report selected resistance-associated regions. A negative marker result does not exclude resistance mechanisms outside the panel; phenotype and further testing may be needed under national policy."
+  },
+  {
+   "q": "Which diagnostic approach can demonstrate recovery of viable organisms in authorized facilities?",
+   "o": [
+    "Culture",
+    "Molecular testing targeting MTBC",
+    "Granuloma formation",
+    "Nontuberculous mycobacteria"
+   ],
+   "a": 0,
+   "w": "Mycobacterial culture and subsequent identification can provide evidence of viability and support additional susceptibility work. These activities require specialized containment, trained personnel and validated procedures. This lesson interprets reported results only."
+  },
+  {
+   "q": "A specialist report confirms growth and identifies M. tuberculosis complex. What extra property does recovery support?",
+   "o": [
+    "Assuming susceptibility to every drug",
+    "Investigate discrepancy through validated pathway",
+    "Nontuberculous mycobacteria or another test limitation",
+    "Viable organism recovery under the validated method"
+   ],
+   "a": 3,
+   "w": "Culture evidence differs from detection of nucleic acid alone."
+  },
+  {
+   "q": "Consider this practical scenario: A specialist report confirms growth and identifies M. tuberculosis complex. What extra property does recovery support? The proposed interpretation is “Viable organism recovery under the validated method”. Which explanation best supports it?",
+   "o": [
+    "Smear requires visible organisms, while molecular assays detect selected nucleic-acid targets.",
+    "Immune sensitization is not direct proof of active replicating disease.",
+    "Culture evidence differs from detection of nucleic acid alone.",
+    "The staining reaction supports an acid-fast morphology; species needs additional evidence."
+   ],
+   "a": 2,
+   "w": "Culture evidence differs from detection of nucleic acid alone. Mycobacterial culture and subsequent identification can provide evidence of viability and support additional susceptibility work. These activities require specialized containment, trained personnel and validated procedures. This lesson interprets reported results only."
+  },
+  {
+   "q": "Which category includes mycobacteria outside the M. tuberculosis complex that may also be acid-fast?",
+   "o": [
+    "TB infection versus active TB disease",
+    "Granuloma formation",
+    "Nontuberculous mycobacteria",
+    "Molecular testing targeting MTBC"
+   ],
+   "a": 2,
+   "w": "Nontuberculous mycobacteria are diverse and may occur in the environment or cause disease in appropriate contexts. Acid-fast microscopy does not differentiate them from M. tuberculosis. Clinical criteria and definitive identification matter."
+  },
+  {
+   "q": "An acid-fast smear is positive but the M. tuberculosis-complex target is negative. What is possible?",
+   "o": [
+    "Viable organism recovery under the validated method",
+    "No; methods have different detection limits",
+    "Escalate and follow specimen rejection and safety policies",
+    "Nontuberculous mycobacteria or another test limitation"
+   ],
+   "a": 3,
+   "w": "Acid-fastness is not specific to the tuberculosis complex."
+  },
+  {
+   "q": "Consider this practical scenario: An acid-fast smear is positive but the M. tuberculosis-complex target is negative. What is possible? The proposed interpretation is “Nontuberculous mycobacteria or another test limitation”. Which explanation best supports it?",
+   "o": [
+    "The staining reaction supports an acid-fast morphology; species needs additional evidence.",
+    "Acid-fastness is not specific to the tuberculosis complex.",
+    "Immune sensitization is not direct proof of active replicating disease.",
+    "A tissue response is not organism-specific; further validated evidence is required."
+   ],
+   "a": 1,
+   "w": "Acid-fastness is not specific to the tuberculosis complex. Nontuberculous mycobacteria are diverse and may occur in the environment or cause disease in appropriate contexts. Acid-fast microscopy does not differentiate them from M. tuberculosis. Clinical criteria and definitive identification matter."
+  },
+  {
+   "q": "Which safety principle governs handling of suspected infectious mycobacterial specimens?",
+   "o": [
+    "Integrated report and discordance",
+    "Acid-fast smear microscopy",
+    "Granuloma formation",
+    "Risk assessment and authorized containment"
+   ],
+   "a": 3,
+   "w": "Mycobacteria, especially suspected TB specimens, present occupational risks. Work must occur only within approved risk-assessed clinical pathways. Verify identity, specimen suitability, transport and controls; this practical uses simulations and authorised results."
+  },
+  {
+   "q": "A student receives an unlabelled potentially infectious TB specimen. What should happen?",
+   "o": [
+    "Investigate discrepancy through validated pathway",
+    "No; methods have different detection limits",
+    "Escalate and follow specimen rejection and safety policies",
+    "Viable organism recovery under the validated method"
+   ],
+   "a": 2,
+   "w": "Unknown identity and infectious risk make improvised processing unacceptable."
+  },
+  {
+   "q": "Consider this practical scenario: A student receives an unlabelled potentially infectious TB specimen. What should happen? The proposed interpretation is “Escalate and follow specimen rejection and safety policies”. Which explanation best supports it?",
+   "o": [
+    "Culture evidence differs from detection of nucleic acid alone.",
+    "Immune sensitization is not direct proof of active replicating disease.",
+    "Smear detects acid-fast organisms broadly; assay targets and performance differ.",
+    "Unknown identity and infectious risk make improvised processing unacceptable."
+   ],
+   "a": 3,
+   "w": "Unknown identity and infectious risk make improvised processing unacceptable. Mycobacteria, especially suspected TB specimens, present occupational risks. Work must occur only within approved risk-assessed clinical pathways. Verify identity, specimen suitability, transport and controls; this practical uses simulations and authorised results."
+  },
+  {
+   "q": "Which reporting approach integrates smear, molecular and specialist identification results without overclaiming?",
+   "o": [
+    "Granuloma formation",
+    "Risk assessment and authorized containment",
+    "Nontuberculous mycobacteria",
+    "Integrated report and discordance"
+   ],
+   "a": 3,
+   "w": "Record the actual assay outcomes, method limitations, controls and any discordance. Clinical assessment is needed for disease and management; trained reference services address complex results. Avoid using a single negative result to rule out disease."
+  },
+  {
+   "q": "A simulated positive smear and negative TB-complex assay do not agree at species level. What is next?",
+   "o": [
+    "Assuming susceptibility to every drug",
+    "Investigate discrepancy through validated pathway",
+    "Viable organism recovery under the validated method",
+    "No; methods have different detection limits"
+   ],
+   "a": 1,
+   "w": "Smear detects acid-fast organisms broadly; assay targets and performance differ."
+  },
+  {
+   "q": "Consider this practical scenario: A simulated positive smear and negative TB-complex assay do not agree at species level. What is next? The proposed interpretation is “Investigate discrepancy through validated pathway”. Which explanation best supports it?",
+   "o": [
+    "Smear requires visible organisms, while molecular assays detect selected nucleic-acid targets.",
+    "The assay cannot assess resistance mechanisms beyond its validated targets.",
+    "Smear detects acid-fast organisms broadly; assay targets and performance differ.",
+    "The staining reaction supports an acid-fast morphology; species needs additional evidence."
+   ],
+   "a": 2,
+   "w": "Smear detects acid-fast organisms broadly; assay targets and performance differ. Record the actual assay outcomes, method limitations, controls and any discordance. Clinical assessment is needed for disease and management; trained reference services address complex results. Avoid using a single negative result to rule out disease."
+  }
+ ]
+};
+
+const T_L200_HEMP_7 = {
+ "courseId": "hemp",
+ "topicIndex": 7,
+ "title": "Types of Haematological Stains, Principles of Staining and Staining Techniques — Practical Approach",
+ "minutes": 35,
+ "note": [
+  {
+   "q": "Which technique increases contrast between cellular structures that otherwise appear similar under a light microscope?",
+   "body": "Unstained blood cells have limited contrast. Staining exploits interactions between dyes and cellular components to reveal nuclei, cytoplasm, granules and parasites. A stain is an analytical reagent rather than decoration; its performance affects interpretation.\n\nMy Socratic question: A student examines an unstained film and cannot distinguish nuclear detail. Which improvement is relevant?\n\nThe answer: Use a validated appropriate haematological stain.\n\nCrucial insight: Contrast depends on dye interaction with structures, allowing morphological distinctions."
+  },
+  {
+   "q": "Which Romanowsky component preferentially colors some basic cellular proteins pink to orange?",
+   "body": "Eosin is an acidic anionic dye attracted to positively charged cellular components, including haemoglobin under suitable conditions. It contributes to erythrocyte coloration and eosinophil granule staining. Buffer conditions influence charge interactions.\n\nMy Socratic question: An appropriate blood film shows erythrocytes with a pink cytoplasm. Which dye contributes?\n\nThe answer: Eosin.\n\nCrucial insight: Haemoglobin-rich cytoplasm exhibits affinity for the acidic dye in Romanowsky-type staining."
+  },
+  {
+   "q": "Which dye category interacts preferentially with acidic nucleic acids?",
+   "body": "Basic cationic dyes such as methylene blue and its oxidation products bind negatively charged nuclear material and other acidic structures. This provides contrast with eosin-stained components. Individual staining colors depend on preparation and pH.\n\nMy Socratic question: A cell's nucleus appears blue-purple due to nucleic acid affinity. Which dye class contributes?\n\nThe answer: Basic dyes and azure derivatives.\n\nCrucial insight: Cationic dyes interact with acidic nucleic acid-rich structures."
+  },
+  {
+   "q": "Which staining principle produces characteristic purple chromatin through combined azure and eosin dyes?",
+   "body": "Romanowsky-type stains combine acidic eosin and basic azure dyes to produce differential contrast. Azure B-eosin interactions contribute to characteristic purple hues in chromatin and some granules. Wright, Giemsa and May-Grünwald–Giemsa are examples with distinct validated procedures.\n\nMy Socratic question: A teaching film displays distinct purple nuclei and pink erythrocytes. Which method family is suggested?\n\nThe answer: Romanowsky-type staining.\n\nCrucial insight: Combined acidic and basic dye interactions create the characteristic differential colors."
+  },
+  {
+   "q": "Which preparation principle stabilizes cell morphology before appropriate thin-film staining?",
+   "body": "Fixation helps preserve morphology and bind a thin film to a slide. Method-specific procedures matter: methanol fixation is used for many thin blood films but is not appropriate for malaria thick films, which depend on red-cell lysis. Follow approved SOP.\n\nMy Socratic question: A malaria thick-film teaching preparation is mistakenly methanol-fixed. Why is this inappropriate?\n\nThe answer: It interferes with intended red-cell lysis.\n\nCrucial insight: The thick-film method relies on concentrated parasites after red-cell dehaemoglobinization."
+  },
+  {
+   "q": "Which variable alters dye ionization and cellular staining balance?",
+   "body": "A suitable buffered pH supports reproducible differential colors. Excessively acidic or alkaline conditions may shift the film toward red or blue respectively, depending on method. Evaluate stain, buffer, preparation and controls together.\n\nMy Socratic question: A known control film appears unusually blue and nuclear detail is distorted. What should be investigated?\n\nThe answer: Stain and buffer conditions including pH.\n\nCrucial insight: Dye charge interactions and staining balance change with preparation chemistry."
+  },
+  {
+   "q": "Which approach stains living or unfixed cells to reveal structures such as reticular RNA?",
+   "body": "Supravital stains such as new methylene blue can demonstrate reticulocyte residual RNA. This differs from routine fixed Romanowsky films. The choice depends on the intended analyte and local validated method.\n\nMy Socratic question: A teaching task asks to identify residual reticular RNA in immature erythrocytes. Which approach is appropriate?\n\nThe answer: Supravital reticulocyte staining.\n\nCrucial insight: RNA precipitates in suitable supravital preparations support reticulocyte recognition."
+  },
+  {
+   "q": "Which class of stains demonstrates selected biochemical activities or substances within cells?",
+   "body": "Cytochemical methods such as peroxidase-type reactions can support cell lineage assessment; modern diagnosis integrates morphology, flow cytometry and molecular findings. A single color result is not sufficient for classifying all hematological malignancies.\n\nMy Socratic question: A simulated cytochemical result indicates myeloid-associated peroxidase activity. What does it support?\n\nThe answer: A lineage-associated biochemical finding.\n\nCrucial insight: Enzyme activity provides one evidence stream, not an independent complete diagnosis."
+  },
+  {
+   "q": "Which phenomenon can mimic parasites or granules through noncellular dye deposits?",
+   "body": "Precipitated stain, dust, water artifact and debris may resemble biological structures. Examine distribution, focal plane, morphology and the known control. Do not call a parasite solely because a colored dot is visible.\n\nMy Socratic question: A film contains irregular granules over cells and empty slide areas. What should be considered?\n\nThe answer: Stain precipitate or debris.\n\nCrucial insight: Noncellular deposits may occur outside cells, unlike true intracellular structures."
+  },
+  {
+   "q": "Which practice confirms that a staining run reproduces expected cellular features?",
+   "body": "Review known reference or control films, reagent condition, timing and storage under SOP. Record unexpected colors, artifacts and corrective action. Interpretation requires valid preparation and appropriate morphology training.\n\nMy Socratic question: A control blood film loses normal differential colors. What should happen?\n\nThe answer: Investigate and correct staining before interpretation.\n\nCrucial insight: Control failure means unknown morphology cannot be reliably judged."
+  }
+ ],
+ "theory": [
+  {
+   "q": "A student examines an unstained film and cannot distinguish nuclear detail. Which improvement is relevant? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Use a validated appropriate haematological stain. Contrast depends on dye interaction with structures, allowing morphological distinctions.\n\nUnstained blood cells have limited contrast. Staining exploits interactions between dyes and cellular components to reveal nuclei, cytoplasm, granules and parasites. A stain is an analytical reagent rather than decoration; its performance affects interpretation."
+  },
+  {
+   "q": "An appropriate blood film shows erythrocytes with a pink cytoplasm. Which dye contributes? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Eosin. Haemoglobin-rich cytoplasm exhibits affinity for the acidic dye in Romanowsky-type staining.\n\nEosin is an acidic anionic dye attracted to positively charged cellular components, including haemoglobin under suitable conditions. It contributes to erythrocyte coloration and eosinophil granule staining. Buffer conditions influence charge interactions."
+  },
+  {
+   "q": "A cell's nucleus appears blue-purple due to nucleic acid affinity. Which dye class contributes? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Basic dyes and azure derivatives. Cationic dyes interact with acidic nucleic acid-rich structures.\n\nBasic cationic dyes such as methylene blue and its oxidation products bind negatively charged nuclear material and other acidic structures. This provides contrast with eosin-stained components. Individual staining colors depend on preparation and pH."
+  },
+  {
+   "q": "A teaching film displays distinct purple nuclei and pink erythrocytes. Which method family is suggested? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Romanowsky-type staining. Combined acidic and basic dye interactions create the characteristic differential colors.\n\nRomanowsky-type stains combine acidic eosin and basic azure dyes to produce differential contrast. Azure B-eosin interactions contribute to characteristic purple hues in chromatin and some granules. Wright, Giemsa and May-Grünwald–Giemsa are examples with distinct validated procedures."
+  },
+  {
+   "q": "A malaria thick-film teaching preparation is mistakenly methanol-fixed. Why is this inappropriate? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "It interferes with intended red-cell lysis. The thick-film method relies on concentrated parasites after red-cell dehaemoglobinization.\n\nFixation helps preserve morphology and bind a thin film to a slide. Method-specific procedures matter: methanol fixation is used for many thin blood films but is not appropriate for malaria thick films, which depend on red-cell lysis. Follow approved SOP."
+  },
+  {
+   "q": "A known control film appears unusually blue and nuclear detail is distorted. What should be investigated? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Stain and buffer conditions including pH. Dye charge interactions and staining balance change with preparation chemistry.\n\nA suitable buffered pH supports reproducible differential colors. Excessively acidic or alkaline conditions may shift the film toward red or blue respectively, depending on method. Evaluate stain, buffer, preparation and controls together."
+  },
+  {
+   "q": "A teaching task asks to identify residual reticular RNA in immature erythrocytes. Which approach is appropriate? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Supravital reticulocyte staining. RNA precipitates in suitable supravital preparations support reticulocyte recognition.\n\nSupravital stains such as new methylene blue can demonstrate reticulocyte residual RNA. This differs from routine fixed Romanowsky films. The choice depends on the intended analyte and local validated method."
+  },
+  {
+   "q": "A simulated cytochemical result indicates myeloid-associated peroxidase activity. What does it support? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "A lineage-associated biochemical finding. Enzyme activity provides one evidence stream, not an independent complete diagnosis.\n\nCytochemical methods such as peroxidase-type reactions can support cell lineage assessment; modern diagnosis integrates morphology, flow cytometry and molecular findings. A single color result is not sufficient for classifying all hematological malignancies."
+  },
+  {
+   "q": "A film contains irregular granules over cells and empty slide areas. What should be considered? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Stain precipitate or debris. Noncellular deposits may occur outside cells, unlike true intracellular structures.\n\nPrecipitated stain, dust, water artifact and debris may resemble biological structures. Examine distribution, focal plane, morphology and the known control. Do not call a parasite solely because a colored dot is visible."
+  },
+  {
+   "q": "A control blood film loses normal differential colors. What should happen? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Investigate and correct staining before interpretation. Control failure means unknown morphology cannot be reliably judged.\n\nReview known reference or control films, reagent condition, timing and storage under SOP. Record unexpected colors, artifacts and corrective action. Interpretation requires valid preparation and appropriate morphology training."
+  }
+ ],
+ "videos": [],
+ "mcqs": [
+  {
+   "q": "Which technique increases contrast between cellular structures that otherwise appear similar under a light microscope?",
+   "o": [
+    "Stain precipitate",
+    "Staining",
+    "Staining quality control",
+    "Supravital staining"
+   ],
+   "a": 1,
+   "w": "Unstained blood cells have limited contrast. Staining exploits interactions between dyes and cellular components to reveal nuclei, cytoplasm, granules and parasites. A stain is an analytical reagent rather than decoration; its performance affects interpretation."
+  },
+  {
+   "q": "A student examines an unstained film and cannot distinguish nuclear detail. Which improvement is relevant?",
+   "o": [
+    "A lineage-associated biochemical finding",
+    "Stain precipitate or debris",
+    "Use a validated appropriate haematological stain",
+    "Stain and buffer conditions including pH"
+   ],
+   "a": 2,
+   "w": "Contrast depends on dye interaction with structures, allowing morphological distinctions."
+  },
+  {
+   "q": "Consider this practical scenario: A student examines an unstained film and cannot distinguish nuclear detail. Which improvement is relevant? The proposed interpretation is “Use a validated appropriate haematological stain”. Which explanation best supports it?",
+   "o": [
+    "Combined acidic and basic dye interactions create the characteristic differential colors.",
+    "Contrast depends on dye interaction with structures, allowing morphological distinctions.",
+    "Dye charge interactions and staining balance change with preparation chemistry.",
+    "Cationic dyes interact with acidic nucleic acid-rich structures."
+   ],
+   "a": 1,
+   "w": "Contrast depends on dye interaction with structures, allowing morphological distinctions. Unstained blood cells have limited contrast. Staining exploits interactions between dyes and cellular components to reveal nuclei, cytoplasm, granules and parasites. A stain is an analytical reagent rather than decoration; its performance affects interpretation."
+  },
+  {
+   "q": "Which Romanowsky component preferentially colors some basic cellular proteins pink to orange?",
+   "o": [
+    "Basic dyes such as azure",
+    "Stain precipitate",
+    "Staining",
+    "Eosin (acidic dye)"
+   ],
+   "a": 3,
+   "w": "Eosin is an acidic anionic dye attracted to positively charged cellular components, including haemoglobin under suitable conditions. It contributes to erythrocyte coloration and eosinophil granule staining. Buffer conditions influence charge interactions."
+  },
+  {
+   "q": "An appropriate blood film shows erythrocytes with a pink cytoplasm. Which dye contributes?",
+   "o": [
+    "Stain precipitate or debris",
+    "Romanowsky-type staining",
+    "Basic dyes and azure derivatives",
+    "Eosin"
+   ],
+   "a": 3,
+   "w": "Haemoglobin-rich cytoplasm exhibits affinity for the acidic dye in Romanowsky-type staining."
+  },
+  {
+   "q": "Consider this practical scenario: An appropriate blood film shows erythrocytes with a pink cytoplasm. Which dye contributes? The proposed interpretation is “Eosin”. Which explanation best supports it?",
+   "o": [
+    "Combined acidic and basic dye interactions create the characteristic differential colors.",
+    "Haemoglobin-rich cytoplasm exhibits affinity for the acidic dye in Romanowsky-type staining.",
+    "Cationic dyes interact with acidic nucleic acid-rich structures.",
+    "Dye charge interactions and staining balance change with preparation chemistry."
+   ],
+   "a": 1,
+   "w": "Haemoglobin-rich cytoplasm exhibits affinity for the acidic dye in Romanowsky-type staining. Eosin is an acidic anionic dye attracted to positively charged cellular components, including haemoglobin under suitable conditions. It contributes to erythrocyte coloration and eosinophil granule staining. Buffer conditions influence charge interactions."
+  },
+  {
+   "q": "Which dye category interacts preferentially with acidic nucleic acids?",
+   "o": [
+    "Eosin (acidic dye)",
+    "Basic dyes such as azure",
+    "Fixation and preservation",
+    "Stain precipitate"
+   ],
+   "a": 1,
+   "w": "Basic cationic dyes such as methylene blue and its oxidation products bind negatively charged nuclear material and other acidic structures. This provides contrast with eosin-stained components. Individual staining colors depend on preparation and pH."
+  },
+  {
+   "q": "A cell's nucleus appears blue-purple due to nucleic acid affinity. Which dye class contributes?",
+   "o": [
+    "Stain precipitate or debris",
+    "Investigate and correct staining before interpretation",
+    "Basic dyes and azure derivatives",
+    "Stain and buffer conditions including pH"
+   ],
+   "a": 2,
+   "w": "Cationic dyes interact with acidic nucleic acid-rich structures."
+  },
+  {
+   "q": "Consider this practical scenario: A cell's nucleus appears blue-purple due to nucleic acid affinity. Which dye class contributes? The proposed interpretation is “Basic dyes and azure derivatives”. Which explanation best supports it?",
+   "o": [
+    "Haemoglobin-rich cytoplasm exhibits affinity for the acidic dye in Romanowsky-type staining.",
+    "Contrast depends on dye interaction with structures, allowing morphological distinctions.",
+    "Combined acidic and basic dye interactions create the characteristic differential colors.",
+    "Cationic dyes interact with acidic nucleic acid-rich structures."
+   ],
+   "a": 3,
+   "w": "Cationic dyes interact with acidic nucleic acid-rich structures. Basic cationic dyes such as methylene blue and its oxidation products bind negatively charged nuclear material and other acidic structures. This provides contrast with eosin-stained components. Individual staining colors depend on preparation and pH."
+  },
+  {
+   "q": "Which staining principle produces characteristic purple chromatin through combined azure and eosin dyes?",
+   "o": [
+    "Stain precipitate",
+    "Buffer pH",
+    "Romanowsky effect",
+    "Fixation and preservation"
+   ],
+   "a": 2,
+   "w": "Romanowsky-type stains combine acidic eosin and basic azure dyes to produce differential contrast. Azure B-eosin interactions contribute to characteristic purple hues in chromatin and some granules. Wright, Giemsa and May-Grünwald–Giemsa are examples with distinct validated procedures."
+  },
+  {
+   "q": "A teaching film displays distinct purple nuclei and pink erythrocytes. Which method family is suggested?",
+   "o": [
+    "Supravital reticulocyte staining",
+    "Use a validated appropriate haematological stain",
+    "Investigate and correct staining before interpretation",
+    "Romanowsky-type staining"
+   ],
+   "a": 3,
+   "w": "Combined acidic and basic dye interactions create the characteristic differential colors."
+  },
+  {
+   "q": "Consider this practical scenario: A teaching film displays distinct purple nuclei and pink erythrocytes. Which method family is suggested? The proposed interpretation is “Romanowsky-type staining”. Which explanation best supports it?",
+   "o": [
+    "Combined acidic and basic dye interactions create the characteristic differential colors.",
+    "Haemoglobin-rich cytoplasm exhibits affinity for the acidic dye in Romanowsky-type staining.",
+    "Dye charge interactions and staining balance change with preparation chemistry.",
+    "Cationic dyes interact with acidic nucleic acid-rich structures."
+   ],
+   "a": 0,
+   "w": "Combined acidic and basic dye interactions create the characteristic differential colors. Romanowsky-type stains combine acidic eosin and basic azure dyes to produce differential contrast. Azure B-eosin interactions contribute to characteristic purple hues in chromatin and some granules. Wright, Giemsa and May-Grünwald–Giemsa are examples with distinct validated procedures."
+  },
+  {
+   "q": "Which preparation principle stabilizes cell morphology before appropriate thin-film staining?",
+   "o": [
+    "Basic dyes such as azure",
+    "Supravital staining",
+    "Fixation and preservation",
+    "Stain precipitate"
+   ],
+   "a": 2,
+   "w": "Fixation helps preserve morphology and bind a thin film to a slide. Method-specific procedures matter: methanol fixation is used for many thin blood films but is not appropriate for malaria thick films, which depend on red-cell lysis. Follow approved SOP."
+  },
+  {
+   "q": "A malaria thick-film teaching preparation is mistakenly methanol-fixed. Why is this inappropriate?",
+   "o": [
+    "It interferes with intended red-cell lysis",
+    "A lineage-associated biochemical finding",
+    "Stain precipitate or debris",
+    "Stain and buffer conditions including pH"
+   ],
+   "a": 0,
+   "w": "The thick-film method relies on concentrated parasites after red-cell dehaemoglobinization."
+  },
+  {
+   "q": "Consider this practical scenario: A malaria thick-film teaching preparation is mistakenly methanol-fixed. Why is this inappropriate? The proposed interpretation is “It interferes with intended red-cell lysis”. Which explanation best supports it?",
+   "o": [
+    "Haemoglobin-rich cytoplasm exhibits affinity for the acidic dye in Romanowsky-type staining.",
+    "Combined acidic and basic dye interactions create the characteristic differential colors.",
+    "The thick-film method relies on concentrated parasites after red-cell dehaemoglobinization.",
+    "Contrast depends on dye interaction with structures, allowing morphological distinctions."
+   ],
+   "a": 2,
+   "w": "The thick-film method relies on concentrated parasites after red-cell dehaemoglobinization. Fixation helps preserve morphology and bind a thin film to a slide. Method-specific procedures matter: methanol fixation is used for many thin blood films but is not appropriate for malaria thick films, which depend on red-cell lysis. Follow approved SOP."
+  },
+  {
+   "q": "Which variable alters dye ionization and cellular staining balance?",
+   "o": [
+    "Buffer pH",
+    "Basic dyes such as azure",
+    "Romanowsky effect",
+    "Fixation and preservation"
+   ],
+   "a": 0,
+   "w": "A suitable buffered pH supports reproducible differential colors. Excessively acidic or alkaline conditions may shift the film toward red or blue respectively, depending on method. Evaluate stain, buffer, preparation and controls together."
+  },
+  {
+   "q": "A known control film appears unusually blue and nuclear detail is distorted. What should be investigated?",
+   "o": [
+    "Basic dyes and azure derivatives",
+    "Stain precipitate or debris",
+    "Investigate and correct staining before interpretation",
+    "Stain and buffer conditions including pH"
+   ],
+   "a": 3,
+   "w": "Dye charge interactions and staining balance change with preparation chemistry."
+  },
+  {
+   "q": "Consider this practical scenario: A known control film appears unusually blue and nuclear detail is distorted. What should be investigated? The proposed interpretation is “Stain and buffer conditions including pH”. Which explanation best supports it?",
+   "o": [
+    "Contrast depends on dye interaction with structures, allowing morphological distinctions.",
+    "Cationic dyes interact with acidic nucleic acid-rich structures.",
+    "Dye charge interactions and staining balance change with preparation chemistry.",
+    "Combined acidic and basic dye interactions create the characteristic differential colors."
+   ],
+   "a": 2,
+   "w": "Dye charge interactions and staining balance change with preparation chemistry. A suitable buffered pH supports reproducible differential colors. Excessively acidic or alkaline conditions may shift the film toward red or blue respectively, depending on method. Evaluate stain, buffer, preparation and controls together."
+  },
+  {
+   "q": "Which approach stains living or unfixed cells to reveal structures such as reticular RNA?",
+   "o": [
+    "Cytochemical stains",
+    "Staining",
+    "Staining quality control",
+    "Supravital staining"
+   ],
+   "a": 3,
+   "w": "Supravital stains such as new methylene blue can demonstrate reticulocyte residual RNA. This differs from routine fixed Romanowsky films. The choice depends on the intended analyte and local validated method."
+  },
+  {
+   "q": "A teaching task asks to identify residual reticular RNA in immature erythrocytes. Which approach is appropriate?",
+   "o": [
+    "Investigate and correct staining before interpretation",
+    "Supravital reticulocyte staining",
+    "A lineage-associated biochemical finding",
+    "Romanowsky-type staining"
+   ],
+   "a": 1,
+   "w": "RNA precipitates in suitable supravital preparations support reticulocyte recognition."
+  },
+  {
+   "q": "Consider this practical scenario: A teaching task asks to identify residual reticular RNA in immature erythrocytes. Which approach is appropriate? The proposed interpretation is “Supravital reticulocyte staining”. Which explanation best supports it?",
+   "o": [
+    "Dye charge interactions and staining balance change with preparation chemistry.",
+    "RNA precipitates in suitable supravital preparations support reticulocyte recognition.",
+    "Combined acidic and basic dye interactions create the characteristic differential colors.",
+    "Haemoglobin-rich cytoplasm exhibits affinity for the acidic dye in Romanowsky-type staining."
+   ],
+   "a": 1,
+   "w": "RNA precipitates in suitable supravital preparations support reticulocyte recognition. Supravital stains such as new methylene blue can demonstrate reticulocyte residual RNA. This differs from routine fixed Romanowsky films. The choice depends on the intended analyte and local validated method."
+  },
+  {
+   "q": "Which class of stains demonstrates selected biochemical activities or substances within cells?",
+   "o": [
+    "Cytochemical stains",
+    "Stain precipitate",
+    "Staining",
+    "Supravital staining"
+   ],
+   "a": 0,
+   "w": "Cytochemical methods such as peroxidase-type reactions can support cell lineage assessment; modern diagnosis integrates morphology, flow cytometry and molecular findings. A single color result is not sufficient for classifying all hematological malignancies."
+  },
+  {
+   "q": "A simulated cytochemical result indicates myeloid-associated peroxidase activity. What does it support?",
+   "o": [
+    "Stain and buffer conditions including pH",
+    "Stain precipitate or debris",
+    "Use a validated appropriate haematological stain",
+    "A lineage-associated biochemical finding"
+   ],
+   "a": 3,
+   "w": "Enzyme activity provides one evidence stream, not an independent complete diagnosis."
+  },
+  {
+   "q": "Consider this practical scenario: A simulated cytochemical result indicates myeloid-associated peroxidase activity. What does it support? The proposed interpretation is “A lineage-associated biochemical finding”. Which explanation best supports it?",
+   "o": [
+    "Cationic dyes interact with acidic nucleic acid-rich structures.",
+    "RNA precipitates in suitable supravital preparations support reticulocyte recognition.",
+    "Contrast depends on dye interaction with structures, allowing morphological distinctions.",
+    "Enzyme activity provides one evidence stream, not an independent complete diagnosis."
+   ],
+   "a": 3,
+   "w": "Enzyme activity provides one evidence stream, not an independent complete diagnosis. Cytochemical methods such as peroxidase-type reactions can support cell lineage assessment; modern diagnosis integrates morphology, flow cytometry and molecular findings. A single color result is not sufficient for classifying all hematological malignancies."
+  },
+  {
+   "q": "Which phenomenon can mimic parasites or granules through noncellular dye deposits?",
+   "o": [
+    "Staining",
+    "Eosin (acidic dye)",
+    "Stain precipitate",
+    "Staining quality control"
+   ],
+   "a": 2,
+   "w": "Precipitated stain, dust, water artifact and debris may resemble biological structures. Examine distribution, focal plane, morphology and the known control. Do not call a parasite solely because a colored dot is visible."
+  },
+  {
+   "q": "A film contains irregular granules over cells and empty slide areas. What should be considered?",
+   "o": [
+    "Use a validated appropriate haematological stain",
+    "A lineage-associated biochemical finding",
+    "Stain precipitate or debris",
+    "Stain and buffer conditions including pH"
+   ],
+   "a": 2,
+   "w": "Noncellular deposits may occur outside cells, unlike true intracellular structures."
+  },
+  {
+   "q": "Consider this practical scenario: A film contains irregular granules over cells and empty slide areas. What should be considered? The proposed interpretation is “Stain precipitate or debris”. Which explanation best supports it?",
+   "o": [
+    "Cationic dyes interact with acidic nucleic acid-rich structures.",
+    "Contrast depends on dye interaction with structures, allowing morphological distinctions.",
+    "Enzyme activity provides one evidence stream, not an independent complete diagnosis.",
+    "Noncellular deposits may occur outside cells, unlike true intracellular structures."
+   ],
+   "a": 3,
+   "w": "Noncellular deposits may occur outside cells, unlike true intracellular structures. Precipitated stain, dust, water artifact and debris may resemble biological structures. Examine distribution, focal plane, morphology and the known control. Do not call a parasite solely because a colored dot is visible."
+  },
+  {
+   "q": "Which practice confirms that a staining run reproduces expected cellular features?",
+   "o": [
+    "Staining",
+    "Stain precipitate",
+    "Supravital staining",
+    "Staining quality control"
+   ],
+   "a": 3,
+   "w": "Review known reference or control films, reagent condition, timing and storage under SOP. Record unexpected colors, artifacts and corrective action. Interpretation requires valid preparation and appropriate morphology training."
+  },
+  {
+   "q": "A control blood film loses normal differential colors. What should happen?",
+   "o": [
+    "Basic dyes and azure derivatives",
+    "Romanowsky-type staining",
+    "Investigate and correct staining before interpretation",
+    "Supravital reticulocyte staining"
+   ],
+   "a": 2,
+   "w": "Control failure means unknown morphology cannot be reliably judged."
+  },
+  {
+   "q": "Consider this practical scenario: A control blood film loses normal differential colors. What should happen? The proposed interpretation is “Investigate and correct staining before interpretation”. Which explanation best supports it?",
+   "o": [
+    "RNA precipitates in suitable supravital preparations support reticulocyte recognition.",
+    "Contrast depends on dye interaction with structures, allowing morphological distinctions.",
+    "Noncellular deposits may occur outside cells, unlike true intracellular structures.",
+    "Control failure means unknown morphology cannot be reliably judged."
+   ],
+   "a": 3,
+   "w": "Control failure means unknown morphology cannot be reliably judged. Review known reference or control films, reagent condition, timing and storage under SOP. Record unexpected colors, artifacts and corrective action. Interpretation requires valid preparation and appropriate morphology training."
+  }
+ ]
+};
+
+const T_L200_HEMP_8 = {
+ "courseId": "hemp",
+ "topicIndex": 8,
+ "title": "Blood Smears/Films Preparation & Examination (Thick and Thin Blood Smears) — Practical Approach",
+ "minutes": 35,
+ "note": [
+  {
+   "q": "Which method distributes blood on a slide so individual formed elements can be examined morphologically?",
+   "body": "Microscopy complements automated cell counts by displaying erythrocytes, leukocytes and platelets. Film type and preparation are chosen according to the question. Thin films preserve cell shape; thick malaria films concentrate blood parasites.\n\nMy Socratic question: A practical asks for erythrocyte size and leukocyte morphology. Which preparation is appropriate?\n\nThe answer: Thin peripheral blood film.\n\nCrucial insight: A monolayer enables assessment of individual cell morphology."
+  },
+  {
+   "q": "Which pre-analytical check connects the slide to the correct specimen?",
+   "body": "Verify identifiers, sample suitability and time according to policy. Delays and anticoagulant exposure may change morphology, while clots make cell distributions unrepresentative. Label slides before approved handling.\n\nMy Socratic question: An unlabeled film is mixed with another participant's slide. What is the action?\n\nThe answer: Do not assign results until identity is resolved per policy.\n\nCrucial insight: A visually good slide cannot establish patient or specimen identity."
+  },
+  {
+   "q": "Which region of a well-prepared thin film displays decreasing thickness toward its end?",
+   "body": "A wedge film has a thicker start, progressively thinner body and feathered edge. Smear thickness is influenced by drop size, spreader angle and technique. The target is a smooth film with an interpretable monolayer, under supervision.\n\nMy Socratic question: A supplied film is short and overly thick throughout. What should be evaluated?\n\nThe answer: Spreading variables and film quality.\n\nCrucial insight: Technique affects how cells distribute and whether morphology is interpretable."
+  },
+  {
+   "q": "Which region allows red cells to lie mostly separately with minimal overlap?",
+   "body": "The monolayer near but not at the extreme feathered edge supports cell size, shape and granule assessment. The thick head causes overlapping cells; the extreme edge may distort cells and concentrate larger leukocytes.\n\nMy Socratic question: A student judges red-cell size in a field with heavy overlap. What is better?\n\nThe answer: Examine an appropriate monolayer.\n\nCrucial insight: Cell overlap obscures cell borders and distorts morphology assessment."
+  },
+  {
+   "q": "Which preparation increases the concentration of blood parasites by removing erythrocyte haemoglobin?",
+   "body": "Thick films contain more blood per examined area and permit concentration of parasites after red-cell lysis. Sensitivity is enhanced relative to an equal area of thin film, but intact red-cell relationships are reduced.\n\nMy Socratic question: A teaching case aims to screen for low-density blood parasites. Which film is especially useful?\n\nThe answer: Thick blood film.\n\nCrucial insight: Parasite concentration improves detection, although quality and examination remain essential."
+  },
+  {
+   "q": "Which preparation preserves red-cell morphology to assist parasite species assessment?",
+   "body": "A properly prepared thin malaria film preserves erythrocyte structure and parasite–cell relationships. It complements thick-film screening and can support species identification and percentage parasitemia calculations when appropriate.\n\nMy Socratic question: A thick-film example detects parasites but species is unclear. Which additional preparation is useful?\n\nThe answer: Thin film.\n\nCrucial insight: Intact erythrocyte and parasite morphology provides species-related clues."
+  },
+  {
+   "q": "Which preparation is normally left unfixed for malaria thick-film red-cell lysis?",
+   "body": "Routine thin films are fixed according to the validated stain procedure; malaria thick films rely on removal of erythrocyte haemoglobin and are not methanol-fixed. In combined preparations, the methods must remain distinct.\n\nMy Socratic question: A thin and thick malaria film are both methanol-fixed by mistake. Which is compromised?\n\nThe answer: The thick film.\n\nCrucial insight: Fixation impedes the intended red-cell lysis in thick-film microscopy."
+  },
+  {
+   "q": "Which process estimates the relative proportions of leukocyte types in a representative film area?",
+   "body": "A manual differential counts and classifies cells systematically in a suitable region. Smear distribution affects sampling; larger cells may concentrate near edges. Percentages require absolute WBC information when absolute differential counts are needed.\n\nMy Socratic question: A simulated differential is 60% neutrophils and total WBC 5 ×10⁹/L. Calculate absolute neutrophils.\n\nThe answer: 3 ×10⁹/L.\n\nCrucial insight: 5 × 0.60 = 3 ×10⁹/L."
+  },
+  {
+   "q": "Which quantity expresses the percentage of erythrocytes infected with malaria parasites in a suitable thin-film count?",
+   "body": "Thin-film percentage is infected erythrocytes divided by total erythrocytes counted multiplied by 100. Thick-film density estimation often uses parasite counts relative to leukocytes and measured or assumed WBC concentration, depending on SOP. Record denominator and method.\n\nMy Socratic question: A hypothetical thin-film count identifies 20 infected RBCs among 1000 RBCs. Calculate percentage.\n\nThe answer: 2%.\n\nCrucial insight: 20/1000 × 100 = 2%; count scheme and validity matter."
+  },
+  {
+   "q": "Which reporting practice captures film quality, method and actual morphological observations?",
+   "body": "Document specimen identity, film type, staining validity, examination limitations and actual findings. A negative classroom film is not a universal exclusion of disease; validated diagnostic criteria determine reporting. Potential parasites require qualified confirmation.\n\nMy Socratic question: A poor-quality thick film is reported negative without a quality check. What is the problem?\n\nThe answer: Unreliable exclusion due to inadequate preparation.\n\nCrucial insight: Detection depends on specimen and reading quality, not simply absence in an uninterpretable field."
+  }
+ ],
+ "theory": [
+  {
+   "q": "A practical asks for erythrocyte size and leukocyte morphology. Which preparation is appropriate? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Thin peripheral blood film. A monolayer enables assessment of individual cell morphology.\n\nMicroscopy complements automated cell counts by displaying erythrocytes, leukocytes and platelets. Film type and preparation are chosen according to the question. Thin films preserve cell shape; thick malaria films concentrate blood parasites."
+  },
+  {
+   "q": "An unlabeled film is mixed with another participant's slide. What is the action? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Do not assign results until identity is resolved per policy. A visually good slide cannot establish patient or specimen identity.\n\nVerify identifiers, sample suitability and time according to policy. Delays and anticoagulant exposure may change morphology, while clots make cell distributions unrepresentative. Label slides before approved handling."
+  },
+  {
+   "q": "A supplied film is short and overly thick throughout. What should be evaluated? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Spreading variables and film quality. Technique affects how cells distribute and whether morphology is interpretable.\n\nA wedge film has a thicker start, progressively thinner body and feathered edge. Smear thickness is influenced by drop size, spreader angle and technique. The target is a smooth film with an interpretable monolayer, under supervision."
+  },
+  {
+   "q": "A student judges red-cell size in a field with heavy overlap. What is better? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Examine an appropriate monolayer. Cell overlap obscures cell borders and distorts morphology assessment.\n\nThe monolayer near but not at the extreme feathered edge supports cell size, shape and granule assessment. The thick head causes overlapping cells; the extreme edge may distort cells and concentrate larger leukocytes."
+  },
+  {
+   "q": "A teaching case aims to screen for low-density blood parasites. Which film is especially useful? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Thick blood film. Parasite concentration improves detection, although quality and examination remain essential.\n\nThick films contain more blood per examined area and permit concentration of parasites after red-cell lysis. Sensitivity is enhanced relative to an equal area of thin film, but intact red-cell relationships are reduced."
+  },
+  {
+   "q": "A thick-film example detects parasites but species is unclear. Which additional preparation is useful? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Thin film. Intact erythrocyte and parasite morphology provides species-related clues.\n\nA properly prepared thin malaria film preserves erythrocyte structure and parasite–cell relationships. It complements thick-film screening and can support species identification and percentage parasitemia calculations when appropriate."
+  },
+  {
+   "q": "A thin and thick malaria film are both methanol-fixed by mistake. Which is compromised? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "The thick film. Fixation impedes the intended red-cell lysis in thick-film microscopy.\n\nRoutine thin films are fixed according to the validated stain procedure; malaria thick films rely on removal of erythrocyte haemoglobin and are not methanol-fixed. In combined preparations, the methods must remain distinct."
+  },
+  {
+   "q": "A simulated differential is 60% neutrophils and total WBC 5 ×10⁹/L. Calculate absolute neutrophils. Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "3 ×10⁹/L. 5 × 0.60 = 3 ×10⁹/L.\n\nA manual differential counts and classifies cells systematically in a suitable region. Smear distribution affects sampling; larger cells may concentrate near edges. Percentages require absolute WBC information when absolute differential counts are needed."
+  },
+  {
+   "q": "A hypothetical thin-film count identifies 20 infected RBCs among 1000 RBCs. Calculate percentage. Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "2%. 20/1000 × 100 = 2%; count scheme and validity matter.\n\nThin-film percentage is infected erythrocytes divided by total erythrocytes counted multiplied by 100. Thick-film density estimation often uses parasite counts relative to leukocytes and measured or assumed WBC concentration, depending on SOP. Record denominator and method."
+  },
+  {
+   "q": "A poor-quality thick film is reported negative without a quality check. What is the problem? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Unreliable exclusion due to inadequate preparation. Detection depends on specimen and reading quality, not simply absence in an uninterpretable field.\n\nDocument specimen identity, film type, staining validity, examination limitations and actual findings. A negative classroom film is not a universal exclusion of disease; validated diagnostic criteria determine reporting. Potential parasites require qualified confirmation."
+  }
+ ],
+ "videos": [],
+ "mcqs": [
+  {
+   "q": "Which method distributes blood on a slide so individual formed elements can be examined morphologically?",
+   "o": [
+    "Thin malaria film",
+    "Feathered end of a wedge film",
+    "Peripheral blood film",
+    "Thick malaria film"
+   ],
+   "a": 2,
+   "w": "Microscopy complements automated cell counts by displaying erythrocytes, leukocytes and platelets. Film type and preparation are chosen according to the question. Thin films preserve cell shape; thick malaria films concentrate blood parasites."
+  },
+  {
+   "q": "A practical asks for erythrocyte size and leukocyte morphology. Which preparation is appropriate?",
+   "o": [
+    "Thin film",
+    "Thin peripheral blood film",
+    "The thick film",
+    "Thick blood film"
+   ],
+   "a": 1,
+   "w": "A monolayer enables assessment of individual cell morphology."
+  },
+  {
+   "q": "Consider this practical scenario: A practical asks for erythrocyte size and leukocyte morphology. Which preparation is appropriate? The proposed interpretation is “Thin peripheral blood film”. Which explanation best supports it?",
+   "o": [
+    "A visually good slide cannot establish patient or specimen identity.",
+    "A monolayer enables assessment of individual cell morphology.",
+    "Cell overlap obscures cell borders and distorts morphology assessment.",
+    "Technique affects how cells distribute and whether morphology is interpretable."
+   ],
+   "a": 1,
+   "w": "A monolayer enables assessment of individual cell morphology. Microscopy complements automated cell counts by displaying erythrocytes, leukocytes and platelets. Film type and preparation are chosen according to the question. Thin films preserve cell shape; thick malaria films concentrate blood parasites."
+  },
+  {
+   "q": "Which pre-analytical check connects the slide to the correct specimen?",
+   "o": [
+    "Percentage parasitaemia",
+    "Peripheral blood film",
+    "Specimen identification",
+    "Differential leukocyte count"
+   ],
+   "a": 2,
+   "w": "Verify identifiers, sample suitability and time according to policy. Delays and anticoagulant exposure may change morphology, while clots make cell distributions unrepresentative. Label slides before approved handling."
+  },
+  {
+   "q": "An unlabeled film is mixed with another participant's slide. What is the action?",
+   "o": [
+    "Spreading variables and film quality",
+    "Examine an appropriate monolayer",
+    "Do not assign results until identity is resolved per policy",
+    "Thin peripheral blood film"
+   ],
+   "a": 2,
+   "w": "A visually good slide cannot establish patient or specimen identity."
+  },
+  {
+   "q": "Consider this practical scenario: An unlabeled film is mixed with another participant's slide. What is the action? The proposed interpretation is “Do not assign results until identity is resolved per policy”. Which explanation best supports it?",
+   "o": [
+    "A monolayer enables assessment of individual cell morphology.",
+    "A visually good slide cannot establish patient or specimen identity.",
+    "Intact erythrocyte and parasite morphology provides species-related clues.",
+    "Detection depends on specimen and reading quality, not simply absence in an uninterpretable field."
+   ],
+   "a": 1,
+   "w": "A visually good slide cannot establish patient or specimen identity. Verify identifiers, sample suitability and time according to policy. Delays and anticoagulant exposure may change morphology, while clots make cell distributions unrepresentative. Label slides before approved handling."
+  },
+  {
+   "q": "Which region of a well-prepared thin film displays decreasing thickness toward its end?",
+   "o": [
+    "Peripheral blood film",
+    "Feathered end of a wedge film",
+    "Thick malaria film",
+    "Thin malaria film"
+   ],
+   "a": 1,
+   "w": "A wedge film has a thicker start, progressively thinner body and feathered edge. Smear thickness is influenced by drop size, spreader angle and technique. The target is a smooth film with an interpretable monolayer, under supervision."
+  },
+  {
+   "q": "A supplied film is short and overly thick throughout. What should be evaluated?",
+   "o": [
+    "Thin peripheral blood film",
+    "Thick blood film",
+    "Spreading variables and film quality",
+    "Thin film"
+   ],
+   "a": 2,
+   "w": "Technique affects how cells distribute and whether morphology is interpretable."
+  },
+  {
+   "q": "Consider this practical scenario: A supplied film is short and overly thick throughout. What should be evaluated? The proposed interpretation is “Spreading variables and film quality”. Which explanation best supports it?",
+   "o": [
+    "A monolayer enables assessment of individual cell morphology.",
+    "Cell overlap obscures cell borders and distorts morphology assessment.",
+    "Technique affects how cells distribute and whether morphology is interpretable.",
+    "Intact erythrocyte and parasite morphology provides species-related clues."
+   ],
+   "a": 2,
+   "w": "Technique affects how cells distribute and whether morphology is interpretable. A wedge film has a thicker start, progressively thinner body and feathered edge. Smear thickness is influenced by drop size, spreader angle and technique. The target is a smooth film with an interpretable monolayer, under supervision."
+  },
+  {
+   "q": "Which region allows red cells to lie mostly separately with minimal overlap?",
+   "o": [
+    "Feathered end of a wedge film",
+    "Specimen identification",
+    "Monolayer just before the feathered edge",
+    "Thick malaria film (unfixed, unlike the thin film)"
+   ],
+   "a": 2,
+   "w": "The monolayer near but not at the extreme feathered edge supports cell size, shape and granule assessment. The thick head causes overlapping cells; the extreme edge may distort cells and concentrate larger leukocytes."
+  },
+  {
+   "q": "A student judges red-cell size in a field with heavy overlap. What is better?",
+   "o": [
+    "Examine an appropriate monolayer",
+    "Unreliable exclusion due to inadequate preparation",
+    "Thin film",
+    "Spreading variables and film quality"
+   ],
+   "a": 0,
+   "w": "Cell overlap obscures cell borders and distorts morphology assessment."
+  },
+  {
+   "q": "Consider this practical scenario: A student judges red-cell size in a field with heavy overlap. What is better? The proposed interpretation is “Examine an appropriate monolayer”. Which explanation best supports it?",
+   "o": [
+    "Intact erythrocyte and parasite morphology provides species-related clues.",
+    "Cell overlap obscures cell borders and distorts morphology assessment.",
+    "A monolayer enables assessment of individual cell morphology.",
+    "Technique affects how cells distribute and whether morphology is interpretable."
+   ],
+   "a": 1,
+   "w": "Cell overlap obscures cell borders and distorts morphology assessment. The monolayer near but not at the extreme feathered edge supports cell size, shape and granule assessment. The thick head causes overlapping cells; the extreme edge may distort cells and concentrate larger leukocytes."
+  },
+  {
+   "q": "Which preparation increases the concentration of blood parasites by removing erythrocyte haemoglobin?",
+   "o": [
+    "Thin malaria film",
+    "Peripheral blood film",
+    "Thick malaria film",
+    "Thick malaria film (unfixed, unlike the thin film)"
+   ],
+   "a": 2,
+   "w": "Thick films contain more blood per examined area and permit concentration of parasites after red-cell lysis. Sensitivity is enhanced relative to an equal area of thin film, but intact red-cell relationships are reduced."
+  },
+  {
+   "q": "A teaching case aims to screen for low-density blood parasites. Which film is especially useful?",
+   "o": [
+    "Thick blood film",
+    "The thick film",
+    "Thin peripheral blood film",
+    "Thin film"
+   ],
+   "a": 0,
+   "w": "Parasite concentration improves detection, although quality and examination remain essential."
+  },
+  {
+   "q": "Consider this practical scenario: A teaching case aims to screen for low-density blood parasites. Which film is especially useful? The proposed interpretation is “Thick blood film”. Which explanation best supports it?",
+   "o": [
+    "Parasite concentration improves detection, although quality and examination remain essential.",
+    "Intact erythrocyte and parasite morphology provides species-related clues.",
+    "Detection depends on specimen and reading quality, not simply absence in an uninterpretable field.",
+    "Cell overlap obscures cell borders and distorts morphology assessment."
+   ],
+   "a": 0,
+   "w": "Parasite concentration improves detection, although quality and examination remain essential. Thick films contain more blood per examined area and permit concentration of parasites after red-cell lysis. Sensitivity is enhanced relative to an equal area of thin film, but intact red-cell relationships are reduced."
+  },
+  {
+   "q": "Which preparation preserves red-cell morphology to assist parasite species assessment?",
+   "o": [
+    "Thick malaria film (unfixed, unlike the thin film)",
+    "Peripheral blood film",
+    "Thin malaria film",
+    "Thick malaria film"
+   ],
+   "a": 2,
+   "w": "A properly prepared thin malaria film preserves erythrocyte structure and parasite–cell relationships. It complements thick-film screening and can support species identification and percentage parasitemia calculations when appropriate."
+  },
+  {
+   "q": "A thick-film example detects parasites but species is unclear. Which additional preparation is useful?",
+   "o": [
+    "Thick blood film",
+    "Thin peripheral blood film",
+    "The thick film",
+    "Thin film"
+   ],
+   "a": 3,
+   "w": "Intact erythrocyte and parasite morphology provides species-related clues."
+  },
+  {
+   "q": "Consider this practical scenario: A thick-film example detects parasites but species is unclear. Which additional preparation is useful? The proposed interpretation is “Thin film”. Which explanation best supports it?",
+   "o": [
+    "Cell overlap obscures cell borders and distorts morphology assessment.",
+    "Technique affects how cells distribute and whether morphology is interpretable.",
+    "Intact erythrocyte and parasite morphology provides species-related clues.",
+    "Parasite concentration improves detection, although quality and examination remain essential."
+   ],
+   "a": 2,
+   "w": "Intact erythrocyte and parasite morphology provides species-related clues. A properly prepared thin malaria film preserves erythrocyte structure and parasite–cell relationships. It complements thick-film screening and can support species identification and percentage parasitemia calculations when appropriate."
+  },
+  {
+   "q": "Which preparation is normally left unfixed for malaria thick-film red-cell lysis?",
+   "o": [
+    "Thin malaria film",
+    "Thick malaria film (unfixed, unlike the thin film)",
+    "Monolayer just before the feathered edge",
+    "Thick malaria film"
+   ],
+   "a": 1,
+   "w": "Routine thin films are fixed according to the validated stain procedure; malaria thick films rely on removal of erythrocyte haemoglobin and are not methanol-fixed. In combined preparations, the methods must remain distinct."
+  },
+  {
+   "q": "A thin and thick malaria film are both methanol-fixed by mistake. Which is compromised?",
+   "o": [
+    "Thin peripheral blood film",
+    "The thick film",
+    "Thick blood film",
+    "Thin film"
+   ],
+   "a": 1,
+   "w": "Fixation impedes the intended red-cell lysis in thick-film microscopy."
+  },
+  {
+   "q": "Consider this practical scenario: A thin and thick malaria film are both methanol-fixed by mistake. Which is compromised? The proposed interpretation is “The thick film”. Which explanation best supports it?",
+   "o": [
+    "A monolayer enables assessment of individual cell morphology.",
+    "Detection depends on specimen and reading quality, not simply absence in an uninterpretable field.",
+    "Cell overlap obscures cell borders and distorts morphology assessment.",
+    "Fixation impedes the intended red-cell lysis in thick-film microscopy."
+   ],
+   "a": 3,
+   "w": "Fixation impedes the intended red-cell lysis in thick-film microscopy. Routine thin films are fixed according to the validated stain procedure; malaria thick films rely on removal of erythrocyte haemoglobin and are not methanol-fixed. In combined preparations, the methods must remain distinct."
+  },
+  {
+   "q": "Which process estimates the relative proportions of leukocyte types in a representative film area?",
+   "o": [
+    "Differential leukocyte count",
+    "Peripheral blood film",
+    "Percentage parasitaemia",
+    "Specimen identification"
+   ],
+   "a": 0,
+   "w": "A manual differential counts and classifies cells systematically in a suitable region. Smear distribution affects sampling; larger cells may concentrate near edges. Percentages require absolute WBC information when absolute differential counts are needed."
+  },
+  {
+   "q": "A simulated differential is 60% neutrophils and total WBC 5 ×10⁹/L. Calculate absolute neutrophils.",
+   "o": [
+    "0.3 ×10⁹/L",
+    "8 ×10⁹/L",
+    "3 ×10⁹/L",
+    "5 ×10⁹/L"
+   ],
+   "a": 2,
+   "w": "5 × 0.60 = 3 ×10⁹/L."
+  },
+  {
+   "q": "Consider this practical scenario: A simulated differential is 60% neutrophils and total WBC 5 ×10⁹/L. Calculate absolute neutrophils. The proposed interpretation is “3 ×10⁹/L”. Which explanation best supports it?",
+   "o": [
+    "20/1000 × 100 = 2%; count scheme and validity matter.",
+    "Fixation impedes the intended red-cell lysis in thick-film microscopy.",
+    "Intact erythrocyte and parasite morphology provides species-related clues.",
+    "5 × 0.60 = 3 ×10⁹/L."
+   ],
+   "a": 3,
+   "w": "5 × 0.60 = 3 ×10⁹/L. A manual differential counts and classifies cells systematically in a suitable region. Smear distribution affects sampling; larger cells may concentrate near edges. Percentages require absolute WBC information when absolute differential counts are needed."
+  },
+  {
+   "q": "Which quantity expresses the percentage of erythrocytes infected with malaria parasites in a suitable thin-film count?",
+   "o": [
+    "Feathered end of a wedge film",
+    "Peripheral blood film",
+    "Percentage parasitaemia",
+    "Specimen identification"
+   ],
+   "a": 2,
+   "w": "Thin-film percentage is infected erythrocytes divided by total erythrocytes counted multiplied by 100. Thick-film density estimation often uses parasite counts relative to leukocytes and measured or assumed WBC concentration, depending on SOP. Record denominator and method."
+  },
+  {
+   "q": "A hypothetical thin-film count identifies 20 infected RBCs among 1000 RBCs. Calculate percentage.",
+   "o": [
+    "0.2%",
+    "20%",
+    "50%",
+    "2%"
+   ],
+   "a": 3,
+   "w": "20/1000 × 100 = 2%; count scheme and validity matter."
+  },
+  {
+   "q": "Consider this practical scenario: A hypothetical thin-film count identifies 20 infected RBCs among 1000 RBCs. Calculate percentage. The proposed interpretation is “2%”. Which explanation best supports it?",
+   "o": [
+    "Cell overlap obscures cell borders and distorts morphology assessment.",
+    "20/1000 × 100 = 2%; count scheme and validity matter.",
+    "Intact erythrocyte and parasite morphology provides species-related clues.",
+    "Detection depends on specimen and reading quality, not simply absence in an uninterpretable field."
+   ],
+   "a": 1,
+   "w": "20/1000 × 100 = 2%; count scheme and validity matter. Thin-film percentage is infected erythrocytes divided by total erythrocytes counted multiplied by 100. Thick-film density estimation often uses parasite counts relative to leukocytes and measured or assumed WBC concentration, depending on SOP. Record denominator and method."
+  },
+  {
+   "q": "Which reporting practice captures film quality, method and actual morphological observations?",
+   "o": [
+    "Feathered end of a wedge film",
+    "Percentage parasitaemia",
+    "Peripheral blood film",
+    "Quality and reporting"
+   ],
+   "a": 3,
+   "w": "Document specimen identity, film type, staining validity, examination limitations and actual findings. A negative classroom film is not a universal exclusion of disease; validated diagnostic criteria determine reporting. Potential parasites require qualified confirmation."
+  },
+  {
+   "q": "A poor-quality thick film is reported negative without a quality check. What is the problem?",
+   "o": [
+    "Unreliable exclusion due to inadequate preparation",
+    "Thin peripheral blood film",
+    "Examine an appropriate monolayer",
+    "Spreading variables and film quality"
+   ],
+   "a": 0,
+   "w": "Detection depends on specimen and reading quality, not simply absence in an uninterpretable field."
+  },
+  {
+   "q": "Consider this practical scenario: A poor-quality thick film is reported negative without a quality check. What is the problem? The proposed interpretation is “Unreliable exclusion due to inadequate preparation”. Which explanation best supports it?",
+   "o": [
+    "20/1000 × 100 = 2%; count scheme and validity matter.",
+    "Parasite concentration improves detection, although quality and examination remain essential.",
+    "Technique affects how cells distribute and whether morphology is interpretable.",
+    "Detection depends on specimen and reading quality, not simply absence in an uninterpretable field."
+   ],
+   "a": 3,
+   "w": "Detection depends on specimen and reading quality, not simply absence in an uninterpretable field. Document specimen identity, film type, staining validity, examination limitations and actual findings. A negative classroom film is not a universal exclusion of disease; validated diagnostic criteria determine reporting. Potential parasites require qualified confirmation."
+  }
+ ]
+};
+
+const T_L200_HEMP_9 = {
+ "courseId": "hemp",
+ "topicIndex": 9,
+ "title": "Manual Estimation of Total Leukocyte Counts of Blood (Using Turk's Fluid) — Practical Approach",
+ "minutes": 35,
+ "note": [
+  {
+   "q": "Which measurement expresses white-cell concentration rather than relative differential percentages?",
+   "body": "Total leukocyte count is the number of WBCs per unit blood volume. A manual chamber method uses a known diluted volume and counts identifiable leukocytes. Differential percentages alone cannot establish the total count.\n\nMy Socratic question: A report gives 60% neutrophils but no total WBC count. Can absolute neutrophils be calculated?\n\nThe answer: No; total concentration is needed.\n\nCrucial insight: Absolute count equals the total count multiplied by the differential fraction."
+  },
+  {
+   "q": "Which reagent classically lyses red cells and aids visualization of leukocyte nuclei?",
+   "body": "Turk's fluid conventionally contains a dilute acid and nuclear dye, clearing erythrocytes and improving leukocyte contrast. Use institution-approved prepared reagent and SOP; unknown chemicals or patient material must not be improvised.\n\nMy Socratic question: A supplied chamber image has cleared erythrocytes and visible stained nuclei. What explains this?\n\nThe answer: Selective erythrocyte lysis and nuclear staining.\n\nCrucial insight: The reagent reduces RBC interference while helping identify leukocytes."
+  },
+  {
+   "q": "Which mathematical quantity represents final diluted volume divided by original blood volume?",
+   "body": "A dilution factor accounts for reduced cell concentration in the measured chamber. In a 1-in-20 final dilution, the factor is 20, not 19. Record actual prepared dilution according to SOP rather than assuming.\n\nMy Socratic question: A hypothetical sample contributes 1 part blood to 19 parts diluent. Find the dilution factor.\n\nThe answer: 20.\n\nCrucial insight: The entire volume is 20 parts; the original specimen is one part."
+  },
+  {
+   "q": "Which geometric relation determines the volume over a defined counting area?",
+   "body": "A ruled chamber provides a known grid area and depth. Volume in mm³ equals area in mm² multiplied by depth in mm; 1 mm³ equals 1 µL. The Improved Neubauer chamber has nominal 0.1 mm depth when correctly assembled.\n\nMy Socratic question: Four 1 mm² squares at 0.1 mm depth are counted. What volume was examined?\n\nThe answer: 0.4 µL.\n\nCrucial insight: 4 × 1 × 0.1 = 0.4 mm³ = 0.4 µL."
+  },
+  {
+   "q": "Which rule prevents counting cells twice when adjacent grid squares share a border?",
+   "body": "A consistent inclusion/exclusion convention counts cells touching designated borders and excludes cells touching the opposite borders. The chosen convention must follow SOP and remain consistent through the grid. Do not include all four borders.\n\nMy Socratic question: A student counts every cell on both sides of all shared boundaries. What error may result?\n\nThe answer: Duplicate counting at grid boundaries.\n\nCrucial insight: Counting a shared border in neighboring squares can inflate the result."
+  },
+  {
+   "q": "Which equation converts observed leukocyte number into undiluted concentration?",
+   "body": "WBC per µL = observed count × dilution factor ÷ counted volume in µL. The equation follows cell concentration in the diluted chamber multiplied back by dilution. Keep the unit conversion explicit.\n\nMy Socratic question: A hypothetical count is 120 cells, dilution factor 20, volume 0.4 µL. Calculate total WBC.\n\nThe answer: 6000 cells/µL.\n\nCrucial insight: 120 × 20 / 0.4 = 6000; equivalently 6.0 ×10⁹/L."
+  },
+  {
+   "q": "Which conversion relates leukocytes per microliter to the SI reporting unit 10⁹/L?",
+   "body": "One liter contains one million microliters. A count in cells/µL divided by 1000 gives its numerical value in ×10⁹/L. Report both units only if required and preserve powers of ten.\n\nMy Socratic question: Convert 8500 cells/µL to ×10⁹/L.\n\nThe answer: 8.5 ×10⁹/L.\n\nCrucial insight: 8500 ×10⁶ cells/L = 8.5 ×10⁹ cells/L."
+  },
+  {
+   "q": "Which property is assessed by comparing counts from replicate chamber areas?",
+   "body": "Representative dilution, correct chamber filling and uniform cellular distribution support precision. Bubbles, debris or uneven distribution invalidate the assumption of a defined uniform volume. Disagreement is investigated under SOP.\n\nMy Socratic question: Two corresponding chamber counts are 70 and 155. What should happen?\n\nThe answer: Investigate uneven distribution or counting error.\n\nCrucial insight: A large discrepancy undermines precision; blindly averaging may obscure a failed measurement."
+  },
+  {
+   "q": "Which cells can be mistaken for leukocytes when nucleated elements remain after red-cell lysis?",
+   "body": "Nucleated erythroid precursors may contribute to a count if their nuclei persist and are not distinguished. A corrected WBC calculation can be required based on verified film observations and method. Assess identification and report limitations.\n\nMy Socratic question: A simulated count includes many nucleated RBCs. Which issue arises?\n\nThe answer: Possible falsely elevated uncorrected WBC count.\n\nCrucial insight: Nucleated red cells are not WBCs but may be counted as such in a manual method."
+  },
+  {
+   "q": "Which evidence supports a traceable reliable manual cell count?",
+   "body": "Record the actual dilution, grid area, depth, counts, replicate agreement, calculation and final units. Use approved specimen and reagent controls. Results with clots, poor filling or failed QC need investigation. Clinical interpretation needs additional context.\n\nMy Socratic question: A sheet reports 7.2 with no units or calculation. What is missing?\n\nThe answer: Units and measurement traceability.\n\nCrucial insight: Without units and raw data the result cannot be verified."
+  }
+ ],
+ "theory": [
+  {
+   "q": "A report gives 60% neutrophils but no total WBC count. Can absolute neutrophils be calculated? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "No; total concentration is needed. Absolute count equals the total count multiplied by the differential fraction.\n\nTotal leukocyte count is the number of WBCs per unit blood volume. A manual chamber method uses a known diluted volume and counts identifiable leukocytes. Differential percentages alone cannot establish the total count."
+  },
+  {
+   "q": "A supplied chamber image has cleared erythrocytes and visible stained nuclei. What explains this? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Selective erythrocyte lysis and nuclear staining. The reagent reduces RBC interference while helping identify leukocytes.\n\nTurk's fluid conventionally contains a dilute acid and nuclear dye, clearing erythrocytes and improving leukocyte contrast. Use institution-approved prepared reagent and SOP; unknown chemicals or patient material must not be improvised."
+  },
+  {
+   "q": "A hypothetical sample contributes 1 part blood to 19 parts diluent. Find the dilution factor. Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "20. The entire volume is 20 parts; the original specimen is one part.\n\nA dilution factor accounts for reduced cell concentration in the measured chamber. In a 1-in-20 final dilution, the factor is 20, not 19. Record actual prepared dilution according to SOP rather than assuming."
+  },
+  {
+   "q": "Four 1 mm² squares at 0.1 mm depth are counted. What volume was examined? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "0.4 µL. 4 × 1 × 0.1 = 0.4 mm³ = 0.4 µL.\n\nA ruled chamber provides a known grid area and depth. Volume in mm³ equals area in mm² multiplied by depth in mm; 1 mm³ equals 1 µL. The Improved Neubauer chamber has nominal 0.1 mm depth when correctly assembled."
+  },
+  {
+   "q": "A student counts every cell on both sides of all shared boundaries. What error may result? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Duplicate counting at grid boundaries. Counting a shared border in neighboring squares can inflate the result.\n\nA consistent inclusion/exclusion convention counts cells touching designated borders and excludes cells touching the opposite borders. The chosen convention must follow SOP and remain consistent through the grid. Do not include all four borders."
+  },
+  {
+   "q": "A hypothetical count is 120 cells, dilution factor 20, volume 0.4 µL. Calculate total WBC. Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "6000 cells/µL. 120 × 20 / 0.4 = 6000; equivalently 6.0 ×10⁹/L.\n\nWBC per µL = observed count × dilution factor ÷ counted volume in µL. The equation follows cell concentration in the diluted chamber multiplied back by dilution. Keep the unit conversion explicit."
+  },
+  {
+   "q": "Convert 8500 cells/µL to ×10⁹/L. Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "8.5 ×10⁹/L. 8500 ×10⁶ cells/L = 8.5 ×10⁹ cells/L.\n\nOne liter contains one million microliters. A count in cells/µL divided by 1000 gives its numerical value in ×10⁹/L. Report both units only if required and preserve powers of ten."
+  },
+  {
+   "q": "Two corresponding chamber counts are 70 and 155. What should happen? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Investigate uneven distribution or counting error. A large discrepancy undermines precision; blindly averaging may obscure a failed measurement.\n\nRepresentative dilution, correct chamber filling and uniform cellular distribution support precision. Bubbles, debris or uneven distribution invalidate the assumption of a defined uniform volume. Disagreement is investigated under SOP."
+  },
+  {
+   "q": "A simulated count includes many nucleated RBCs. Which issue arises? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Possible falsely elevated uncorrected WBC count. Nucleated red cells are not WBCs but may be counted as such in a manual method.\n\nNucleated erythroid precursors may contribute to a count if their nuclei persist and are not distinguished. A corrected WBC calculation can be required based on verified film observations and method. Assess identification and report limitations."
+  },
+  {
+   "q": "A sheet reports 7.2 with no units or calculation. What is missing? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Units and measurement traceability. Without units and raw data the result cannot be verified.\n\nRecord the actual dilution, grid area, depth, counts, replicate agreement, calculation and final units. Use approved specimen and reagent controls. Results with clots, poor filling or failed QC need investigation. Clinical interpretation needs additional context."
+  }
+ ],
+ "videos": [],
+ "mcqs": [
+  {
+   "q": "Which measurement expresses white-cell concentration rather than relative differential percentages?",
+   "o": [
+    "Nucleated red cells",
+    "Turk's fluid",
+    "Total leukocyte count",
+    "Observed count × dilution factor / counted volume"
+   ],
+   "a": 2,
+   "w": "Total leukocyte count is the number of WBCs per unit blood volume. A manual chamber method uses a known diluted volume and counts identifiable leukocytes. Differential percentages alone cannot establish the total count."
+  },
+  {
+   "q": "A report gives 60% neutrophils but no total WBC count. Can absolute neutrophils be calculated?",
+   "o": [
+    "Selective erythrocyte lysis and nuclear staining",
+    "No; total concentration is needed",
+    "Investigate uneven distribution or counting error",
+    "Duplicate counting at grid boundaries"
+   ],
+   "a": 1,
+   "w": "Absolute count equals the total count multiplied by the differential fraction."
+  },
+  {
+   "q": "Consider this practical scenario: A report gives 60% neutrophils but no total WBC count. Can absolute neutrophils be calculated? The proposed interpretation is “No; total concentration is needed”. Which explanation best supports it?",
+   "o": [
+    "The entire volume is 20 parts; the original specimen is one part.",
+    "Without units and raw data the result cannot be verified.",
+    "Absolute count equals the total count multiplied by the differential fraction.",
+    "The reagent reduces RBC interference while helping identify leukocytes."
+   ],
+   "a": 2,
+   "w": "Absolute count equals the total count multiplied by the differential fraction. Total leukocyte count is the number of WBCs per unit blood volume. A manual chamber method uses a known diluted volume and counts identifiable leukocytes. Differential percentages alone cannot establish the total count."
+  },
+  {
+   "q": "Which reagent classically lyses red cells and aids visualization of leukocyte nuclei?",
+   "o": [
+    "Total leukocyte count",
+    "Area × depth",
+    "Dilution factor",
+    "Turk's fluid"
+   ],
+   "a": 3,
+   "w": "Turk's fluid conventionally contains a dilute acid and nuclear dye, clearing erythrocytes and improving leukocyte contrast. Use institution-approved prepared reagent and SOP; unknown chemicals or patient material must not be improvised."
+  },
+  {
+   "q": "A supplied chamber image has cleared erythrocytes and visible stained nuclei. What explains this?",
+   "o": [
+    "Selective erythrocyte lysis and nuclear staining",
+    "No; total concentration is needed",
+    "Investigate uneven distribution or counting error",
+    "Units and measurement traceability"
+   ],
+   "a": 0,
+   "w": "The reagent reduces RBC interference while helping identify leukocytes."
+  },
+  {
+   "q": "Consider this practical scenario: A supplied chamber image has cleared erythrocytes and visible stained nuclei. What explains this? The proposed interpretation is “Selective erythrocyte lysis and nuclear staining”. Which explanation best supports it?",
+   "o": [
+    "Without units and raw data the result cannot be verified.",
+    "Absolute count equals the total count multiplied by the differential fraction.",
+    "The reagent reduces RBC interference while helping identify leukocytes.",
+    "The entire volume is 20 parts; the original specimen is one part."
+   ],
+   "a": 2,
+   "w": "The reagent reduces RBC interference while helping identify leukocytes. Turk's fluid conventionally contains a dilute acid and nuclear dye, clearing erythrocytes and improving leukocyte contrast. Use institution-approved prepared reagent and SOP; unknown chemicals or patient material must not be improvised."
+  },
+  {
+   "q": "Which mathematical quantity represents final diluted volume divided by original blood volume?",
+   "o": [
+    "Observed count × dilution factor / counted volume",
+    "Precision",
+    "Dilution factor",
+    "Boundary convention"
+   ],
+   "a": 2,
+   "w": "A dilution factor accounts for reduced cell concentration in the measured chamber. In a 1-in-20 final dilution, the factor is 20, not 19. Record actual prepared dilution according to SOP rather than assuming."
+  },
+  {
+   "q": "A hypothetical sample contributes 1 part blood to 19 parts diluent. Find the dilution factor.",
+   "o": [
+    "1",
+    "21",
+    "20",
+    "19"
+   ],
+   "a": 2,
+   "w": "The entire volume is 20 parts; the original specimen is one part."
+  },
+  {
+   "q": "Consider this practical scenario: A hypothetical sample contributes 1 part blood to 19 parts diluent. Find the dilution factor. The proposed interpretation is “20”. Which explanation best supports it?",
+   "o": [
+    "Without units and raw data the result cannot be verified.",
+    "Absolute count equals the total count multiplied by the differential fraction.",
+    "The entire volume is 20 parts; the original specimen is one part.",
+    "Counting a shared border in neighboring squares can inflate the result."
+   ],
+   "a": 2,
+   "w": "The entire volume is 20 parts; the original specimen is one part. A dilution factor accounts for reduced cell concentration in the measured chamber. In a 1-in-20 final dilution, the factor is 20, not 19. Record actual prepared dilution according to SOP rather than assuming."
+  },
+  {
+   "q": "Which geometric relation determines the volume over a defined counting area?",
+   "o": [
+    "Area × depth",
+    "Reporting and quality",
+    "Observed count × dilution factor / counted volume",
+    "Boundary convention"
+   ],
+   "a": 0,
+   "w": "A ruled chamber provides a known grid area and depth. Volume in mm³ equals area in mm² multiplied by depth in mm; 1 mm³ equals 1 µL. The Improved Neubauer chamber has nominal 0.1 mm depth when correctly assembled."
+  },
+  {
+   "q": "Four 1 mm² squares at 0.1 mm depth are counted. What volume was examined?",
+   "o": [
+    "0.1 µL",
+    "40 µL",
+    "4 µL",
+    "0.4 µL"
+   ],
+   "a": 3,
+   "w": "4 × 1 × 0.1 = 0.4 mm³ = 0.4 µL."
+  },
+  {
+   "q": "Consider this practical scenario: Four 1 mm² squares at 0.1 mm depth are counted. What volume was examined? The proposed interpretation is “0.4 µL”. Which explanation best supports it?",
+   "o": [
+    "Counting a shared border in neighboring squares can inflate the result.",
+    "120 × 20 / 0.4 = 6000; equivalently 6.0 ×10⁹/L.",
+    "8500 ×10⁶ cells/L = 8.5 ×10⁹ cells/L.",
+    "4 × 1 × 0.1 = 0.4 mm³ = 0.4 µL."
+   ],
+   "a": 3,
+   "w": "4 × 1 × 0.1 = 0.4 mm³ = 0.4 µL. A ruled chamber provides a known grid area and depth. Volume in mm³ equals area in mm² multiplied by depth in mm; 1 mm³ equals 1 µL. The Improved Neubauer chamber has nominal 0.1 mm depth when correctly assembled."
+  },
+  {
+   "q": "Which rule prevents counting cells twice when adjacent grid squares share a border?",
+   "o": [
+    "Observed count × dilution factor / counted volume",
+    "Precision",
+    "Total leukocyte count",
+    "Boundary convention"
+   ],
+   "a": 3,
+   "w": "A consistent inclusion/exclusion convention counts cells touching designated borders and excludes cells touching the opposite borders. The chosen convention must follow SOP and remain consistent through the grid. Do not include all four borders."
+  },
+  {
+   "q": "A student counts every cell on both sides of all shared boundaries. What error may result?",
+   "o": [
+    "Possible falsely elevated uncorrected WBC count",
+    "Investigate uneven distribution or counting error",
+    "Duplicate counting at grid boundaries",
+    "No; total concentration is needed"
+   ],
+   "a": 2,
+   "w": "Counting a shared border in neighboring squares can inflate the result."
+  },
+  {
+   "q": "Consider this practical scenario: A student counts every cell on both sides of all shared boundaries. What error may result? The proposed interpretation is “Duplicate counting at grid boundaries”. Which explanation best supports it?",
+   "o": [
+    "Counting a shared border in neighboring squares can inflate the result.",
+    "The entire volume is 20 parts; the original specimen is one part.",
+    "Without units and raw data the result cannot be verified.",
+    "Nucleated red cells are not WBCs but may be counted as such in a manual method."
+   ],
+   "a": 0,
+   "w": "Counting a shared border in neighboring squares can inflate the result. A consistent inclusion/exclusion convention counts cells touching designated borders and excludes cells touching the opposite borders. The chosen convention must follow SOP and remain consistent through the grid. Do not include all four borders."
+  },
+  {
+   "q": "Which equation converts observed leukocyte number into undiluted concentration?",
+   "o": [
+    "Total leukocyte count",
+    "Boundary convention",
+    "Observed count × dilution factor / counted volume",
+    "Dilution factor"
+   ],
+   "a": 2,
+   "w": "WBC per µL = observed count × dilution factor ÷ counted volume in µL. The equation follows cell concentration in the diluted chamber multiplied back by dilution. Keep the unit conversion explicit."
+  },
+  {
+   "q": "A hypothetical count is 120 cells, dilution factor 20, volume 0.4 µL. Calculate total WBC.",
+   "o": [
+    "600 cells/µL",
+    "240 cells/µL",
+    "6000 cells/µL",
+    "60000 cells/µL"
+   ],
+   "a": 2,
+   "w": "120 × 20 / 0.4 = 6000; equivalently 6.0 ×10⁹/L."
+  },
+  {
+   "q": "Consider this practical scenario: A hypothetical count is 120 cells, dilution factor 20, volume 0.4 µL. Calculate total WBC. The proposed interpretation is “6000 cells/µL”. Which explanation best supports it?",
+   "o": [
+    "The entire volume is 20 parts; the original specimen is one part.",
+    "4 × 1 × 0.1 = 0.4 mm³ = 0.4 µL.",
+    "120 × 20 / 0.4 = 6000; equivalently 6.0 ×10⁹/L.",
+    "8500 ×10⁶ cells/L = 8.5 ×10⁹ cells/L."
+   ],
+   "a": 2,
+   "w": "120 × 20 / 0.4 = 6000; equivalently 6.0 ×10⁹/L. WBC per µL = observed count × dilution factor ÷ counted volume in µL. The equation follows cell concentration in the diluted chamber multiplied back by dilution. Keep the unit conversion explicit."
+  },
+  {
+   "q": "Which conversion relates leukocytes per microliter to the SI reporting unit 10⁹/L?",
+   "o": [
+    "Nucleated red cells",
+    "Precision",
+    "Dilution factor",
+    "Divide cells/µL by 1000 to express ×10⁹/L"
+   ],
+   "a": 3,
+   "w": "One liter contains one million microliters. A count in cells/µL divided by 1000 gives its numerical value in ×10⁹/L. Report both units only if required and preserve powers of ten."
+  },
+  {
+   "q": "Convert 8500 cells/µL to ×10⁹/L.",
+   "o": [
+    "85 ×10⁹/L",
+    "8500 ×10⁹/L",
+    "8.5 ×10⁹/L",
+    "0.85 ×10⁹/L"
+   ],
+   "a": 2,
+   "w": "8500 ×10⁶ cells/L = 8.5 ×10⁹ cells/L."
+  },
+  {
+   "q": "Consider this practical scenario: Convert 8500 cells/µL to ×10⁹/L. The proposed interpretation is “8.5 ×10⁹/L”. Which explanation best supports it?",
+   "o": [
+    "4 × 1 × 0.1 = 0.4 mm³ = 0.4 µL.",
+    "Nucleated red cells are not WBCs but may be counted as such in a manual method.",
+    "120 × 20 / 0.4 = 6000; equivalently 6.0 ×10⁹/L.",
+    "8500 ×10⁶ cells/L = 8.5 ×10⁹ cells/L."
+   ],
+   "a": 3,
+   "w": "8500 ×10⁶ cells/L = 8.5 ×10⁹ cells/L. One liter contains one million microliters. A count in cells/µL divided by 1000 gives its numerical value in ×10⁹/L. Report both units only if required and preserve powers of ten."
+  },
+  {
+   "q": "Which property is assessed by comparing counts from replicate chamber areas?",
+   "o": [
+    "Dilution factor",
+    "Nucleated red cells",
+    "Boundary convention",
+    "Precision"
+   ],
+   "a": 3,
+   "w": "Representative dilution, correct chamber filling and uniform cellular distribution support precision. Bubbles, debris or uneven distribution invalidate the assumption of a defined uniform volume. Disagreement is investigated under SOP."
+  },
+  {
+   "q": "Two corresponding chamber counts are 70 and 155. What should happen?",
+   "o": [
+    "Duplicate counting at grid boundaries",
+    "Investigate uneven distribution or counting error",
+    "No; total concentration is needed",
+    "Possible falsely elevated uncorrected WBC count"
+   ],
+   "a": 1,
+   "w": "A large discrepancy undermines precision; blindly averaging may obscure a failed measurement."
+  },
+  {
+   "q": "Consider this practical scenario: Two corresponding chamber counts are 70 and 155. What should happen? The proposed interpretation is “Investigate uneven distribution or counting error”. Which explanation best supports it?",
+   "o": [
+    "The reagent reduces RBC interference while helping identify leukocytes.",
+    "Nucleated red cells are not WBCs but may be counted as such in a manual method.",
+    "A large discrepancy undermines precision; blindly averaging may obscure a failed measurement.",
+    "Counting a shared border in neighboring squares can inflate the result."
+   ],
+   "a": 2,
+   "w": "A large discrepancy undermines precision; blindly averaging may obscure a failed measurement. Representative dilution, correct chamber filling and uniform cellular distribution support precision. Bubbles, debris or uneven distribution invalidate the assumption of a defined uniform volume. Disagreement is investigated under SOP."
+  },
+  {
+   "q": "Which cells can be mistaken for leukocytes when nucleated elements remain after red-cell lysis?",
+   "o": [
+    "Divide cells/µL by 1000 to express ×10⁹/L",
+    "Area × depth",
+    "Nucleated red cells",
+    "Precision"
+   ],
+   "a": 2,
+   "w": "Nucleated erythroid precursors may contribute to a count if their nuclei persist and are not distinguished. A corrected WBC calculation can be required based on verified film observations and method. Assess identification and report limitations."
+  },
+  {
+   "q": "A simulated count includes many nucleated RBCs. Which issue arises?",
+   "o": [
+    "Units and measurement traceability",
+    "Duplicate counting at grid boundaries",
+    "Investigate uneven distribution or counting error",
+    "Possible falsely elevated uncorrected WBC count"
+   ],
+   "a": 3,
+   "w": "Nucleated red cells are not WBCs but may be counted as such in a manual method."
+  },
+  {
+   "q": "Consider this practical scenario: A simulated count includes many nucleated RBCs. Which issue arises? The proposed interpretation is “Possible falsely elevated uncorrected WBC count”. Which explanation best supports it?",
+   "o": [
+    "Nucleated red cells are not WBCs but may be counted as such in a manual method.",
+    "A large discrepancy undermines precision; blindly averaging may obscure a failed measurement.",
+    "Without units and raw data the result cannot be verified.",
+    "Counting a shared border in neighboring squares can inflate the result."
+   ],
+   "a": 0,
+   "w": "Nucleated red cells are not WBCs but may be counted as such in a manual method. Nucleated erythroid precursors may contribute to a count if their nuclei persist and are not distinguished. A corrected WBC calculation can be required based on verified film observations and method. Assess identification and report limitations."
+  },
+  {
+   "q": "Which evidence supports a traceable reliable manual cell count?",
+   "o": [
+    "Dilution factor",
+    "Reporting and quality",
+    "Area × depth",
+    "Nucleated red cells"
+   ],
+   "a": 1,
+   "w": "Record the actual dilution, grid area, depth, counts, replicate agreement, calculation and final units. Use approved specimen and reagent controls. Results with clots, poor filling or failed QC need investigation. Clinical interpretation needs additional context."
+  },
+  {
+   "q": "A sheet reports 7.2 with no units or calculation. What is missing?",
+   "o": [
+    "Possible falsely elevated uncorrected WBC count",
+    "Units and measurement traceability",
+    "Selective erythrocyte lysis and nuclear staining",
+    "No; total concentration is needed"
+   ],
+   "a": 1,
+   "w": "Without units and raw data the result cannot be verified."
+  },
+  {
+   "q": "Consider this practical scenario: A sheet reports 7.2 with no units or calculation. What is missing? The proposed interpretation is “Units and measurement traceability”. Which explanation best supports it?",
+   "o": [
+    "Without units and raw data the result cannot be verified.",
+    "Counting a shared border in neighboring squares can inflate the result.",
+    "Absolute count equals the total count multiplied by the differential fraction.",
+    "The entire volume is 20 parts; the original specimen is one part."
+   ],
+   "a": 0,
+   "w": "Without units and raw data the result cannot be verified. Record the actual dilution, grid area, depth, counts, replicate agreement, calculation and final units. Use approved specimen and reagent controls. Results with clots, poor filling or failed QC need investigation. Clinical interpretation needs additional context."
+  }
+ ]
+};
+
+const T_L200_HEMP_10 = {
+ "courseId": "hemp",
+ "topicIndex": 10,
+ "title": "Microscopy (Types, Uses and Care of Microscopes in Haematology) — Practical Approach",
+ "minutes": 35,
+ "note": [
+  {
+   "q": "Which property describes the ability to distinguish two nearby objects as separate?",
+   "body": "Magnification enlarges an image; resolution determines distinguishable detail. Enlarging a blurred image does not create information. In light microscopy resolution depends on wavelength and numerical aperture among other factors.\n\nMy Socratic question: A digitally enlarged blurry cell remains indistinct. Which property is limited?\n\nThe answer: Resolution.\n\nCrucial insight: Magnification without sufficient optical resolution yields empty enlargement."
+  },
+  {
+   "q": "Which expression gives the nominal combined magnification of a compound microscope?",
+   "body": "For a standard compound microscope, total magnification equals eyepiece magnification multiplied by objective magnification (assuming no additional factors). A 10× eyepiece and 40× objective give 400×. Field size generally decreases as magnification increases.\n\nMy Socratic question: Calculate total magnification for 10× eyepiece and 100× objective.\n\nThe answer: 1000×.\n\nCrucial insight: 10 × 100 = 1000× nominal magnification."
+  },
+  {
+   "q": "Which approach uses lower magnification for orientation before examining fine detail?",
+   "body": "Begin with a broad field to locate the film, then move to a suitable higher objective under the approved microscope workflow. Low-power review evaluates film distribution and identifies areas of interest; high power evaluates morphology.\n\nMy Socratic question: A student starts at the highest objective and cannot locate the monolayer. What should help?\n\nThe answer: Use a lower-power survey first.\n\nCrucial insight: A wider field makes orientation and region selection easier."
+  },
+  {
+   "q": "Which optical principle improves numerical aperture by reducing refractive mismatch between slide and objective?",
+   "body": "Immersion oil reduces light refraction at the interface for an objective designed for oil use. It can improve resolution when used correctly; oil on an incompatible dry lens can damage equipment or impair images. Follow the manufacturer's guidance.\n\nMy Socratic question: A 100× objective marked oil is used dry and fine detail is poor. What is relevant?\n\nThe answer: Use only the specified immersion system under supervision.\n\nCrucial insight: Correct immersion permits the objective to achieve its designed numerical aperture."
+  },
+  {
+   "q": "Which component directs light toward the specimen and helps control illumination aperture?",
+   "body": "The condenser shapes illumination and its aperture influences contrast and resolution. Excessive closure can increase apparent contrast while reducing resolution. Correct illumination is a balance, guided by microscope instructions.\n\nMy Socratic question: An image is dim and lacks definition despite focus adjustment. Which optical system should be checked?\n\nThe answer: Condenser, aperture and illumination.\n\nCrucial insight: Proper light delivery is necessary for both contrast and resolution."
+  },
+  {
+   "q": "Which method forms contrast primarily from absorption or staining against a bright background?",
+   "body": "Brightfield microscopy is central to routine stained blood film examination. Without appropriate staining, many structures show limited contrast. Reference films assist recognition of normal and abnormal morphology.\n\nMy Socratic question: A Wright–Giemsa stained peripheral smear is placed under a standard transmitted-light microscope. Which modality is used?\n\nThe answer: Brightfield microscopy.\n\nCrucial insight: Stained structures absorb light and contrast against a bright background."
+  },
+  {
+   "q": "Which technique converts phase shifts from transparent specimens into intensity differences?",
+   "body": "Phase contrast enhances contrast in relatively transparent unstained specimens, using specialized optics. It differs from brightfield staining and fluorescence, and may introduce characteristic halos. Its use depends on the educational task.\n\nMy Socratic question: A transparent unstained teaching cell suspension needs optical contrast without routine staining. Which modality can help?\n\nThe answer: Phase-contrast microscopy.\n\nCrucial insight: Phase differences are converted into visible brightness differences."
+  },
+  {
+   "q": "Which modality detects light emitted by fluorophores after excitation?",
+   "body": "Fluorescence microscopy uses selected excitation and emission wavelengths to reveal fluorescent labels or intrinsic signals. Filter selection and controls influence specificity; background autofluorescence can mislead. It is not equivalent to ordinary brightfield.\n\nMy Socratic question: A labeled target emits a distinct wavelength after excitation. Which modality detects it?\n\nThe answer: Fluorescence microscopy.\n\nCrucial insight: Fluorophore excitation and emission provide signal contrast."
+  },
+  {
+   "q": "Which maintenance practice protects sensitive objectives and preserves image quality?",
+   "body": "Use only suitable lens-cleaning material and the manufacturer-approved cleaning procedure, especially after oil immersion. Avoid solvents or abrasives not specified; carry and store the microscope securely. Report damage rather than attempting repairs.\n\nMy Socratic question: A student leaves immersion oil on a lens after use. What is appropriate?\n\nThe answer: Clean using approved lens-care instructions.\n\nCrucial insight: Residual oil can impair optics and contaminate subsequent use."
+  },
+  {
+   "q": "Which practice links optical performance and prepared-film quality to reliable reporting?",
+   "body": "Evaluate illumination, focus, objective, slide preparation and control morphology before classifying cells. Artifacts can arise from stains, optical debris and film distortion. Record limitations and refer difficult findings to qualified staff.\n\nMy Socratic question: A dot appears in the same field position when the slide moves. What should be checked?\n\nThe answer: Optical debris or image artifact.\n\nCrucial insight: A feature fixed relative to the optical system may not be part of the moving specimen."
+  }
+ ],
+ "theory": [
+  {
+   "q": "A digitally enlarged blurry cell remains indistinct. Which property is limited? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Resolution. Magnification without sufficient optical resolution yields empty enlargement.\n\nMagnification enlarges an image; resolution determines distinguishable detail. Enlarging a blurred image does not create information. In light microscopy resolution depends on wavelength and numerical aperture among other factors."
+  },
+  {
+   "q": "Calculate total magnification for 10× eyepiece and 100× objective. Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "1000×. 10 × 100 = 1000× nominal magnification.\n\nFor a standard compound microscope, total magnification equals eyepiece magnification multiplied by objective magnification (assuming no additional factors). A 10× eyepiece and 40× objective give 400×. Field size generally decreases as magnification increases."
+  },
+  {
+   "q": "A student starts at the highest objective and cannot locate the monolayer. What should help? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Use a lower-power survey first. A wider field makes orientation and region selection easier.\n\nBegin with a broad field to locate the film, then move to a suitable higher objective under the approved microscope workflow. Low-power review evaluates film distribution and identifies areas of interest; high power evaluates morphology."
+  },
+  {
+   "q": "A 100× objective marked oil is used dry and fine detail is poor. What is relevant? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Use only the specified immersion system under supervision. Correct immersion permits the objective to achieve its designed numerical aperture.\n\nImmersion oil reduces light refraction at the interface for an objective designed for oil use. It can improve resolution when used correctly; oil on an incompatible dry lens can damage equipment or impair images. Follow the manufacturer's guidance."
+  },
+  {
+   "q": "An image is dim and lacks definition despite focus adjustment. Which optical system should be checked? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Condenser, aperture and illumination. Proper light delivery is necessary for both contrast and resolution.\n\nThe condenser shapes illumination and its aperture influences contrast and resolution. Excessive closure can increase apparent contrast while reducing resolution. Correct illumination is a balance, guided by microscope instructions."
+  },
+  {
+   "q": "A Wright–Giemsa stained peripheral smear is placed under a standard transmitted-light microscope. Which modality is used? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Brightfield microscopy. Stained structures absorb light and contrast against a bright background.\n\nBrightfield microscopy is central to routine stained blood film examination. Without appropriate staining, many structures show limited contrast. Reference films assist recognition of normal and abnormal morphology."
+  },
+  {
+   "q": "A transparent unstained teaching cell suspension needs optical contrast without routine staining. Which modality can help? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Phase-contrast microscopy. Phase differences are converted into visible brightness differences.\n\nPhase contrast enhances contrast in relatively transparent unstained specimens, using specialized optics. It differs from brightfield staining and fluorescence, and may introduce characteristic halos. Its use depends on the educational task."
+  },
+  {
+   "q": "A labeled target emits a distinct wavelength after excitation. Which modality detects it? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Fluorescence microscopy. Fluorophore excitation and emission provide signal contrast.\n\nFluorescence microscopy uses selected excitation and emission wavelengths to reveal fluorescent labels or intrinsic signals. Filter selection and controls influence specificity; background autofluorescence can mislead. It is not equivalent to ordinary brightfield."
+  },
+  {
+   "q": "A student leaves immersion oil on a lens after use. What is appropriate? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Clean using approved lens-care instructions. Residual oil can impair optics and contaminate subsequent use.\n\nUse only suitable lens-cleaning material and the manufacturer-approved cleaning procedure, especially after oil immersion. Avoid solvents or abrasives not specified; carry and store the microscope securely. Report damage rather than attempting repairs."
+  },
+  {
+   "q": "A dot appears in the same field position when the slide moves. What should be checked? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Optical debris or image artifact. A feature fixed relative to the optical system may not be part of the moving specimen.\n\nEvaluate illumination, focus, objective, slide preparation and control morphology before classifying cells. Artifacts can arise from stains, optical debris and film distortion. Record limitations and refer difficult findings to qualified staff."
+  }
+ ],
+ "videos": [],
+ "mcqs": [
+  {
+   "q": "Which property describes the ability to distinguish two nearby objects as separate?",
+   "o": [
+    "Quality and morphological interpretation",
+    "Resolution",
+    "Oil immersion",
+    "Objective selection"
+   ],
+   "a": 1,
+   "w": "Magnification enlarges an image; resolution determines distinguishable detail. Enlarging a blurred image does not create information. In light microscopy resolution depends on wavelength and numerical aperture among other factors."
+  },
+  {
+   "q": "A digitally enlarged blurry cell remains indistinct. Which property is limited?",
+   "o": [
+    "Condenser, aperture and illumination",
+    "Clean using approved lens-care instructions",
+    "Fluorescence microscopy",
+    "Resolution"
+   ],
+   "a": 3,
+   "w": "Magnification without sufficient optical resolution yields empty enlargement."
+  },
+  {
+   "q": "Consider this practical scenario: A digitally enlarged blurry cell remains indistinct. Which property is limited? The proposed interpretation is “Resolution”. Which explanation best supports it?",
+   "o": [
+    "A feature fixed relative to the optical system may not be part of the moving specimen.",
+    "Magnification without sufficient optical resolution yields empty enlargement.",
+    "10 × 100 = 1000× nominal magnification.",
+    "Proper light delivery is necessary for both contrast and resolution."
+   ],
+   "a": 1,
+   "w": "Magnification without sufficient optical resolution yields empty enlargement. Magnification enlarges an image; resolution determines distinguishable detail. Enlarging a blurred image does not create information. In light microscopy resolution depends on wavelength and numerical aperture among other factors."
+  },
+  {
+   "q": "Which expression gives the nominal combined magnification of a compound microscope?",
+   "o": [
+    "Objective selection",
+    "Eyepiece magnification × objective magnification",
+    "Brightfield microscopy",
+    "Fluorescence microscopy"
+   ],
+   "a": 1,
+   "w": "For a standard compound microscope, total magnification equals eyepiece magnification multiplied by objective magnification (assuming no additional factors). A 10× eyepiece and 40× objective give 400×. Field size generally decreases as magnification increases."
+  },
+  {
+   "q": "Calculate total magnification for 10× eyepiece and 100× objective.",
+   "o": [
+    "1000×",
+    "10×",
+    "10000×",
+    "100×"
+   ],
+   "a": 0,
+   "w": "10 × 100 = 1000× nominal magnification."
+  },
+  {
+   "q": "Consider this practical scenario: Calculate total magnification for 10× eyepiece and 100× objective. The proposed interpretation is “1000×”. Which explanation best supports it?",
+   "o": [
+    "A wider field makes orientation and region selection easier.",
+    "Proper light delivery is necessary for both contrast and resolution.",
+    "Magnification without sufficient optical resolution yields empty enlargement.",
+    "10 × 100 = 1000× nominal magnification."
+   ],
+   "a": 3,
+   "w": "10 × 100 = 1000× nominal magnification. For a standard compound microscope, total magnification equals eyepiece magnification multiplied by objective magnification (assuming no additional factors). A 10× eyepiece and 40× objective give 400×. Field size generally decreases as magnification increases."
+  },
+  {
+   "q": "Which approach uses lower magnification for orientation before examining fine detail?",
+   "o": [
+    "Oil immersion",
+    "Objective selection",
+    "Resolution",
+    "Eyepiece magnification × objective magnification"
+   ],
+   "a": 1,
+   "w": "Begin with a broad field to locate the film, then move to a suitable higher objective under the approved microscope workflow. Low-power review evaluates film distribution and identifies areas of interest; high power evaluates morphology."
+  },
+  {
+   "q": "A student starts at the highest objective and cannot locate the monolayer. What should help?",
+   "o": [
+    "Use a lower-power survey first",
+    "Use only the specified immersion system under supervision",
+    "Resolution",
+    "Clean using approved lens-care instructions"
+   ],
+   "a": 0,
+   "w": "A wider field makes orientation and region selection easier."
+  },
+  {
+   "q": "Consider this practical scenario: A student starts at the highest objective and cannot locate the monolayer. What should help? The proposed interpretation is “Use a lower-power survey first”. Which explanation best supports it?",
+   "o": [
+    "Proper light delivery is necessary for both contrast and resolution.",
+    "A wider field makes orientation and region selection easier.",
+    "Stained structures absorb light and contrast against a bright background.",
+    "Fluorophore excitation and emission provide signal contrast."
+   ],
+   "a": 1,
+   "w": "A wider field makes orientation and region selection easier. Begin with a broad field to locate the film, then move to a suitable higher objective under the approved microscope workflow. Low-power review evaluates film distribution and identifies areas of interest; high power evaluates morphology."
+  },
+  {
+   "q": "Which optical principle improves numerical aperture by reducing refractive mismatch between slide and objective?",
+   "o": [
+    "Quality and morphological interpretation",
+    "Oil immersion",
+    "Resolution",
+    "Objective selection"
+   ],
+   "a": 1,
+   "w": "Immersion oil reduces light refraction at the interface for an objective designed for oil use. It can improve resolution when used correctly; oil on an incompatible dry lens can damage equipment or impair images. Follow the manufacturer's guidance."
+  },
+  {
+   "q": "A 100× objective marked oil is used dry and fine detail is poor. What is relevant?",
+   "o": [
+    "Use a lower-power survey first",
+    "Phase-contrast microscopy",
+    "Condenser, aperture and illumination",
+    "Use only the specified immersion system under supervision"
+   ],
+   "a": 3,
+   "w": "Correct immersion permits the objective to achieve its designed numerical aperture."
+  },
+  {
+   "q": "Consider this practical scenario: A 100× objective marked oil is used dry and fine detail is poor. What is relevant? The proposed interpretation is “Use only the specified immersion system under supervision”. Which explanation best supports it?",
+   "o": [
+    "Fluorophore excitation and emission provide signal contrast.",
+    "A wider field makes orientation and region selection easier.",
+    "A feature fixed relative to the optical system may not be part of the moving specimen.",
+    "Correct immersion permits the objective to achieve its designed numerical aperture."
+   ],
+   "a": 3,
+   "w": "Correct immersion permits the objective to achieve its designed numerical aperture. Immersion oil reduces light refraction at the interface for an objective designed for oil use. It can improve resolution when used correctly; oil on an incompatible dry lens can damage equipment or impair images. Follow the manufacturer's guidance."
+  },
+  {
+   "q": "Which component directs light toward the specimen and helps control illumination aperture?",
+   "o": [
+    "Microscope care",
+    "Fluorescence microscopy",
+    "Condenser",
+    "Phase contrast"
+   ],
+   "a": 2,
+   "w": "The condenser shapes illumination and its aperture influences contrast and resolution. Excessive closure can increase apparent contrast while reducing resolution. Correct illumination is a balance, guided by microscope instructions."
+  },
+  {
+   "q": "An image is dim and lacks definition despite focus adjustment. Which optical system should be checked?",
+   "o": [
+    "Clean using approved lens-care instructions",
+    "Resolution",
+    "Phase-contrast microscopy",
+    "Condenser, aperture and illumination"
+   ],
+   "a": 3,
+   "w": "Proper light delivery is necessary for both contrast and resolution."
+  },
+  {
+   "q": "Consider this practical scenario: An image is dim and lacks definition despite focus adjustment. Which optical system should be checked? The proposed interpretation is “Condenser, aperture and illumination”. Which explanation best supports it?",
+   "o": [
+    "A wider field makes orientation and region selection easier.",
+    "Fluorophore excitation and emission provide signal contrast.",
+    "Stained structures absorb light and contrast against a bright background.",
+    "Proper light delivery is necessary for both contrast and resolution."
+   ],
+   "a": 3,
+   "w": "Proper light delivery is necessary for both contrast and resolution. The condenser shapes illumination and its aperture influences contrast and resolution. Excessive closure can increase apparent contrast while reducing resolution. Correct illumination is a balance, guided by microscope instructions."
+  },
+  {
+   "q": "Which method forms contrast primarily from absorption or staining against a bright background?",
+   "o": [
+    "Fluorescence microscopy",
+    "Microscope care",
+    "Objective selection",
+    "Brightfield microscopy"
+   ],
+   "a": 3,
+   "w": "Brightfield microscopy is central to routine stained blood film examination. Without appropriate staining, many structures show limited contrast. Reference films assist recognition of normal and abnormal morphology."
+  },
+  {
+   "q": "A Wright–Giemsa stained peripheral smear is placed under a standard transmitted-light microscope. Which modality is used?",
+   "o": [
+    "Brightfield microscopy",
+    "Fluorescence microscopy",
+    "Phase-contrast microscopy",
+    "Use only the specified immersion system under supervision"
+   ],
+   "a": 0,
+   "w": "Stained structures absorb light and contrast against a bright background."
+  },
+  {
+   "q": "Consider this practical scenario: A Wright–Giemsa stained peripheral smear is placed under a standard transmitted-light microscope. Which modality is used? The proposed interpretation is “Brightfield microscopy”. Which explanation best supports it?",
+   "o": [
+    "Proper light delivery is necessary for both contrast and resolution.",
+    "A wider field makes orientation and region selection easier.",
+    "Fluorophore excitation and emission provide signal contrast.",
+    "Stained structures absorb light and contrast against a bright background."
+   ],
+   "a": 3,
+   "w": "Stained structures absorb light and contrast against a bright background. Brightfield microscopy is central to routine stained blood film examination. Without appropriate staining, many structures show limited contrast. Reference films assist recognition of normal and abnormal morphology."
+  },
+  {
+   "q": "Which technique converts phase shifts from transparent specimens into intensity differences?",
+   "o": [
+    "Brightfield microscopy",
+    "Phase contrast",
+    "Microscope care",
+    "Condenser"
+   ],
+   "a": 1,
+   "w": "Phase contrast enhances contrast in relatively transparent unstained specimens, using specialized optics. It differs from brightfield staining and fluorescence, and may introduce characteristic halos. Its use depends on the educational task."
+  },
+  {
+   "q": "A transparent unstained teaching cell suspension needs optical contrast without routine staining. Which modality can help?",
+   "o": [
+    "Brightfield microscopy",
+    "Fluorescence microscopy",
+    "Phase-contrast microscopy",
+    "Use only the specified immersion system under supervision"
+   ],
+   "a": 2,
+   "w": "Phase differences are converted into visible brightness differences."
+  },
+  {
+   "q": "Consider this practical scenario: A transparent unstained teaching cell suspension needs optical contrast without routine staining. Which modality can help? The proposed interpretation is “Phase-contrast microscopy”. Which explanation best supports it?",
+   "o": [
+    "A feature fixed relative to the optical system may not be part of the moving specimen.",
+    "Residual oil can impair optics and contaminate subsequent use.",
+    "Stained structures absorb light and contrast against a bright background.",
+    "Phase differences are converted into visible brightness differences."
+   ],
+   "a": 3,
+   "w": "Phase differences are converted into visible brightness differences. Phase contrast enhances contrast in relatively transparent unstained specimens, using specialized optics. It differs from brightfield staining and fluorescence, and may introduce characteristic halos. Its use depends on the educational task."
+  },
+  {
+   "q": "Which modality detects light emitted by fluorophores after excitation?",
+   "o": [
+    "Fluorescence microscopy",
+    "Microscope care",
+    "Objective selection",
+    "Brightfield microscopy"
+   ],
+   "a": 0,
+   "w": "Fluorescence microscopy uses selected excitation and emission wavelengths to reveal fluorescent labels or intrinsic signals. Filter selection and controls influence specificity; background autofluorescence can mislead. It is not equivalent to ordinary brightfield."
+  },
+  {
+   "q": "A labeled target emits a distinct wavelength after excitation. Which modality detects it?",
+   "o": [
+    "Brightfield microscopy",
+    "Clean using approved lens-care instructions",
+    "Phase-contrast microscopy",
+    "Fluorescence microscopy"
+   ],
+   "a": 3,
+   "w": "Fluorophore excitation and emission provide signal contrast."
+  },
+  {
+   "q": "Consider this practical scenario: A labeled target emits a distinct wavelength after excitation. Which modality detects it? The proposed interpretation is “Fluorescence microscopy”. Which explanation best supports it?",
+   "o": [
+    "Proper light delivery is necessary for both contrast and resolution.",
+    "Fluorophore excitation and emission provide signal contrast.",
+    "A wider field makes orientation and region selection easier.",
+    "Stained structures absorb light and contrast against a bright background."
+   ],
+   "a": 1,
+   "w": "Fluorophore excitation and emission provide signal contrast. Fluorescence microscopy uses selected excitation and emission wavelengths to reveal fluorescent labels or intrinsic signals. Filter selection and controls influence specificity; background autofluorescence can mislead. It is not equivalent to ordinary brightfield."
+  },
+  {
+   "q": "Which maintenance practice protects sensitive objectives and preserves image quality?",
+   "o": [
+    "Microscope care",
+    "Phase contrast",
+    "Brightfield microscopy",
+    "Fluorescence microscopy"
+   ],
+   "a": 0,
+   "w": "Use only suitable lens-cleaning material and the manufacturer-approved cleaning procedure, especially after oil immersion. Avoid solvents or abrasives not specified; carry and store the microscope securely. Report damage rather than attempting repairs."
+  },
+  {
+   "q": "A student leaves immersion oil on a lens after use. What is appropriate?",
+   "o": [
+    "Clean using approved lens-care instructions",
+    "Fluorescence microscopy",
+    "Condenser, aperture and illumination",
+    "Resolution"
+   ],
+   "a": 0,
+   "w": "Residual oil can impair optics and contaminate subsequent use."
+  },
+  {
+   "q": "Consider this practical scenario: A student leaves immersion oil on a lens after use. What is appropriate? The proposed interpretation is “Clean using approved lens-care instructions”. Which explanation best supports it?",
+   "o": [
+    "Fluorophore excitation and emission provide signal contrast.",
+    "Residual oil can impair optics and contaminate subsequent use.",
+    "A wider field makes orientation and region selection easier.",
+    "Stained structures absorb light and contrast against a bright background."
+   ],
+   "a": 1,
+   "w": "Residual oil can impair optics and contaminate subsequent use. Use only suitable lens-cleaning material and the manufacturer-approved cleaning procedure, especially after oil immersion. Avoid solvents or abrasives not specified; carry and store the microscope securely. Report damage rather than attempting repairs."
+  },
+  {
+   "q": "Which practice links optical performance and prepared-film quality to reliable reporting?",
+   "o": [
+    "Brightfield microscopy",
+    "Quality and morphological interpretation",
+    "Oil immersion",
+    "Microscope care"
+   ],
+   "a": 1,
+   "w": "Evaluate illumination, focus, objective, slide preparation and control morphology before classifying cells. Artifacts can arise from stains, optical debris and film distortion. Record limitations and refer difficult findings to qualified staff."
+  },
+  {
+   "q": "A dot appears in the same field position when the slide moves. What should be checked?",
+   "o": [
+    "Fluorescence microscopy",
+    "Optical debris or image artifact",
+    "Clean using approved lens-care instructions",
+    "Condenser, aperture and illumination"
+   ],
+   "a": 1,
+   "w": "A feature fixed relative to the optical system may not be part of the moving specimen."
+  },
+  {
+   "q": "Consider this practical scenario: A dot appears in the same field position when the slide moves. What should be checked? The proposed interpretation is “Optical debris or image artifact”. Which explanation best supports it?",
+   "o": [
+    "A feature fixed relative to the optical system may not be part of the moving specimen.",
+    "Magnification without sufficient optical resolution yields empty enlargement.",
+    "Correct immersion permits the objective to achieve its designed numerical aperture.",
+    "Stained structures absorb light and contrast against a bright background."
+   ],
+   "a": 0,
+   "w": "A feature fixed relative to the optical system may not be part of the moving specimen. Evaluate illumination, focus, objective, slide preparation and control morphology before classifying cells. Artifacts can arise from stains, optical debris and film distortion. Record limitations and refer difficult findings to qualified staff."
+  }
+ ]
+};
+
+const T_L200_HEMP_11 = {
+ "courseId": "hemp",
+ "topicIndex": 11,
+ "title": "Quality Assurance in Haematological Testing, Principles of Total Quality Management — Practical Approach",
+ "minutes": 35,
+ "note": [
+  {
+   "q": "Which comprehensive approach encompasses organization, staff, equipment, documents and continual improvement?",
+   "body": "Quality management integrates all processes that produce laboratory results. Quality assurance focuses on confidence in reliable service; internal quality control evaluates performance during testing. Quality is not limited to the analytical machine.\n\nMy Socratic question: A laboratory buys a new analyzer but has no documented specimen or reporting process. What is missing?\n\nThe answer: An integrated quality management system.\n\nCrucial insight: Equipment alone cannot ensure reliability across the total testing process."
+  },
+  {
+   "q": "Which phase includes specimen identification, collection, transport and suitability?",
+   "body": "Errors before measurement can include incorrect identifiers, wrong containers, clots, delays or inadequate volume. These are prevented through instruction, verification and approved acceptance policies. Analytical accuracy cannot correct an invalid original specimen.\n\nMy Socratic question: A mislabeled EDTA specimen has a technically plausible count. What is the primary concern?\n\nThe answer: Specimen identity error.\n\nCrucial insight: The result may be attributed to the wrong person even if measurement itself is precise."
+  },
+  {
+   "q": "Which phase includes method performance, equipment, calibration and control testing?",
+   "body": "The analytical stage must use validated methods, trained operators, maintained equipment and suitable quality controls. QC detects changes in performance; it is not identical to calibration. Control failures are investigated before results are authorized.\n\nMy Socratic question: A control result falls outside the laboratory's accepted decision criterion. What should happen?\n\nThe answer: Investigate analytical failure before releasing affected results.\n\nCrucial insight: A failed QC check undermines confidence in the run."
+  },
+  {
+   "q": "Which phase covers result verification, reporting, communication and correction?",
+   "body": "After measurement, review flags, appropriate units and report integrity. Communicate critical results through policy and document amendments. Transcription or communication mistakes may harm even if the analytical result was correct.\n\nMy Socratic question: An accepted value is transcribed with the wrong exponent. Which phase failed?\n\nThe answer: Post-examination reporting.\n\nCrucial insight: The error occurred during transfer or communication of an otherwise measured result."
+  },
+  {
+   "q": "Which property describes closeness of repeated measurements to one another?",
+   "body": "Precision is repeatability or reproducibility; accuracy relates to closeness to an accepted value, incorporating bias and precision. Consistent but displaced results indicate systematic bias. Both matter for trustworthy testing.\n\nMy Socratic question: Control values cluster tightly around 115 when target is 100. Which description fits?\n\nThe answer: Good precision with positive bias.\n\nCrucial insight: Repeated values agree but are systematically higher than the target."
+  },
+  {
+   "q": "Which tool monitors ongoing analytical performance through known control materials?",
+   "body": "Internal QC uses materials with expected ranges or targets to assess performance over time. A control chart helps visualize random variation, shifts and trends. Decisions use the approved laboratory quality rules, not ad hoc judgment.\n\nMy Socratic question: A control chart shows a sustained sudden upward shift after a reagent lot change. What should be investigated?\n\nThe answer: Possible systematic bias after the lot change.\n\nCrucial insight: A sustained shift differs from isolated random variation and suggests a changed process."
+  },
+  {
+   "q": "Which programme compares a laboratory's performance to external targets or peer laboratories?",
+   "body": "External quality assessment and proficiency testing provide periodic independent evidence about comparative performance. They complement internal controls, not replace them. Unexpected performance should trigger investigation and improvement.\n\nMy Socratic question: A laboratory passes its daily controls but performs poorly on an external survey. What should it do?\n\nThe answer: Investigate external performance and process bias.\n\nCrucial insight: Internal QC may not reveal all method-related or comparative biases."
+  },
+  {
+   "q": "Which concept describes a result distribution in an appropriately selected reference population rather than a treatment threshold?",
+   "body": "Reference intervals depend on population, method and validation; clinical decision limits serve particular medical decisions and may differ. Units, demographics and appropriate local intervals are required. Classroom values should not be used to diagnose individuals.\n\nMy Socratic question: A student applies an adult interval to every age group. What is the problem?\n\nThe answer: Reference intervals may be population-specific.\n\nCrucial insight: Age, sex, physiology and method can affect suitable interpretation."
+  },
+  {
+   "q": "Which process identifies why a nonconformity occurred and changes the system to reduce recurrence?",
+   "body": "An immediate correction fixes the present issue; corrective action investigates root causes and prevents recurrence. Record incident, analysis, action, responsible person and effectiveness verification. Avoid blame-only approaches.\n\nMy Socratic question: Repeated sample-label errors are solved only by relabeling individual tubes. What process is missing?\n\nThe answer: Root-cause corrective action and effectiveness review.\n\nCrucial insight: Repeated failures require improvement of the underlying workflow, not just individual corrections."
+  },
+  {
+   "q": "Which approach uses indicators, feedback and cycle review to improve the service over time?",
+   "body": "Total quality management involves leadership, all staff, patient-centered responsibility and continual improvement. Monitor indicators across phases, investigate trends, implement changes and verify outcomes. Documentation and competency assessment keep improvements sustainable.\n\nMy Socratic question: A laboratory reduces rejected samples through a training change. What evidence should follow?\n\nThe answer: Track rejection rates and verify sustained improvement.\n\nCrucial insight: Measurement after intervention establishes whether the change actually improved the process."
+  }
+ ],
+ "theory": [
+  {
+   "q": "A laboratory buys a new analyzer but has no documented specimen or reporting process. What is missing? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "An integrated quality management system. Equipment alone cannot ensure reliability across the total testing process.\n\nQuality management integrates all processes that produce laboratory results. Quality assurance focuses on confidence in reliable service; internal quality control evaluates performance during testing. Quality is not limited to the analytical machine."
+  },
+  {
+   "q": "A mislabeled EDTA specimen has a technically plausible count. What is the primary concern? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Specimen identity error. The result may be attributed to the wrong person even if measurement itself is precise.\n\nErrors before measurement can include incorrect identifiers, wrong containers, clots, delays or inadequate volume. These are prevented through instruction, verification and approved acceptance policies. Analytical accuracy cannot correct an invalid original specimen."
+  },
+  {
+   "q": "A control result falls outside the laboratory's accepted decision criterion. What should happen? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Investigate analytical failure before releasing affected results. A failed QC check undermines confidence in the run.\n\nThe analytical stage must use validated methods, trained operators, maintained equipment and suitable quality controls. QC detects changes in performance; it is not identical to calibration. Control failures are investigated before results are authorized."
+  },
+  {
+   "q": "An accepted value is transcribed with the wrong exponent. Which phase failed? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Post-examination reporting. The error occurred during transfer or communication of an otherwise measured result.\n\nAfter measurement, review flags, appropriate units and report integrity. Communicate critical results through policy and document amendments. Transcription or communication mistakes may harm even if the analytical result was correct."
+  },
+  {
+   "q": "Control values cluster tightly around 115 when target is 100. Which description fits? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Good precision with positive bias. Repeated values agree but are systematically higher than the target.\n\nPrecision is repeatability or reproducibility; accuracy relates to closeness to an accepted value, incorporating bias and precision. Consistent but displaced results indicate systematic bias. Both matter for trustworthy testing."
+  },
+  {
+   "q": "A control chart shows a sustained sudden upward shift after a reagent lot change. What should be investigated? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Possible systematic bias after the lot change. A sustained shift differs from isolated random variation and suggests a changed process.\n\nInternal QC uses materials with expected ranges or targets to assess performance over time. A control chart helps visualize random variation, shifts and trends. Decisions use the approved laboratory quality rules, not ad hoc judgment."
+  },
+  {
+   "q": "A laboratory passes its daily controls but performs poorly on an external survey. What should it do? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Investigate external performance and process bias. Internal QC may not reveal all method-related or comparative biases.\n\nExternal quality assessment and proficiency testing provide periodic independent evidence about comparative performance. They complement internal controls, not replace them. Unexpected performance should trigger investigation and improvement."
+  },
+  {
+   "q": "A student applies an adult interval to every age group. What is the problem? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Reference intervals may be population-specific. Age, sex, physiology and method can affect suitable interpretation.\n\nReference intervals depend on population, method and validation; clinical decision limits serve particular medical decisions and may differ. Units, demographics and appropriate local intervals are required. Classroom values should not be used to diagnose individuals."
+  },
+  {
+   "q": "Repeated sample-label errors are solved only by relabeling individual tubes. What process is missing? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Root-cause corrective action and effectiveness review. Repeated failures require improvement of the underlying workflow, not just individual corrections.\n\nAn immediate correction fixes the present issue; corrective action investigates root causes and prevents recurrence. Record incident, analysis, action, responsible person and effectiveness verification. Avoid blame-only approaches."
+  },
+  {
+   "q": "A laboratory reduces rejected samples through a training change. What evidence should follow? Explain the scientific or quality-control reasoning behind your answer.",
+   "a": "Track rejection rates and verify sustained improvement. Measurement after intervention establishes whether the change actually improved the process.\n\nTotal quality management involves leadership, all staff, patient-centered responsibility and continual improvement. Monitor indicators across phases, investigate trends, implement changes and verify outcomes. Documentation and competency assessment keep improvements sustainable."
+  }
+ ],
+ "videos": [],
+ "mcqs": [
+  {
+   "q": "Which comprehensive approach encompasses organization, staff, equipment, documents and continual improvement?",
+   "o": [
+    "Total quality management",
+    "External quality assessment",
+    "Quality management system",
+    "Internal quality control"
+   ],
+   "a": 2,
+   "w": "Quality management integrates all processes that produce laboratory results. Quality assurance focuses on confidence in reliable service; internal quality control evaluates performance during testing. Quality is not limited to the analytical machine."
+  },
+  {
+   "q": "A laboratory buys a new analyzer but has no documented specimen or reporting process. What is missing?",
+   "o": [
+    "Track rejection rates and verify sustained improvement",
+    "An integrated quality management system",
+    "Specimen identity error",
+    "Investigate external performance and process bias"
+   ],
+   "a": 1,
+   "w": "Equipment alone cannot ensure reliability across the total testing process."
+  },
+  {
+   "q": "Consider this practical scenario: A laboratory buys a new analyzer but has no documented specimen or reporting process. What is missing? The proposed interpretation is “An integrated quality management system”. Which explanation best supports it?",
+   "o": [
+    "Measurement after intervention establishes whether the change actually improved the process.",
+    "Repeated values agree but are systematically higher than the target.",
+    "The result may be attributed to the wrong person even if measurement itself is precise.",
+    "Equipment alone cannot ensure reliability across the total testing process."
+   ],
+   "a": 3,
+   "w": "Equipment alone cannot ensure reliability across the total testing process. Quality management integrates all processes that produce laboratory results. Quality assurance focuses on confidence in reliable service; internal quality control evaluates performance during testing. Quality is not limited to the analytical machine."
+  },
+  {
+   "q": "Which phase includes specimen identification, collection, transport and suitability?",
+   "o": [
+    "Post-examination phase",
+    "Pre-examination phase",
+    "Precision",
+    "Examination phase"
+   ],
+   "a": 1,
+   "w": "Errors before measurement can include incorrect identifiers, wrong containers, clots, delays or inadequate volume. These are prevented through instruction, verification and approved acceptance policies. Analytical accuracy cannot correct an invalid original specimen."
+  },
+  {
+   "q": "A mislabeled EDTA specimen has a technically plausible count. What is the primary concern?",
+   "o": [
+    "Specimen identity error",
+    "Good precision with positive bias",
+    "An integrated quality management system",
+    "Post-examination reporting"
+   ],
+   "a": 0,
+   "w": "The result may be attributed to the wrong person even if measurement itself is precise."
+  },
+  {
+   "q": "Consider this practical scenario: A mislabeled EDTA specimen has a technically plausible count. What is the primary concern? The proposed interpretation is “Specimen identity error”. Which explanation best supports it?",
+   "o": [
+    "Measurement after intervention establishes whether the change actually improved the process.",
+    "Internal QC may not reveal all method-related or comparative biases.",
+    "The result may be attributed to the wrong person even if measurement itself is precise.",
+    "The error occurred during transfer or communication of an otherwise measured result."
+   ],
+   "a": 2,
+   "w": "The result may be attributed to the wrong person even if measurement itself is precise. Errors before measurement can include incorrect identifiers, wrong containers, clots, delays or inadequate volume. These are prevented through instruction, verification and approved acceptance policies. Analytical accuracy cannot correct an invalid original specimen."
+  },
+  {
+   "q": "Which phase includes method performance, equipment, calibration and control testing?",
+   "o": [
+    "Pre-examination phase",
+    "Examination phase",
+    "Post-examination phase",
+    "Precision"
+   ],
+   "a": 1,
+   "w": "The analytical stage must use validated methods, trained operators, maintained equipment and suitable quality controls. QC detects changes in performance; it is not identical to calibration. Control failures are investigated before results are authorized."
+  },
+  {
+   "q": "A control result falls outside the laboratory's accepted decision criterion. What should happen?",
+   "o": [
+    "Investigate analytical failure before releasing affected results",
+    "Investigate external performance and process bias",
+    "Possible systematic bias after the lot change",
+    "Post-examination reporting"
+   ],
+   "a": 0,
+   "w": "A failed QC check undermines confidence in the run."
+  },
+  {
+   "q": "Consider this practical scenario: A control result falls outside the laboratory's accepted decision criterion. What should happen? The proposed interpretation is “Investigate analytical failure before releasing affected results”. Which explanation best supports it?",
+   "o": [
+    "A failed QC check undermines confidence in the run.",
+    "Repeated values agree but are systematically higher than the target.",
+    "Internal QC may not reveal all method-related or comparative biases.",
+    "Repeated failures require improvement of the underlying workflow, not just individual corrections."
+   ],
+   "a": 0,
+   "w": "A failed QC check undermines confidence in the run. The analytical stage must use validated methods, trained operators, maintained equipment and suitable quality controls. QC detects changes in performance; it is not identical to calibration. Control failures are investigated before results are authorized."
+  },
+  {
+   "q": "Which phase covers result verification, reporting, communication and correction?",
+   "o": [
+    "Post-examination phase",
+    "Examination phase",
+    "Pre-examination phase",
+    "Precision"
+   ],
+   "a": 0,
+   "w": "After measurement, review flags, appropriate units and report integrity. Communicate critical results through policy and document amendments. Transcription or communication mistakes may harm even if the analytical result was correct."
+  },
+  {
+   "q": "An accepted value is transcribed with the wrong exponent. Which phase failed?",
+   "o": [
+    "Post-examination reporting",
+    "Specimen identity error",
+    "Root-cause corrective action and effectiveness review",
+    "Good precision with positive bias"
+   ],
+   "a": 0,
+   "w": "The error occurred during transfer or communication of an otherwise measured result."
+  },
+  {
+   "q": "Consider this practical scenario: An accepted value is transcribed with the wrong exponent. Which phase failed? The proposed interpretation is “Post-examination reporting”. Which explanation best supports it?",
+   "o": [
+    "The result may be attributed to the wrong person even if measurement itself is precise.",
+    "Repeated failures require improvement of the underlying workflow, not just individual corrections.",
+    "Internal QC may not reveal all method-related or comparative biases.",
+    "The error occurred during transfer or communication of an otherwise measured result."
+   ],
+   "a": 3,
+   "w": "The error occurred during transfer or communication of an otherwise measured result. After measurement, review flags, appropriate units and report integrity. Communicate critical results through policy and document amendments. Transcription or communication mistakes may harm even if the analytical result was correct."
+  },
+  {
+   "q": "Which property describes closeness of repeated measurements to one another?",
+   "o": [
+    "Precision",
+    "Examination phase",
+    "Pre-examination phase",
+    "Corrective action"
+   ],
+   "a": 0,
+   "w": "Precision is repeatability or reproducibility; accuracy relates to closeness to an accepted value, incorporating bias and precision. Consistent but displaced results indicate systematic bias. Both matter for trustworthy testing."
+  },
+  {
+   "q": "Control values cluster tightly around 115 when target is 100. Which description fits?",
+   "o": [
+    "Post-examination reporting",
+    "Investigate external performance and process bias",
+    "Good precision with positive bias",
+    "Possible systematic bias after the lot change"
+   ],
+   "a": 2,
+   "w": "Repeated values agree but are systematically higher than the target."
+  },
+  {
+   "q": "Consider this practical scenario: Control values cluster tightly around 115 when target is 100. Which description fits? The proposed interpretation is “Good precision with positive bias”. Which explanation best supports it?",
+   "o": [
+    "Repeated values agree but are systematically higher than the target.",
+    "A failed QC check undermines confidence in the run.",
+    "Measurement after intervention establishes whether the change actually improved the process.",
+    "Repeated failures require improvement of the underlying workflow, not just individual corrections."
+   ],
+   "a": 0,
+   "w": "Repeated values agree but are systematically higher than the target. Precision is repeatability or reproducibility; accuracy relates to closeness to an accepted value, incorporating bias and precision. Consistent but displaced results indicate systematic bias. Both matter for trustworthy testing."
+  },
+  {
+   "q": "Which tool monitors ongoing analytical performance through known control materials?",
+   "o": [
+    "Internal quality control",
+    "Quality management system",
+    "Total quality management",
+    "External quality assessment"
+   ],
+   "a": 0,
+   "w": "Internal QC uses materials with expected ranges or targets to assess performance over time. A control chart helps visualize random variation, shifts and trends. Decisions use the approved laboratory quality rules, not ad hoc judgment."
+  },
+  {
+   "q": "A control chart shows a sustained sudden upward shift after a reagent lot change. What should be investigated?",
+   "o": [
+    "Good precision with positive bias",
+    "Possible systematic bias after the lot change",
+    "Investigate analytical failure before releasing affected results",
+    "Investigate external performance and process bias"
+   ],
+   "a": 1,
+   "w": "A sustained shift differs from isolated random variation and suggests a changed process."
+  },
+  {
+   "q": "Consider this practical scenario: A control chart shows a sustained sudden upward shift after a reagent lot change. What should be investigated? The proposed interpretation is “Possible systematic bias after the lot change”. Which explanation best supports it?",
+   "o": [
+    "Measurement after intervention establishes whether the change actually improved the process.",
+    "Age, sex, physiology and method can affect suitable interpretation.",
+    "Equipment alone cannot ensure reliability across the total testing process.",
+    "A sustained shift differs from isolated random variation and suggests a changed process."
+   ],
+   "a": 3,
+   "w": "A sustained shift differs from isolated random variation and suggests a changed process. Internal QC uses materials with expected ranges or targets to assess performance over time. A control chart helps visualize random variation, shifts and trends. Decisions use the approved laboratory quality rules, not ad hoc judgment."
+  },
+  {
+   "q": "Which programme compares a laboratory's performance to external targets or peer laboratories?",
+   "o": [
+    "External quality assessment",
+    "Total quality management",
+    "Internal quality control",
+    "Quality management system"
+   ],
+   "a": 0,
+   "w": "External quality assessment and proficiency testing provide periodic independent evidence about comparative performance. They complement internal controls, not replace them. Unexpected performance should trigger investigation and improvement."
+  },
+  {
+   "q": "A laboratory passes its daily controls but performs poorly on an external survey. What should it do?",
+   "o": [
+    "Good precision with positive bias",
+    "Investigate external performance and process bias",
+    "Root-cause corrective action and effectiveness review",
+    "Investigate analytical failure before releasing affected results"
+   ],
+   "a": 1,
+   "w": "Internal QC may not reveal all method-related or comparative biases."
+  },
+  {
+   "q": "Consider this practical scenario: A laboratory passes its daily controls but performs poorly on an external survey. What should it do? The proposed interpretation is “Investigate external performance and process bias”. Which explanation best supports it?",
+   "o": [
+    "A failed QC check undermines confidence in the run.",
+    "Internal QC may not reveal all method-related or comparative biases.",
+    "Age, sex, physiology and method can affect suitable interpretation.",
+    "The result may be attributed to the wrong person even if measurement itself is precise."
+   ],
+   "a": 1,
+   "w": "Internal QC may not reveal all method-related or comparative biases. External quality assessment and proficiency testing provide periodic independent evidence about comparative performance. They complement internal controls, not replace them. Unexpected performance should trigger investigation and improvement."
+  },
+  {
+   "q": "Which concept describes a result distribution in an appropriately selected reference population rather than a treatment threshold?",
+   "o": [
+    "Internal quality control",
+    "Corrective action",
+    "Reference interval",
+    "Precision"
+   ],
+   "a": 2,
+   "w": "Reference intervals depend on population, method and validation; clinical decision limits serve particular medical decisions and may differ. Units, demographics and appropriate local intervals are required. Classroom values should not be used to diagnose individuals."
+  },
+  {
+   "q": "A student applies an adult interval to every age group. What is the problem?",
+   "o": [
+    "Reference intervals may be population-specific",
+    "An integrated quality management system",
+    "Root-cause corrective action and effectiveness review",
+    "Investigate external performance and process bias"
+   ],
+   "a": 0,
+   "w": "Age, sex, physiology and method can affect suitable interpretation."
+  },
+  {
+   "q": "Consider this practical scenario: A student applies an adult interval to every age group. What is the problem? The proposed interpretation is “Reference intervals may be population-specific”. Which explanation best supports it?",
+   "o": [
+    "A failed QC check undermines confidence in the run.",
+    "A sustained shift differs from isolated random variation and suggests a changed process.",
+    "Internal QC may not reveal all method-related or comparative biases.",
+    "Age, sex, physiology and method can affect suitable interpretation."
+   ],
+   "a": 3,
+   "w": "Age, sex, physiology and method can affect suitable interpretation. Reference intervals depend on population, method and validation; clinical decision limits serve particular medical decisions and may differ. Units, demographics and appropriate local intervals are required. Classroom values should not be used to diagnose individuals."
+  },
+  {
+   "q": "Which process identifies why a nonconformity occurred and changes the system to reduce recurrence?",
+   "o": [
+    "Pre-examination phase",
+    "Precision",
+    "Corrective action",
+    "Reference interval"
+   ],
+   "a": 2,
+   "w": "An immediate correction fixes the present issue; corrective action investigates root causes and prevents recurrence. Record incident, analysis, action, responsible person and effectiveness verification. Avoid blame-only approaches."
+  },
+  {
+   "q": "Repeated sample-label errors are solved only by relabeling individual tubes. What process is missing?",
+   "o": [
+    "Track rejection rates and verify sustained improvement",
+    "Investigate external performance and process bias",
+    "Investigate analytical failure before releasing affected results",
+    "Root-cause corrective action and effectiveness review"
+   ],
+   "a": 3,
+   "w": "Repeated failures require improvement of the underlying workflow, not just individual corrections."
+  },
+  {
+   "q": "Consider this practical scenario: Repeated sample-label errors are solved only by relabeling individual tubes. What process is missing? The proposed interpretation is “Root-cause corrective action and effectiveness review”. Which explanation best supports it?",
+   "o": [
+    "A failed QC check undermines confidence in the run.",
+    "The error occurred during transfer or communication of an otherwise measured result.",
+    "Repeated failures require improvement of the underlying workflow, not just individual corrections.",
+    "Repeated values agree but are systematically higher than the target."
+   ],
+   "a": 2,
+   "w": "Repeated failures require improvement of the underlying workflow, not just individual corrections. An immediate correction fixes the present issue; corrective action investigates root causes and prevents recurrence. Record incident, analysis, action, responsible person and effectiveness verification. Avoid blame-only approaches."
+  },
+  {
+   "q": "Which approach uses indicators, feedback and cycle review to improve the service over time?",
+   "o": [
+    "Internal quality control",
+    "External quality assessment",
+    "Quality management system",
+    "Total quality management"
+   ],
+   "a": 3,
+   "w": "Total quality management involves leadership, all staff, patient-centered responsibility and continual improvement. Monitor indicators across phases, investigate trends, implement changes and verify outcomes. Documentation and competency assessment keep improvements sustainable."
+  },
+  {
+   "q": "A laboratory reduces rejected samples through a training change. What evidence should follow?",
+   "o": [
+    "Investigate external performance and process bias",
+    "Root-cause corrective action and effectiveness review",
+    "Track rejection rates and verify sustained improvement",
+    "An integrated quality management system"
+   ],
+   "a": 2,
+   "w": "Measurement after intervention establishes whether the change actually improved the process."
+  },
+  {
+   "q": "Consider this practical scenario: A laboratory reduces rejected samples through a training change. What evidence should follow? The proposed interpretation is “Track rejection rates and verify sustained improvement”. Which explanation best supports it?",
+   "o": [
+    "A sustained shift differs from isolated random variation and suggests a changed process.",
+    "Measurement after intervention establishes whether the change actually improved the process.",
+    "The result may be attributed to the wrong person even if measurement itself is precise.",
+    "Equipment alone cannot ensure reliability across the total testing process."
+   ],
+   "a": 1,
+   "w": "Measurement after intervention establishes whether the change actually improved the process. Total quality management involves leadership, all staff, patient-centered responsibility and continual improvement. Monitor indicators across phases, investigate trends, implement changes and verify outcomes. Documentation and competency assessment keep improvements sustainable."
+  }
+ ]
+};
+
 const CONTENT = {
+ "ph2p:0": T_L200_PH2P_0,
+ "ph2p:1": T_L200_PH2P_1,
+ "ph2p:2": T_L200_PH2P_2,
+ "ph2p:3": T_L200_PH2P_3,
+ "ph2p:4": T_L200_PH2P_4,
+ "ph2p:5": T_L200_PH2P_5,
+ "ph2p:6": T_L200_PH2P_6,
+ "micp:3": T_L200_MICP_3,
+ "micp:4": T_L200_MICP_4,
+ "micp:5": T_L200_MICP_5,
+ "micp:6": T_L200_MICP_6,
+ "micp:7": T_L200_MICP_7,
+ "micp:8": T_L200_MICP_8,
+ "micp:9": T_L200_MICP_9,
+ "micp:10": T_L200_MICP_10,
+ "micp:11": T_L200_MICP_11,
+ "hemp:7": T_L200_HEMP_7,
+ "hemp:8": T_L200_HEMP_8,
+ "hemp:9": T_L200_HEMP_9,
+ "hemp:10": T_L200_HEMP_10,
+ "hemp:11": T_L200_HEMP_11,
  "bc1:0": T_BC1_ELEMENTAL_COMPOSITION_EXPANDED,
  "bc1:1": T_BC1_ATOMIC_STRUCTURE,
  "bc1:2": T_BC1_CHEMICAL_BONDING_I,
