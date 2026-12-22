@@ -101,7 +101,7 @@ function createRenderer(canvas,models){
   gl.enableVertexAttribArray(aPos);gl.enableVertexAttribArray(aNorm);
   for(const b of buffers){
    if(!state.groups.includes(b.group)||state.hidden.includes(b.id)||state.isolated&&b.id!==state.selected)continue;
-   const shade=picking?[b.pick/255,0,0]:b.id===state.selected?amber:b.group==="bones"?bone:b.group==="vessels"||b.group==="organs"?blue:gold;
+   const shade=picking?[b.pick/255,0,0]:b.id===state.selected?amber:state.spotter?blue.map(v=>v*.48):b.group==="bones"?bone:b.group==="vessels"||b.group==="organs"?blue:gold;
    gl.uniform3fv(uniforms.uColor,shade);gl.bindBuffer(gl.ARRAY_BUFFER,b.vb);gl.vertexAttribPointer(aPos,3,gl.FLOAT,false,24,0);gl.vertexAttribPointer(aNorm,3,gl.FLOAT,false,24,12);gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER,b.ib);gl.drawElements(gl.TRIANGLES,b.count,gl.UNSIGNED_SHORT,0);
   }
  }
@@ -113,10 +113,29 @@ function loadPack(){
  if(!cachedPack)cachedPack=fetch((process.env.PUBLIC_URL||"")+"/anatomy/abdomen/abdomen.meshpack").then(r=>{if(!r.ok)throw new Error("Anatomy model file not found ("+r.status+").");return r.arrayBuffer();}).then(parseAnatomyPack).catch(e=>{cachedPack=null;throw e;});
  return cachedPack;
 }
+export function anatomyPresetForTopic(course,index){
+ if(course!=="an2")return "posterior";
+ return ({0:"superficial",1:"organs",2:"organs",3:"vessels",10:"organs",11:"organs"})[index]||"posterior";
+}
+const SPOTTERS=[
+ ["FMA22342",["FMA22343","FMA22322","FMA22348"]],
+ ["FMA22348",["FMA22342","FMA22322","FMA22343"]],
+ ["FMA13377",["FMA13378","FMA13336","FMA13892"]],
+ ["FMA22344",["FMA13336","FMA13892","FMA22345"]],
+ ["FMA7196",["FMA7197","FMA7148","FMA7204"]],
+ ["FMA7204",["FMA7205","FMA7148","FMA7196"]],
+ ["FMA3784",["FMA10951","FMA14765","FMA16202"]],
+ ["FMA13295",["FMA7197","FMA7148","FMA22342"]]
+];
 export default function AnatomyLab({app}){
- const [preset,setPreset]=useState("posterior"),[groups,setGroups]=useState(PRESETS.posterior),[selected,setSelected]=useState("FMA22342"),[hidden,setHidden]=useState([]),[isolated,setIsolated]=useState(false),[yaw,setYaw]=useState(0),[pitch,setPitch]=useState(0),[zoom,setZoom]=useState(1),[query,setQuery]=useState(""),[ready,setReady]=useState(false),[error,setError]=useState(""),[attempt,setAttempt]=useState(0);
+ const initialPreset=anatomyPresetForTopic(app.courseId,app.topicId);
+ const [spotter,setSpotter]=useState(null),[chosen,setChosen]=useState(null),[results,setResults]=useState({correct:0,total:0});
+ const target=spotter===null?null:SPOTTERS[spotter];
+ const options=target?[...target[1].slice(0,spotter%4),target[0],...target[1].slice(spotter%4)]:[];
+
+ const [preset,setPreset]=useState(initialPreset),[groups,setGroups]=useState(PRESETS[initialPreset]),[selected,setSelected]=useState(()=>PARTS.find(p=>PRESETS[initialPreset].includes(p.group)&&p.group!=="bones")?.id||"FMA13072"),[hidden,setHidden]=useState([]),[isolated,setIsolated]=useState(false),[yaw,setYaw]=useState(0),[pitch,setPitch]=useState(0),[zoom,setZoom]=useState(1),[query,setQuery]=useState(""),[ready,setReady]=useState(false),[error,setError]=useState(""),[attempt,setAttempt]=useState(0);
  const canvas=useRef(null),renderer=useRef(null),stateRef=useRef(null),drag=useRef(null);
- const state={groups,selected,hidden,isolated,yaw,pitch,zoom};stateRef.current=state;
+ const state={groups,selected,hidden,isolated,yaw,pitch,zoom,spotter:!!target};stateRef.current=state;
  useEffect(()=>{
   let cancelled=false,instance=null,ro=null,observer=null;
   setReady(false);setError("");
@@ -129,16 +148,18 @@ export default function AnatomyLab({app}){
   }).catch(e=>{if(!cancelled)setError(e.message||"Could not open anatomy model.");});
   return()=>{cancelled=true;ro?.disconnect();observer?.disconnect();node.removeEventListener("webglcontextlost",lost);instance?.dispose();renderer.current=null;};
  },[attempt]);
- useEffect(()=>{renderer.current?.draw(stateRef.current);},[groups,selected,hidden,isolated,yaw,pitch,zoom,ready]);
- const choosePreset=id=>{setPreset(id);setGroups(PRESETS[id]);setHidden([]);setIsolated(false);setSelected(id==="posterior"?"FMA22342":PARTS.find(p=>PRESETS[id].includes(p.group)&&p.group!=="bones")?.id||"FMA13072");};
- const select=id=>{const part=PARTS.find(p=>p.id===id);if(!part)return;setSelected(id);setHidden(prev=>prev.filter(x=>x!==id));setGroups(prev=>prev.includes(part.group)?prev:[...prev,part.group]);};
+ useEffect(()=>{renderer.current?.draw(stateRef.current);},[groups,selected,hidden,isolated,yaw,pitch,zoom,ready,spotter]);
+ const choosePreset=id=>{setSpotter(null);setChosen(null);setPreset(id);setGroups(PRESETS[id]);setHidden([]);setIsolated(false);setSelected(id==="posterior"?"FMA22342":PARTS.find(p=>PRESETS[id].includes(p.group)&&p.group!=="bones")?.id||"FMA13072");};
+ const select=id=>{if(target)return;const part=PARTS.find(p=>p.id===id);if(!part)return;setSelected(id);setHidden(prev=>prev.filter(x=>x!==id));setGroups(prev=>prev.includes(part.group)?prev:[...prev,part.group]);};
+ const startSpotter=index=>{const t=SPOTTERS[index],part=PARTS.find(p=>p.id===t[0]);setSpotter(index);setChosen(null);setSelected(t[0]);setHidden([]);setIsolated(false);setPreset("");setGroups([...new Set(["bones",part.group])]);setYaw(0);setPitch(0);setZoom(1);};
+ const submitSpotter=id=>{if(chosen!==null)return;setChosen(id);setResults(v=>({correct:v.correct+(id===target[0]?1:0),total:v.total+1}));};
  const part=PARTS.find(p=>p.id===selected),listed=PARTS.filter(p=>p.name.toLowerCase().includes(query.toLowerCase().trim())&&(query.trim()||groups.includes(p.group)));
  const down=e=>{drag.current={x:e.clientX,y:e.clientY,yaw,pitch,moved:false};e.currentTarget.setPointerCapture?.(e.pointerId);};
  const move=e=>{const d=drag.current;if(!d)return;const dx=e.clientX-d.x,dy=e.clientY-d.y;if(Math.hypot(dx,dy)>5)d.moved=true;if(d.moved){setYaw((d.yaw+dx*.6+3600)%360);setPitch(Math.max(-70,Math.min(70,d.pitch+dy*.35)));}};
  const up=e=>{const d=drag.current;drag.current=null;if(d&&!d.moved){const id=renderer.current?.pick(stateRef.current,e.clientX,e.clientY);if(id)select(id);}};
  return <section className="card am-lab">
-  <div className="am-head"><div><p className="am-kicker">ANATOMY II · TOPIC 01</p><h2>Abdomen &amp; abdominal walls</h2><p>Dissect by layers, identify muscle attachments and inspect the relationship between the viscera and posterior wall.</p></div><span className="am-pill">3D surface meshes</span></div>
-  <div className="am-tabs" role="group" aria-label="Dissection preset">{Object.entries(PRESET_NAMES).map(([id,name])=><button type="button" key={id} aria-pressed={preset===id} onClick={()=>choosePreset(id)}>{name}</button>)}</div>
+  <div className="am-head"><div><p className="am-kicker">ANATOMY II · ABDOMINAL REGION</p><h2>Abdomen &amp; abdominal walls</h2><p>Dissect by layers, identify muscle attachments and inspect visceral relationships. This abdominal dataset does not model the peritoneal membrane or complete neurovasculature.</p></div><span className="am-pill">3D surface meshes</span></div>
+  <div className="am-tabs" role="group" aria-label="Dissection preset"><button type="button" aria-pressed={!!target} onClick={()=>{if(target){setSpotter(null);setChosen(null);choosePreset(initialPreset);}else startSpotter(0);}}>{target?"Exit spotter":"Start anatomy spotter"}</button>{Object.entries(PRESET_NAMES).map(([id,name])=><button type="button" key={id} aria-pressed={preset===id} onClick={()=>choosePreset(id)}>{name}</button>)}</div>
   <div className="am-workspace">
    <div className="am-viewport">
     <div className="am-view-head"><span>{Math.round(yaw)}° · Tilt {Math.round(pitch)}°</span><span>{isolated?"Isolated":"Dissection view"}</span></div>
@@ -148,14 +169,14 @@ export default function AnatomyLab({app}){
     <div className="am-range"><label>Rotation <input type="range" min="0" max="360" value={yaw} onChange={e=>setYaw(+e.target.value)}/></label><label>Tilt <input type="range" min="-70" max="70" value={pitch} onChange={e=>setPitch(+e.target.value)}/></label><label>Zoom <input type="range" min=".7" max="2.1" step=".05" value={zoom} onChange={e=>setZoom(+e.target.value)}/></label></div>
    </div>
    <aside className="am-inspector">
-    <h3>Dissection layers</h3><div className="am-checks">{Object.entries(GROUP_NAMES).map(([id,name])=><label key={id}><input type="checkbox" checked={groups.includes(id)} onChange={()=>{setPreset("");setGroups(prev=>prev.includes(id)?prev.filter(g=>g!==id):[...prev,id]);setIsolated(false);}}/>{name}</label>)}</div>
+    {target?<div className="as-spotter"><h4>Identify the highlighted structure</h4><p>Rotate the model if needed. Select the matching anatomical name.</p><p>{results.correct}/{results.total} correct this session</p>{ready?<div className="as-answers">{options.map(id=><button type="button" className="btn btn-g btn-sm" key={id} disabled={chosen!==null} aria-pressed={chosen===id} onClick={()=>submitSpotter(id)}>{PARTS.find(p=>p.id===id)?.name}</button>)}</div>:<p>Wait for the 3D model before answering.</p>}{chosen!==null&&<><p role="status" className="as-feedback"><b>{chosen===target[0]?"Correct.":"Not quite."}</b> {part?.name}. {part?.detail}</p><button type="button" className="btn btn-a btn-sm" onClick={()=>startSpotter((spotter+1)%SPOTTERS.length)}>Next structure</button></>}</div>:<><h3>Dissection layers</h3><div className="am-checks">{Object.entries(GROUP_NAMES).map(([id,name])=><label key={id}><input type="checkbox" checked={groups.includes(id)} onChange={()=>{setPreset("");setGroups(prev=>prev.includes(id)?prev.filter(g=>g!==id):[...prev,id]);setIsolated(false);}}/>{name}</label>)}</div>
     <label className="am-search">Find a structure<input type="search" value={query} placeholder="e.g. psoas, vertebra, rectus" onChange={e=>setQuery(e.target.value)}/></label>
     <div className="am-structures" role="group" aria-label="Select anatomical structure">{listed.map(p=><button key={p.id} type="button" aria-pressed={selected===p.id} onClick={()=>select(p.id)}>{p.name}{hidden.includes(p.id)?" (hidden)":""}</button>)}</div>
     {query.toLowerCase().includes("psoas")&&<p className="am-note">Psoas minor: reference below; no separate mesh in this dataset.</p>}
-    <div className="am-detail"><h3>{part?.name||"Select a structure"}</h3><p>{part?.detail}</p>{part&&<div className="am-view-controls"><button className="btn btn-a btn-sm" aria-pressed={isolated} onClick={()=>{setIsolated(v=>!v);setHidden(prev=>prev.filter(x=>x!==selected));setGroups(prev=>prev.includes(part.group)?prev:[...prev,part.group]);}}>{isolated?"Show layers":"Isolate"}</button><button className="btn btn-g btn-sm" onClick={()=>{setIsolated(false);setHidden(prev=>prev.includes(selected)?prev.filter(x=>x!==selected):[...prev,selected]);}}>{hidden.includes(selected)?"Show selected":"Hide selected"}</button></div>}</div>
+    <div className="am-detail"><h3>{part?.name||"Select a structure"}</h3><p>{part?.detail}</p>{part&&<div className="am-view-controls"><button className="btn btn-a btn-sm" aria-pressed={isolated} onClick={()=>{setIsolated(v=>!v);setHidden(prev=>prev.filter(x=>x!==selected));setGroups(prev=>prev.includes(part.group)?prev:[...prev,part.group]);}}>{isolated?"Show layers":"Isolate"}</button><button className="btn btn-g btn-sm" onClick={()=>{setIsolated(false);setHidden(prev=>prev.includes(selected)?prev.filter(x=>x!==selected):[...prev,selected]);}}>{hidden.includes(selected)?"Show selected":"Hide selected"}</button></div>}</div></>}
    </aside>
   </div>
-  <div className="am-reference am-reference-figure"><figure><img loading="lazy" src={(process.env.PUBLIC_URL||"")+"/anatomy/abdomen/psoas-minor.png"} alt="Historical posterior abdominal wall illustration, with psoas minor highlighted in red anterior to psoas major."/><figcaption>Gray’s Anatomy (1918), annotated crop by Bemoeial, public domain via Wikimedia Commons.</figcaption></figure><div><h3>Psoas minor — identify the variation</h3><p>A slender, variably present muscle lying anterior to psoas major. It typically arises from the T12–L1 vertebral region and attaches to the iliopubic eminence/pectineal line and iliac fascia. It weakly flexes the lumbar spine and is usually supplied by the L1 anterior ramus. It does not insert on the femur. This source dataset has no separate psoas minor surface, so no invented mesh is displayed.</p><a href="https://teachmeanatomy.info/abdomen/muscles/posterior-wall/" target="_blank" rel="noreferrer">See illustrated posterior abdominal wall reference ↗</a></div></div>
+  {!target&&<div className="am-reference am-reference-figure"><figure><img loading="lazy" src={(process.env.PUBLIC_URL||"")+"/anatomy/abdomen/psoas-minor.png"} alt="Historical posterior abdominal wall illustration, with psoas minor highlighted in red anterior to psoas major."/><figcaption>Gray’s Anatomy (1918), annotated crop by Bemoeial, public domain via Wikimedia Commons.</figcaption></figure><div><h3>Psoas minor — identify the variation</h3><p>A slender, variably present muscle lying anterior to psoas major. It typically arises from the T12–L1 vertebral region and attaches to the iliopubic eminence/pectineal line and iliac fascia. It weakly flexes the lumbar spine and is usually supplied by the L1 anterior ramus. It does not insert on the femur. This source dataset has no separate psoas minor surface, so no invented mesh is displayed.</p><a href="https://teachmeanatomy.info/abdomen/muscles/posterior-wall/" target="_blank" rel="noreferrer">See illustrated posterior abdominal wall reference ↗</a></div></div>}
   <p className="am-note">Original anatomical surfaces from BodyParts3D, (c) The Database Center for Life Science, CC BY-SA 2.1 Japan. Meshes simplified for web use and regionally cropped; colour coding is ASCEND's learning palette, not natural tissue colour. One source anatomy model, not every anatomical variation.</p>
   <a className="am-note" href="https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en" target="_blank" rel="noreferrer">Model license</a> · <a className="am-note" href="https://github.com/Kevin-Mattheus-Moerman/BodyParts3D" target="_blank" rel="noreferrer">Source repository</a> · <a className="am-note" href={(process.env.PUBLIC_URL||"")+"/anatomy/abdomen/SOURCES.txt"} target="_blank" rel="noreferrer">Model attribution and modifications</a>
  </section>;

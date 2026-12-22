@@ -8,6 +8,8 @@ import dashboardStyles from "./dashboardStyles";
 import learningStyles from "./learningStyles";
 import immersiveStyles from "./immersiveStyles";
 import masteryStyles from "./masteryStyles";
+import finalLearningStyles from "./finalLearningStyles";
+import InteractiveStations, {stationsForTopic} from "./InteractiveStations";
 import { MasteryDashboard, SmartFlashcards } from "./StudyIntelligence";
 import VisualLab, { MechanismPlayer, mechanismForTopic, inlineMechanismStep } from "./VisualLab";
 import { supabase } from "./supabaseClient";
@@ -5683,6 +5685,17 @@ function TopicView({ app, rootCls }) {
   const notes = t.note || [];
   const theory = t.theory || [];
   const mechanism = mechanismForTopic(t.title);
+  const practicalStations = stationsForTopic(t.courseId,t.topicIndex);
+  const abdominalContext=t.courseId==="an2"&&[0,1,2,3,10,11].includes(t.topicIndex);
+  const anatomyImages=t.courseId==="an2"&&t.topicIndex===0;
+  const regionalImage=t.courseId==="an2"?({
+    1:["visceral-preview.png","Abdominal visceral relations","Anterior view of abdominal viscera with skeletal support and posterior wall. Peritoneal membranes are not modeled."],
+    2:["visceral-preview.png","Gastrointestinal tract and accessory organs","Registered surfaces of the abdominal viscera. This view is not a complete map of the GI tract."],
+    3:["vessels-preview.png","Abdominal great vessels","Regional aorta, inferior vena cava and common iliac arteries shown against the posterior wall. Named gastrointestinal branches and nerves are not modeled."],
+    10:["visceral-preview.png","Abdominal digestive organs","Surface relationships between liver, stomach and bowel in the source model."],
+    11:["renal-preview.png","Kidneys and posterior abdominal wall","Both kidneys shown in relation to posterior muscles, lumbar vertebrae and lower ribs. Ureters and bladder are not included."]
+  })[t.topicIndex]:null;
+
   const mechanismStep = inlineMechanismStep(notes, mechanism);
   const inlineAtlas = atlasDiagramForTopic(t.courseId, t.topicIndex);
   const atlasPreview = inlineAtlas?.type === "diagram" && typeof inlineAtlas.render === "function" ? inlineAtlas : null;
@@ -5905,7 +5918,8 @@ function TopicView({ app, rootCls }) {
       <nav className="learn-jump" aria-label="Lesson sections">
         {notes.length > 0 && <button type="button" onClick={() => scrollToLearning(stepRefs.current[0])}>Read lesson</button>}
         <button type="button" onClick={() => scrollToLearning(document.getElementById("learn-visual"))}>Visualise</button>
-        {t.courseId==="an2"&&t.topicIndex===0&&<button type="button" onClick={()=>app.go("visual-lab",{courseId:"an2",topicId:0})}>3D abdominal lab</button>}
+        {abdominalContext&&<button type="button" onClick={()=>app.go("visual-lab",{courseId:t.courseId,topicId:t.topicIndex})}>3D abdominal lab</button>}
+        {practicalStations.length>0&&<button type="button" onClick={()=>scrollToLearning(document.getElementById("learn-practical"))}>Interactive practical</button>}
         <button type="button" onClick={() => scrollToLearning(document.getElementById("learn-tutor"))}>AI tutor</button>
         {theory.length > 0 && <button type="button" onClick={() => scrollToLearning(document.getElementById("learn-theory"))}>Active recall</button>}
         <button type="button" onClick={() => scrollToLearning(document.getElementById("learn-assess"))}>Assessment</button>
@@ -5962,6 +5976,8 @@ function TopicView({ app, rootCls }) {
                 </p>
               );
             })}
+            {anatomyImages&&idx===0&&<figure className="vl-inline-figure"><figcaption>Abdominal-wall dissection — actual surface model</figcaption><div className="as-image-grid"><figure><img loading="lazy" decoding="async" src={(process.env.PUBLIC_URL||"")+"/anatomy/abdomen/superficial-preview.png"} alt="Anterior abdominal surface model showing the superficial abdominal wall and skeleton."/><figcaption>Superficial wall</figcaption></figure><figure><img loading="lazy" decoding="async" src={(process.env.PUBLIC_URL||"")+"/anatomy/abdomen/posterior-preview.png"} alt="Registered posterior abdominal wall muscles in relation to lumbar vertebrae and pelvis."/><figcaption>Posterior wall</figcaption></figure></div><p className="am-note">BodyParts3D surface model, CC BY-SA 2.1 Japan; simplified web mesh, ASCEND teaching colours.</p><button className="btn btn-g btn-sm" type="button" onClick={()=>app.go("visual-lab",{courseId:"an2",topicId:0})}>Rotate and dissect</button></figure>}
+            {idx===0&&regionalImage&&<figure className="vl-inline-figure"><figcaption>{regionalImage[1]}</figcaption><div className="as-image-grid"><figure><img loading="lazy" decoding="async" src={(process.env.PUBLIC_URL||"")+"/anatomy/abdomen/"+regionalImage[0]} alt={regionalImage[2]}/><figcaption>{regionalImage[2]}</figcaption></figure></div><p className="am-note">BodyParts3D, CC BY-SA 2.1 Japan; regional web mesh; ASCEND learning palette.</p><button className="btn btn-g btn-sm" type="button" onClick={()=>app.go("visual-lab",{courseId:t.courseId,topicId:t.topicIndex})}>Inspect regional 3D surfaces</button></figure>}
             {idx === atlasStep && atlasPreview && (
               <figure className="vl-inline-figure">
                 <figcaption>{atlasPreview.title} · topic illustration</figcaption>
@@ -5977,7 +5993,8 @@ function TopicView({ app, rootCls }) {
       </div>
       <div className="divider" />
       <div id="learn-visual" className="eyebrow learn-anchor" style={{ marginBottom: 12 }}>Visualise it</div>
-      {t.courseId==="an2"&&t.topicIndex===0&&<div className="vl-home-card"><div><h3>Abdominal wall dissection</h3><p>Inspect actual anatomical surface meshes and peel back the wall layers.</p></div><button type="button" className="btn btn-a" onClick={()=>app.go("visual-lab",{courseId:"an2",topicId:0})}>Open 3D dissection</button></div>}
+      {abdominalContext&&<div className="vl-home-card"><div><h3>Abdominal region · 3D dissection</h3><p>Inspect actual registered surface meshes and regional relationships.</p></div><button type="button" className="btn btn-a" onClick={()=>app.go("visual-lab",{courseId:t.courseId,topicId:t.topicIndex})}>Open 3D dissection</button></div>}
+      {practicalStations.length>0&&<div id="learn-practical" className="learn-anchor">{practicalStations.map(station=><InteractiveStations key={station.id} initial={station.id} compact/>)}</div>}
       {mechanism && mechanismStep < 0 && <MechanismPlayer key={mechanism.id} mechanism={mechanism}/>}
       <div className="vl-home-card"><div><h3>Visual Lab</h3><p>Explore anatomical structures and interactive mechanisms.</p></div><button type="button" className="btn btn-g" onClick={()=>app.go("visual-lab",{courseId:t.courseId,topicId:t.topicIndex})}>Open Visual Lab <Ic.chevR p={15}/></button></div>
       <TopicFlowDiagram title={t.title} context={noteContext} />
@@ -15548,6 +15565,7 @@ export default function App() {
     accountId: renderedAccountId,
     courseId: route.courseId, 
     topicId: route.topicId, 
+    topicTitle: TOPICS[route.courseId]?.[route.topicId] || "",
     practicalId: route.practicalId,
     practicalTitle: route.practicalTitle,
     setName,
@@ -15716,7 +15734,7 @@ export default function App() {
 
   if (!loaded) return (
     <div className={rootCls}>
-      <style>{CSS + dashboardStyles + learningStyles + immersiveStyles + masteryStyles}</style>
+      <style>{CSS + dashboardStyles + learningStyles + immersiveStyles + masteryStyles + finalLearningStyles}</style>
       <div className="vl-intro">
         <div className="vl-intro-rings" aria-hidden="true" />
         <div className="vl-intro-inner">
@@ -15732,7 +15750,7 @@ export default function App() {
 
   if (!auth) return (
   <div className={rootCls}>
-    <style>{CSS + dashboardStyles + learningStyles + immersiveStyles + masteryStyles}</style>
+    <style>{CSS + dashboardStyles + learningStyles + immersiveStyles + masteryStyles + finalLearningStyles}</style>
 
     <SeasonalExperience />
 
@@ -15881,7 +15899,7 @@ export default function App() {
 
   return (
     <div className={rootCls}>
-      <style>{CSS + dashboardStyles + learningStyles + immersiveStyles + masteryStyles}</style>
+      <style>{CSS + dashboardStyles + learningStyles + immersiveStyles + masteryStyles + finalLearningStyles}</style>
       <style>{`@keyframes rankUpPop{0%{transform:scale(.75);opacity:0}60%{transform:scale(1.04);opacity:1}100%{transform:scale(1)}}`}</style>
       <style>{`@keyframes updateToastIn{0%{transform:translateY(-16px);opacity:0}100%{transform:translateY(0);opacity:1}}`}</style>
       <style>{`@keyframes ascendBounceDown { 0%,100% { transform: translateY(0); } 50% { transform: translateY(6px); } } @keyframes ascendBounceUp { 0%,100% { transform: translateY(0) rotate(180deg); } 50% { transform: translateY(-6px) rotate(180deg); } }`}</style>

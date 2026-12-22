@@ -1,5 +1,6 @@
 import React, { useEffect, useRef, useState } from "react";
 import AnatomyLab from "./AnatomyLab";
+import InteractiveStations, {stationsForTopic} from "./InteractiveStations";
 
 // Local, curated teaching sequences. No network calls, account data or XP.
 export const MECHANISMS = [
@@ -56,7 +57,36 @@ export const MECHANISMS = [
       ["Electron sharing","Two hydrogen atoms can share a pair of electrons in a covalent bond.","Share"],
       ["Unequal sharing","When bonded atoms differ in electronegativity, electron density may be distributed unequally.","Polar"],
       ["Geometry and function","Bond direction and electron-pair geometry influence molecular shape and biological interactions.","Shape"]
-    ]}
+    ]},
+  {id:"inflammation",title:"Acute inflammation",subject:"General pathology",match:/acute inflammation|chemical mediators of inflammation/i,stages:[
+   ["Tissue injury","Resident cells detect injury or microbes and release mediators.","Injury"],
+   ["Vasodilation","Mediators such as histamine increase local blood flow.","Flow"],
+   ["Permeability","Endothelial changes permit plasma proteins and fluid to enter tissue.","Leak"],
+   ["Rolling & adhesion","Selectins support rolling; activated integrins support firm adhesion.","Adhere"],
+   ["Migration","Leukocytes cross the endothelium and follow chemical gradients.","Move"],
+   ["Clearance & repair","Phagocytes remove material; resolution or persistent injury determines the outcome.","Resolve"]]},
+  {id:"haemostasis",title:"Haemostasis",subject:"Haematology & pathology",match:/haemostasis|hemostasis|haemodynamic disorders|thrombosis|blood coagulation/i,stages:[
+   ["Vessel injury","Exposure of subendothelial matrix initiates haemostatic responses.","Injury"],
+   ["Platelet adhesion","Von Willebrand factor helps platelets bind exposed collagen via GPIb.","Adhere"],
+   ["Platelet activation","Activated platelets change shape and release signals including ADP.","Activate"],
+   ["Platelet aggregation","Activated GPIIb/IIIa binds fibrinogen and bridges platelets.","Plug"],
+   ["Fibrin formation","Thrombin converts fibrinogen to fibrin; factor XIII helps cross-link the clot.","Fibrin"],
+   ["Regulation & repair","Anticoagulant pathways restrict coagulation; fibrinolysis helps remove fibrin.","Resolve"]]},
+  {id:"fattyacid",title:"Fatty acid synthesis",subject:"Biochemistry II",match:/synthesis of fatty acids|de novo synthesis/i,stages:[
+   ["Cytosolic acetyl-CoA","Citrate transfers acetyl units from mitochondria toward the cytosol.","Supply"],
+   ["Malonyl-CoA formation","Acetyl-CoA carboxylase uses ATP and bicarbonate to generate malonyl-CoA.","ACC"],
+   ["Loading","Acetyl and malonyl units load onto fatty acid synthase.","Load"],
+   ["Condensation","Decarboxylative condensation extends the growing carbon chain.","Extend"],
+   ["Reduction cycle","Reduction, dehydration and reduction use NADPH to produce a saturated chain.","NADPH"],
+   ["Palmitate release","Repeated cycles produce a 16-carbon palmitate product.","C16"]]},
+  {id:"pharmacokinetics",title:"Drug disposition",subject:"Pharmacology I",match:/pharmacokinetics/i,stages:[
+   ["Administration","A drug reaches an administration site; route determines whether absorption is required.","Dose"],
+   ["Absorption","Drug crosses barriers to reach systemic circulation; intravenous dosing bypasses absorption.","Absorb"],
+   ["Distribution","Blood carries drug to tissues; permeability and binding influence distribution.","Deliver"],
+   ["Metabolism","Enzymes in the liver and elsewhere transform some drug molecules.","Transform"],
+   ["Excretion","Kidneys and other routes remove drug or metabolites from the body.","Remove"],
+   ["Concentration over time","Absorption, distribution, metabolism and excretion can overlap and together shape exposure.","ADME"]]}
+
 ];
 
 export function mechanismForTopic(title) {
@@ -83,7 +113,7 @@ function useReducedMotion() {
 
 // Draw a spatial schematic alongside the staged explanation. Motion is
 // local to the active phase and stops when paused, offscreen or unmounted.
-function MechanismScene({ id, step, playing, speed, reduced }) {
+function MechanismScene({ id, step, playing, speed, reduced, stages }) {
   const canvas = useRef(null);
   useEffect(() => {
     const el=canvas.current;if(!el)return;
@@ -121,10 +151,10 @@ function MechanismScene({ id, step, playing, speed, reduced }) {
         else {label(step===2?"Na⁺     attraction     Cl⁻":"Valence electrons",300,210);}
       }else{
         const pts=[[54,70],[150,70],[250,70],[350,70],[450,70],[546,70]];
-        const labels=id==="filtration"?["Blood","Glomerulus","Tubule","Secretion","Collecting duct","Urine"]:["Mouth","Oesophagus","Stomach","Small intestine","Villi","Colon"];
+        const labels=id==="filtration"?["Blood","Glomerulus","Tubule","Secretion","Collecting duct","Urine"]:id==="digestion"?["Mouth","Oesophagus","Stomach","Small intestine","Villi","Colon"]:stages.map(x=>x[2]);
         pts.forEach((p,i)=>{if(i<pts.length-1)path([p,[p[0],145],[pts[i+1][0],145],pts[i+1]],i===step);});
         pts.forEach((p,i)=>{shape(...p,38,24,i===step?gold:blue);label(labels[i],p[0],p[1]+4);});
-        label(id==="filtration"?"Filtrate pathway (simplified)":"Food and nutrient pathway (simplified)",300,210);
+        label(id==="filtration"?"Filtrate pathway (simplified)":id==="digestion"?"Food and nutrient pathway (simplified)":"Mechanism sequence (simplified)",300,210);
       }
       ctx.restore();
     };
@@ -135,7 +165,7 @@ function MechanismScene({ id, step, playing, speed, reduced }) {
     const io=typeof IntersectionObserver!=="undefined"?new IntersectionObserver(entries=>{visible=entries[0].isIntersecting;restart();}):null;io?.observe(el);
     document.addEventListener("visibilitychange",restart);
     return()=>{cancelAnimationFrame(frame);ro?.disconnect();io?.disconnect();document.removeEventListener("visibilitychange",restart);};
-  },[id,step,playing,speed,reduced]);
+  },[id,step,playing,speed,reduced,stages]);
   return <canvas className="vl-scene" ref={canvas} aria-hidden="true"/>;
 }
 
@@ -159,7 +189,7 @@ export function MechanismPlayer({ mechanism }) {
   const seek = n => { setPlaying(false); setStep(Math.max(0, Math.min(stages.length - 1,n))); };
   return <section className="card vl-mechanism" aria-label={mechanism.title + " interactive sequence"}>
     <header className="vl-heading"><div><span className="vl-kicker">{mechanism.subject}</span><h3>{mechanism.title}</h3></div><span className="vl-count">Step {step + 1}/{stages.length}</span></header>
-    <MechanismScene id={mechanism.id} step={step} playing={playing} speed={speed} reduced={reduced}/>
+    <MechanismScene id={mechanism.id} step={step} playing={playing} speed={speed} reduced={reduced} stages={stages}/>
     <div className="vl-flow" role="group" aria-label="Mechanism stages">
       {stages.map(([name,,short],idx) => <React.Fragment key={name}>
         <button type="button" className={"vl-node"+(idx===step?" active":"")+(idx<step?" visited":"")} aria-current={idx===step?"step":undefined} onClick={()=>seek(idx)}><span className="vl-node-symbol">{short}</span><span>{name}</span></button>
@@ -321,12 +351,15 @@ export function HumanExplorer() {
 }
 
 export default function VisualLab({app}) {
-  const [tab,setTab]=useState("anatomy");
-  const [mechanism,setMechanism]=useState("circulation");
+  const contextualStations=stationsForTopic(app.courseId,app.topicId);
+  const matchedMechanism=mechanismForTopic(app.topicTitle);
+  const relevant=app.courseId==="an2"&&[0,1,2,3,10,11].includes(app.topicId);
+  const [tab,setTab]=useState(()=>relevant?"anatomy":contextualStations.length?"practicals":matchedMechanism?"flows":app.courseId==="an2"?"body":"anatomy");
+  const [mechanism,setMechanism]=useState(matchedMechanism?.id||"circulation");
   return <div className="view vl-lab">
     <button type="button" className="back" onClick={()=>app.courseId!=null&&app.topicId!=null?app.go("topic",{courseId:app.courseId,topicId:app.topicId}):app.go("home")}>← Back</button>
     <header className="vl-lab-header"><span className="vl-kicker">ASCEND Visual Lab</span><h1>See the mechanism in action.</h1><p>Rotate the body, inspect a structure and follow a physiological process one step at a time.</p></header>
-    <div className="vl-tabs" role="group" aria-label="Visual lab mode"><button type="button" aria-pressed={tab==="anatomy"} onClick={()=>setTab("anatomy")}>Abdominal dissection</button><button type="button" aria-pressed={tab==="body"} onClick={()=>setTab("body")}>Body overview</button><button type="button" aria-pressed={tab==="flows"} onClick={()=>setTab("flows")}>Mechanism animations</button><button type="button" onClick={()=>app.go("atlas")}>Illustrated Atlas →</button></div>
-    {tab==="anatomy"?<AnatomyLab app={app}/>:tab==="body"?<HumanExplorer/>:<><div className="vl-tabs" role="group" aria-label="Mechanisms">{MECHANISMS.map(m=><button type="button" key={m.id} aria-pressed={mechanism===m.id} onClick={()=>setMechanism(m.id)}>{m.title}</button>)}</div><MechanismPlayer key={mechanism} mechanism={MECHANISMS.find(m=>m.id===mechanism)}/></>}
+    <div className="vl-tabs" role="group" aria-label="Visual lab mode"><button type="button" aria-pressed={tab==="anatomy"} onClick={()=>setTab("anatomy")}>Abdominal dissection</button><button type="button" aria-pressed={tab==="body"} onClick={()=>setTab("body")}>Body overview</button><button type="button" aria-pressed={tab==="flows"} onClick={()=>setTab("flows")}>Mechanism animations</button><button type="button" aria-pressed={tab==="practicals"} onClick={()=>setTab("practicals")}>Interactive practicals</button><button type="button" onClick={()=>app.go("atlas")}>Illustrated Atlas →</button></div>
+    {tab==="anatomy"?<AnatomyLab app={app}/>:tab==="body"?<HumanExplorer/>:tab==="practicals"?<InteractiveStations initial={contextualStations[0]?.id}/>:<><div className="vl-tabs" role="group" aria-label="Mechanisms">{MECHANISMS.map(m=><button type="button" key={m.id} aria-pressed={mechanism===m.id} onClick={()=>setMechanism(m.id)}>{m.title}</button>)}</div><MechanismPlayer key={mechanism} mechanism={MECHANISMS.find(m=>m.id===mechanism)}/></>}
   </div>;
 }

@@ -37,3 +37,10 @@ https://www.ncbi.nlm.nih.gov/books/NBK525975/
 https://www.ncbi.nlm.nih.gov/books/NBK557605/
 
 Not intended for diagnostic use. The included model is a single source anatomy, regionally cropped and simplified. Do not assume every anatomical variant or fine fascial/vascular structure is represented.
+
+ASCEND contextual PNG figures (2026-12-22):
+superficial-preview.png, posterior-preview.png, visceral-preview.png,
+renal-preview.png and vessels-preview.png are CPU projections of the
+same registered adapted BodyParts3D surface meshes. Derived figures
+retain CC BY-SA 2.1 Japan; educational colour coding, not natural tissue
+colour. They are renderings, not cadaver photographs or browser screenshots.

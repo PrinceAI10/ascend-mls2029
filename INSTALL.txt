@@ -1,29 +1,74 @@
-ASCEND — Level 200 Semester 1 practical completion
-2026-12-22
+ASCEND — IMMERSIVE LEARNING & EXAM PREP COMPLETION UPDATE
+22 December 2026
+========================================================
+Cumulative learning/UI release based on the last Anatomy & Mastery package.
+It is NOT a replacement of the entire project or a new deployment.
 
-1. Back up the existing src/contentData.js in your project.
-2. Extract this archive and replace only src/contentData.js with the included version.
-3. Do not replace App.js, JSX files, UI styles, authentication or Supabase configuration.
-4. Run your existing build command (typically npm run build), serve the app locally,
-   and open the 21 new topics before deploying.
-5. If your local contentData.js has unpublished changes newer than the supplied
-   ASCEND_BIOL157_10_10_30.zip baseline, compare first to preserve those changes.
+INSTALL
+1. Back up your project (especially src and public).
+2. Extract the archive and copy all nine files from its src/ to your
+   project's src/, replacing files of the same name and adding new ones.
+3. Copy all files from its public/anatomy/abdomen/ into the same path
+   inside your existing project (do not replace the whole public folder).
+4. Keep the contentData.js from ASCEND_Level200_Sem1_Complete.zip. This
+   release DOES NOT edit the notes; the short practical notes will be
+   rewritten later. Keep diagrams.js and other app files unchanged.
+5. Keep previous auth, Supabase, progressSync, dashboard and seasonal
+   files unchanged. Do not run extra SQL or change keys. No new dependency.
+6. npm run build
+   Verify Home, a topic with a practical station, Visual Lab, Course
+   mastery, Smart flashcards and quiz mode in a local preview. Confirm
+   the anatomy meshpack and PNGs serve correctly and test small screens.
+7. Deploy after the actual repository build and preview succeed.
 
-Audit: 117/117 registered Level 200 Semester 1 topics have content.
-21 added topics: Physiology II practicals (7), Microbiology I practicals (9),
-Haematology I practicals (5).
-Each new topic contains 10 Socratic note sections, 10 theory questions and
-30 MCQs with correct option indexes and explanatory answers.
-231 total content registry entries, including 210 prior entries unchanged.
-No earlier Biological Chemistry registry identifiers changed.
-Validated JavaScript evaluation and checked keys, titles for new entries,
-course IDs, topic indexes, counts, and MCQ structure against the supplied App.js.
-Full React production build and browser testing remain to be done in the actual repository.
+NEW IN THIS RELEASE
+- Interactive practical stations: adjustable cardiac pump, arterial
+  pressure, illustrative spirometry, PCV column and simulated ABO/RhD.
+  Live calculations, interactive self-checks, keyboard-accessible inputs
+  and reduced-motion styling. These are educational simulations, not
+  measurements or clinical decision tools.
+- Four additional mechanism sequences: acute inflammation, haemostasis,
+  fatty acid synthesis and drug disposition (10 total). Simplified
+  flows with 6 stages each; not comprehensive kinetic simulations.
+- Anatomy: topic-aware abdominal-region presets, eight highlighted
+  identification questions on real BodyParts3D meshes, contextual PNG
+  figures inserted into six Anatomy II lessons. Existing 55 meshes
+  retained, with selection highlight and spotter feedback. Full body
+  anatomy is still a schematic explorer; this dataset does not include
+  all nerves, peritoneal membranes, pelvic/thoracic organs or psoas minor.
+- Mastery: flexible 30–180 minute daily revision plan based on low scores
+  and unassessed content; bounded by time budget and balanced across
+  courses when possible. Daily checks are self-reported and local.
+- Adaptive formative practice: ten questions from existing banks, no
+  repeated item in a session; a wrong answer favours a fresh item from
+  the same topic. Results give links to weak topics. These are reused
+  bank questions, not newly generated exam items. New activities do not
+  award XP or write cloud scores. Existing CBT, XP and auth unchanged.
+- Existing Intro, Focus Mode, displayed countdown, smart flashcards,
+  mastery, notes registry, and app colour variables preserved.
 
-Scope: syllabus titles were taken from ASCEND's current App.js. Detailed
-lecture-specific practical handouts were not supplied for these 21 topics.
-Teaching content is educational, based on standard mechanisms and practical
-interpretation. Not a substitute for KNUST lab SOPs, medical advice or independent
-clinical specimen handling. The new video fields are intentionally empty.
-Question banks include scenario-based items, reasoning, fundamentals and calculations.
-Review the new content and distractors against your lecturer's instructions.
+VALIDATION
+PASS: Babel transformations of all nine files; original registry
+matches exactly (117/117 Level 200 Semester 1 topics; 231 content entries
+when paired with preceding academic update). 55 anatomy surface IDs
+and triangle/vertex bounds verified. Station formulas, ABO reactions,
+topic mapping, anatomical preset mapping, study budget balancing,
+adaptive follow-up/no-repeat ordering, existing CBT mode/map/submit
+regression smoke checks passed.
+LIMITATION: Local Chromium launcher was present but browser binary
+was missing, so browser-level visual/mobile verification was blocked.
+The complete CRA React build requires your actual repo and dependency
+installation. No claim of production, device-specific or live WebGL
+verification. Verify new features before deploying.
+
+SOURCE ATTRIBUTION
+See public/anatomy/abdomen/SOURCES.txt and LICENSE.txt.
+Selected educational references (original explanations):
+OpenStax Anatomy & Physiology, Cardiac Physiology:
+https://openstax.org/books/anatomy-and-physiology/pages/19-4-cardiac-physiology
+OpenStax Anatomy & Physiology 2e, Blood Typing:
+https://openstax.org/books/anatomy-and-physiology-2e/pages/18-6-blood-typing
+ATS/ERS technical statement, Standardization of Spirometry:
+https://pmc.ncbi.nlm.nih.gov/articles/PMC6794117/
+AHA, Measurement of Blood Pressure in Humans:
+https://doi.org/10.1161/HYP.0000000000000087

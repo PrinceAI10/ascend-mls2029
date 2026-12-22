@@ -64,6 +64,8 @@ export function MasteryDashboard({app,stats}){
   <div className="am-header"><p className="am-kicker">EXAM PREPARATION</p><h1>Course mastery</h1><p>Use assessed knowledge, rather than XP alone, to decide what to study next.</p></div>
   <div className="am-stat-grid"><div className="card"><span>Exam starts</span><strong>{days}</strong><small>days until 25 Jan 2027</small></div><div className="card"><span>Quiz coverage</span><strong>{data.assessed}/{data.available}</strong><small>available topics assessed</small></div><div className="card"><span>At least 70%</span><strong>{data.proficient}</strong><small>topics with qualifying best score</small></div><div className="card"><span>Best-score average</span><strong>{data.average===null?"—":data.average+"%"}</strong><small>assessed topics only</small></div></div>
   <section className="card am-panel"><h3>Preparation evidence</h3><p>Coverage {data.available}/{data.total} syllabus topics authored · {data.assessed} assessed · {data.unassessed} not assessed · {data.needsPractice} below 70%.</p><Meter value={percent(data.assessed,data.total)} label="Assessed share of full syllabus"/><p className="am-note">Evidence only: historical best quiz scores are not a predicted exam mark. Unpublished topics and unassessed topics remain visible rather than counting as mastered.</p></section>
+  <DailyRevisionPlan key={app.accountId||"guest"} app={app} snapshot={data}/>
+  <AdaptivePractice key={(app.accountId||"guest")+":adaptive"} app={app} snapshot={data}/>
   <section className="card am-panel"><div className="am-head"><div><h3>Recommended next topics</h3><p>Low-scoring assessed topics first, then topics not yet assessed.</p></div><button className="btn btn-a btn-sm" onClick={()=>app.go("flashcards")}>Start smart flashcards</button></div>
   {data.recommendations.length?data.recommendations.slice(0,8).map(t=><button className="am-topic" key={t.course.id+":"+t.idx} onClick={()=>app.go("topic",{courseId:t.course.id,topicId:t.idx})}><span><b>{t.title}</b><small>{t.course.name}</small></span><strong>{t.score===null?"Not assessed":t.score+"%"}</strong></button>):<p>No available topics require initial assessment or a score improvement using this threshold.</p>}</section>
   <h2 className="am-section">By course</h2>
@@ -102,3 +104,75 @@ export function SmartFlashcards({app,stats}){
   <button className="btn btn-g" onClick={()=>app.go("review")}>Open original missed-question review</button>
  </div>;
 }
+
+// A bounded daily revision plan. It uses existing assessment evidence; no
+// grade, XP, account identity or cloud progress is mutated by checking a task.
+export function makeDailyPlan(snapshot,budget=60,completed={}){
+ const max=Math.max(15,Math.min(180,Number(budget)||60));
+ const byCourse=new Map();for(const t of snapshot.recommendations){if(!byCourse.has(t.course.id))byCourse.set(t.course.id,[]);byCourse.get(t.course.id).push(t);}
+ const rows=[];let remaining=max;
+ // Give different weak/unassessed courses a turn before giving another topic
+ // from the same course. At least 15 min reserved for each selected task.
+ const groups=[...byCourse.values()].sort((a,b)=>(a[0].score??101)-(b[0].score??101));
+ while(groups.some(g=>g.length)&&remaining>=15){
+  for(const [groupIndex,group] of groups.entries()){
+   if(!group.length||remaining<15)continue;
+   const t=group.shift(),id=t.course.id+":"+t.idx;
+   const desired=t.status==="practice"?25:20;
+   const later=groups.slice(groupIndex+1).filter(g=>g.length).length;
+   const reserve=Math.min(later,Math.max(0,Math.floor(remaining/15)-1))*15;
+   const minutes=Math.min(remaining-reserve,desired);
+   rows.push({id,courseId:t.course.id,topicId:t.idx,title:t.title,course:t.course.name,minutes,kind:t.status==="practice"?"Review and reattempt":"Study and assess",score:t.score,complete:!!completed[id]});remaining-=minutes;
+  }
+ }
+ return rows;
+}
+function planDay(){return new Date().toISOString().slice(0,10)}
+function getPlanDone(key){try{const v=JSON.parse(localStorage.getItem(key)||"{}");return v&&typeof v==="object"&&!Array.isArray(v)?v:{};}catch{return {};}}
+export function DailyRevisionPlan({app,snapshot}){
+ const [budget,setBudget]=useState(60),[day,setDay]=useState(planDay),[storageError,setStorageError]=useState(false);
+ const key="ascend_dailyplan_v1:"+encodeURIComponent(String(app.accountId||"guest"))+":"+day;
+ const [done,setDone]=useState(()=>getPlanDone(key));
+ useEffect(()=>{setDone(getPlanDone(key));setStorageError(false);},[key]);
+ useEffect(()=>{const t=setInterval(()=>setDay(planDay()),60000);return()=>clearInterval(t);},[]);
+ const plan=useMemo(()=>makeDailyPlan(snapshot,budget,done),[snapshot,budget,done]);
+ function toggle(id){const next={...done,[id]:!done[id]};setDone(next);try{if(!app.accountId)throw Error("No account");localStorage.setItem(key,JSON.stringify(next));}catch{setStorageError(true);}}
+ return <section className="card as-plan"><div className="am-head"><div><h3>Today's revision plan</h3><p className="am-note">A time-budgeted plan based on low quiz scores and unassessed topics. Recalculates as evidence improves.</p></div><span className="as-plan-progress">{plan.filter(t=>t.complete).length}/{plan.length} checked</span></div><label className="am-search">Study time available<select value={budget} onChange={e=>setBudget(+e.target.value)}>{[30,60,90,120,180].map(n=><option key={n} value={n}>{n} minutes</option>)}</select></label>{plan.length?plan.map(t=><div className="as-plan-row" key={t.id}><div><label><input type="checkbox" checked={t.complete} onChange={()=>toggle(t.id)}/> <strong>{t.title}</strong></label><small>{t.course} · {t.minutes} min · {t.kind}{t.score!==null?" · "+t.score+"% best":""}</small></div><button type="button" className="btn btn-g btn-sm" onClick={()=>app.go("topic",{courseId:t.courseId,topicId:t.topicId})}>Open lesson</button></div>):<p>No low-scoring or unassessed topics in the current courses. Use flashcards to maintain recall.</p>}<p className="am-note">{plan.reduce((sum,t)=>sum+t.minutes,0)} minutes planned. Checked tasks are self-reported, not mastery evidence. Daily checks stay on this device.</p>{storageError&&<p role="alert">Could not save the plan on this device; changes are available for this session.</p>}</section>
+}
+
+// Adaptive formative practice. Each question retains its original answer
+// index; a wrong answer makes the next distinct item favour that same topic.
+export function buildAdaptiveBank(snapshot){
+ const list=[],seen=new Set();
+ const topics=[...snapshot.recommendations,...snapshot.courses.flatMap(c=>c.topics).filter(t=>t.status==="proficient")];
+ for(const t of topics){
+  for(const q of t.lesson?.mcqs||[]){
+   if(typeof q.q!=="string"||!Array.isArray(q.o)||q.o.length<2||!Number.isInteger(q.a)||q.a<0||q.a>=q.o.length||q.o.some(o=>typeof o!=="string"))continue;
+   const id=t.course.id+":"+t.idx+":"+flashcardKey(q.q+"\n"+q.o.join("\n"));
+   if(seen.has(id))continue;seen.add(id);
+   list.push({id,topicKey:t.course.id+":"+t.idx,course:t.course.name,title:t.title,courseId:t.course.id,topicId:t.idx,score:t.score,question:q.q,options:q.o,answer:q.a,explanation:q.w||"Review the relevant source lesson for the reasoning."});
+  }
+ }
+ return list;
+}
+export function nextAdaptiveItem(bank,history){
+ const used=new Set(history.map(h=>h.id)),last=history[history.length-1],counts={};
+ for(const h of history)counts[h.topicKey]=(counts[h.topicKey]||0)+1;
+ return bank.filter(q=>!used.has(q.id)).sort((a,b)=>{
+  const weight=q=>(last&&!last.correct&&q.topicKey===last.topicKey?-1000:0)+(counts[q.topicKey]||0)*35+(q.score??65);
+  return weight(a)-weight(b)||a.id.localeCompare(b.id);
+ })[0]||null;
+}
+export function AdaptivePractice({app,snapshot}){
+ const bank=useMemo(()=>buildAdaptiveBank(snapshot),[snapshot]);
+ const [active,setActive]=useState(false),[history,setHistory]=useState([]),[choice,setChoice]=useState(null),[item,setItem]=useState(null),[finished,setFinished]=useState(false);
+ const limit=Math.min(10,bank.length),score=history.filter(h=>h.correct).length;
+ const start=()=>{setHistory([]);setChoice(null);setFinished(false);setItem(nextAdaptiveItem(bank,[]));setActive(true);};
+ const select=i=>{if(choice!==null||!item||finished)return;setChoice(i);setHistory(h=>[...h,{id:item.id,topicKey:item.topicKey,title:item.title,course:item.course,correct:i===item.answer}]);};
+ const next=()=>{if(history.length>=limit){setFinished(true);return;}const q=nextAdaptiveItem(bank,history);if(!q){setFinished(true);return;}setItem(q);setChoice(null);};
+ const weak=history.filter(h=>!h.correct).reduce((m,h)=>{m[h.topicKey]=h;return m;},{});
+ return <section className="card as-plan"><div className="am-head"><div><h3>Adaptive practice</h3><p className="am-note">Ten questions drawn from your existing course banks. Miss an answer and the next item favours another question from that topic.</p></div>{active&&<button className="btn btn-g btn-sm" onClick={()=>{setActive(false);setItem(null);setHistory([]);setChoice(null);setFinished(false);}}>End session</button>}</div>
+ {!active?<button className="btn btn-a" disabled={!limit} onClick={start}>Start {limit||0}-question session</button>:finished?<><MetricsForPractice score={score} total={history.length}/><h4>Topics to revisit</h4>{Object.keys(weak).length?Object.entries(weak).map(([key,h])=>{const q=bank.find(q=>q.topicKey===key);return <button key={key} className="am-topic" onClick={()=>q&&app.go("topic",{courseId:q.courseId,topicId:q.topicId})}><span>{h.title}<small>{h.course}</small></span><strong>Review</strong></button>}):<p>All attempted items correct in this session.</p>}<button className="btn btn-a btn-sm" onClick={start}>Start another session</button></>:item?<><p className="am-note">{item.course} · {item.title} · Question {Math.min(limit,history.length+(choice===null?1:0))}/{limit}</p><h4>{item.question}</h4><div className="as-answers">{item.options.map((o,i)=><button type="button" key={i} className="btn btn-g" disabled={choice!==null} aria-pressed={i===choice} onClick={()=>select(i)}>{o}</button>)}</div>{choice!==null&&<><p role="status" className="as-feedback"><b>{choice===item.answer?"Correct.":"Not quite. Correct answer: "+item.options[item.answer]+"."}</b> {item.explanation}</p><button className="btn btn-a btn-sm" onClick={next}>{history.length>=limit?"View session results":"Next question"}</button></>}</>:<p>No questions available.</p>}
+ <p className="am-note">Formative evidence only. No score or XP is written to the leaderboard; take the normal topic quiz to update your mastery dashboard.</p></section>;
+}
+function MetricsForPractice({score,total}){return <div className="as-metrics"><div><small>Correct answers</small><strong>{score}/{total}</strong></div><div><small>Session score</small><strong>{total?Math.round(100*score/total):0}%</strong></div></div>}
