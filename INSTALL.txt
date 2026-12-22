@@ -1,28 +1,52 @@
-ASCEND — LEARNING EXPERIENCE UPDATE
-22 December 2026
+ASCEND IMMERSIVE LEARNING UPDATE — 22 December 2026
+---------------------------------------------------
+Built on the previously supplied ASCEND_Learning_Experience_Update (which was
+built from your latest uploaded App(3).js). This is cumulative; it contains the
+previous lesson reader/CBT update plus this new upgrade.
 
-This package was edited from App(3).js, the latest uploaded App file in this workspace.
+INSTALL
+1. Back up your currently deployed src/App.js and any modified styles.
+2. Replace src/App.js with the archive's src/App.js.
+3. Add (or replace from this package) src/learningStyles.js.
+4. Add src/immersiveStyles.js and src/VisualLab.jsx alongside App.js.
+5. Retain dashboardStyles.js, SeasonalExperience, contentData.js, diagrams.js,
+   AtlasView.jsx, VitroView.jsx, auth, Supabase, service worker and all other
+   project files. DO NOT replace the notes registry or install a new SQL script.
+6. Run npm run build in the full project; preview desktop and a real phone before
+   deploying. No new dependency.
+7. Home > Visual Lab or the navigation menu opens the explorer. In lessons and
+   assessments choose Enter Focus Mode; Exit Focus Mode or Escape exits it.
 
-1. Back up your current src/App.js.
-2. Replace src/App.js with src/App.js from this archive.
-3. Add src/learningStyles.js from this archive to the same src folder.
-4. Keep your existing src/dashboardStyles.js, contentData.js, SeasonalExperience,
-   Supabase modules, progress sync, auth and other files unchanged.
-5. Run npm run build from the actual project, then preview on phone and desktop.
-6. Deploy after testing. A new dependency is NOT required.
+WHAT'S INCLUDED
+- Animated actual loading screen, ASCEND wordmark/slogan, animated home banner.
+  No forced delay or additional modal.
+- Focus Mode for notes and quizzes (same component remains mounted; exit
+  control stays at top). Normal navigation returns when exiting or leaving the
+  eligible routes. Privacy: no new account or activity data is collected.
+- Rotatable schematic 3D body explorer: major organs, skeleton, cardiovascular,
+  respiratory, nervous, digestive, urinary. Drag/rotate, zoom and select named
+  parts, with short descriptions and linked physiological mechanisms.
+- Six curated mechanism players: circulation, ventilation, chemical synapse,
+  renal filtration/urine formation, digestion/absorption, ionic/covalent bonding.
+  Manual stepping, play/pause, speed, reset, scene and explanatory stages.
+  Respects reduced-motion preference; animation loops stop when offscreen.
+- Inline existing topic illustrations (exact course/topic registry matched),
+  with a link to the original Atlas, and matching local mechanisms in relevant
+  topics. Other topics are unmodified. No remote image fetching.
+- Existing gold/blue theme tokens, dark/light support, responsive controls.
+- Prior learning-reader/CBT controls and previous account/XP/auth preserved.
 
-Changes:
-- Lesson header and section shortcuts; jump to any Socratic step.
-- Theory answers hidden until revealed individually or all at once.
-- Practice/exam mode selection, live answered/remaining progress, question map,
-  skipped-question submission confirmation, score summary and result filters.
-- Gold/blue using existing theme tokens, reduced-motion support.
-- Fixed lesson refs being cleared after mount. Step numbers indicate position
-  rather than claiming completion.
-- Removed misleading automatically generated "Updated" date in notes.
-- No changes to registry, content, SQL, credentials, score calculations,
-  reading rewards, XP or API logic. No service worker changes required.
+LIMITATIONS
+This is a schematic 3D educational model, not an anatomically precise 3D mesh
+or full dissection atlas. The model currently represents seven systems or
+groups, not every structure. The illustrated Atlas remains the detailed source.
+No diagnosis or treatment use is intended. The animated paths are conceptual
+and do not simulate real physiological rates. More verified meshes or visuals
+can be added incrementally.
 
-Validation: Full JSX parsing and transformation; simulated QuizView interaction
-test for navigation, practice feedback, exam submit confirmation and review filter.
-The complete project and live integrations were not built/tested here.
+Verification: parsed and transformed all changed JSX; checked unchanged course
+and topic registry declarations; simulated player step/reset, layer/structure
+selection, mathematical rotation and canvas rendering calls, and prior quiz
+interaction checks. The complete React project, production deployment, real
+browser appearance and live Supabase integrations were not tested in this
+workspace. Test in your own actual project before deployment.

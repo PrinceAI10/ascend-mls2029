@@ -6,6 +6,8 @@ import { createPortal } from "react-dom";
 import SeasonalExperience from "./SeasonalExperience";
 import dashboardStyles from "./dashboardStyles";
 import learningStyles from "./learningStyles";
+import immersiveStyles from "./immersiveStyles";
+import VisualLab, { MechanismPlayer, mechanismForTopic, inlineMechanismStep } from "./VisualLab";
 import { supabase } from "./supabaseClient";
 import { createProgressSync, newAttemptId, readingAwardId, xpNumber } from "./progressSync";
 // NOTE: tesseract.js (~10MB incl. wasm/OCR language model) is intentionally
@@ -5678,6 +5680,13 @@ function TopicView({ app, rootCls }) {
 
   const notes = t.note || [];
   const theory = t.theory || [];
+  const mechanism = mechanismForTopic(t.title);
+  const mechanismStep = inlineMechanismStep(notes, mechanism);
+  const inlineAtlas = atlasDiagramForTopic(t.courseId, t.topicIndex);
+  const atlasPreview = inlineAtlas?.type === "diagram" && typeof inlineAtlas.render === "function" ? inlineAtlas : null;
+  const matchedAtlasStep = notes.findIndex(n => (atlasPreview?.labels || []).some(label => typeof label.name === "string" && label.name.length > 5 && String(n.q || "").toLowerCase().includes(label.name.toLowerCase())));
+  const atlasStep = atlasPreview && notes.length ? Math.max(0, matchedAtlasStep) : -1;
+  const hasInlineHotspot = !atlasPreview && notes.length > 0 && !!HOTSPOT_LIBRARY[`${t.courseId}:${t.topicIndex}`];
   const openCount = theory.filter((_, idx) => theoryOpen[idx]).length;
   const scrollToLearning = (el) => {
     if (!el) return;
@@ -5950,14 +5959,25 @@ function TopicView({ app, rootCls }) {
                 </p>
               );
             })}
+            {idx === atlasStep && atlasPreview && (
+              <figure className="vl-inline-figure">
+                <figcaption>{atlasPreview.title} · topic illustration</figcaption>
+                <div className="vl-illustration" role="img" aria-label={atlasPreview.title}>{atlasPreview.render({ onLabelClick: () => {}, activeLabelId: null, activeStep: 0, preview: true })}</div>
+                <button type="button" className="btn btn-g btn-sm" onClick={() => app.go("atlas", { courseId: t.courseId, topicId: t.topicIndex })}>Explore illustration in Atlas <Ic.chevR p={14}/></button>
+              </figure>
+            )}
+            {idx === 0 && hasInlineHotspot && <HotspotDiagram courseId={t.courseId} topicIndex={t.topicIndex}/>}
+            {idx === mechanismStep && mechanism && <MechanismPlayer key={mechanism.id} mechanism={mechanism}/>}
           </div>
         ))}
         
       </div>
       <div className="divider" />
       <div id="learn-visual" className="eyebrow learn-anchor" style={{ marginBottom: 12 }}>Visualise it</div>
-            <TopicFlowDiagram title={t.title} context={noteContext} />
-      <HotspotDiagram courseId={t.courseId} topicIndex={t.topicIndex} />
+      {mechanism && mechanismStep < 0 && <MechanismPlayer key={mechanism.id} mechanism={mechanism}/>}
+      <div className="vl-home-card"><div><h3>Visual Lab</h3><p>Explore anatomical structures and interactive mechanisms.</p></div><button type="button" className="btn btn-g" onClick={()=>app.go("visual-lab",{courseId:t.courseId,topicId:t.topicIndex})}>Open Visual Lab <Ic.chevR p={15}/></button></div>
+      <TopicFlowDiagram title={t.title} context={noteContext} />
+      {!hasInlineHotspot && <HotspotDiagram courseId={t.courseId} topicIndex={t.topicIndex} />}
             {ATLAS_TOPICS.has(`${t.courseId}:${t.topicIndex}`) && (
         <div
           className="card hover"
@@ -5989,7 +6009,7 @@ function TopicView({ app, rootCls }) {
           }}>
             {(() => {
               const d = atlasDiagramForTopic(t.courseId, t.topicIndex);
-              return d && d.type === "diagram"
+              return d && d.type === "diagram" && atlasStep < 0
                 ? d.render({ onLabelClick: () => {}, activeLabelId: null, activeStep: 0, preview: true })
                 : <Ic.atlas p={40} style={{ color: "var(--amber)", opacity: 0.7 }} />;
             })()}
@@ -12447,6 +12467,10 @@ function HomeView({ app }) {
         </section>
         <SemesterExamCountdown />
       </div>
+      <section className="vl-home-card">
+        <div><span className="vl-kicker">Visual Lab</span><h3>See how the body works.</h3><p>Explore the schematic 3D human, anatomy structures and animated physiological mechanisms.</p></div>
+        <button type="button" className="btn btn-a" onClick={()=>app.go("visual-lab")}>Explore Visual Lab <Ic.chevR p={17}/></button>
+      </section>
       <div className="study-metrics">
         <button className="card hover study-metric" data-tour="cal-streak" onClick={() => app.go("daily")}><span className="study-metric-label"><Ic.flame p={16} /> Study streak</span><span className="study-metric-value"><AnimatedCounter value={app.progress.streak || 0} /> days</span><span className="study-meta">{doneToday ? "Logged today" : "Keep it going"}{app.progress.lifetimeStreak > 0 ? " · Lifetime " + app.progress.lifetimeStreak : ""}</span></button>
         <button className="card hover study-metric" data-tour="xp" onClick={() => app.go("ranks")}><span className="study-metric-label"><Ic.trophy p={16} /> Total XP</span><span className="study-metric-value"><AnimatedCounter value={app.progress.xp || 0} /></span><StudyMeter label="Rank progress" percent={rankPercent} /><span className="study-meta">{r.name}</span></button>
@@ -14110,6 +14134,7 @@ const NAV = [
   { key: "daily", label: "Daily", icon: "flame", group: "Learn" },
   { key: "slides", label: "Slides", icon: "slides", group: "Learn" },
   { key: "atlas", label: "Atlas", icon: "atlas", group: "Learn" },
+  { key: "visual-lab", label: "Visual Lab", icon: "atlas", group: "Learn" },
   { key: "resources", label: "Resources", icon: "upload", group: "Learn" },
 
   { key: "review", label: "Review", icon: "target", group: "Practice" },
@@ -14203,6 +14228,17 @@ export default function App() {
     }
     return { view: "home" };
   });
+
+  const [focusMode, setFocusMode] = useState(false);
+  const focusEligible = route.view === "topic" || route.view === "quiz";
+  const focusActive = focusMode && focusEligible;
+  useEffect(() => { if (!focusEligible) setFocusMode(false); }, [focusEligible]);
+  useEffect(() => {
+    if (!focusActive) return;
+    const exit = e => { if (e.key === "Escape" && !e.defaultPrevented) setFocusMode(false); };
+    window.addEventListener("keydown", exit);
+    return () => window.removeEventListener("keydown", exit);
+  }, [focusActive]);
 
   const [progress, setProgressState] = useState(null);
   const progressRef = useRef(null);
@@ -15561,6 +15597,7 @@ export default function App() {
       case "resources": return <ResourcesView />;
       case "slides": return <SlidesView app={app} />;
       case "atlas": return <AtlasView app={app} />;
+      case "visual-lab": return <VisualLab app={app} />;
       case "vitro": return <VitroView app={app} />;
       case "askai": return <AskAIView app={app} />;
       case "lamla": return <LAMLAView app={app} />;
@@ -15663,18 +15700,23 @@ export default function App() {
 
   if (!loaded) return (
     <div className={rootCls}>
-      <style>{CSS + dashboardStyles + learningStyles}</style>
-      <div style={{ display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", gap: 20, minHeight: "100vh" }}>
-        <Wordmark hero />
-        <div className="loader-orbit" />
-        <div style={{ color: "var(--text-3)", fontSize: 12.5, letterSpacing: ".08em", opacity: 0, animation: "fadeUp .5s cubic-bezier(.2,.7,.3,1) .55s both" }}>Getting your dashboard ready…</div>
+      <style>{CSS + dashboardStyles + learningStyles + immersiveStyles}</style>
+      <div className="vl-intro">
+        <div className="vl-intro-rings" aria-hidden="true" />
+        <div className="vl-intro-inner">
+          <div className="vl-intro-mark" aria-hidden="true"><i/><i/><i/></div>
+          <Wordmark hero />
+          <p className="vl-intro-copy">Understand the mechanism, and recall takes care of itself.</p>
+          <div className="loader-orbit" aria-hidden="true"/>
+          <div role="status" className="vl-intro-status">Getting your study workspace ready…</div>
+        </div>
       </div>
     </div>
   );
 
   if (!auth) return (
   <div className={rootCls}>
-    <style>{CSS + dashboardStyles + learningStyles}</style>
+    <style>{CSS + dashboardStyles + learningStyles + immersiveStyles}</style>
 
     <SeasonalExperience />
 
@@ -15823,7 +15865,7 @@ export default function App() {
 
   return (
     <div className={rootCls}>
-      <style>{CSS + dashboardStyles + learningStyles}</style>
+      <style>{CSS + dashboardStyles + learningStyles + immersiveStyles}</style>
       <style>{`@keyframes rankUpPop{0%{transform:scale(.75);opacity:0}60%{transform:scale(1.04);opacity:1}100%{transform:scale(1)}}`}</style>
       <style>{`@keyframes updateToastIn{0%{transform:translateY(-16px);opacity:0}100%{transform:translateY(0);opacity:1}}`}</style>
       <style>{`@keyframes ascendBounceDown { 0%,100% { transform: translateY(0); } 50% { transform: translateY(6px); } } @keyframes ascendBounceUp { 0%,100% { transform: translateY(0) rotate(180deg); } 50% { transform: translateY(-6px) rotate(180deg); } }`}</style>
@@ -15875,7 +15917,11 @@ export default function App() {
       )}
       {showWelcomeTour && <SpotlightTour onDone={() => setShowWelcomeTour(false)} menuOpen={menuOpen} setMenuOpen={setMenuOpen} />}
       
-      <div className="shell">
+      {focusActive && <div className="vl-focus-bar vl-focus-fixed">
+        <div><strong>Focus Mode</strong><span> · Learning without distractions</span></div>
+        <button type="button" className="btn btn-a btn-sm" aria-pressed="true" onClick={() => setFocusMode(false)}>Exit Focus Mode</button>
+      </div>}
+      <div className={"shell" + (focusActive ? " vl-focused" : "")}>
         <aside className="side">
           <div style={{ padding: "0 6px 18px" }}><Wordmark /></div>
           {navButtons(go)}
@@ -16000,7 +16046,7 @@ export default function App() {
             const stickyTopic = lastTopic && contentFor(lastTopic.courseId, lastTopic.topicId);
             const stickyCourse = stickyTopic ? courseById(stickyTopic.courseId) : null;
             const onResumeTarget = route.view === "topic" && stickyTopic && route.courseId === stickyTopic.courseId && route.topicId === stickyTopic.topicIndex;
-            if (route.view === "home" || !stickyTopic || !stickyCourse || onResumeTarget) return null;
+            if (focusActive || route.view === "home" || !stickyTopic || !stickyCourse || onResumeTarget) return null;
             return (
               <div style={{ position: "sticky", top: 0, zIndex: 15, background: "var(--bg-2)", borderBottom: "1px solid var(--line)", padding: "8px 16px", display: "flex", alignItems: "center", gap: 10, cursor: "pointer" }} onClick={() => go("topic", { courseId: stickyTopic.courseId, topicId: stickyTopic.topicIndex })}>
                 <Ic.target p={15} style={{ flexShrink: 0, color: "var(--amber)" }} />
@@ -16012,6 +16058,10 @@ export default function App() {
             );
           })()}
 
+          {focusEligible && !focusActive && <div className="vl-focus-bar">
+            <strong>Study workspace</strong>
+            <button type="button" className="btn btn-g btn-sm" aria-pressed="false" onClick={() => {setFocusMode(true);setMenuOpen(false);}}>Enter Focus Mode</button>
+          </div>}
           <div className="content">
             {isOffline && <OfflineBanner />}
             {(progressSyncStatus.unsaved || progressSyncStatus.pending > 0 || progressSyncStatus.error) && <div role="status" className="card" style={{marginBottom:12,padding:12,borderColor:"var(--amber)",display:"flex",alignItems:"center",gap:10,flexWrap:"wrap"}}>
@@ -16035,7 +16085,7 @@ export default function App() {
           and overlap other UI whenever the font-size toggle isn't at 100%.
           Living here as a sibling of .shell, it's never inside anything
           zoomed, so it's positioned correctly at every text size. */}
-      {showTop && (
+      {showTop && !focusActive && (
         <button
           onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
           style={{
