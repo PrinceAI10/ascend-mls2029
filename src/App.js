@@ -5,6 +5,7 @@ import React, { useState, useEffect, useRef, useCallback, useMemo } from "react"
 import { createPortal } from "react-dom";
 import SeasonalExperience from "./SeasonalExperience";
 import dashboardStyles from "./dashboardStyles";
+import learningStyles from "./learningStyles";
 import { supabase } from "./supabaseClient";
 import { createProgressSync, newAttemptId, readingAwardId, xpNumber } from "./progressSync";
 // NOTE: tesseract.js (~10MB incl. wasm/OCR language model) is intentionally
@@ -4749,6 +4750,7 @@ function QuizView({ app }) {
   // overwrites it - used to show "you improved" on the results screen,
   // which is a number a student can actually explain, unlike raw XP.
   const [prevBest, setPrevBest] = useState(null);
+  const [reviewFilter, setReviewFilter] = useState("all");
   const bankLen = mode ? q.length : PRACTICE_QUESTION_COUNT;
 
   const [left, setLeft] = useState(() => {
@@ -4902,39 +4904,44 @@ function QuizView({ app }) {
   };
   
   const nextQ = () => { 
-    setReveal(false); 
-    if (i + 1 < bankLen) setI(i + 1); 
-    else finish(); 
+    if (i + 1 < bankLen) goQuestion(i + 1);
+    else if (unanswered === 0 || window.confirm("Submit with " + unanswered + " unanswered question(s)?")) finish(); 
   };
   
-  const prevQ = () => {
-    setReveal(mode === "practice" && answers[i - 1] !== undefined);
-    if (i - 1 >= 0) setI(i - 1);
+  const goQuestion = (index) => {
+    if (index < 0 || index >= q.length) return;
+    setI(index);
+    setReveal(mode === "practice" && answers[index] !== undefined);
   };
+  const prevQ = () => goQuestion(i - 1);
 
   const score = q.reduce((n, item, idx) => n + (answers[idx] === item.a ? 1 : 0), 0);
+  const answered = q.filter((_, idx) => answers[idx] !== undefined).length;
+  const unanswered = q.length - answered;
   const mm = String(Math.floor(left / 60)).padStart(2, "0"), ss = String(left % 60).padStart(2, "0");
   const emm = String(Math.floor(elapsed / 60)).padStart(2, "0"), ess = String(elapsed % 60).padStart(2, "0");
 
   if (!mode) {
     return (
-      <div className="view">
+      <div className="view learn-quiz learn-start">
         <button className="back" onClick={() => app.go("topic", { courseId: t.courseId, topicId: t.topicIndex })}>
           <Ic.chevR p={15} style={{ transform: "rotate(180deg)" }} /> Back
         </button>
-        <div className="eyebrow">Question bank</div>
+        <div className="learn-kicker">Assessment</div>
         <h2 style={{ fontSize: 24, margin: "6px 0 4px" }}>{t.title}</h2>
         <p style={{ color: "var(--text-2)", marginTop: 0 }}>{mcqs.length} MCQs - single best answer, options shuffled every attempt.</p>
-        <div className="grid g2" style={{ marginTop: 18 }}>
-          <button className="card hover" style={{ textAlign: "left" }} onClick={() => startQuiz("practice")} disabled={building}>
-            <Ic.target p={22} />
+        <div className="learn-mode-grid">
+          <button className="card hover learn-mode" onClick={() => startQuiz("practice")} disabled={building}>
+            <span className="learn-mode-icon"><Ic.target p={25} /></span>
             <h3 style={{ fontSize: 17, margin: "10px 0 4px" }}>Practice mode</h3>
             <p style={{ color: "var(--text-2)", fontSize: 14, margin: 0 }}>See the answer and explanation the instant you tap.</p>
+            <span className="learn-mode-link">Start practice <Ic.chevR p={16} /></span>
           </button>
-          <button className="card hover" style={{ textAlign: "left" }} onClick={() => startQuiz("exam")} disabled={building}>
-            <Ic.clock p={22} />
+          <button className="card hover learn-mode" onClick={() => startQuiz("exam")} disabled={building}>
+            <span className="learn-mode-icon"><Ic.clock p={25} /></span>
             <h3 style={{ fontSize: 17, margin: "10px 0 4px" }}>Exam mode</h3>
             <p style={{ color: "var(--text-2)", fontSize: 14, margin: 0 }}>Timed and graded — explanations show together at the end.</p>
+            <span className="learn-mode-link">Start exam <Ic.chevR p={16} /></span>
           </button>
         </div>
         {building && <div className="card" style={{ marginTop: 14, color: "var(--text-2)" }}>Preparing a unique {PRACTICE_QUESTION_COUNT}-question set for this topic...</div>}
@@ -4951,10 +4958,17 @@ function QuizView({ app }) {
     // one-sentence, self-explaining stat the way a faster 5k time is.
     const improved = prevBest !== null && pct > prevBest;
     return (
-      <div className="view">
-        <div className="card" style={{ textAlign: "center", padding: "30px 20px" }}>
+      <div className="view learn-quiz learn-results">
+        <div className="card learn-score" style={{ textAlign: "center", padding: "30px 20px" }}>
           <div className="eyebrow">Result</div>
-          <div className="mono" style={{ fontSize: 46, fontWeight: 700, color: "var(--amber)", margin: "8px 0" }}>{score}/{bankLen}</div>
+          <div className="learn-score-ring" style={{ "--score": pct + "%" }}>
+            <div><strong>{pct}%</strong><span>{score}/{bankLen} correct</span></div>
+          </div>
+          <div className="learn-result-stats">
+            <div><strong>{score}</strong><span>Correct</span></div>
+            <div><strong>{answered - score}</strong><span>Incorrect</span></div>
+            <div><strong>{unanswered}</strong><span>Unanswered</span></div>
+          </div>
           <div style={{ color: "var(--text-2)" }}>{pct}% correct · {earnedXp > 0 ? `+${earnedXp} XP reward` : "No XP earned for this attempt"}</div>
           {improved && (
             <div style={{ display: "inline-flex", alignItems: "center", gap: 8, marginTop: 10, padding: "8px 16px", borderRadius: 12, background: "rgba(16,185,129,0.12)", border: "1px solid rgba(16,185,129,0.35)" }}>
@@ -4967,14 +4981,21 @@ function QuizView({ app }) {
             <span style={{ color: g.letter ? "var(--text)" : "var(--text-2)", fontWeight: 600, textAlign: "left", fontSize: 14.5 }}>{g.remark}</span>
           </div>
           <div style={{ display: "flex", gap: 10, justifyContent: "center", marginTop: 18, flexWrap: "wrap" }}>
-            <button className="btn btn-a" onClick={() => { clearQuizSession(); setQ(shuffleBank(q, PRACTICE_QUESTION_COUNT)); setMode(null); setI(0); setAnswers({}); setReveal(false); setDone(false); setLeft(PRACTICE_QUESTION_COUNT * 45); setElapsed(0); }}>Try again</button>
+            <button className="btn btn-a" onClick={() => { clearQuizSession(); setQ(shuffleBank(q, PRACTICE_QUESTION_COUNT)); setMode(null); setReviewFilter("all"); setI(0); setAnswers({}); setReveal(false); setDone(false); setLeft(PRACTICE_QUESTION_COUNT * 45); setElapsed(0); }}>Try again</button>
             <button className="btn btn-g" onClick={() => app.go("topic", { courseId: t.courseId, topicId: t.topicIndex })}>Back to topic</button>
           </div>
         </div>
-        <div className="eyebrow" style={{ margin: "24px 0 12px" }}>Review</div>
+        <div className="learn-section-head"><h3>Review your answers</h3></div>
+        <div className="learn-filters" role="group" aria-label="Filter answer review">
+          {[["all", "All", q.length], ["wrong", "Incorrect", answered - score], ["skipped", "Unanswered", unanswered], ["correct", "Correct", score]].map(([value, label, count]) => (
+            <button type="button" key={value} aria-pressed={reviewFilter === value} onClick={() => setReviewFilter(value)}>{label} ({count})</button>
+          ))}
+        </div>
+        {((reviewFilter === "wrong" && answered === score) || (reviewFilter === "skipped" && unanswered === 0) || (reviewFilter === "correct" && score === 0)) && <p className="learn-empty">No questions in this category.</p>}
         {q.map((item, idx) => {
           const chosen = answers[idx];
           const gotIt = chosen === item.a;
+          if (reviewFilter === "correct" && !gotIt || reviewFilter === "wrong" && (gotIt || chosen === undefined) || reviewFilter === "skipped" && chosen !== undefined) return null;
           return (
             <div className="card" key={idx} style={{ marginBottom: 10 }}>
               <div style={{ display: "flex", justifyContent: "space-between", gap: 10, marginBottom: 10 }}>
@@ -4997,15 +5018,20 @@ function QuizView({ app }) {
 
   const item = q[i], chosen = answers[i];
   return (
-    <div className="view">
-      <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 14 }}>
+    <div className="view learn-quiz">
+      <div className="learn-quiz-top">
         <div className="eyebrow">{mode === "exam" ? "Exam mode" : "Practice"} · {i + 1} / {bankLen}</div>
         {mode === "exam"
           ? <div className="chip mono" style={{ color: left < 60 ? "var(--bad)" : "var(--text)" }}><Ic.clock p={15} /> {mm}:{ss}</div>
           : <div className="chip mono" style={{ color: "var(--text-2)" }}><Ic.clock p={15} /> {emm}:{ess}</div>}
       </div>
-      <div className="bar" style={{ marginBottom: 20 }}><i style={{ width: (i / bankLen) * 100 + "%" }} /></div>
-      <h3 style={{ fontSize: 19, marginBottom: 16 }}>{item.q}</h3>
+      <div className="learn-progress-label"><span>{answered} answered</span><span>{unanswered} remaining</span></div>
+      <div className="bar learn-progress" role="progressbar" aria-label="Questions answered" aria-valuenow={answered} aria-valuemax={bankLen}><i style={{ width: (answered / bankLen) * 100 + "%" }} /></div>
+      <div className="learn-quiz-layout">
+        <div className="card learn-question">
+          <div key={i} className="learn-question-body">
+            <div className="learn-kicker">Question {i + 1}</div>
+            <h3>{item.q}</h3>
       {item.o.map((opt, oi) => {
         let cls = "opt";
         if (mode === "practice" && reveal) { 
@@ -5013,16 +5039,26 @@ function QuizView({ app }) {
           else if (oi === chosen) cls += " wrong"; 
         }
         else if (oi === chosen) cls += " sel";
-        return <button className={cls} key={oi} onClick={() => pick(oi)}><span className="key">{"ABCD"[oi]}</span><span>{opt}</span></button>;
+        return <button className={cls} key={oi} aria-pressed={chosen === oi} disabled={mode === "practice" && reveal} onClick={() => pick(oi)}><span className="key">{"ABCD"[oi]}</span><span>{opt}</span></button>;
       })}
       {mode === "practice" && reveal && (
-        <div className="card" style={{ marginTop: 4, background: "var(--bg-3)" }}>
+        <div className="card learn-feedback" role="status" style={{ marginTop: 4, background: "var(--bg-3)" }}>
           <div style={{ fontSize: 14, color: "var(--text-2)" }}><strong style={{ color: chosen === item.a ? "var(--good)" : "var(--bad)" }}>{chosen === item.a ? "Correct. " : "Not quite. "}</strong>{item.w}</div>
         </div>
       )}
-      <div style={{ display: "flex", justifyContent: "space-between", gap: 10, marginTop: 18 }}>
+          </div>
+      <div className="learn-quiz-actions">
         <button className="btn btn-g" onClick={prevQ} disabled={i === 0}>Previous</button>
-        <button className="btn btn-a" disabled={(mode === "exam" && chosen === undefined) || (mode === "practice" && !reveal)} onClick={nextQ}>{i + 1 === bankLen ? "Submit" : "Next"}</button>
+        <button className="btn btn-a" disabled={mode === "practice" && !reveal} onClick={nextQ}>{i + 1 === bankLen ? "Submit" : chosen === undefined ? "Skip" : "Next"}</button>
+      </div>
+      </div>
+      <aside className="card learn-quiz-map">
+        <h3>Question map</h3>
+        <div className="learn-map-legend"><span><i className="learn-dot answered" /> Answered</span><span><i className="learn-dot" /> Unanswered</span></div>
+        <div className="learn-map-grid" role="group" aria-label="Jump to question">
+          {q.map((_, idx) => <button type="button" key={idx} className={(answers[idx] !== undefined ? "answered " : "") + (idx === i ? "current" : "")} aria-current={idx === i ? "step" : undefined} aria-label={"Question " + (idx + 1) + (answers[idx] !== undefined ? ", answered" : ", unanswered")} onClick={() => goQuestion(idx)}>{idx + 1}</button>)}
+        </div>
+      </aside>
       </div>
     </div>
   );
@@ -5166,11 +5202,13 @@ function TopicView({ app, rootCls }) {
   // scrolled to, used for the progress bar and step highlighting below.
   // Same unconditional-hooks pattern as the reading timer above.
   const [activeStep, setActiveStep] = useState(0);
+  const [theoryOpen, setTheoryOpen] = useState({});
   const stepRefs = useRef([]);
   const paraRefs = useRef({}); // "step-para" -> <p>, for paragraph-level read-aloud follow
   useEffect(() => {
-    stepRefs.current = [];
+    // Refs are populated at commit, before this effect. Do not clear them here.
     setActiveStep(0);
+    setTheoryOpen({});
   }, [t]);
 
     // ============================================================
@@ -5341,28 +5379,7 @@ function TopicView({ app, rootCls }) {
     return () => observer.disconnect();
   }, [t]);
 
-  // MOTION POLISH - step-complete pulse. As the student scrolls past a
-  // step (the next one becomes active), mark every step before it as
-  // "read" and briefly pulse the one that was just finished, so finishing
-  // a step registers as a small moment instead of just silently scrolling
-  // on. completedSteps also swaps that step's number badge for a
-  // checkmark, giving the "you're on step 4 of 10" tracker a visual trail
-  // of what's actually been read, not just a position.
-  const [completedSteps, setCompletedSteps] = useState(new Set());
-  const [justCompleted, setJustCompleted] = useState(null);
-  useEffect(() => { setCompletedSteps(new Set()); setJustCompleted(null); }, [t]);
-  useEffect(() => {
-    if (activeStep <= 0) return;
-    setCompletedSteps((prev) => {
-      if (prev.has(activeStep - 1)) return prev;
-      const next = new Set(prev);
-      next.add(activeStep - 1);
-      return next;
-    });
-    setJustCompleted(activeStep - 1);
-    const timer = setTimeout(() => setJustCompleted(null), 700);
-    return () => clearTimeout(timer);
-  }, [activeStep]);
+  // Step numbers show position, not mastery; jumping does not mark lessons complete.
 
   const readingDay = todayKey();
   const readingKey = "ascend_read_v2:" + app.accountId + ":" + app.courseId + ":" + app.topicId + ":" + readingDay;
@@ -5659,17 +5676,24 @@ function TopicView({ app, rootCls }) {
     );
   }
 
+  const notes = t.note || [];
+  const theory = t.theory || [];
+  const openCount = theory.filter((_, idx) => theoryOpen[idx]).length;
+  const scrollToLearning = (el) => {
+    if (!el) return;
+    if (listenActiveRef.current) stopListening();
+    el.scrollIntoView({ behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" });
+  };
   const noteContext = (t.note || []).map((n) => n.q + " " + n.body).join("\n\n").slice(0, 5000);
 
   return (
-    <div className="view">
+    <div className="view learn-reader">
+      <section className="learn-hero">
       <div style={{ display: "flex", flexDirection: "column", alignItems: "flex-start", gap: 14 }}>
         <button className="back" style={{ marginBottom: 0 }} onClick={() => app.go("course", { courseId: t.courseId })}><Ic.chevR p={15} style={{ transform: "rotate(180deg)" }} /> {c.name}</button>
         <div className="eyebrow">{c.code} · Topic {String(t.topicIndex + 1).padStart(2, "0")}</div>
       </div>
-      <div style={{ fontSize: 11, color: "var(--text-3)", marginTop: 2 }} className="mono">
-        Updated {new Date().toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" })}
-      </div>
+
       
             {/* READING TIMER DISPLAY */}
       <div style={{ 
@@ -5714,9 +5738,9 @@ function TopicView({ app, rootCls }) {
         </div>
       )}
       
-      <h1 style={{ fontSize: "clamp(22px,4vw,30px)", margin: "8px 0 6px" }}>{t.title}</h1>
+      <h1 className="learn-title">{t.title}</h1>
       <div style={{ display: "flex", gap: 10, alignItems: "center", justifyContent: "space-between", flexWrap: "wrap" }}>
-        <div style={{ display: "flex", gap: 10, alignItems: "center", color: "var(--text-3)", fontSize: 13 }} className="mono">
+        <div className="learn-meta mono">
           <span>{t.minutes || 15} MIN READ</span><span>·</span><span>{(t.theory || []).length} THEORY Q</span><span>·</span><span>{(t.mcqs || []).length} MCQ</span>
         </div>
         <div style={{ display: "flex", gap: 8, alignItems: "center", flexWrap: "wrap", rowGap: 8 }}>
@@ -5866,30 +5890,33 @@ function TopicView({ app, rootCls }) {
                               
         </div>
       </div>
-      <div className="divider" />
-      <div className="eyebrow" style={{ marginBottom: 14 }}>The lesson</div>
-      {(t.note || []).length > 0 && (
-        <div style={{ marginBottom: 18 }}>
-          <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 7 }}>
-            <span className="mono" style={{ fontSize: 12, color: "var(--text-3)" }}>
-              Step {activeStep + 1} of {(t.note || []).length}
-            </span>
-            <span className="mono" style={{ fontSize: 12, color: "var(--amber-2)", fontWeight: 600 }}>
-              {Math.round(((activeStep + 1) / (t.note || []).length) * 100)}%
-            </span>
+      </section>
+      <nav className="learn-jump" aria-label="Lesson sections">
+        {notes.length > 0 && <button type="button" onClick={() => scrollToLearning(stepRefs.current[0])}>Read lesson</button>}
+        <button type="button" onClick={() => scrollToLearning(document.getElementById("learn-visual"))}>Visualise</button>
+        <button type="button" onClick={() => scrollToLearning(document.getElementById("learn-tutor"))}>AI tutor</button>
+        {theory.length > 0 && <button type="button" onClick={() => scrollToLearning(document.getElementById("learn-theory"))}>Active recall</button>}
+        <button type="button" onClick={() => scrollToLearning(document.getElementById("learn-assess"))}>Assessment</button>
+      </nav>
+      {notes.length > 0 && (
+        <section className="learn-journey" aria-label="Lesson navigation">
+          <div className="learn-section-head"><h3>Learning sequence</h3><span className="mono">Step {Math.min(activeStep + 1, notes.length)} of {notes.length}</span></div>
+          <div className="bar learn-progress"><i style={{ width: Math.min(100, ((activeStep + 1) / notes.length) * 100) + "%" }} /></div>
+          <div className="learn-step-grid" role="group" aria-label="Jump to lesson step">
+            {notes.map((it, idx) => <button type="button" key={idx} aria-current={idx === activeStep ? "step" : undefined} aria-label={"Step " + (idx + 1) + ": " + it.q} title={it.q} className={idx === activeStep ? "current" : ""} onClick={() => scrollToLearning(stepRefs.current[idx])}>{String(idx + 1).padStart(2, "0")}</button>)}
           </div>
-          <div className="bar"><i style={{ width: ((activeStep + 1) / (t.note || []).length) * 100 + "%" }} /></div>
-        </div>
+          <p className="learn-current-title">{notes[activeStep]?.q}</p>
+        </section>
       )}
       <div className="lesson" ref={lessonRef} style={{ position: "relative" }}>
         {(t.note || []).map((it, idx) => (
           <div
-            className={"lesson-step" + (idx === activeStep ? " lesson-step-active" : "") + (justCompleted === idx ? " lesson-step-pulse" : "")}
+            className={"lesson-step" + (idx === activeStep ? " lesson-step-active" : "")}
             key={idx}
             data-step-idx={idx}
             ref={(el) => (stepRefs.current[idx] = el)}
           >
-            <h3 className="lesson-q"><span className="lesson-n">{completedSteps.has(idx) ? <Ic.check p={12} /> : String(idx + 1).padStart(2, "0")}</span><span>{it.q}</span></h3>
+            <h3 className="lesson-q"><span className="lesson-n">{String(idx + 1).padStart(2, "0")}</span><span>{it.q}</span></h3>
             {it.body.split("\n\n").map((p, k) => {
               // Give the two recurring structural paragraph types their own
               // look instead of every paragraph reading identically - this
@@ -5928,7 +5955,7 @@ function TopicView({ app, rootCls }) {
         
       </div>
       <div className="divider" />
-      <div className="eyebrow" style={{ marginBottom: 12 }}>Visualise it</div>
+      <div id="learn-visual" className="eyebrow learn-anchor" style={{ marginBottom: 12 }}>Visualise it</div>
             <TopicFlowDiagram title={t.title} context={noteContext} />
       <HotspotDiagram courseId={t.courseId} topicIndex={t.topicIndex} />
             {ATLAS_TOPICS.has(`${t.courseId}:${t.topicIndex}`) && (
@@ -6026,18 +6053,27 @@ function TopicView({ app, rootCls }) {
         </div>
       )}
       <div className="divider" />
-      <div style={{ display: "flex", alignItems: "center", gap: 8, marginBottom: 12 }}><Ic.ai p={18} /><div className="eyebrow" style={{ margin: 0 }}>Ask ASCEND</div></div>
+      <div id="learn-tutor" className="learn-anchor" style={{ display: "flex", alignItems: "center", gap: 8, marginBottom: 12 }}><Ic.ai p={18} /><div className="eyebrow" style={{ margin: 0 }}>Ask ASCEND</div></div>
       <AITutor topicTitle={t.title} context={noteContext} />
       <div className="divider" />
-      <div className="eyebrow" style={{ marginBottom: 12 }}>{(t.theory || []).length} theory questions</div>
-      <div className="qa">
-        {(t.theory || []).map((it, idx) => (
-          <div className="qa-item" key={idx}>
-            <div className="qa-q"><span className="lesson-n">{String(idx + 1).padStart(2, "0")}</span><span>{it.q}</span></div>
-            <p className="qa-a">{it.a}</p>
-          </div>
-        ))}
-      </div>
+      <section id="learn-theory" className="learn-anchor learn-recall">
+        <div className="learn-section-head"><h3>Active recall · {theory.length} theory questions</h3>
+          {theory.length > 0 && <button type="button" className="btn btn-g btn-sm" onClick={() => setTheoryOpen(openCount === theory.length ? {} : Object.fromEntries(theory.map((_, idx) => [idx, true])))}>{openCount === theory.length ? "Hide all" : "Reveal all"}</button>}
+        </div>
+        {theory.length > 0 && <p className="learn-recall-intro">Try to explain each answer from memory before revealing it. {openCount}/{theory.length} revealed.</p>}
+        <div className="qa">
+          {theory.map((it, idx) => (
+            <div className="qa-item learn-recall-item" key={idx}>
+              <button type="button" className="learn-recall-toggle" aria-expanded={!!theoryOpen[idx]} aria-controls={"learn-answer-" + idx} onClick={() => setTheoryOpen(prev => ({ ...prev, [idx]: !prev[idx] }))}>
+                <span className="lesson-n">{String(idx + 1).padStart(2, "0")}</span>
+                <span className="learn-recall-question">{it.q}</span>
+                <span className="learn-recall-action">{theoryOpen[idx] ? "Hide" : "Reveal"} <Ic.chevR p={15} /></span>
+              </button>
+              <p id={"learn-answer-" + idx} className="qa-a learn-answer" hidden={!theoryOpen[idx]}>{it.a}</p>
+            </div>
+          ))}
+        </div>
+      </section>
       {(t.videos || []).length > 0 && (
         <>
           <div className="divider" />
@@ -6074,7 +6110,7 @@ function TopicView({ app, rootCls }) {
           <button className="btn btn-g btn-sm" onClick={() => app.go("forum", { forumCourse: t.courseId, forumTopic: t.topicIndex, forumTopicName: (TOPICS[t.courseId] || [])[t.topicIndex] || "" })}>See classmates' questions</button>
         </div>
       </div>
-      <div className="card card-feature" style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: 16, flexWrap: "wrap" }}>
+      <div id="learn-assess" className="card card-feature learn-anchor learn-assess" style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: 16, flexWrap: "wrap" }}>
         <div><div style={{ fontWeight: 700, fontSize: 16 }}>Ready to test yourself?</div><div style={{ color: "var(--text-2)", fontSize: 14 }}>{(t.mcqs || []).length} MCQs</div></div>
         <button className="btn btn-a" onClick={() => app.go("quiz", { courseId: t.courseId, topicId: t.topicIndex })}>Start <Ic.chevR p={16} /></button>
       </div>
@@ -15627,7 +15663,7 @@ export default function App() {
 
   if (!loaded) return (
     <div className={rootCls}>
-      <style>{CSS + dashboardStyles}</style>
+      <style>{CSS + dashboardStyles + learningStyles}</style>
       <div style={{ display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", gap: 20, minHeight: "100vh" }}>
         <Wordmark hero />
         <div className="loader-orbit" />
@@ -15638,7 +15674,7 @@ export default function App() {
 
   if (!auth) return (
   <div className={rootCls}>
-    <style>{CSS + dashboardStyles}</style>
+    <style>{CSS + dashboardStyles + learningStyles}</style>
 
     <SeasonalExperience />
 
@@ -15787,7 +15823,7 @@ export default function App() {
 
   return (
     <div className={rootCls}>
-      <style>{CSS + dashboardStyles}</style>
+      <style>{CSS + dashboardStyles + learningStyles}</style>
       <style>{`@keyframes rankUpPop{0%{transform:scale(.75);opacity:0}60%{transform:scale(1.04);opacity:1}100%{transform:scale(1)}}`}</style>
       <style>{`@keyframes updateToastIn{0%{transform:translateY(-16px);opacity:0}100%{transform:translateY(0);opacity:1}}`}</style>
       <style>{`@keyframes ascendBounceDown { 0%,100% { transform: translateY(0); } 50% { transform: translateY(6px); } } @keyframes ascendBounceUp { 0%,100% { transform: translateY(0) rotate(180deg); } 50% { transform: translateY(-6px) rotate(180deg); } }`}</style>

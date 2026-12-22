@@ -1,0 +1,28 @@
+ASCEND — LEARNING EXPERIENCE UPDATE
+22 December 2026
+
+This package was edited from App(3).js, the latest uploaded App file in this workspace.
+
+1. Back up your current src/App.js.
+2. Replace src/App.js with src/App.js from this archive.
+3. Add src/learningStyles.js from this archive to the same src folder.
+4. Keep your existing src/dashboardStyles.js, contentData.js, SeasonalExperience,
+   Supabase modules, progress sync, auth and other files unchanged.
+5. Run npm run build from the actual project, then preview on phone and desktop.
+6. Deploy after testing. A new dependency is NOT required.
+
+Changes:
+- Lesson header and section shortcuts; jump to any Socratic step.
+- Theory answers hidden until revealed individually or all at once.
+- Practice/exam mode selection, live answered/remaining progress, question map,
+  skipped-question submission confirmation, score summary and result filters.
+- Gold/blue using existing theme tokens, reduced-motion support.
+- Fixed lesson refs being cleared after mount. Step numbers indicate position
+  rather than claiming completion.
+- Removed misleading automatically generated "Updated" date in notes.
+- No changes to registry, content, SQL, credentials, score calculations,
+  reading rewards, XP or API logic. No service worker changes required.
+
+Validation: Full JSX parsing and transformation; simulated QuizView interaction
+test for navigation, practice feedback, exam submit confirmation and review filter.
+The complete project and live integrations were not built/tested here.
