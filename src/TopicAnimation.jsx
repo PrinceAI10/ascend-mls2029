@@ -111,7 +111,7 @@ export function InlineAtlasAnimation({diagram,app,courseId,topicId}){
  useEffect(()=>{const svg=svgRef.current?.querySelector("svg");if(!svg)return;if(p.playing&&p.motion)svg.unpauseAnimations?.();else svg.pauseAnimations?.();},[p.playing,p.motion,p.step,diagram.id]);
  useEffect(()=>setSelected(null),[diagram.id]);
  const chooseLabel=id=>{const key=typeof id==="string"?id:id?.id;setSelected(key||null);const i=diagram.stepFocus?.findIndex(list=>Array.isArray(list)&&list.includes(key));if(i>=0)p.seek(i);};
- const open=()=>app.go("atlas",{courseId,topicId});
+ const open=()=>app.go("atlas",{courseId,topicId,atlasMode:"detailed"});
  return <section ref={p.root} className="card ta-card ta-atlas" aria-label={diagram.title+" interactive illustration"}><header className="ta-heading"><div><h3>{diagram.title}</h3><span>Original ASCEND Atlas · interactive</span></div><span className="ta-count">{p.step+1}/{count}</span></header>
  <div className={"ta-atlas-image"+(p.playing&&p.motion?" ta-playing":"")}><div ref={svgRef} className="ta-atlas-stage" style={{aspectRatio:ratio}}>{diagram.render({onLabelClick:chooseLabel,activeLabelId:selected,activeStep:p.step,onOpenDrill:open,preview:false})}</div></div>
  {diagram.narration?.[p.step]&&<p className="ta-explain" aria-live="polite">{diagram.narration[p.step]}</p>}

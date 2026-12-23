@@ -1,0 +1,114 @@
+import React,{useEffect,useId,useRef,useState} from "react";
+const B="var(--live)",G="var(--amber)";
+// Neutral surfaces and existing ASCEND blue/gold tokens; natural skin and hair
+// retain the original VITRO character colours, not additional interface colours.
+const co="#F4F6FA",shade="#D4DEE8",ink="#33475C",wall="#C3CCD6",steel="#A4B0BE",floor="#8998A9";
+const ToolLabel={membrane:"MEMBRANE MODEL",monitor:"PHYSIOLOGY MONITOR",analyser:"ANALYSER",microscope:"DIGITAL MICROSCOPE",culture:"REFERENCE IMAGES",centrifuge:"CENTRIFUGE",pipette:"MEASUREMENT",strip:"REAGENT STRIP",grouping:"GROUPING CARD",cuff:"PRESSURE MODEL",spirometer:"SPIROMETRY",tubes:"SPECIMEN REVIEW",spectrometer:"OPTICAL ANALYSER",counter:"COUNTING CHAMBER",waste:"WASTE STATION",desk:"DOCUMENT REVIEW"};
+export const TOOL_NAMES=ToolLabel;
+function useReach(command,reduced){
+ const [reach,setReach]=useState(0),frame=useRef(0);
+ useEffect(()=>{if(!command||reduced){setReach(command?1:0);return;}
+ let started;const animate=now=>{if(started===undefined)started=now;const x=Math.min(1,(now-started)/980);setReach(x<.48?Math.sin(x/.48*Math.PI/2):x<.80?1:Math.max(.13,1-(x-.8)/.2*.87));if(x<1)frame.current=requestAnimationFrame(animate)};
+ frame.current=requestAnimationFrame(animate);return()=>cancelAnimationFrame(frame.current);},[command,reduced]);
+ return reach;
+}
+function Scientist({avatar,gear,reach,action,dressed=true}){
+ const skin=avatar==="female"?"#C68642":"#6B4226",hair="#1B1210",shirt=B;
+ const end=action==="operate"?[529,263]:action==="report"?[460,278]:[427,276];
+ const x=395+(end[0]-395)*reach,y=254+(end[1]-254)*reach;
+ const elbowX=407+(x-395)*.39,elbowY=228+reach*8;
+ const glove=gear.gloves?B:skin;
+ return <g>
+  <ellipse cx="339" cy="422" rx="70" ry="9" fill={ink} opacity=".15"/>
+  <path d="M301 292L304 393Q302 408 277 413L277 424H321L325 398L339 316L353 398L359 424H402V413Q379 404 377 390L378 292Z" fill={ink}/>
+  <path d="M298 397L322 397L321 420H280V413Z M353 397L378 397L399 414V421H358Z" fill={gear.shoes?ink:skin} stroke={ink} strokeWidth="2"/>
+  <path d="M306 151Q290 155 275 174L266 239L284 285L306 274L304 226L314 208L377 211L380 271L402 267L407 211Q401 160 369 150Z" fill={dressed&&gear.coat?co:shirt} stroke={ink} strokeWidth="2.2"/>
+  <path d="M309 151L339 179L366 151L374 292H304Z" fill={shirt}/>
+  {dressed&&gear.coat&&<g className="vt-gear-on"><path d="M309 150L339 179L330 230L309 288L296 295L298 188Z M367 150L339 179L346 231L365 288L381 295L381 188Z" fill={co} stroke={shade} strokeWidth="2"/><path d="M309 150L296 175L315 188L308 205L329 229M367 150L378 175L359 189L366 205L346 231" fill="none" stroke={steel} strokeWidth="2"/><path d="M302 253H321V275H302M361 253H378V275H361" fill="none" stroke={steel} strokeWidth="1.5"/><rect x="358" y="198" width="19" height="15" rx="2" fill={shade}/><path d="M361 202H374M361 206H371" stroke={B} strokeWidth="1.5"/><path d="M339 230V288" stroke={steel} strokeDasharray="2 10" strokeWidth="3"/></g>}
+  <path d="M322 141L322 159L338 173L355 159L355 139Z" fill={skin} stroke={ink} strokeWidth="1.6"/>
+  <path d="M304 115Q303 84 333 78Q362 77 371 104L368 136Q360 153 338 155Q317 151 308 136Z" fill={skin} stroke={ink} strokeWidth="1.8"/>
+  <path d={avatar==="female"?"M303 123Q283 112 299 86Q314 65 338 72Q365 68 375 94L374 128L366 128L365 106Q340 105 319 91L308 117Z M302 122Q289 138 305 151L317 143Z":"M303 111Q293 86 316 76Q345 64 366 83Q378 93 369 115L361 100Q337 102 318 92L310 111Z"} fill={hair}/>
+  <ellipse cx="307" cy="126" rx="6" ry="9" fill={skin} stroke={ink} strokeWidth="1.2"/>
+  <path d="M325 118Q330 115 335 118M347 118Q352 115 357 119" fill="none" stroke={hair} strokeWidth="2.5" strokeLinecap="round"/>
+  <circle cx="330" cy="122" r="2.6" fill={hair}/><circle cx="353" cy="122" r="2.6" fill={hair}/>
+  <path d="M341 121L338 133L343 134M333 142Q343 146 351 141" fill="none" stroke={ink} strokeWidth="1.3" strokeLinecap="round"/>
+  {gear.eyes&&<g className="vt-gear-on" fill={co} fillOpacity=".28" stroke={ink} strokeWidth="2"><rect x="318" y="113" width="22" height="16" rx="5"/><rect x="343" y="113" width="23" height="16" rx="5"/><path d="M340 119H343M318 118L307 115M366 118L370 114" fill="none"/></g>}
+  {/* Left arm stays near the bench; articulated right arm follows the instrument. */}
+  <path d="M279 189L269 224L289 260" fill="none" stroke={ink} strokeWidth="30" strokeLinecap="round" strokeLinejoin="round"/>
+  <path d="M279 189L269 224L289 260" fill="none" stroke={dressed&&gear.coat?co:shirt} strokeWidth="26" strokeLinecap="round" strokeLinejoin="round"/>
+  <ellipse cx="290" cy="263" rx="10" ry="14" transform="rotate(-22 290 263)" fill={glove} stroke={ink} strokeWidth="1.3"/>
+  <path d={`M388 180 Q${elbowX} ${elbowY-20} ${elbowX} ${elbowY} L${x} ${y}`} fill="none" stroke={ink} strokeWidth="30" strokeLinecap="round" strokeLinejoin="round"/>
+  <path d={`M388 180 Q${elbowX} ${elbowY-20} ${elbowX} ${elbowY} L${x} ${y}`} fill="none" stroke={dressed&&gear.coat?co:shirt} strokeWidth="26" strokeLinecap="round" strokeLinejoin="round"/>
+  <path d={`M${x-8} ${y-5}l9 -8 14 5 4 6 -4 8 -10 3 -13 -4Z`} fill={glove} stroke={ink} strokeWidth="1.4"/>
+  <path d={`M${x+2} ${y-8}l8 3M${x+2} ${y-3}l10 3`} stroke={ink} strokeOpacity=".45" strokeWidth="1.1"/>
+ </g>;
+}
+function Screen({x=534,y=141,w=152,h=111,children,lit}){
+ return <g><path d={`M${x+w/2-7} ${y+h}v23h-29v5h72v-5h-29v-23`} fill={ink}/><rect x={x} y={y} width={w} height={h} rx="9" fill={ink} stroke={steel} strokeWidth="2"/><rect x={x+7} y={y+7} width={w-14} height={h-17} rx="4" fill="#0B2343"/><circle cx={x+w-9} cy={y+h-5} r="2.4" fill={lit?G:steel}/>{children}</g>;
+}
+function SampleRack({active}){
+ return <g><path d="M400 280L448 280L462 291H390Z" fill={steel} stroke={ink}/>{[403,421,439].map((x,i)=><g key={x} transform={active&&i===0?"translate(20 -10)":""} style={{transition:"transform .45s ease"}}><path d={`M${x-6} 242h12v32q-6 9 -12 0Z`} stroke={ink} fill={co} fillOpacity=".9"/><path d={`M${x-5} 261h10v13q-5 6 -10 0Z`} fill={B} opacity=".65"/><rect x={x-7} y="238" width="14" height="8" rx="2" fill={i===0?G:B}/><rect x={x-5} y="251" width="10" height="5" rx="1" fill={co}/></g>)}<path d="M390 284H461V295H390Z" fill={ink}/><path d="M393 288H458" stroke={steel}/></g>;
+}
+function Field({variant,phase=0,active}){
+ const color=B,edge=G;
+ const dots=(positions,r=4)=>positions.map(([x,y],i)=><circle key={i} cx={x} cy={y} r={r} fill={color} stroke={edge} strokeWidth=".9"/>);
+ const rods=(positions,spore=false)=>positions.map(([x,y,a],i)=><g key={i} transform={`translate(${x} ${y}) rotate(${a})`}><rect x="-11" y="-4" width="22" height="8" rx="4" fill={color} stroke={edge}/>{spore&&i%2===0&&<ellipse cx="4" cy="0" rx="5" ry="3.2" fill={co} stroke={edge}/>}</g>);
+ const cells=[[643,109],[666,103],[676,126],[650,139],[666,143]];
+ let art;
+ if(variant==="micp:4")art=dots([[648,111],[656,108],[662,116],[653,120],[645,123],[670,130],[677,137],[668,140],[641,139]],4.5);
+ else if(variant==="micp:5")art=dots([[640,107],[648,111],[665,101],[673,105],[655,124],[663,128],[674,144],[681,138],[640,143],[647,147]],4.3);
+ else if(variant==="micp:6"||variant==="micp:11")art=rods([[643,106,30],[671,103,-25],[653,126,-40],[675,139,40],[639,140,20]],false);
+ else if(variant==="micp:7")art=rods([[643,106,30],[671,103,-25],[653,126,-40],[675,139,40],[639,140,20]],true);
+ else if(variant==="hemp:2")art=<>{cells.map(([x,y],i)=><g key={i}><circle cx={x} cy={y} r={phase?7+i%2:9} fill={color} fillOpacity=".6" stroke={edge}/>{phase?i===0&&<circle cx={x} cy={y} r="2" fill={co}/>:<circle cx={x} cy={y} r="4.5" fill={edge}/>}</g>)}</>;
+ else if(variant==="hemp:3")art=<><circle cx="659" cy="123" r="25" fill={color} fillOpacity=".45" stroke={edge}/>{phase===0?<g fill={edge}><ellipse cx="648" cy="116" rx="8" ry="10"/><ellipse cx="665" cy="114" rx="8" ry="9"/><ellipse cx="661" cy="132" rx="8" ry="10"/><path d="M649 116L665 115L661 132" stroke={edge} strokeWidth="4"/></g>:<circle cx="659" cy="122" r="19" fill={edge}/>}</>;
+ else if(variant==="hemp:4")art=phase===0?<g><circle cx="657" cy="124" r="23" fill={color} stroke={edge}/>{[[649,115],[663,112],[660,129],[647,132],[669,122]].map(([x,y])=><ellipse key={x+":"+y} cx={x} cy={y} rx="7" ry="8" fill={edge}/>)}</g>:dots([[639,112],[648,104],[666,109],[679,125],[649,133],[671,143],[639,140]],3);
+ else if(variant==="hemp:7"||variant==="hemp:8"||variant==="hemp:10")art=<>{cells.map(([x,y],i)=><g key={i}><ellipse cx={x} cy={y} rx="9" ry="6" fill={color} stroke={edge}/><ellipse cx={x} cy={y} rx="4" ry="2.7" fill="#0B2343"/></g>)}{variant==="hemp:7"&&phase===1&&dots([[645,117],[668,119],[653,103],[677,137]],2.5)}</>;
+ else art=<>{cells.map(([x,y],i)=><g key={i}><ellipse cx={x} cy={y} rx={i%2?9:7} ry={i%2?9:5} fill={color} stroke={edge}/><circle cx={x} cy={y} r={i%2?3:2} fill={edge}/></g>)}</>;
+ return <g opacity={active?1:.63}>{art}</g>;
+}
+function Microscope({active,tool,variant,phase}){
+ const isCounter=tool==="counter";
+ return <g><path d="M561 277h108l13 12H548Z" fill={ink}/><path d="M630 273Q666 213 634 173L605 161Q594 158 591 170L625 196Q646 229 615 266Z" fill={co} stroke={ink} strokeWidth="2"/><path d="M587 174L632 160L625 143L579 157Z" fill={ink}/><path d="M586 177L611 195L600 211L575 193Z" fill={steel} stroke={ink}/><path d="M588 196L581 213L593 217L600 205Z" fill={ink}/><rect x="555" y="221" width="74" height="8" rx="3" fill={ink}/><rect x={active?570:554} y="216" width="36" height="5" rx="2" fill={G} opacity=".8" style={{transition:"x .45s"}}/><circle cx="640" cy="225" r="10" fill={active?G:steel} stroke={ink} strokeWidth="2"/><path d="M562 249H610L621 269H553Z" fill={co} stroke={ink}/><circle cx="659" cy="122" r="42" fill="#0B2343" stroke={steel} strokeWidth="4"/>
+ {isCounter?<g opacity={active?1:.4}>{[641,653,665,677].map(x=><path key={x} d={`M${x} 98V146`} stroke={steel}/>)}{[98,110,122,134,146].map(y=><path key={y} d={`M635 ${y}H682`} stroke={steel}/>)}{[[645,104],[671,112],[653,131],[676,141],[642,143]].map(([x,y])=><circle key={x+":"+y} cx={x} cy={y} r="3" fill={G}/>)}</g>:<Field variant={variant} phase={phase} active={active}/>}
+ <text x="659" y="178" fontSize="9" textAnchor="middle" fill={ink} fontWeight="700">SCHEMATIC FIELD</text></g>;
+}
+function Instrument({tool,active,report,variant,phase}){
+ if(["microscope","counter"].includes(tool))return <Microscope active={active} tool={tool} variant={variant} phase={phase}/>;
+ if(tool==="centrifuge")return <g><ellipse cx="607" cy="223" rx="79" ry="34" fill={steel} stroke={ink} strokeWidth="2"/><path d="M528 225V272Q530 288 606 289Q683 287 686 272V225" fill={co} stroke={ink} strokeWidth="2"/><ellipse cx="607" cy="224" rx="66" ry="26" fill={ink}/><g className={active&&!report?"vt-spin":""} style={{transformOrigin:"607px 224px"}}><ellipse cx="607" cy="224" rx="48" ry="17" fill={steel}/>{[0,60,120,180,240,300].map(a=><g key={a} transform={`rotate(${a} 607 224)`}><rect x="603" y="206" width="8" height="18" rx="3" fill={G} stroke={ink}/></g>)}</g><rect x="567" y="257" width="62" height="17" rx="3" fill="#0B2343"/><text x="598" y="269" fontSize="9" textAnchor="middle" fill={G}>{report?"PCV 31%":active?"SEPARATING":"READY"}</text><circle cx="650" cy="267" r="10" fill={active?G:steel} stroke={ink}/>{report&&<g><rect x="699" y="185" width="14" height="80" rx="3" fill={co} stroke={ink}/><path d="M701 188h10v47h-10Z" fill={G} opacity=".75"/><path d="M701 235h10v3h-10Z" fill={co}/><path d="M701 238h10v25h-10Z" fill={B}/><text x="706" y="280" textAnchor="middle" fontSize="9" fill={ink}>PCV</text></g>}</g>;
+ if(["pipette","tubes","strip","grouping","waste"].includes(tool))return <g>
+  {tool==="pipette"&&<><path d="M594 171H653V276H645V180H594Z" stroke={ink} fill={steel}/><g transform={active?"translate(-30 21) rotate(6 610 207)":""} style={{transition:"transform .5s"}}><rect x="604" y="154" width="20" height="64" rx="8" fill={co} stroke={ink} strokeWidth="2"/><rect x="608" y={active?158:149} width="12" height="11" rx="2" fill={G} stroke={ink}/><rect x="608" y="181" width="12" height="14" rx="2" fill={ink}/><path d="M611 218h6l-3 23Z" fill={B} stroke={ink}/>{active&&<circle cx="614" cy="247" r="4" fill={B}/>}</g><path d="M566 250h24l-4 36h-16Z" fill={co} fillOpacity=".8" stroke={ink}/><path d="M571 270h14l-1 14h-12Z" fill={active?B:steel}/></>}
+  {tool==="tubes"&&<><path d="M547 276H695L709 290H540Z" fill={steel} stroke={ink}/>{[558,586,614,642,670].map((x,i)=><g key={x} transform={active&&i===2?"translate(-12 -39)":""} style={{transition:"transform .45s ease"}}><path d={`M${x-7} 207h14v61q-7 10 -14 0Z`} fill={co} stroke={ink}/><rect x={x-8} y="203" width="16" height="10" rx="2" fill={i===2?G:B}/><path d={`M${x-6} 247h12v20q-6 7 -12 0Z`} fill={B} opacity=".65"/><rect x={x-6} y="224" width="12" height="12" rx="2" fill={co} stroke={steel}/></g>)}<path d="M540 280H708V291H540Z" fill={ink}/></>}
+  {tool==="strip"&&<><path d="M556 256h39l-3 30h-33Z" fill={co} stroke={ink}/><path d="M561 269h29v15h-27Z" fill={G} opacity=".5"/><g transform={active?"translate(0 -14) rotate(-7 600 243)":""} style={{transition:"transform .45s"}}><rect x="601" y="186" width="12" height="86" rx="2" fill={co} stroke={ink}/>{[193,205,217,229,241].map((y,i)=><rect key={y} x="603" y={y} width="8" height="8" rx="1" fill={active?(i%2?G:B):steel}/>)}</g><rect x="629" y="191" width="65" height="87" rx="4" fill={co} stroke={ink}/>{[0,1,2,3,4].map(i=><g key={i}><rect x="635" y={200+i*14} width="13" height="9" fill={B} opacity={.25+i*.15}/><rect x="651" y={200+i*14} width="13" height="9" fill={G} opacity={.3+i*.14}/><rect x="667" y={200+i*14} width="13" height="9" fill={steel}/></g>)}</>}
+  {tool==="grouping"&&<><path d="M535 234L672 226L707 277L550 286Z" fill={co} stroke={ink} strokeWidth="2"/>{[569,620,671].map((x,i)=><g key={x}><ellipse cx={x} cy="258" rx="20" ry="12" fill={B} fillOpacity=".18" stroke={B}/><text x={x} y="239" fontSize="9" textAnchor="middle" fill={ink}>{["A","B","Rh"][i]}</text>{active&&i<(variant==="phyp:8"?1:2)&&[0,1,2,3,4].map(n=><circle key={n} cx={x-8+n*4} cy={255+(n%2)*5} r="3.4" fill={G}/>)}</g>)}</>}
+  {tool==="waste"&&<>{[555,611,665].map((x,i)=><g key={x}><path d={`M${x-17} 228h33l-4 57h-25Z`} fill={i===0?G:i===1?B:steel} stroke={ink}/><rect x={x-20} y="223" width="40" height="8" rx="2" fill={ink}/><path d={`M${x-5} 245l5 -8 5 8Z`} stroke={co} fill="none"/>{active&&i===0&&<path d={`M${x} 201v23`} stroke={G} strokeWidth="3"/>}</g>)}</>}
+ </g>;
+ if(tool==="culture")return <g><Screen lit={active}><text x="548" y="165" fill={co} fontSize="10">STORED OBSERVATIONS</text>{[568,641].map((x,i)=><g key={x}><circle cx={x} cy="204" r="24" fill={steel} fillOpacity=".22" stroke={B}/>{[0,1,2,3,4].map(n=><circle key={n} cx={x-10+(n%3)*10} cy={194+Math.floor(n/3)*13} r={i?3:5} fill={active?G:steel}/>)}</g>)}</Screen><text x="606" y="285" textAnchor="middle" fill={ink} fontSize="10">SAVED REFERENCE IMAGES</text></g>;
+ if(tool==="membrane")return <Screen lit={active}><text x="547" y="165" fill={co} fontSize="10">TRANSPORT MODEL</text><path d="M548 199H671M548 216H671" stroke={B} strokeWidth="4"/>{[560,585,610,635,660].map(x=><g key={x}><circle cx={x} cy="194" r="4" fill={G}/><circle cx={x} cy="221" r="4" fill={G}/></g>)}<rect x="601" y="190" width="18" height="35" rx="6" stroke={G} fill="#0B2343"/><circle cx="610" cy={active?231:181} r="4" fill={G} style={{transition:"cy .55s"}}/></Screen>;
+ if(["monitor","cuff","spirometer"].includes(tool))return <g><Screen lit={active}><text x="547" y="165" fill={co} fontSize="10">{tool==="spirometer"?"VOLUME / TIME":tool==="cuff"?"PRESSURE TRACE":"SIGNAL TRACE"}</text><path d="M548 235V176M548 235H673" stroke={steel} strokeWidth="1"/>{tool==="spirometer"?<path d={active?"M548 235Q562 185 589 180T672 176":"M548 235H672"} fill="none" stroke={G} strokeWidth="2.7"/>:<path d={active?"M548 222H560L568 211L573 232L582 181L591 237L601 221H621L629 207L637 234L645 181L655 237L663 221H672":"M548 222H672"} stroke={G} strokeWidth="2.5" fill="none"/>}</Screen>{tool==="cuff"&&<><rect x="538" y="266" width="66" height="22" rx="7" fill={B} stroke={ink}/><path d="M603 277Q638 299 648 274" stroke={ink} fill="none" strokeWidth="3"/><circle cx="651" cy="267" r="13" fill={co} stroke={ink}/><path d={active?"M651 267L658 260":"M651 267L645 270"} stroke={G} strokeWidth="2.2"/></>}{tool==="spirometer"&&<><path d="M538 278H586L591 266H545Z" fill={co} stroke={ink}/><path d="M568 267Q605 254 638 272" stroke={B} fill="none" strokeWidth="7" strokeLinecap="round"/></>}</g>;
+ if(tool==="desk") return <g><Screen lit={active}><text x="549" y="165" fill={co} fontSize="10">LAB INFORMATION</text>{[0,1,2,3].map(i=><g key={i}><rect x="549" y={177+i*15} width="8" height="8" rx="1" stroke={active?G:steel} fill="none"/>{active&&<path d={`M550 ${181+i*15}l3 3 5 -6`} fill="none" stroke={G} strokeWidth="1.8"/>}<path d={`M565 ${181+i*15}H667`} stroke={steel} strokeWidth="2"/></g>)}</Screen></g>;
+ return <g><path d="M531 220L549 191H659L689 218V283H531Z" fill={co} stroke={ink} strokeWidth="2"/><path d="M531 220H689V237H531Z" fill={steel} stroke={ink}/><rect x="547" y="246" width="77" height="24" rx="3" fill="#0B2343"/><text x="585" y="261" textAnchor="middle" fontSize="10" fill={G}>{active?"EVIDENCE":"READY"}</text><circle cx="659" cy="256" r="11" fill={active?G:B} stroke={ink}/><rect x="574" y="196" width="42" height="21" rx="4" fill={ink}/><path d="M584 191h19v16h-19Z" fill={G} opacity={active?1:.35} stroke={ink}/>{tool==="spectrometer"&&<g><path d="M577 211H652" stroke={active?G:steel} strokeWidth="3" strokeDasharray="7 4"/><rect x="615" y="199" width="9" height="22" fill={B} stroke={ink}/></g>}<text x="610" y="185" textAnchor="middle" fontSize="10" fontWeight="700" fill={ink}>{tool==="spectrometer"?"OPTICAL PATH":"SAMPLE BAY"}</text></g>;
+}
+export default function VitroScene({tool="desk",gear={},avatar="male",command=0,action="inspect",active=false,report=false,evidence="",preparing=false,variant="",phase=0}){
+ const [reduced,setReduced]=useState(()=>typeof window!=="undefined"&&Boolean(window.matchMedia?.("(prefers-reduced-motion: reduce)").matches));
+ useEffect(()=>{const q=window.matchMedia?.("(prefers-reduced-motion: reduce)"),fn=e=>setReduced(e.matches);q?.addEventListener?.("change",fn);return()=>q?.removeEventListener?.("change",fn)},[]);
+ const reach=useReach(command,reduced),id=useId().replace(/:/g,"");
+ return <svg className="vt-scene" viewBox="0 0 840 460" role="img" aria-label={preparing?"Virtual medical laboratory scientist dressing for the bench":`Virtual medical laboratory scientist at ${ToolLabel[tool]||"clinical bench"}${evidence?": "+evidence:""}`}>
+  <defs><linearGradient id={id+"wall"} x1="0" y1="0" x2="0" y2="1"><stop stopColor={co}/><stop offset="1" stopColor={wall}/></linearGradient><linearGradient id={id+"bench"} x1="0" y1="0" x2="0" y2="1"><stop stopColor={steel}/><stop offset="1" stopColor={wall}/></linearGradient><pattern id={id+"tile"} width="70" height="70" patternUnits="userSpaceOnUse"><path d="M0 70V0H70" stroke={co} strokeOpacity=".24" fill="none"/></pattern></defs>
+  <rect width="840" height="460" fill={`url(#${id}wall)`}/><path d="M0 326H840V460H0Z" fill={floor}/><path d="M0 326H840V460H0Z" fill={`url(#${id}tile)`}/>
+  <path d="M0 326H840" stroke={ink} strokeWidth="3" opacity=".35"/><path d="M50 460L266 329M246 460L358 329M630 460L492 329M812 460L587 329" stroke={co} opacity=".28" fill="none"/>
+  <path d="M20 0H820V21H20Z" fill={steel}/><rect x="240" y="10" width="365" height="8" rx="4" fill={co}/>
+  <g><rect x="37" y="40" width="204" height="157" rx="5" fill={ink}/><rect x="44" y="47" width="190" height="143" rx="3" fill="#DCE7F1"/><path d="M139 47V190M44 116H234" stroke={steel} strokeWidth="4"/><path d="M53 172L128 88M150 180L224 100" stroke={co} strokeWidth="7" opacity=".65"/><rect x="30" y="193" width="217" height="7" rx="2" fill={steel}/></g>
+  <g><rect x="588" y="35" width="210" height="89" rx="6" fill={ink} opacity=".65"/>{[595,661,727].map(x=><g key={x}><rect x={x} y="42" width="63" height="75" rx="3" fill={co} stroke={steel}/><path d={`M${x+8} 100v10`} stroke={ink} strokeWidth="3" strokeLinecap="round"/></g>)}</g>
+  <g><rect x="271" y="37" width="276" height="25" rx="5" fill={ink}/><text x="285" y="54" fontFamily="system-ui,sans-serif" fontSize="12" fontWeight="800" letterSpacing="2" fill={G}>ASCEND</text><text x="531" y="54" textAnchor="end" fontFamily="system-ui,sans-serif" fontSize="10" fill={co}>VITRO · MLS LABORATORY</text></g>
+  <g><rect x="37" y="230" width="184" height="96" rx="4" fill={steel} stroke={ink}/><path d="M31 230H226V242H31Z" fill={co} stroke={ink}/><rect x="46" y="248" width="80" height="67" rx="3" fill={co} stroke={steel}/><rect x="132" y="248" width="80" height="67" rx="3" fill={co} stroke={steel}/><path d="M114 260v12M143 260v12" stroke={ink} strokeWidth="3"/><path d="M66 229v-22q0-19 13-19t13 18v6" fill="none" stroke={ink} strokeWidth="4"/><ellipse cx="91" cy="228" rx="29" ry="4" fill={ink} opacity=".4"/></g>
+  <Scientist avatar={avatar} gear={gear} reach={preparing?0:reach} action={action} dressed/>
+  {!preparing&&<g><path d="M246 289L769 289L805 320H211Z" fill={`url(#${id}bench)`} stroke={ink} strokeWidth="2"/><path d="M211 320H805V335H211Z" fill={ink}/><path d="M229 335H787V429H229Z" fill={steel} stroke={ink}/>
+   {[236,411,586].map(x=><g key={x}><rect x={x} y="342" width="167" height="79" rx="4" fill={co} stroke={wall}/><rect x={x+65} y="353" width="37" height="5" rx="2.5" fill={ink}/><path d={`M${x+3} 374H${x+164}`} stroke={steel}/></g>)}
+   <path d="M254 281L386 281L405 299H239Z" fill={co} stroke={steel}/><path d="M263 287H352M263 291H348M263 295H340" stroke={ink} opacity=".42"/><path d="M371 284L385 287" stroke={B} strokeWidth="4" strokeLinecap="round"/>
+   <SampleRack active={active&&action==="inspect"}/><Instrument tool={tool} active={active&&action==="operate"||report} report={report} variant={variant} phase={phase}/>
+   <rect x="730" y="247" width="41" height="35" rx="4" fill={co} stroke={ink}/><path d="M737 255h27M737 262h27M737 269h17" stroke={steel} strokeWidth="2"/>
+   <text x="506" y="413" fontFamily="system-ui,sans-serif" textAnchor="middle" fontWeight="700" fill={ink} fontSize="11" letterSpacing="1">{ToolLabel[tool]||"CLINICAL BENCH"}</text>
+  </g>}
+  {preparing&&<g><rect x="480" y="130" width="246" height="207" rx="9" fill={co} stroke={steel} strokeWidth="2"/><text x="501" y="153" fontSize="14" fontWeight="800" fill={ink}>PERSONAL PROTECTION</text>{[["coat","Lab coat"],["eyes","Eye protection"],["gloves","Gloves"],["shoes","Closed shoes"]].map(([k,v],i)=><g key={k}><rect x="501" y={172+i*36} width="20" height="20" rx="5" fill={gear[k]?B:wall} stroke={ink}/>{gear[k]&&<path d={`M505 ${182+i*36}l5 5 7 -10`} stroke={G} strokeWidth="2.8" fill="none"/>}<text x="533" y={187+i*36} fill={ink} fontSize="13">{v}</text></g>)}</g>}
+ </svg>;
+}

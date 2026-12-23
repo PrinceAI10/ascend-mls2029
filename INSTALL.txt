@@ -1,37 +1,58 @@
-ASCEND — STAGE 2: TOPIC-MATCHED INTERACTIVE SVG ANIMATIONS
+ASCEND — FINAL FEATURE RELEASE: VITRO + UNIFIED ATLAS
 December 23, 2026
 
-APPLY ON TOP OF ASCEND_Functionality_Completion.zip AND Stage 1 Anatomy
-Visibility Update. Keep all previous files and public assets.
+This release is cumulative for Stage 2 (topic animation sources) and Stage 3
+(VITRO + Atlas consolidation). Apply after the Functionality Completion and
+Stage 1 Anatomy Visibility packages. No public assets were removed or changed.
 
-1. Back up your project.
-2. Merge these six files in src/ into your project's existing src/:
-   REPLACE: App.js, VisualLab.jsx, diagrams.js
-   ADD: TopicAnimation.jsx, topicAnimationData.js, topicAnimationStyles.js
-3. DO NOT replace contentData.js, any public assets, .env files, auth settings,
-   Supabase database, API routes or existing notes. No new dependencies or SQL.
-4. Run npm run build from your project's root.
-5. Open Level 200 Semester 1, then open notes for Anatomy II's Abdominal Wall,
-   Cardiovascular System and Digestive System; Biochemistry II's urea cycle;
-   Physiology II's renal physiology; and a practical topic. Check inline
-   Previous / Play / Next / Reset, labels, speed, note anchor, and mobile layout.
-6. Open Visual Lab > Topic animations. Search by course and topic, then open a
-   lesson. The 24 detailed original Atlas diagrams remain accessible in Atlas,
-   and are now playable inline. The Visual Lab animation library lists the
-   98 new sequences; the original Atlas remains its own separate library.
-7. Deploy only after checking your local build. If you see an older cached
-   version after deployment, reload the page.
+INSTALL
+1. Back up your existing project.
+2. Merge all 12 files in this archive's src/ folder into your existing src/.
+   Replace matching files and add files that do not currently exist.
+   Keep ALL other files, including contentData.js, API routes, Supabase
+   configuration, environment files, original anatomy meshes and public assets.
+3. No new npm package, API, database column or SQL migration is required.
+4. From your own project root, run npm run build. Then npm start if needed.
+5. Verify the following in your local browser before deploying:
+   - Sidebar > Atlas: all course groups, search, new 4-stage animations, original
+     detailed diagrams and general mechanisms. Anatomy II Cardiovascular
+     (an2:8) and Digestive System (an2:10) must show the correct material.
+   - Open a lesson from Atlas and open an inline animation. Original detailed
+     diagrams must still support labels, zoom, narration and drill-downs.
+   - Sidebar > VITRO Lab: all six practical course groups. From courses or
+     a lesson, open a practical; the correct scenario should automatically load.
+   - Choose scientist and PPE; verify the four checks gate entry.
+   - In PCV, select an incorrect option, review the explanation, then select the
+     correct one. Finish and check first-pass score, progress and XP. Repeat
+     all-correct; only new competencies should award 10 XP each.
+   - Open the microscopy, sample, spirometry, analyser, pipette and grouping
+     stations and check the equipment and fictional evidence change by topic.
+   - Test at mobile 320/375/390px and desktop; light/dark and reduced-motion.
+   - Check auth, XP, notes and existing 3D anatomy remain available.
+6. Deploy after passing these checks.
 
-117/117 registered topics in 11 courses covered (98 new 4-stage schematics,
-24 existing detailed Atlas illustrations; 5 overlap for complementary concepts).
-All new diagrams use existing theme variables and original vector symbols.
-Illustrations are explanatory schematics, not clinical procedures, not fully
-anatomically realistic simulations. Original 3D anatomy and ash model update
-are preserved. Existing cardiovascular Atlas topic link corrected from
-an2:10 (Digestive System) to an2:8 (Cardiovascular System).
+WHAT CHANGED
+- 54 practical stations over all six existing practical courses, including
+  all 37 Level 200 Semester 1 practicals; 164 scored decision prompts.
+- Original illustrated lab room, selectable scientist, PPE, animated articulated
+  right arm, equipment-specific actions, evidence, narration and review.
+- Existing PCV competency identifiers and 10 XP first-pass award logic retained.
+  Previously passed competencies remain passed; a repeated award is suppressed
+  by existing ASCEND persistence. New competencies are validated before awards.
+- Atlas groups 117 topic entries: 98 topic-specific schematic SVG sequences,
+  24 original detailed Atlas illustrations (5 shared topic entries), plus
+  previously existing general mechanism players. Original Atlas viewers retained.
+- Stage 1 ash-grey 3D model visibility and all academic content are preserved.
+- No claims of clinical procedural competence: VITRO uses fictional teaching
+  observations, schematic images and decision practice, not real laboratory
+  protocols or diagnostic tools. It is not a photorealistic 3D laboratory.
 
-TOPIC_ANIMATION_AUDIT.csv lists the exact placement and topic IDs.
-QA_RESULTS.txt reports source transformation, virtual-render and registry tests.
-Full dependency build and real-device testing are still required in your project
-because the complete npm project and installed dependencies were not available.
-Next stage: VITRO virtual laboratory redesign, not included in this package.
+AUDITS
+VITRO_STATION_AUDIT.csv: every practical's course/topic, equipment and competencies.
+TOPIC_ANIMATION_AUDIT.csv: all 117 topic placements.
+QA_RESULTS.txt: source, registry, mocked-render and mock-hook interaction checks.
+VITRO_Scene_Preview.png: actual static render of the original scene.
+Full production build/browser test still required in your own project.
+
+This is the final planned UI/feature package. Expanded academic notes and
+question banks remain a separate next stage.

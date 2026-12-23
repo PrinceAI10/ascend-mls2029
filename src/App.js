@@ -14,7 +14,7 @@ import HistologyLab,{micrographForTopic} from "./HistologyLab";
 import ReferencePlates,{plateForTopic} from "./ReferencePlates";
 import ascendSearchStyles from "./ascendSearchStyles";
 import TopicAnimation,{InlineAtlasAnimation} from "./TopicAnimation";
-import {animationForTopic,findAnimationAnchor,atlasAnchorForTopic} from "./topicAnimationData";
+import {TOPIC_ANIMATIONS,animationForTopic,findAnimationAnchor,atlasAnchorForTopic} from "./topicAnimationData";
 import topicAnimationStyles from "./topicAnimationStyles";
 import InteractiveStations, {stationsForTopic} from "./InteractiveStations";
 import { MasteryDashboard, SmartFlashcards } from "./StudyIntelligence";
@@ -5162,11 +5162,7 @@ function TopicFlowDiagram({ title, context }) {
    card appear on the right topic - nothing in this file needs touching
    again. Every other topic just shows the existing Mermaid "Build flow
    diagram" card, unchanged. */
-const ATLAS_TOPICS = new Set(
-  Object.values(DIAGRAMS)
-    .filter((d) => d.topic)
-    .map((d) => `${d.topic.courseId}:${d.topic.topicIndex}`)
-);
+const ATLAS_TOPICS = new Set([...Object.keys(TOPIC_ANIMATIONS), ...Object.values(DIAGRAMS).filter(d=>d.topic).map(d=>`${d.topic.courseId}:${d.topic.topicIndex}`)]);
 // Summarise a student's VITRO record for a practical: how many
 // competencies they've passed out of how many the practical has.
 // Returns null if they have never attempted it, so the topic card
@@ -5954,7 +5950,8 @@ function TopicView({ app, rootCls }) {
         {(topicAnimation||atlasAnchor)&&<button type="button" onClick={()=>scrollToLearning(document.getElementById("learn-topic-animation"))}>Topic animation</button>}
         <button type="button" onClick={() => scrollToLearning(document.getElementById("learn-visual"))}>Visualise</button>
         {(abdominalContext||regionalContext)&&<button type="button" onClick={()=>app.go("visual-lab",{courseId:t.courseId,topicId:t.topicIndex})}>{regionalContext?"Regional 3D atlas":"3D abdominal lab"}</button>}
-        {practicalStations.length>0&&<button type="button" onClick={()=>scrollToLearning(document.getElementById("learn-practical"))}>Interactive practical</button>}
+        {PRACTICAL_COURSE_IDS.has(t.courseId)&&<button type="button" onClick={()=>app.go("vitro",{courseId:t.courseId,practicalId:t.topicIndex,practicalTitle:t.title})}>VITRO practical</button>}
+      {practicalStations.length>0&&<button type="button" onClick={()=>scrollToLearning(document.getElementById("learn-practical"))}>Interactive practical</button>}
         {histologySlide&&<button type="button" onClick={()=>scrollToLearning(document.getElementById("learn-histology"))}>Microscopy slide</button>}
         <button type="button" onClick={() => scrollToLearning(document.getElementById("learn-tutor"))}>AI tutor</button>
         {theory.length > 0 && <button type="button" onClick={() => scrollToLearning(document.getElementById("learn-theory"))}>Active recall</button>}
@@ -6034,6 +6031,7 @@ function TopicView({ app, rootCls }) {
       <div id="learn-visual" className="eyebrow learn-anchor" style={{ marginBottom: 12 }}>Visualise it</div>
       {(abdominalContext||regionalContext)&&<div className="vl-home-card"><div><h3>{regionalContext?"Regional 3D anatomy":"Abdominal region · 3D dissection"}</h3><p>Inspect actual registered surface meshes and regional relationships.</p></div><button type="button" className="btn btn-a" onClick={()=>app.go("visual-lab",{courseId:t.courseId,topicId:t.topicIndex})}>Open 3D dissection</button></div>}
       {histologySlide&&<div id="learn-histology" className="learn-anchor"><HistologyLab key={histologySlide.id} app={app} compact/></div>}
+      {PRACTICAL_COURSE_IDS.has(t.courseId)&&<div className="vl-home-card"><div><h3>Practise in VITRO</h3><p>Enter the virtual clinical laboratory and assess your practical competencies.</p></div><button className="btn btn-a" type="button" onClick={()=>app.go("vitro",{courseId:t.courseId,practicalId:t.topicIndex,practicalTitle:t.title})}>Open VITRO</button></div>}
       {practicalStations.length>0&&<div id="learn-practical" className="learn-anchor">{practicalStations.map(station=><InteractiveStations key={station.id} initial={station.id} compact/>)}</div>}
       {mechanism && mechanismStep < 0 && <MechanismPlayer key={mechanism.id} mechanism={mechanism}/>}
       <div className="vl-home-card"><div><h3>Visual Lab</h3><p>Explore anatomical structures and interactive mechanisms.</p></div><button type="button" className="btn btn-g" onClick={()=>app.go("visual-lab",{courseId:t.courseId,topicId:t.topicIndex})}>Open Visual Lab <Ic.chevR p={15}/></button></div>
@@ -6123,7 +6121,7 @@ function TopicView({ app, rootCls }) {
               See this topic as an illustrated animation
             </div>
             <div style={{ color: "var(--text-2)", fontSize: 13, marginTop: 6, lineHeight: 1.5 }}>
-              Every step of the note, drawn and narrated step-by-step — tap any structure to learn what it is.
+              Explore the topic’s illustrated mechanisms, step-by-step sequences and detailed diagrams.
             </div>
           </div>
 
@@ -14026,6 +14024,7 @@ const NAV = [
   { key: "daily", label: "Daily", icon: "flame", group: "Learn" },
   { key: "slides", label: "Slides", icon: "slides", group: "Learn" },
   { key: "atlas", label: "Atlas", icon: "atlas", group: "Learn" },
+  { key: "vitro", label: "VITRO Lab", icon: "atlas", group: "Learn" },
   { key: "visual-lab", label: "Visual Lab", icon: "atlas", group: "Learn" },
   { key: "resources", label: "Resources", icon: "upload", group: "Learn" },
 
@@ -15429,6 +15428,7 @@ export default function App() {
     courseId: route.courseId, 
     topicId: route.topicId, 
     topicTitle: TOPICS[route.courseId]?.[route.topicId] || "",
+    atlasMode: route.atlasMode,
     practicalId: route.practicalId,
     practicalTitle: route.practicalTitle,
     setName,
@@ -15438,9 +15438,12 @@ export default function App() {
       if (currentAccountId() !== renderedAccountId) return 0;
       const current = progressRef.current || progress;
       if (!current) return;
-      const updated = recordVitroAttempt(current, scriptId, competencyMap);
+      const allowed = new Set((VITRO_COMPETENCIES[scriptId]||[]).map(c=>c.id));
+      if(!allowed.size)return 0;
+      const assessed = Object.fromEntries(Object.entries(competencyMap||{}).filter(([k,v])=>allowed.has(k)&&typeof v==="boolean"));
+      const updated = recordVitroAttempt(current, scriptId, assessed);
       const previousBest = current.vitroAttempts?.[scriptId]?.best || {};
-      const awards = Object.entries(competencyMap || {}).filter(([k,v]) => v === true && previousBest[k] !== true)
+      const awards = Object.entries(assessed).filter(([k,v]) => v === true && previousBest[k] !== true)
         .map(([k]) => ({id:"vitro:" + scriptId + ":" + k,kind:"vitro",amount:10}));
       return persist(updated,awards);
     },
@@ -15491,11 +15494,11 @@ export default function App() {
       case "plan": return <PlanView app={app} />;
       case "resources": return <ResourcesView />;
       case "slides": return <SlidesView app={app} />;
-      case "atlas": return <AtlasView app={app} />;
-      case "visual-lab": return <VisualLab app={app} courses={COURSES} topics={TOPICS} />;
+      case "atlas": return <AtlasView key={route.courseId+":"+route.topicId+":"+route.atlasMode} app={app} courses={COURSES} topics={TOPICS} />;
+      case "visual-lab": return <VisualLab app={app} />;
       case "mastery": return <MasteryDashboard app={app} stats={visibleCoursesFor(app.progress).map(c=>studyCourseStats(c,app.progress))}/>;
       case "flashcards": return <SmartFlashcards key={app.accountId + ":" + (app.courseId || "all")} app={app} stats={visibleCoursesFor(app.progress).map(c=>studyCourseStats(c,app.progress))}/>;
-      case "vitro": return <VitroView app={app} />;
+      case "vitro": return <VitroView key={route.courseId+":"+route.practicalId} app={app} courses={COURSES} topics={TOPICS} />;
       case "askai": return <AskAIView app={app} />;
       case "lamla": return <LAMLAView app={app} />;
       case "feedback": return <FeedbackView />;

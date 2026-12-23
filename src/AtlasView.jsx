@@ -10,6 +10,7 @@
 // engine and the same "ascend_voice_gender" preference the
 // existing Listen/podcast feature in App.js already uses).
 // ------------------------------------------------------------
+import AtlasLibrary from "./AtlasLibrary";
 import React, { useState, useEffect, useRef, useMemo, useCallback } from "react";
 import {
   DIAGRAMS,
@@ -4583,16 +4584,16 @@ function PathwayBuilder({ diagramId, onExit, app }) {
 /* ---------------------------------------------------------------- */
 /* Root                                                              */
 /* ---------------------------------------------------------------- */
-export default function AtlasView({ app }) {
+export default function AtlasView({ app, courses=[], topics={} }) {
   const openedFromCourseId = app?.courseId;
   const openedFromTopicId = app?.topicId;
 
   const initial = useMemo(() => {
-    if (openedFromCourseId != null && openedFromTopicId != null) {
+    if (app.atlasMode === "detailed" && openedFromCourseId != null && openedFromTopicId != null) {
       const d = diagramForTopic(openedFromCourseId, openedFromTopicId);
       if (d) return { screen: "viewer", courseId: openedFromCourseId, diagramId: d.id, breadcrumb: [d.id] };
     }
-    return { screen: "courses", courseId: null, diagramId: null, breadcrumb: [] };
+    return { screen: "library", courseId: null, diagramId: null, breadcrumb: [] };
   }, []);
 
   const [screen, setScreen] = useState(initial.screen);
@@ -4609,11 +4610,11 @@ export default function AtlasView({ app }) {
       goToBreadcrumb(breadcrumb.length - 2);
       return;
     }
-    if (openedFromCourseId != null && openedFromTopicId != null) {
+    if (app.atlasMode === "detailed" && openedFromCourseId != null && openedFromTopicId != null) {
       app.go("topic", { courseId: openedFromCourseId, topicId: openedFromTopicId });
       return;
     }
-    setScreen(courseId ? "list" : "courses");
+    setScreen("library");
   };
 
   const diagram = diagramId ? DIAGRAMS[diagramId] : null;
@@ -4625,8 +4626,10 @@ export default function AtlasView({ app }) {
       </svg>
       <div className="eyebrow">Atlas</div>
       <h1 style={{ fontSize: "clamp(22px,4vw,28px)", margin: "6px 0 4px" }}>
-        Illustrated diagrams, topic by topic
+        Illustrated Atlas
       </h1>
+      {screen !== "library" && <button type="button" className="btn btn-g btn-sm" style={{margin:"8px 0"}} onClick={()=>setScreen("library")}>← All Atlas visuals</button>}
+      {screen === "library" && <AtlasLibrary app={app} courses={courses} topics={topics} onOpenDetailed={(id,cid)=>{setCourseId(cid);openDiagram(id)}}/>}
       {screen === "courses" && (
         <p style={{ color: "var(--text-2)", marginTop: 0, maxWidth: "60ch" }}>
           Pick a course to see the topics with a hand-drawn, interactive diagram.
