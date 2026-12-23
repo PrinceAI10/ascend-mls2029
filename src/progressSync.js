@@ -23,14 +23,25 @@ export function createProgressSync(client, storageProvider = () => window.localS
   }
   function entries(prefix) {
     const values = new Map();
+    let storageReadable = false;
     try {
       const storage = storageProvider();
       for (let i = 0; i < storage.length; i++) {
         const key = storage.key(i);
-        if (key && key.startsWith(prefix)) values.set(key, storage.getItem(key));
+        if (key && key.startsWith(prefix)) {
+          const raw = storage.getItem(key);
+          if (raw !== null) values.set(key, raw);
+        }
       }
+      storageReadable = true;
     } catch {}
-    memory.forEach((value, key) => { if (key.startsWith(prefix) && !values.has(key)) values.set(key, value); });
+    // Persisted keys removed by another tab were already acknowledged.
+    // Only fall back to memory for genuinely unsaved writes/storage failures.
+    memory.forEach((value, key) => {
+      if (!key.startsWith(prefix)) return;
+      if (volatileKeys.has(key) || !storageReadable) values.set(key, value);
+      else if (!values.has(key)) memory.delete(key);
+    });
     return Array.from(values, ([key, raw]) => {
       try { return { key, raw, value: JSON.parse(raw) }; } catch { return null; }
     }).filter(e => e && e.value);
@@ -58,14 +69,24 @@ export function createProgressSync(client, storageProvider = () => window.localS
       Object.prototype.hasOwnProperty.call(lastConfirmed.get(uid)?.xpEventsV2 || {}, id) ||
       pending(uid).some(e => e.value.id === id);
   }
+  function rememberConfirmed(uid, incoming) {
+    if (!incoming?.xpSyncV2) return incoming;
+    const known = lastConfirmed.get(uid);
+    // Atomic server ledger is append-only. A late response missing an ID
+    // already confirmed in this session is an older snapshot, not a loss.
+    if (known?.xpSyncV2 && Object.keys(known.xpEventsV2 || {}).some(id =>
+      !Object.prototype.hasOwnProperty.call(incoming.xpEventsV2 || {},id))) return known;
+    lastConfirmed.set(uid,incoming);
+    return incoming;
+  }
   function restore(uid, cloud) {
     // Retained snapshots also recover notes/bookmarks/assessments from a
     // temporarily failed save. Never count a pending award already committed.
-    if (cloud?.xpSyncV2) lastConfirmed.set(uid, cloud);
+    if (cloud?.xpSyncV2) cloud = rememberConfirmed(uid, cloud);
     const list = snapshots(uid).sort((a,b) => b.value.at - a.value.at);
     const base = list[0]?.value.snapshot || {};
     const merged = { ...(cloud || {}), ...base };
-    for (const key of ["dailyDone","completed","frozenDays","scores","passcoScores","vitroAttempts"]) {
+    for (const key of ["dailyDone","visitDays","completed","frozenDays","scores","passcoScores","vitroAttempts"]) {
       merged[key] = { ...(cloud?.[key] || {}), ...(base[key] || {}) };
     }
     const ledger = cloud?.xpEventsV2 || {};
@@ -111,13 +132,13 @@ export function createProgressSync(client, storageProvider = () => window.localS
           const {data,error} = response;
           if (error) throw error;
           if (!data || !data.progress || !Array.isArray(data.acknowledged)) throw new Error("Unexpected progress sync response");
-          lastConfirmed.set(uid, data.progress);
+          const confirmed = rememberConfirmed(uid, data.progress);
           const ack = new Set(data.acknowledged);
           // Leave new writes and unacknowledged IDs in the queue.
           batch.forEach(entry => { if (ack.has(entry.value.id)) drop(entry); });
           if (ss[0]) drop(ss[0]);
           const stillPending = pending(uid);
-          const result = restore(uid, data.progress);
+          const result = restore(uid, confirmed);
           emit(uid, { ...stats(uid), saving:false, progress:result, committed: data.progress });
           if (batch.some(entry => !ack.has(entry.value.id))) throw new Error("Server did not acknowledge every award");
           if (!snapshots(uid).length && !stillPending.length) return result;

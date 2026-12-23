@@ -22,6 +22,7 @@ import { MasteryDashboard, SmartFlashcards } from "./StudyIntelligence";
 import VisualLab, { MechanismPlayer, mechanismForTopic, inlineMechanismStep } from "./VisualLab";
 import { supabase } from "./supabaseClient";
 import { createProgressSync, newAttemptId, readingAwardId, xpNumber } from "./progressSync";
+import { recordAttendance, visitDay } from "./attendance";
 // NOTE: tesseract.js (~10MB incl. wasm/OCR language model) is intentionally
 // NOT imported here. It used to be a static top-level import, which meant
 // every single app load downloaded and parsed the full OCR engine even
@@ -2475,6 +2476,7 @@ function closeSemesterIfNeeded(progress, today = new Date()) {
     ...progress,
     lifetimeStreak: (progress.lifetimeStreak || 0) + closedStreak,
     streak: 0,
+    ...(progress.visitStreakV3 ? {visitFloor:visitDay(today),visitAnchor:null,bestStreak:Math.max(progress.bestStreak||0,closedStreak)} : {}),
     lastSemesterKey: key,
     closed: { key: closedKey, streak: closedStreak },
   };
@@ -2901,6 +2903,20 @@ function dailyQuestionsFor(courseId, dateKey, count = 5) {
   return questions;
 }
 
+// Preserve the existing schedule unless today's selected course has no MCQs.
+function dailyCourseFor(progress, offset = 0) {
+  const list = visibleCoursesFor(progress);
+  const when = new Date();
+  when.setDate(when.getDate() + offset);
+  if (!list.length) return courseById(DAILY[when.getDay()].courseId);
+  const start = ((rotationDayIndex() + offset) % list.length + list.length) % list.length;
+  for (let i = 0; i < list.length; i++) {
+    const course = list[(start + i) % list.length];
+    if (Object.keys(CONTENT).some(k => k.startsWith(course.id + ":") && CONTENT[k]?.mcqs?.length)) return course;
+  }
+  return list[start]; // no questions in this semester yet; no fabricated credit
+}
+
 const BOARD_SEED = [];
 // Spaced-repetition schedule for the Review deck (5-box Leitner system).
 // Index = box number; value = how far out the item's next due date is set
@@ -3085,7 +3101,7 @@ const weekKey = (date = new Date()) => {
 // (e.g. topics completed have no timestamp) is deliberately left out rather
 // than guessed.
 function buildWeeklyRecap(progress, uid) {
-  const done = progress?.dailyDone || {};
+  const done = { ...(progress?.dailyDone||{}), ...(progress?.visitDays||{}) };
   // Count only days within the CURRENT calendar week (Monday to today),
   // not a rolling trailing-7-days window - otherwise Monday would still
   // show days credited from the previous week's tail end.
@@ -6471,14 +6487,13 @@ function CoursesView({ app }) {
   // Level 100 Sem 2 course ids. Was independently reading DAILY[jsDay]
   // directly, so it stayed stuck on the wrong course even after HomeView's
   // own card got this fix - both needed it, not just one.
-  const visList = visibleCoursesFor(app.progress);
   // Course selection uses rotationDayIndex() (keeps advancing every day,
   // not just 0-6), so course lists longer than 7 - Level 100 Sem 1 (8) and
   // Level 200 Sem 1 (11) - actually rotate through every course instead of
   // getting stuck only ever showing the first 7. jsDay is still used below
   // purely to label/highlight "today" in the Weekly rotation widget.
-  const dayMeta = visList.length ? { courseId: visList[rotationDayIndex() % visList.length].id } : DAILY[jsDay];
-  const c = courseById(dayMeta.courseId);
+  const c = dailyCourseFor(app.progress);
+  const dayMeta = { courseId: c.id };
   const tk = todayKey();
   const alreadyDone = app.progress?.dailyDone?.[tk] || false;
   const dailyStorageKey = "ascend_daily_cbt:" + app.accountId + ":" + tk;
@@ -6487,6 +6502,10 @@ function CoursesView({ app }) {
   // Deterministic 5-question set for today: same for everyone, stable across
   // reloads, changes tomorrow. Pulled from the course's full topic syllabus.
   const questions = useMemo(() => dailyQuestionsFor(dayMeta.courseId, tk, 5), [dayMeta.courseId, tk]);
+  // Identify this exact question set, so a changed course/bank cannot score old answers.
+  const questionSignature = JSON.stringify(questions.map(q => [q.q,q.o,q.a]));
+  const completeAnswers = answers => questions.length > 0 && Array.isArray(answers) &&
+    answers.length === questions.length && answers.every((a,i) => Number.isInteger(a) && a >= 0 && a < questions[i].o.length);
 
   const [qIndex, setQIndex] = useState(0);
   const [answers, setAnswers] = useState(() => Array(questions.length).fill(null));
@@ -6498,23 +6517,33 @@ function CoursesView({ app }) {
   useEffect(() => {
     try {
       const saved = JSON.parse(localStorage.getItem(dailyStorageKey) || "null");
-      if (saved && saved.tk === tk && Array.isArray(saved.answers) && saved.answers.length === questions.length) {
-        setAnswers(saved.answers);
-        setQIndex(Math.min(saved.qIndex || 0, questions.length - 1));
-        setFinished(!!saved.finished);
+      if (saved && saved.tk === tk && saved.courseId === c.id && saved.signature === questionSignature &&
+          Array.isArray(saved.answers) && saved.answers.length === questions.length) {
+        const clean = saved.answers.map((a,i) => Number.isInteger(a) && a >= 0 && a < questions[i].o.length ? a : null);
+        setAnswers(clean);
+        setQIndex(Math.max(0,Math.min(Number(saved.qIndex) || 0, questions.length - 1)));
+        setFinished(!!saved.finished && completeAnswers(clean));
       }
     } catch {}
     setRestored(true);
-  }, [dailyStorageKey, questions.length]);
+  }, [dailyStorageKey, questionSignature, c.id]);
 
   // SAVE state on every change, once restore has run (so we don't
   // immediately clobber a just-restored state with fresh defaults).
   useEffect(() => {
     if (!restored) return;
     try {
-      localStorage.setItem(dailyStorageKey, JSON.stringify({ tk, qIndex, answers, finished }));
+      localStorage.setItem(dailyStorageKey, JSON.stringify({ tk, courseId:c.id, signature:questionSignature, qIndex, answers, finished }));
     } catch {}
-  }, [restored, tk, qIndex, answers, finished]);
+  }, [restored, tk, c.id, questionSignature, qIndex, answers, finished]);
+  // A completed, validated same-day session can be safely retried after a crash.
+  // recordDaily and the existing ledger both deduplicate the day's credit.
+  useEffect(() => {
+    if (!restored || !finished || alreadyDone || !completeAnswers(answers) || dailyFinishRef.current || tk !== todayKey()) return;
+    dailyFinishRef.current = true;
+    const correct = answers.reduce((n,a,i) => n + (a === questions[i].a ? 1 : 0),0);
+    app.recordDaily(correct, questions.length, { courseCode:c.code, title:c.name, dateKey:tk });
+  }, [restored, finished, alreadyDone, answers, tk, questionSignature]);
 
   if (questions.length === 0) {
     return (
@@ -6545,17 +6574,18 @@ function CoursesView({ app }) {
   const goPrev = () => { if (qIndex > 0) setQIndex(qIndex - 1); };
 
   const finish = () => {
-    if (dailyFinishRef.current) return;
+    if (dailyFinishRef.current || !completeAnswers(answers)) return;
+    if (tk !== todayKey()) { window.location.reload(); return; }
     dailyFinishRef.current = true;
     setFinished(true);
-    if (!alreadyDone) app.recordDaily(correctCount, questions.length, { courseCode: c.code, title: c.name });
+    if (!alreadyDone) app.recordDaily(correctCount, questions.length, { courseCode: c.code, title: c.name, dateKey:tk });
   };
 
   return (
     <div className="view">
       <div className="eyebrow">Daily CBT · {new Date().toLocaleDateString("en-GB", { weekday: "long" })}</div>
-      <h1 style={{ fontSize: "clamp(22px,4vw,28px)", margin: "6px 0 4px" }}>Keep the streak alive</h1>
-      <p style={{ color: "var(--text-2)", marginTop: 0 }}>5 questions, spanning {c.name}'s syllabus, every day.</p>
+      <h1 style={{ fontSize: "clamp(22px,4vw,28px)", margin: "6px 0 4px" }}>Daily challenge</h1>
+      <p style={{ color: "var(--text-2)", marginTop: 0 }}>5 questions, spanning {c.name}'s syllabus, every day. Opening your homepage counts toward your attendance streak. Complete this daily set to earn its separate XP reward.</p>
 
       {!finished ? (
         <div className="card" style={{ marginTop: 18 }}>
@@ -6594,7 +6624,7 @@ function CoursesView({ app }) {
 
           <div style={{ display: "flex", gap: 8, marginTop: 16 }}>
             <button className="btn btn-g" disabled={qIndex === 0} onClick={goPrev}>Back</button>
-            <button className="btn btn-a" style={{ flex: 1 }} disabled={chosen === null} onClick={goNext}>
+            <button className="btn btn-a" style={{ flex: 1 }} disabled={chosen === null || (qIndex === questions.length - 1 && !completeAnswers(answers))} onClick={goNext}>
               {qIndex < questions.length - 1 ? "Next question" : "Finish & submit"}
             </button>
           </div>
@@ -6608,7 +6638,7 @@ function CoursesView({ app }) {
           </div>
           <h3 style={{ fontSize: 20, margin: "10px 0 4px" }}>You scored {correctCount} / {questions.length}</h3>
           <p style={{ color: "var(--text-2)", marginTop: 0, fontSize: 13.5 }}>
-            {alreadyDone ? "You'd already logged today's streak - this run was just for practice, no extra XP." : "Nice work - streak and XP logged for today."}
+            {alreadyDone ? "Today's daily challenge is credited on this device. One daily XP reward per day." : "Today's credit has not been recorded yet. Reopen Daily Challenge to retry safely."}
           </p>
           <div className="divider" />
           {questions.map((q, i) => {
@@ -6644,7 +6674,7 @@ function CoursesView({ app }) {
             // Using wd as the list index (old code) silently capped every
             // course list at 7 entries, same bug as DailyView above.
             const wdOffset = (wd - jsDay + 7) % 7;
-            const wdCourse = visList.length ? courseById(visList[(rotationDayIndex() + wdOffset) % visList.length].id) : courseById(DAILY[wd].courseId);
+            const wdCourse = dailyCourseFor(app.progress, wdOffset);
             return (
               <div key={wd} style={{ display: "flex", justifyContent: "space-between", fontSize: 13.5, padding: "5px 2px", color: wd === jsDay ? "var(--amber-2)" : "var(--text-2)", fontWeight: wd === jsDay ? 650 : 500 }}>
                 <span className="mono" style={{ color: wd === jsDay ? "var(--amber)" : "var(--text-3)" }}>{["SUN", "MON", "TUE", "WED", "THU", "FRI", "SAT"][wd]}</span>
@@ -12172,7 +12202,7 @@ function CalFlame() {
 }
 
 function StudyCalendar({ progress }) {
-  const done = (progress && progress.dailyDone) || {};
+  const done = { ...(progress?.dailyDone||{}), ...(progress?.visitDays||{}) };
   const frozen = (progress && progress.frozenDays) || {};
   const now = new Date();
   const todayStr = localDateKey(now);
@@ -12253,7 +12283,7 @@ function StudyCalendar({ progress }) {
           {cells.map((c) => c.blank ? <div key={c.key} className="cal-day blank" /> : (
             <div
               key={c.key}
-              title={c.key + (c.on ? " - studied" : c.frozen ? " - streak freeze" : c.future ? "" : c.today ? " - today" : " - missed")}
+              title={c.key + (c.on ? " - active day" : c.frozen ? " - streak freeze" : c.future ? "" : c.today ? " - today" : " - missed")}
               className={"cal-day" + (c.on ? " on" : "") + (c.frozen ? " frozen" : "") + (c.future ? " future" : "") + (c.today ? " today" : "")}
             >
               {c.on ? (<><span className="cal-num">{c.d}</span><CalFlame /></>) : c.d}
@@ -12270,7 +12300,7 @@ function StudyCalendar({ progress }) {
       </div>
 
       <div className="cal-key" role="group" aria-label="Calendar key">
-        <span className="cal-key-item"><span className="cal-swatch on"><CalFlame /></span>Studied - streak day</span>
+        <span className="cal-key-item"><span className="cal-swatch on"><CalFlame /></span>Active day - homepage or earlier challenge</span>
         <span className="cal-key-item"><span className="cal-swatch" />Empty - missed day</span>
         <span className="cal-key-item"><span className="cal-swatch today" />Today</span>
         {hasFrozen && <span className="cal-key-item"><span className="cal-swatch frozen" />Streak freeze</span>}
@@ -12284,13 +12314,31 @@ function AskAIView({ app }) {
   return <AscendSearch key={app.accountId || "guest"} app={app} courses={COURSES} topics={TOPICS} contentFor={contentFor} ask={callClaude} AnswerText={AIText}/>;
 }
 
+function ExamGiftNotice({app}) {
+  const key="ascend_exam_gift_seen_v1:"+app.accountId;
+  const [seen,setSeen]=useState(()=>{try{return localStorage.getItem(key)==="1";}catch{return false;}});
+  useEffect(()=>{try{setSeen(localStorage.getItem(key)==="1");}catch{setSeen(false);}},[key]);
+  if(seen || app.progress.xpEventsV2?.["owner:exam-prep-gift-100-v1"]!==100)return null;
+  return <div className="card" style={{borderLeft:"4px solid var(--amber)",marginBottom:12}}>
+    <div style={{fontWeight:800,color:"var(--amber-2)"}}>An ASCEND exam-preparation gift: +100 XP</div>
+    <p style={{fontSize:13,margin:"5px 0 10px"}}>Thank you for learning with us. Your reward is already included in your XP balance. Keep showing up for yourself.</p>
+    <button type="button" className="btn btn-g btn-sm" onClick={()=>{try{localStorage.setItem(key,"1");}catch{}setSeen(true);}}>Continue studying</button>
+  </div>;
+}
 function HomeView({ app }) {
+  useEffect(() => {
+    const visit=()=>{if(document.visibilityState==="visible")app.recordHomeVisit();};
+    visit();
+    const timer=setInterval(visit,60000);
+    document.addEventListener("visibilitychange",visit);
+    window.addEventListener("focus",visit);
+    return()=>{clearInterval(timer);document.removeEventListener("visibilitychange",visit);window.removeEventListener("focus",visit);};
+  },[app.accountId]);
   const visList = visibleCoursesFor(app.progress);
   const eff = effectiveLevelSemester(app.progress.level || 100, app.progress.semester || 1);
   const stats = visList.map((c) => studyCourseStats(c, app.progress));
   const totalLive = stats.reduce((n, s) => n + s.live, 0), totalDone = stats.reduce((n, s) => n + s.done, 0);
-  const dailyCourseId = visList.length ? visList[rotationDayIndex() % visList.length].id : DAILY[new Date().getDay()].courseId;
-  const todayCourse = courseById(dailyCourseId);
+  const todayCourse = dailyCourseFor(app.progress);
   const tk = todayKey();
   const doneToday = !!app.progress.dailyDone?.[tk];
   const r = rankOf(app.progress.xp || 0);
@@ -12307,7 +12355,7 @@ function HomeView({ app }) {
     if (doneToday) return { answered: 5, total: 5 };
     try {
       const saved = JSON.parse(localStorage.getItem("ascend_daily_cbt:" + app.accountId + ":" + tk) || "null");
-      if (saved && saved.tk === tk && Array.isArray(saved.answers) && saved.answers.length) {
+      if (saved && saved.tk === tk && saved.courseId === todayCourse?.id && Array.isArray(saved.answers) && saved.answers.length) {
         return { answered: saved.answers.filter((a) => a !== null && a !== undefined).length, total: saved.answers.length };
       }
     } catch {}
@@ -12337,6 +12385,7 @@ function HomeView({ app }) {
   ];
   return (
     <div className="view home-view study-ui">
+      <ExamGiftNotice key={app.accountId} app={app}/>
       <section className="study-brand-banner" aria-labelledby="ascend-home-slogan">
         <svg className="study-brand-ridge" viewBox="0 0 600 220" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false">
           <polyline points="0,210 80,185 150,195 230,150 310,160 380,105 460,75 595,25" fill="none" stroke="var(--amber)" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
@@ -12346,6 +12395,7 @@ function HomeView({ app }) {
           <div className="study-brand-label">ASCEND</div>
           <h1 id="ascend-home-slogan">Understand the <span>mechanism</span>, and recall takes care of itself.</h1>
           <p>Built by Prince, Ansah, Jeffery and Dacosta so every student rises together.</p>
+          <p style={{fontSize:13}}>{app.progress.visitDays?.[visitDay()] ? "Activity streak checked in today." : "Checking in your activity streak…"} Daily Challenge earns separate XP. {app.progress.bestStreak>0 ? "Best streak: "+app.progress.bestStreak+" days." : ""}</p>
         </div>
       </section>
       <header className="study-header">
@@ -12364,7 +12414,7 @@ function HomeView({ app }) {
         {[["atlas","Atlas","Illustrations & mechanisms",Ic.atlas],["vitro","VITRO Lab","Clinical laboratory practice",Ic.vitro],["visual-lab","Human Lab","3D anatomy & histology",Ic.human]].map(([route,label,desc,Icon])=><button type="button" key={route} className="ux-space" onClick={()=>app.go(route)}><span className="ux-space-icon"><Icon p={22}/></span><strong>{label}</strong><small>{desc}</small></button>)}
       </div></section>
       <div className="study-metrics">
-        <button className="card hover study-metric" data-tour="cal-streak" onClick={() => app.go("daily")}><span className="study-metric-label"><Ic.flame p={16} /> Study streak</span><span className="study-metric-value"><AnimatedCounter value={app.progress.streak || 0} /> days</span><span className="study-meta">{doneToday ? "Logged today" : "Keep it going"}{app.progress.lifetimeStreak > 0 ? " · Lifetime " + app.progress.lifetimeStreak : ""}</span></button>
+        <button className="card hover study-metric" data-tour="cal-streak" onClick={() => app.go("daily")}><span className="study-metric-label"><Ic.flame p={16} /> Attendance streak</span><span className="study-metric-value"><AnimatedCounter value={app.progress.streak || 0} /> days</span><span className="study-meta">{doneToday ? "Logged today" : "Keep it going"}{app.progress.lifetimeStreak > 0 ? " · Lifetime " + app.progress.lifetimeStreak : ""}</span></button>
         <button className="card hover study-metric" data-tour="xp" onClick={() => app.go("ranks")}><span className="study-metric-label"><Ic.trophy p={16} /> Total XP</span><span className="study-metric-value"><AnimatedCounter value={app.progress.xp || 0} /></span><StudyMeter label="Rank progress" percent={rankPercent} /><span className="study-meta">{r.name}</span></button>
         <button className="card hover study-metric" onClick={() => app.go("courses")}><span className="study-metric-label"><Ic.book p={16} /> Ready topics</span><span className="study-metric-value">{totalDone}/{totalLive}</span><StudyMeter label="Semester completion" percent={totalLive ? totalDone / totalLive * 100 : 0} /><span className="study-meta">{visList.length} courses · completed</span></button>
       </div>
@@ -12392,7 +12442,7 @@ function HomeView({ app }) {
             {streakEvent.type === "comeback" && (
               <>
                 <div style={{ fontWeight: 700, fontSize: 14.5 }}>Welcome back</div>
-                <div style={{ color: "var(--text-2)", fontSize: 13, marginTop: 2 }}>Your {streakEvent.prevStreak}-day streak reset, but showing up today still earned you a +10 XP comeback bonus.</div>
+                <div style={{ color: "var(--text-2)", fontSize: 13, marginTop: 2 }}>Your previous {streakEvent.prevStreak}-day streak reset. Keep showing up to build your new streak.</div>
               </>
             )}
           </div>
@@ -14344,7 +14394,7 @@ export default function App() {
         multiplier: 1.5, 
         label: '1.5x', 
         color: 'var(--live)',
-        message: 'Streak bonus active! 1.5x XP for all activities.'
+        message: 'Streak bonus active! 1.5x XP for eligible activities.'
       };
     }
     return { 
@@ -14447,15 +14497,24 @@ export default function App() {
       xp: xpNumber(incoming.xp),
       xpEventsV2: incoming.xpEventsV2 || {},
       xpSyncV2: !!incoming.xpSyncV2,
-      streak: Math.max(cur.streak || 0, incoming.streak || 0),
+      streak: incoming.visitStreakV3 ? (incoming.streak || 0) : cur.visitStreakV3 ? cur.streak : Math.max(cur.streak || 0,incoming.streak || 0),
+      visitStreakV3: !!(incoming.visitStreakV3 || cur.visitStreakV3),
+      visitDays: { ...(cur.visitDays||{}), ...(incoming.visitDays||{}) },
+      visitAnchor: incoming.visitStreakV3 ? incoming.visitAnchor : cur.visitAnchor,
+      visitFloor: incoming.visitStreakV3 ? incoming.visitFloor : cur.visitFloor,
+      bestStreak: Math.max(cur.bestStreak||0,incoming.bestStreak||0,cur.streak||0,incoming.streak||0),
+      streakFreezes: incoming.visitStreakV3 ? incoming.streakFreezes : cur.streakFreezes,
       dailyDone: { ...(incoming.dailyDone || {}), ...(cur.dailyDone || {}) },
       completed: { ...(incoming.completed || {}), ...(cur.completed || {}) },
       scores: Object.fromEntries([...new Set([...Object.keys(incoming.scores || {}), ...Object.keys(cur.scores || {})])].map(k => [k, Math.max(incoming.scores?.[k] || 0, cur.scores?.[k] || 0)])),
       passcoScores: { ...(incoming.passcoScores || {}), ...(cur.passcoScores || {}) },
-      frozenDays: { ...(incoming.frozenDays || {}), ...(cur.frozenDays || {}) },
+      frozenDays: incoming.visitStreakV3 ? (incoming.frozenDays || {}) : { ...(incoming.frozenDays || {}), ...(cur.frozenDays || {}) },
       achievements: Array.from(new Map([...(incoming.achievements || []), ...(cur.achievements || [])].filter(a => a?.id).map(a => [a.id,a])).values()),
       vitroAttempts: { ...(incoming.vitroAttempts || {}), ...(cur.vitroAttempts || {}) },
     };
+    const activeDays = {...merged.dailyDone,...merged.visitDays};
+    const lastDay = Object.keys(activeDays).filter(k => activeDays[k] === true && /^\d{4}-\d{2}-\d{2}$/.test(k) && k <= todayKey()).sort().pop();
+    merged.lastActive = [lastDay, cur.lastActive, incoming.lastActive].filter(k => typeof k === "string" && /^\d{4}-\d{2}-\d{2}$/.test(k) && k <= todayKey()).sort().pop() || null;
     if (JSON.stringify(cur) !== JSON.stringify(merged)) setProgress(merged);
     if (!supaUidRef.current && authRef.current?.username) {
       store.set(progKey(authRef.current.username), merged);
@@ -14548,7 +14607,7 @@ export default function App() {
   // The calendar itself is unioned/protected on every save (see
   // db.saveProgress), so it's the more trustworthy source of truth.
   useEffect(() => {
-    if (!progress || !progress.dailyDone) return;
+    if (!progress || !progress.dailyDone || progress.visitStreakV3) return;
     const tk = todayKey();
     const throughKey = progress.dailyDone[tk] ? tk : shift(-1);
     const calendarStreak = countConsecutiveStreak(progress.dailyDone, throughKey, progress.frozenDays);
@@ -14556,7 +14615,7 @@ export default function App() {
       persist({ ...progressRef.current, streak: calendarStreak });
     }
     // eslint-disable-next-line
-  }, [progress?.dailyDone, progress?.frozenDays]);
+  }, [progress?.dailyDone, progress?.frozenDays,progress?.visitStreakV3]);
 
   // ============================================================
   // 4. STATE PERSISTENCE (Saves whenever state changes) - IMPROVED
@@ -14923,7 +14982,7 @@ export default function App() {
     const base = isNewAccount ? starterProgress(displayName) : freshProgress(displayName);
     const merged = { ...base, ...progressSync.restore(uid,cloud || base) };
     if (!cloud?.xpSyncV2) merged.xp = Math.max(merged.xp || 0, profileXp);
-    merged.streak = Math.max(merged.streak || 0, profileStreak);
+    if (!merged.visitStreakV3) merged.streak = Math.max(merged.streak || 0, profileStreak);
     merged.name = (cloud && cloud.name) || profileName || displayName;
     if (adoptionRef.current.generation !== generation) return;
     await store.set("ascend_session", "");
@@ -14974,7 +15033,8 @@ export default function App() {
         ...(localP || {}),
         name: (localP && localP.name) || (cloudP && cloudP.name) || username,
         xp: Math.max((cloudP && cloudP.xp) || 0, (localP && localP.xp) || 0),
-        streak: Math.max((cloudP && cloudP.streak) || 0, (localP && localP.streak) || 0),
+        streak: cloudP?.visitStreakV3 ? cloudP.streak : Math.max((cloudP && cloudP.streak) || 0, (localP && localP.streak) || 0),
+        visitDays: {...(cloudP?.visitDays||{}),...(localP?.visitDays||{})},
         dailyDone: { ...((cloudP && cloudP.dailyDone) || {}), ...((localP && localP.dailyDone) || {}) },
         frozenDays: { ...((cloudP && cloudP.frozenDays) || {}), ...((localP && localP.frozenDays) || {}) },
         streakFreezes: Math.max((cloudP && cloudP.streakFreezes) || 0, (localP && localP.streakFreezes) || 0),
@@ -15122,7 +15182,8 @@ export default function App() {
     const progress = progressRef.current;
     if (!progress) return 0;
     const tk = todayKey();
-    if (progress.dailyDone?.[tk]) return;
+    if ((meta?.dateKey && meta.dateKey !== tk) || !Number.isInteger(total) || total <= 0 ||
+        !Number.isInteger(correctCount) || correctCount < 0 || correctCount > total || progress.dailyDone?.[tk]) return 0;
     // Daily CBT attempts feed the same passcoScores bucket Passco writes
     // to (different key prefix, same shape) - WeakTopicCard on the home
     // screen reads every entry in it regardless of source, so daily
@@ -15132,74 +15193,23 @@ export default function App() {
     const passcoScores = meta && meta.courseCode && dailyPct !== undefined
       ? { ...prevScores, [`daily_${tk}`]: { pct: dailyPct, correct: correctCount, total, at: Date.now(), courseCode: meta.courseCode, title: meta.title } }
       : prevScores;
-    // Trust the calendar (dailyDone), not just the lastActive field, to decide
-    // whether the streak continues - and to recover the true count if the
-    // streak/lastActive fields ever drift out of sync with the calendar
-    // (e.g. from a past sync bug). The calendar itself is what's shown on
-    // screen and what students count, so it's the authoritative source.
-    const yesterdayKey = shift(-1);
-    const twoDaysAgoKey = shift(-2);
-    const frozenDays = progress.frozenDays || {};
-    const streakThroughYesterday = countConsecutiveStreak(progress.dailyDone, yesterdayKey, frozenDays);
-    const continuing = progress.lastActive === yesterdayKey || streakThroughYesterday > 0;
+    const baseXp = 5 + Math.round((15 * correctCount) / total);
+    const gained = Math.round(baseXp * getStreakMultiplier(progress.streak).multiplier);
+    return persist({...progress,dailyDone:{...progress.dailyDone,[tk]:true},passcoScores},
+      {id:"daily:" + tk,kind:"daily",amount:gained});
+  };
 
-    let streak, newFrozenDays = frozenDays, freezesLeft = progress.streakFreezes || 0;
-    let event = null; // shown as a one-off banner on Home: { type, ... }
-
-    // Missed exactly one day (last studied two days ago, nothing yesterday) -
-    // spend a streak freeze to bridge the gap instead of resetting to 1, the
-    // same "comeback made easy" trick Duolingo/Snapchat use so one missed
-    // day doesn't erase real progress.
-    const missedExactlyOneDay = !continuing && progress.lastActive === twoDaysAgoKey;
-    if (missedExactlyOneDay && freezesLeft > 0) {
-      newFrozenDays = { ...frozenDays, [yesterdayKey]: true };
-      freezesLeft -= 1;
-      streak = (progress.streak || 0) + 1;
-      event = { type: "freeze_used", freezesLeft };
-    } else if (continuing) {
-      streak = Math.max(progress.streak || 0, streakThroughYesterday) + 1;
-    } else {
-      // A real break. If they had a real run going, coming back still earns
-      // something instead of just quietly starting over at 1.
-      const prevStreak = progress.streak || 0;
-      streak = 1;
-      if (prevStreak >= 3) event = { type: "comeback", prevStreak };
-    }
-
-    // Earn a new freeze every 7-day milestone, capped at 2 banked at once -
-    // so hitting a streak milestone also buys insurance against the next slip.
-    if (streak > 0 && streak % 7 === 0 && freezesLeft < 2) {
-      freezesLeft += 1;
-      if (!event) event = { type: "freeze_earned", freezesLeft };
-    }
-
-    // 5 XP just for completing the set, plus 3 XP per correct answer out of
-    // 5 - so a perfect run earns the same 20 XP the old single-question
-    // daily used to award for a correct answer, and a clean sweep of zero
-    // correct still earns the old 5 XP participation floor.
-    const safeTotal = total || 5;
-    const baseXp = 5 + Math.round((15 * correctCount) / safeTotal);
-    const multiplier = getStreakMultiplier(streak);
-    const comebackBonus = event && event.type === "comeback" ? 10 : 0;
-    const gained = Math.round(baseXp * multiplier.multiplier) + comebackBonus;
-    if (event) {
-      try { sessionStorage.setItem("ascend_streak_event", JSON.stringify(event)); } catch {}
-    }
-    persist({
-      ...progress,
-      streak,
-      lastActive: tk,
-      dailyDone: { ...progress.dailyDone, [tk]: true },
-      frozenDays: newFrozenDays,
-      streakFreezes: freezesLeft,
-      passcoScores,
-    }, {id:"daily:" + tk,kind:"daily",amount:gained});
-
-    // Opt-in duo streak: mark today done on whichever side of the pair this
-    // student is, if they're in one. Silent no-op if they aren't paired -
-    // this never blocks or affects the personal streak above.
-    const duoUid = currentAccountId();
-    db.markDuoDayDone(duoUid, tk).catch(() => {});
+  const recordHomeVisit = () => {
+    const uid=currentAccountId();
+    if(!uid || !progressRef.current)return 0;
+    checkSemesterClose();
+    const cur=progressRef.current;
+    const day=visitDay();
+    const next=recordAttendance(cur,day);
+    if(next===cur)return 0;
+    persist(next); // no XP for simply opening the homepage
+    db.markDuoDayDone(uid,day).catch(()=>{});
+    return next.streak;
   };
 
   const finishQuiz = (cid, tid, correct, missed = [], total = 0, attemptId = newAttemptId()) => {
@@ -15440,6 +15450,7 @@ export default function App() {
     progress,
     go,
     recordDaily: forAccount(recordDaily),
+    recordHomeVisit: forAccount(recordHomeVisit),
     finishQuiz: forAccount(finishQuiz), 
     addMissedToReview: forAccount(addMissedToReview),
     clearReviewItem: forAccount(clearReviewItem),
@@ -15496,7 +15507,7 @@ export default function App() {
       case "course": return <CourseView app={app} />;
       case "topic": return <TopicView app={app} rootCls={rootCls} />;
       case "quiz": return <QuizView app={app} />;
-      case "daily": return <DailyView app={app} />;
+      case "daily": return <DailyView key={app.accountId + ":" + todayKey() + ":" + dailyCourseFor(app.progress).id} app={app} />;
       case "ranks": return <RanksView app={app} />;
       case "forum": return <ForumView app={app} />;
       case "review": return <ReviewView app={app} />;

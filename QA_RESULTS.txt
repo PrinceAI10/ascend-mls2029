@@ -1,4 +1,5 @@
-PASS: 14 source files transformed; 54/54 registered practicals (37 Level 200 Semester 1), 164 authored decisions, all tool/competency IDs, option ordering and cumulative progress verified; original 5 PCV competency IDs preserved; 117 Atlas topics, 98 new animations, 24 original illustrations grouped with correct IDs; 40724 rendered virtual elements; unchanged course/topic registries and API call function; all first-person scenes rendered.
-PASS: mock-hook interaction walkthrough: incorrect answer feedback, retry-to-learn, five PCV decisions, first-attempt scoring, double-finish guard, replay, cumulative mastery, first-person view, entrance and exit stage transitions.
-PASS: mocked Supabase password flow: account ID verification, reauthentication challenge, code request, nonce submission and success; password not persisted in UI after completion.
-PASS: three representative SVG scenes exported to PNG: gate, microscopy and training arm. Full npm build, real browser layout and live Supabase checks were not available in this isolated source workspace.
+PASS: App.js transformation; empty-course fallback; unchanged populated rotation; invalid/duplicate daily submission guards; once-per-day daily XP independent from attendance; course/topic/auth/API preservation.
+PASS: rapid saves, retries, offline/reload recovery, lost response, account separation, simultaneous devices, one-time award deduplication.
+PASS: stale acknowledged response and cross-tab cached outbox recovery.
+PASS: same-day idempotence, consecutive visits, independent XP/CBT, one-day freeze, real gap, historical anchor, missing-history best, milestone bank, semester floor, UTC date boundary.
+SQL staging test included but not executed; live database not accessible.

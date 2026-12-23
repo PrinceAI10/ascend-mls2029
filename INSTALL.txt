@@ -1,72 +1,66 @@
-ASCEND — FINAL EXPERIENCE UPDATE
-December 23, 2026
+ASCEND — ATTENDANCE STREAK + EXAM XP GIFT
+Applies on top of ASCEND_Final_Experience_Update.zip. No academic notes or
+credentials changed. Back up your existing project AND Supabase database.
+Do not clear browser storage: pending XP is queued there.
 
-Apply after the Functionality Completion and Stage 1 Anatomy Visibility updates.
-This package supersedes Stage 2 and Stage 3 (VITRO + unified Atlas).
-It includes 14 full replacement/addition source files, not a complete project.
+1. Test database scripts in a staging Supabase project first.
+   - Run database/01_INSTALL_ATTENDANCE_RPC.sql. It replaces the existing
+     ascend_sync_progress_v2 RPC and adds a pure attendance helper. Existing
+     row-level security, grants, event IDs, and reward calculation are retained.
+     No student row is changed by installation itself.
+   - Run database/04_STAGING_ATTENDANCE_TEST.sql. It should report PASS.
+   - Run database/02_READ_ONLY_AUDIT.sql and review totals (only aggregates).
+     Review any streak locks separately; they are not removed automatically.
+2. Once tested, install the same RPC in production BEFORE the new frontend.
+3. Copy all 3 files from src/ into the existing src/ directory (replace App.js
+   and progressSync.js; add attendance.js). Leave all other files untouched.
+4. npm run build; deploy after successful local and staging tests.
+5. Sign in to a demo account and load Home. Confirm +1 streak on the first
+   day, no extra when reloading or opening another tab. Use UTC/Ghana day.
+   Complete the Daily Challenge independently and verify its XP once.
+   Test regular quiz, Passco, reading and VITRO XP; check account isolation,
+   offline/online recovery, mobile and two-device sync.
+   Older cached daily sessions without question-set identity may need to be
+   retaken once; already credited daily XP cannot be awarded twice.
+6. Once progress is synced, run 02_READ_ONLY_AUDIT.sql in production and copy
+   the exact gift_cutoff_utc value into the single cutoff declaration in
+   03_GIFT_100_XP_ONCE.sql (replace NULL with TIMESTAMPTZ '<copied value>').
+   Save that exact cutoff. Back up again, then run 03 once as database owner.
+   The gift script adds 100 XP to existing linked eligible profiles, preserving
+   the larger known balance and its award ledger, and records a unique ID.
+   Re-run the audit and verify the notices. If retrying use SAME cutoff.
+   New accounts created after cutoff don't enter this cohort.
+   Orphaned/archived/test profiles, duplicate legacy emails, legacy identities
+   also registered with Auth, and accounts without known creation date/profile
+   are not automatically given a gift; review separately to avoid duplication.
+   Previously queued rewards are not erased. Do not manually increment records.
+7. A gift notice appears on eligible accounts' Home after confirmed progress
+   loads; dismissal is per account/device and doesn't affect the XP amount.
 
-INSTALL
-1. Back up your current project and commit existing work.
-2. Copy all 14 files in src/ into your existing src/ directory. Replace matching
-   files and add new files. Do not replace the src directory itself.
-3. Keep all other files, including contentData.js, existing public anatomy
-   mesh assets, API routes, database configurations, and environment files.
-4. No new npm dependency, API key, database schema, or SQL migration is required.
-5. Run npm run build from the existing project root, then npm start if supported.
-6. Complete the checks below before publishing.
+RULES
+- First authenticated, visible Home visit on a Ghana/UTC calendar day is one
+  attendance day. Reloads or same-day devices do not increase it twice.
+- Attendance alone earns no XP. Daily Challenge remains separate; one XP reward
+  per day, 5 participation XP + up to 15 XP for correct answers (multiplier
+  applies). Existing quiz/reading/Passco/VITRO/forum XP rules remain.
+- Existing 7-day 1.5x multiplier for eligible rewards and 7-day freeze earning,
+  up to two freezes; one missed day can use one freeze on the next visit.
+  Existing semester closure semantics are retained. Legacy streak is anchored
+  to its latest recorded date, rather than inventing undocumented visits.
+  If no reliable date exists, old count is saved as best streak and the new
+  run starts from the first visit. Genuine gaps reset the active run, not XP.
+  Future dates rejected; newly submitted attendance dates older than 14 days
+  are not accepted. Offline visits within the window can sync. The existing
+  app uses client activity evidence, not a fully server-verified anti-cheat system.
+- 10 XP starter balance for new accounts; first uninitialized RPC balance
+  minimum 10. Existing accounts' earned XP is not reset.
+- If no course in a student's semester has published MCQs, no fictional daily
+  quiz is awarded, but opening Home still counts as attendance.
 
-NAVIGATION
-- Atlas: illustrated notes and mechanism animations.
-- VITRO Lab: practical simulation and competency practice.
-- Human Lab: anatomy, regional 3D exploration, dissection and histology.
-- Different SVG icons, descriptions, grouped secondary destinations.
-- Topic tools and account settings organized separately.
-- ASCEND gold and blue remain the interface colors; anatomical materials use
-  illustrative biological colors; Google uses its standard brand mark.
-
-AUTHENTICATION
-- Google placed first and marked recommended.
-- Email code and legacy sign-in remain available.
-- Account > password setting uses existing authenticated account; it supports
-  additional verification with a code where Supabase requires it.
-- No changes to existing database identities, marks or XP records.
-- Actual OAuth redirects, email delivery and password changes depend on your
-  live project settings; mocked verification passed, but not live testing.
-
-VITRO
-- Enter lab gate, select scientist and PPE, enter bench, review results,
-  remove PPE within the simulation and exit.
-- Larger first-person bench view; switch back to original animated scientist.
-- Training arm with selectable superficial vein overlay and simulated sample
-  collection evidence in the relevant stations.
-- Phlebotomy is withdrawal of a specimen, not an injection. Educational
-  illustration only, not a real needle technique or clinical protocol.
-- 54 registered stations, 37 in Level 200 Semester 1, 164 decision prompts.
-- Existing competency IDs, first-pass scoring and XP persistence preserved.
-- 2D illustrated, interactive simulation; not photorealistic or headset VR.
-- Exit workflow applies when using VITRO's own controls; normal site navigation
-  can leave the simulation.
-
-PRE-DEPLOYMENT CHECKLIST
-[ ] npm run build succeeds.
-[ ] Mobile 320, 375 and 390px and desktop: check sidebar, home, notes and labs.
-[ ] Expand each secondary group; verify all existing routes.
-[ ] Google login with existing account, then email login / legacy recovery.
-[ ] Set password, sign out, verify sign-in and account data; test security code
-    flow if enabled. Check correct Google redirect URL settings on Supabase.
-[ ] Atlas search, 117 topic entries, existing detailed diagrams and animations.
-[ ] Human Lab 3D meshes and labels, ash visibility update still applied.
-[ ] VITRO entrance, four PPE checks, first-person/third-person toggle,
-    microscopy, training arm overlay, sample station and results.
-[ ] Incorrect option, retry, competency XP, replay without duplicate XP.
-[ ] Doff, hygiene confirmation, exit gate; test navigation back to notes.
-[ ] Light/dark appearance and reduced-motion setting.
-[ ] Deploy only after the above are successful.
-
-AUDITS
-QA_RESULTS.txt: source transformation, render, registry and mocked interactions.
-VITRO_STATION_AUDIT.csv: all registered stations.
-TOPIC_ANIMATION_AUDIT.csv: Atlas topic placements.
-PREVIEWS/: actual static renders of three new illustrations.
-Full project browser and production Supabase tests remain to be done.
-Academic content expansion is deliberately outside this release.
+VERIFICATION
+Node source parsing and mocked progress tests passed, including concurrent
+tabs, retries, stale cloud responses, award deduplication, legacy anchor,
+freeze, date boundary, same-day streak and separate daily XP. Actual SQL has
+NOT been executed here; PostgreSQL is unavailable in this workspace. The full
+React project/build, production Supabase, OAuth and browser layouts remain
+to be tested. Do not claim the live complaint is resolved before verification.
