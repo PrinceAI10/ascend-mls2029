@@ -11,6 +11,7 @@ import masteryStyles from "./masteryStyles";
 import finalLearningStyles from "./finalLearningStyles";
 import AscendSearch from "./AscendSearch";
 import HistologyLab,{micrographForTopic} from "./HistologyLab";
+import ReferencePlates,{plateForTopic} from "./ReferencePlates";
 import ascendSearchStyles from "./ascendSearchStyles";
 import InteractiveStations, {stationsForTopic} from "./InteractiveStations";
 import { MasteryDashboard, SmartFlashcards } from "./StudyIntelligence";
@@ -4440,7 +4441,7 @@ const AIText = React.memo(({ text, style }) => {
 /* ============================================================
    callClaude - AI API Call with Gemini Proxy
    ============================================================ */
-async function callClaude(system, messages, maxTokens = 4096) {
+async function callClaude(system, messages, maxTokens = 4096, externalSignal = null) {
   // AI generation (and diagrams, which go through the same proxy) needs a
   // live connection - fail fast with a clear message instead of burning
   // through retries and a 28s timeout when we already know we're offline.
@@ -4455,6 +4456,8 @@ async function callClaude(system, messages, maxTokens = 4096) {
     max_tokens: maxTokens 
   });
   
+  const checkAbort = () => { if (externalSignal?.aborted) throw new Error("Search canceled."); };
+  checkAbort();
   let res;
   const MAX_ATTEMPTS = 3;
   // The serverless proxy may fall through several providers (Groq keys ->
@@ -4463,7 +4466,11 @@ async function callClaude(system, messages, maxTokens = 4096) {
   const REQUEST_TIMEOUT_MS = 28000;
   
   for (let attempt = 0; attempt < MAX_ATTEMPTS; attempt++) {
+    checkAbort();
     const controller = new AbortController();
+    const forwardAbort = () => controller.abort();
+    externalSignal?.addEventListener("abort", forwardAbort, { once: true });
+    if (externalSignal?.aborted) forwardAbort();
     const timeoutId = setTimeout(() => controller.abort(), REQUEST_TIMEOUT_MS);
     try {
       res = await fetch(API_ENDPOINT, { 
@@ -4473,6 +4480,7 @@ async function callClaude(system, messages, maxTokens = 4096) {
         signal: controller.signal,
       });
     } catch (netErr) {
+      checkAbort();
       const timedOut = netErr && netErr.name === "AbortError";
       if (attempt < MAX_ATTEMPTS - 1) { 
         await new Promise((r) => setTimeout(r, 700 * (attempt + 1) + Math.random() * 400)); 
@@ -4483,8 +4491,10 @@ async function callClaude(system, messages, maxTokens = 4096) {
         : "Cannot connect to the AI service. Please check your internet connection and try again.");
     } finally {
       clearTimeout(timeoutId);
+      externalSignal?.removeEventListener("abort", forwardAbort);
     }
     
+    checkAbort();
     if (res.ok) break;
     
     // Handle rate limits and errors
@@ -5691,16 +5701,19 @@ function TopicView({ app, rootCls }) {
   const practicalStations = stationsForTopic(t.courseId,t.topicIndex);
   const abdominalContext=t.courseId==="an2"&&[0,1,2,3,10,11].includes(t.topicIndex);
   const histologySlide=micrographForTopic(t.courseId,t.topicIndex);
-  const regionalContext=t.courseId==="an2"&&[3,4,5,6,7,8,9,11].includes(t.topicIndex);
+  const referencePlate=plateForTopic(t.courseId,t.topicIndex);
+  const regionalContext=t.courseId==="an2"&&[2,3,4,5,6,7,8,9,10,11].includes(t.topicIndex);
   const anatomyImages=t.courseId==="an2"&&t.topicIndex===0;
   const extraRegionImage=t.courseId==="an2"?({
-    3:["urinary-preview.png","Selected abdominal vascular structures","Registered renal and gastrointestinal arteries and surrounding urinary structures; nerves are not represented."],
+    2:["digestive-preview.png","Gastrointestinal organs","Selected registered gastrointestinal organs and vessels."],
+    3:["digestive-preview.png","Selected abdominal vascular structures","Registered gastrointestinal arteries, mesenteric vessels and digestive organs; nerves are not represented."],
     4:["pelvis-preview.png","Male reproductive regional anatomy","Selected male pelvic organs and bony support; no female organs are represented."],
     5:["pelvis-preview.png","Pelvic regional anatomy","Bony pelvis, selected pelvic musculature and visceral surfaces; not the complete perineum."],
     6:["thorax-preview.png","Thoracic organs and great vessels","Registered thoracic organs; rib cage hidden for visualization."],
-    7:["thorax-preview.png","Cardiopulmonary relationships","Heart wall, pulmonary lobes and selected great vessels."],
-    8:["thorax-preview.png","Cardiovascular regional anatomy","Selected heart and pulmonary vascular surfaces; not a complete coronary or valve model."],
+    7:["heart-preview.png","Heart and vascular relationships","Heart wall and selected coronary and great vessels."],
+    8:["heart-preview.png","Cardiovascular regional anatomy","Selected cardiac and coronary surfaces; three separate valve meshes in the interactive model."],
     9:["thorax-preview.png","Respiratory regional anatomy","Pulmonary lobes, trachea and bronchus in thoracic context."],
+    10:["digestive-preview.png","Digestive organs","Registered gastrointestinal tract and accessory organs; selected vessels."],
     11:["urinary-preview.png","Urinary system and renal vascular context","Registered kidneys, ureters and bladder with selected surrounding vessels and bony landmarks."]
   })[t.topicIndex]:null;
   const regionalImage=t.courseId==="an2"?({
@@ -5993,6 +6006,7 @@ function TopicView({ app, rootCls }) {
               );
             })}
             {anatomyImages&&idx===0&&<figure className="vl-inline-figure"><figcaption>Abdominal-wall dissection — actual surface model</figcaption><div className="as-image-grid"><figure><img loading="lazy" decoding="async" src={(process.env.PUBLIC_URL||"")+"/anatomy/abdomen/superficial-preview.png"} alt="Anterior abdominal surface model showing the superficial abdominal wall and skeleton."/><figcaption>Superficial wall</figcaption></figure><figure><img loading="lazy" decoding="async" src={(process.env.PUBLIC_URL||"")+"/anatomy/abdomen/posterior-preview.png"} alt="Registered posterior abdominal wall muscles in relation to lumbar vertebrae and pelvis."/><figcaption>Posterior wall</figcaption></figure></div><p className="am-note">BodyParts3D surface model, CC BY-SA 2.1 Japan; simplified web mesh, ASCEND teaching colours.</p><button className="btn btn-g btn-sm" type="button" onClick={()=>app.go("visual-lab",{courseId:"an2",topicId:0})}>Rotate and dissect</button></figure>}
+            {idx===0&&referencePlate&&<ReferencePlates key={referencePlate.id} app={app} compact/>}
             {idx===0&&extraRegionImage&&<figure className="vl-inline-figure"><figcaption>{extraRegionImage[1]}</figcaption><div className="as-image-grid"><img loading="lazy" decoding="async" src={(process.env.PUBLIC_URL||"")+"/anatomy/regions/"+extraRegionImage[0]} alt={extraRegionImage[2]}/></div><p className="am-note">{extraRegionImage[2]} BodyParts3D, CC BY-SA 2.1 Japan; simplified registered surfaces.</p><button className="btn btn-g btn-sm" type="button" onClick={()=>app.go("visual-lab",{courseId:t.courseId,topicId:t.topicIndex})}>Explore regional 3D atlas</button></figure>}
             {idx===0&&regionalImage&&!extraRegionImage&&<figure className="vl-inline-figure"><figcaption>{regionalImage[1]}</figcaption><div className="as-image-grid"><figure><img loading="lazy" decoding="async" src={(process.env.PUBLIC_URL||"")+"/anatomy/abdomen/"+regionalImage[0]} alt={regionalImage[2]}/><figcaption>{regionalImage[2]}</figcaption></figure></div><p className="am-note">BodyParts3D, CC BY-SA 2.1 Japan; regional web mesh; ASCEND learning palette.</p><button className="btn btn-g btn-sm" type="button" onClick={()=>app.go("visual-lab",{courseId:t.courseId,topicId:t.topicIndex})}>Inspect regional 3D surfaces</button></figure>}
             {idx === atlasStep && atlasPreview && (
@@ -12253,11 +12267,7 @@ function StudyCalendar({ progress }) {
   );
 }
 
-/* ===================== ASK ASCEND AI (standalone chatbot) =====================
-   A full-page chat that isn't tied to any topic: ask about any course, a
-   concept you're stuck on, exam technique, or how to plan your study.
-   History is kept per student on this device so a refresh or app switch
-   doesn't wipe the conversation. */
+/* ===================== ASCEND AI ACADEMIC SEARCH ===================== */
 function AskAIView({ app }) {
   return <AscendSearch key={app.accountId || "guest"} app={app} courses={COURSES} topics={TOPICS} contentFor={contentFor} ask={callClaude} AnswerText={AIText}/>;
 }

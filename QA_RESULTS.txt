@@ -1,0 +1,24 @@
+PASS: normalized password login, blocked duplicate legacy signup, new Auth signup, existing-only OTP, ambiguous legacy email, legacy sign-in with canonical username, lookup failure, stable progress IDs.
+PASS: all 647 regional spotter targets; valid focus coordinates; actual plate links; 39 offline asset paths and MIME validation; preserved root/auth; cancel aborts fetch with no retry.
+PASS: station formulas and ABO, topic links, 10 mechanisms, anatomical presets, bounded daily study budget, adaptive follow-up/no repeats, 231 content entries and 117 Level 200 topics, exact topic registry preserved.
+PASS: practice restore, question map, exam skipped-answer confirmation, result filter, mode selection
+thorax 64 meshes
+pelvis 29 meshes
+urinary 32 meshes
+skeleton 84 meshes
+heart 26 meshes
+digestive 17 meshes
+hands 54 meshes
+feet 52 meshes
+body 289 meshes
+PASS: all code files transformed, 647 regional mesh records, 289 unique regional structures, 291 distinct IDs including abdomen, four linked histology slides.
+haematocrit 28ms ph2p:2 Estimation of Packed Cell Volume (Haematocrit)
+spirometry 7ms ph2p:4 Pulmonary Function Tests (Spirometry): Using the Vitalograph | ph2p:1 Pulmonary/Lung Function Tests — Explanation
+ABO blood typing 12ms ph2p:6 Blood Typing (Practical) | ph2p:0 Blood Pressure Measurement | ph2p:2 Estimation of Packed Cell Volume (Haematocrit)
+hepatic portal circulation 24ms an2:7 Circulatory System | an2:1 Peritoneum and Peritoneal Cavity | an2:0 The Abdomen & Abdominal Walls
+acute inflammation 20ms pat:4 Acute Inflammation | pat:7 Chronic Inflammation | pat:5 Chemical Mediators of Inflammation
+fatty acid synthesis 54ms bc2:1 Lipid Metabolism, Synthesis and De Novo Synthesis of Fatty Acids | bc2:6 Nitrogen and Amino Acid Metabolism | bc2:5 Amino Acid Synthesis
+all courses [ 'an2:7', 'pha:4', 'an2:1' ]
+PASS: 231 published lessons indexed; course filtering, actual title recall, no-match and source grounding request.
+PASS: 55 real mesh files decoded, identifier mapping, finite vertices, valid triangle indices, rotation, truncated file rejection; adaptive prioritisation, scheduling, score coverage, unassessed/unpublished classification; course/topic registry unchanged
+PASS: rapid saves, retries, offline/reload recovery, lost response, account separation, simultaneous devices, one-time award deduplication.

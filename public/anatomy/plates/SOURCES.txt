@@ -1,0 +1,6 @@
+Four historical plates by Henry Vandyke Carter from Henry Gray, Anatomy of the Human Body, 1918. Public domain per Wikimedia Commons. Redistributed unchanged.
+female-sagittal.png: https://commons.wikimedia.org/wiki/File:Gray1230.png
+female-superior.png: https://commons.wikimedia.org/wiki/File:Gray1165.png
+peritoneum-upper.png: https://commons.wikimedia.org/wiki/File:Gray1039.png
+peritoneum-lower.png: https://commons.wikimedia.org/wiki/File:Gray1038.png
+These are 2D reference illustrations, not 3D data or cadaver photographs.

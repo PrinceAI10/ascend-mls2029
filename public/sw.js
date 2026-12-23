@@ -3,7 +3,7 @@
  * HTML: network-first. Stable PWA metadata: network-first.
  * Static assets: stale-while-revalidate. API/auth: network only.
  */
-const CACHE_VERSION = "ascend-v7";
+const CACHE_VERSION = "ascend-v8";
 const SHELL_CACHE = CACHE_VERSION + "-shell";
 const ASSET_CACHE = CACHE_VERSION + "-assets";
 
@@ -106,6 +106,7 @@ self.addEventListener("fetch", (event) => {
   }
 
   const staticAsset = url.pathname.startsWith("/static/") ||
+    (url.pathname.startsWith("/anatomy/") && /\.(meshpack|png|jpe?g|json|txt)$/i.test(url.pathname)) ||
     ["script", "style", "image", "font", "audio", "video", "worker"]
       .includes(req.destination);
 

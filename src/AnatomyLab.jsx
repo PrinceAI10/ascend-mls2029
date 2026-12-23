@@ -56,7 +56,7 @@ const GROUP_NAMES={bones:"Bones",superficial:"External oblique",rectus:"Rectus a
 // indexed positions/normals/triangles] per record. No remote script or model loader.
 export function parseAnatomyPack(buffer){
  const v=new DataView(buffer);if(buffer.byteLength<4)throw new Error("Empty mesh package");
- const count=v.getUint32(0,true);if(count>200)throw new Error("Invalid mesh count");
+ const count=v.getUint32(0,true);if(count>512)throw new Error("Invalid mesh count");
  const result=[];let off=4;
  for(let i=0;i<count;i++){
   if(off+20>buffer.byteLength)throw new Error("Truncated mesh header");
@@ -79,6 +79,8 @@ export function rotationMatrix(yaw,pitch){
 function rgb(v){const s=v.trim();if(/^#[0-9a-f]{6}$/i.test(s))return [1,3,5].map(i=>parseInt(s.slice(i,i+2),16)/255);return [.64,.68,.75];}
 const VS=`attribute vec3 aPos;attribute vec3 aNorm;uniform mat3 uRot;uniform float uScale;uniform float uAspect;uniform vec3 uCenter;uniform float uDepth;varying vec3 n;varying vec3 p;void main(){p=uRot*(aPos-uCenter);n=normalize(uRot*aNorm);gl_Position=vec4(p.x*uScale/uAspect,p.y*uScale,-p.z*uDepth,1.);}`;
 const FS=`precision mediump float;varying vec3 n;varying vec3 p;uniform vec3 uColor;uniform bool uPick;void main(){if(uPick){gl_FragColor=vec4(uColor,1.);return;}vec3 normal=normalize(n);if(!gl_FrontFacing)normal=-normal;vec3 light=normalize(vec3(-.45,.65,1.));float diffuse=max(dot(normal,light),0.);float rim=pow(1.-abs(normal.z),2.);float shine=pow(max(dot(normal,normalize(light+vec3(0.,0.,1.))),0.),24.);gl_FragColor=vec4(uColor*(.34+.62*diffuse)+vec3(.13)*rim+vec3(.16)*shine,1.);}`;
+export const encodePick=n=>[(n%256)/255,Math.floor(n/256)/255,0];
+export const decodePick=pixel=>pixel[0]+256*pixel[1]-1;
 export function createRenderer(canvas,models,parts=PARTS,framing=null){
  const gl=canvas.getContext("webgl",{antialias:true,alpha:true,preserveDrawingBuffer:true});
  if(!gl)throw new Error("WebGL is unavailable on this device.");
@@ -97,15 +99,15 @@ export function createRenderer(canvas,models,parts=PARTS,framing=null){
   const gold=rgb(css.getPropertyValue("--amber")),amber=rgb(css.getPropertyValue("--amber-2")),blue=rgb(css.getPropertyValue("--live")),bone=rgb(css.getPropertyValue("--text"));
   gl.viewport(0,0,w,h);gl.clearColor(0,0,0,0);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);gl.enable(gl.DEPTH_TEST);gl.disable(gl.BLEND);if(picking)gl.disable(gl.DITHER);else gl.enable(gl.DITHER);
   gl.useProgram(program);gl.uniformMatrix3fv(uniforms.uRot,false,rotationMatrix(state.yaw,state.pitch));
-  const scale=(framing?.scale||.00335)*state.zoom*Math.min(1,w/h*1.65);gl.uniform1f(uniforms.uScale,scale);gl.uniform3fv(uniforms.uCenter,framing?.center||[0,980,115]);gl.uniform1f(uniforms.uDepth,framing?.depth||scale*.65);gl.uniform1f(uniforms.uAspect,w/h);gl.uniform1i(uniforms.uPick,picking?1:0);
+  const focus=state.focus&&byId.get(state.selected)?.center?byId.get(state.selected):framing;const scale=(focus?.scale||.00335)*state.zoom*Math.min(1,w/h*(framing?1:1.65));gl.uniform1f(uniforms.uScale,scale);gl.uniform3fv(uniforms.uCenter,focus?.center||[0,980,115]);gl.uniform1f(uniforms.uDepth,focus?.depth||scale*.65);gl.uniform1f(uniforms.uAspect,w/h);gl.uniform1i(uniforms.uPick,picking?1:0);
   gl.enableVertexAttribArray(aPos);gl.enableVertexAttribArray(aNorm);
   for(const b of buffers){
    if(!state.groups.includes(b.group)||state.hidden.includes(b.id)||state.isolated&&b.id!==state.selected)continue;
-   const shade=picking?[b.pick/255,0,0]:b.id===state.selected?amber:state.spotter?blue.map(v=>v*.48):["bones","skull","spine","thorax","upper limb","lower limb"].includes(b.group)?bone:["vessels","organs","urinary","respiratory"].includes(b.group)?blue:gold;
+   const shade=picking?encodePick(b.pick):b.id===state.selected?amber:state.spotter?blue.map(v=>v*.48):["bones","skull","spine","thorax","upper limb","lower limb","carpals","metacarpals","tarsals","metatarsals","phalanges"].includes(b.group)?bone:["vessels","organs","urinary","respiratory","cardiac","heart","coronary vessels","great vessels","digestive"].includes(b.group)?blue:gold;
    gl.uniform3fv(uniforms.uColor,shade);gl.bindBuffer(gl.ARRAY_BUFFER,b.vb);gl.vertexAttribPointer(aPos,3,gl.FLOAT,false,24,0);gl.vertexAttribPointer(aNorm,3,gl.FLOAT,false,24,12);gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER,b.ib);gl.drawElements(gl.TRIANGLES,b.count,gl.UNSIGNED_SHORT,0);
   }
  }
- function pick(state,x,y){draw(state,true);const rect=canvas.getBoundingClientRect(),pixel=new Uint8Array(4);gl.readPixels(Math.max(0,Math.min(canvas.width-1,Math.floor((x-rect.left)*canvas.width/rect.width))),Math.max(0,Math.min(canvas.height-1,Math.floor((rect.bottom-y)*canvas.height/rect.height))),1,1,gl.RGBA,gl.UNSIGNED_BYTE,pixel);draw(state);return parts[pixel[0]-1]?.id;}
+ function pick(state,x,y){draw(state,true);const rect=canvas.getBoundingClientRect(),pixel=new Uint8Array(4);gl.readPixels(Math.max(0,Math.min(canvas.width-1,Math.floor((x-rect.left)*canvas.width/rect.width))),Math.max(0,Math.min(canvas.height-1,Math.floor((rect.bottom-y)*canvas.height/rect.height))),1,1,gl.RGBA,gl.UNSIGNED_BYTE,pixel);draw(state);return parts[decodePick(pixel)]?.id;}
  return {draw,pick,dispose:()=>{for(const b of buffers){gl.deleteBuffer(b.vb);gl.deleteBuffer(b.ib);}gl.deleteProgram(program);gl.deleteShader(v);gl.deleteShader(f);}};
 }
 let cachedPack=null;

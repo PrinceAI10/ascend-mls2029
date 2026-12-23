@@ -1,27 +1,29 @@
-ASCEND — SEARCH & ATLAS COMPLETION UPDATE
+ASCEND — FUNCTIONALITY COMPLETION RELEASE
 23 December 2026
 ========================================
-Cumulative learning/UI update, superseding the Immersive Final Features UI ZIP.
-Not a full project replacement or deployment.
+Cumulative UI and visual-learning replacement package, superseding Search & Atlas Complete.
+This package is not a standalone repository, not a deployment and not an academic-content release.
 
 INSTALL
-1. Back up your existing project.
-2. Copy ALL fourteen files in src/ into your existing src/, replacing same-name files and adding new ones.
-3. Merge public/anatomy/ into your existing public/anatomy/. Do not replace the entire public folder.
-4. Keep the latest contentData.js from the Level 200 Semester 1 academic release unchanged, along with diagrams.js and all unrelated code. This package is not an academic content update.
-5. Preserve the earlier auth, progressSync, Supabase, dashboard and seasonal updates, existing AI proxy, API settings and keys. No new dependency or extra SQL.
-6. Run npm run build in the actual project. Preview and check mobile and desktop, login, XP, navigation, AI search, library-only mode, anatomy controls, animation, histology and exams.
-7. Deploy only after those tests succeed.
+1. Back up the actual project.
+2. Copy all 16 files in src/ to the existing src/ directory, replacing same-name files and adding new ones.
+3. Merge public/ into existing public/, retaining other files. Included: updated sw.js (cache v8), repaired PWA icons and manifest, anatomy assets.
+4. Keep existing contentData.js (231 authored entries in preceding academic update), diagrams.js, AtlasView.jsx, VitroView.jsx, avatarConstants.js, speech.js, SeasonalExperience.jsx, dashboardStyles.js, progressSync.js, supabaseClient.js, API server, env settings and other files. Do not replace the whole project. The earlier auth/reliability improvements and SQL migration must already be installed. No new dependency, no further SQL required for these additions.
+5. Run npm run build and preview with your actual repository and its installed dependencies. Test mobile (360–430px) and desktop, sign-in, search/cancel, anatomy views, offline download, new reference plates, adaptive practice, CBT, XP award and cross-device sync. Use a staging account for test data.
+6. Verify service worker updates once and the app can reload. Confirm all meshpack paths serve binary content, not the generic HTML fallback, and that images load.
+7. Deploy only after staging passes. The release has not been deployed.
 
 NEW
-ASCEND AI: dedicated full-width search view, no chat feed, full course filter, independent queries and related published lesson excerpts with open-lesson links. AI mode calls the existing proxy with matched evidence; library-only mode does not make an AI request. 231 published lessons indexed against the preceding content release. No live internet search. Recent searches stored locally per account. Stop waiting discards late results but does not abort the underlying network request. Existing topic-level AI tutor retained separately. AI explanations need review against course materials.
-
-Anatomy: existing 55 abdominal meshes plus thorax (64), pelvis (21), urinary/abdominal vessels (32), major skeleton (84); 163 distinct source IDs in total. Models are regionally simplified registered anatomical surfaces, not a complete cadaver substitute. Rotation, tilt, zoom, structure search, visibility controls, isolate and selected lesson illustrations. Source male pelvis, incomplete nerves, female organs and fine structures.
-
-Histology: four original, open-licensed microscope image resources, digital zoom and concept checks linked to relevant Anatomy II topics.
-Preserved: animated intro, Focus Mode, seasonal greeting and exam countdown, 10 mechanism animations, 5 practical stations, smart flashcards, daily revision planning, mastery, adaptive practice, CBT and previous topic registry. No academic notes edited. New study activities do not modify cloud XP or cloud scores; locally stored study enhancements retain their prior behaviour.
+- Nine regional models plus existing abdominal lab: combined whole-body (289 meshes), thorax, heart/coronary, digestive, expanded male pelvis/pelvic floor, urinary, major skeleton, hands and feet. Across all models there are 291 distinct source IDs. Overlapping models have 647 regional records and 55 abdominal records; do not count each copy of an ID as a different structure.
+- Selection focus fits tiny structures, camera rotation, isolate/hide groups, high-capacity two-channel structure picking, anatomy spotter with four choices for every regional mesh, static previews when WebGL is unavailable.
+- Female-pelvis and peritoneal illustrated reference plates with digital zoom and concept checks. Source 3D is male-only (not a complete cadaver replacement); 2D plates complement missing structures.
+- Offline asset download is opt-in (about 32 MB). Download, pause/resume and progress. Updated service worker recognizes anatomy paths and rejects HTML fallback. Browser may evict data; offline startup still depends on existing cached app/account.
+- ASCEND AI search over 231 published lesson entries, automatic offline library search, Cancel search aborts client fetch and prevents subsequent retry; server-side execution may already have started. API endpoint/payload/config unchanged.
+- Existing intro, focus mode, gold/blue branding, exam countdown, mechanism animations, practicals, flashcards, course mastery, adaptive revision, quiz features kept. New visual practice remains formative and does not write XP or alter academic data.
 
 VALIDATION
-All fourteen JS/JSX files transformed with Babel. Exact course/topic registry invariance, 231 content entries and 117 Level 200 Semester 1 topics, course-specific search, matched excerpts, no-match handling, anatomy mesh identifiers and index bounds, station formula checks, revision budgeting, adaptive question selection, flashcard scheduling and existing quiz mode checks passed. Four microscopy asset files and mappings verified.
-Limitations: local Chromium binary absent. Full React production build, responsive layout in actual browsers, live WebGL drawing, AI proxy, production login, synchronization and XP not verified here. No deployment performed.
-Attribution: public/anatomy/{abdomen,regions,histology}/SOURCES.txt.
+See QA_RESULTS.txt. Static Babel transforms and fixture checks cover all source files, 231 entries, exact course/topic registry, all model triangle and vertex bounds, source identifiers, camera framing, spotter choices, reference plates, offline assets and response validation, picking ID round trips, AI cancellation, auth unit tests and mocked atomic XP sync. No live service calls or real student accounts used.
+
+LIMITATIONS
+The full production React build requires the actual repository (including supabaseClient and API server) and installed npm dependencies. Local Chromium executable is a wrapper without the actual browser binary; visual/WebGL/mobile and live auth/API/XP staging checks could not be completed here. All anatomy data is simplified, source-limited and educational. Female reproductive organs lack true 3D meshes. Flashcard and revision scheduling remain device-local by design. These are explicit limitations, not hidden marks of completion.
+No academic note content modified. The next development phase is the academic expansion.

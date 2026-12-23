@@ -48,9 +48,9 @@ const STARTERS=["Explain how the Frank–Starling mechanism affects stroke volum
 function readHistory(key){try{const value=JSON.parse(localStorage.getItem(key)||"[]");return Array.isArray(value)?value.filter(x=>typeof x==="string").slice(0,12):[];}catch{return [];}}
 export default function AscendSearch({app,courses,topics,contentFor,ask,AnswerText}){
  const [query,setQuery]=useState(""),[scope,setScope]=useState("all"),[mode,setMode]=useState("ai"),[result,setResult]=useState(null),[busy,setBusy]=useState(false),[history,setHistory]=useState(()=>app.accountId?readHistory("ascend_search_history_v1:"+app.accountId):[]),[notice,setNotice]=useState("");
- const index=useRef(null),request=useRef(0),running=useRef(false),resultRef=useRef(null);
+ const index=useRef(null),request=useRef(0),running=useRef(false),resultRef=useRef(null),abortRef=useRef(null);
  const storageKey=app.accountId?"ascend_search_history_v1:"+app.accountId:null;
- useEffect(()=>()=>{request.current++;running.current=false;},[]);
+ useEffect(()=>()=>{request.current++;running.current=false;abortRef.current?.abort();},[]);
  useEffect(()=>{if(resultRef.current&&result)resultRef.current.scrollIntoView({block:"start",behavior:"auto"});},[result?.id]);
  const courseOptions=useMemo(()=>courses.map(c=>({id:c.id,label:c.name+" · L"+c.level+" S"+c.semester})),[courses]);
  const clearHistory=()=>{setHistory([]);try{if(storageKey)localStorage.removeItem(storageKey);}catch{setNotice("History could not be cleared on this device.");}};
@@ -60,25 +60,27 @@ export default function AscendSearch({app,courses,topics,contentFor,ask,AnswerTe
   const id=++request.current;running.current=true;setBusy(true);setNotice("");setQuery(text);saveQuery(text);
   try{
    if(!index.current)index.current=buildLessonIndex(courses,topics,contentFor);
-   const sources=searchLessons(index.current,text,scope);const snapshot={id,query:text,sources,answer:"",error:"",mode,scope};
+   const sources=searchLessons(index.current,text,scope);const offline=typeof navigator!=="undefined"&&navigator.onLine===false;const activeMode=offline?"library":mode;const snapshot={id,query:text,sources,answer:"",error:"",mode:activeMode,scope};
+   if(offline&&mode==="ai")setNotice("You are offline. Showing matching library lessons instead.");
    setResult(snapshot);
-   if(mode==="library"){setBusy(false);running.current=false;return;}
+   if(activeMode==="library"){setBusy(false);running.current=false;return;}
    const label=scope==="all"?"All ASCEND courses":courseOptions.find(c=>c.id===scope)?.label||"Selected course";
    const req=makeSearchRequest(text,sources,label,app.progress?.level||"undergraduate");
-   const reply=await ask(req.system,req.messages,2800);
+   const controller=new AbortController();abortRef.current=controller;
+   const reply=await ask(req.system,req.messages,2800,controller.signal);
    if(request.current!==id)return;
    setResult({...snapshot,answer:String(reply||"").trim(),error:reply?"":"No AI answer was returned. Your matching lesson sources are still available."});
   }catch(err){if(request.current===id)setResult(old=>({id,query:text,sources:old?.id===id?old.sources:[],answer:"",scope,mode,error:err?.message||"AI search is unavailable. Try again or use Library only."}));}
-  finally{if(request.current===id){running.current=false;setBusy(false);}}
+  finally{if(request.current===id){running.current=false;abortRef.current=null;setBusy(false);}}
  }
- const cancel=()=>{request.current++;running.current=false;setBusy(false);setResult(old=>old?{...old,error:"Search stopped. Matching library sources remain available."}:old);};
+ const cancel=()=>{request.current++;abortRef.current?.abort();abortRef.current=null;running.current=false;setBusy(false);setResult(old=>old?{...old,error:"Search stopped. Matching library sources remain available."}:old);};
  return <div className="view as-ai-search">
   <header className="as-ai-header"><div className="as-ai-brand"><span className="as-ai-mark" aria-hidden="true">✦</span><span>ASCEND <strong>AI</strong></span></div><div className="as-ai-live">Academic search</div></header>
   <section className="as-ai-hero"><h1>What do you want to understand?</h1><p>Search ASCEND’s published learning materials and get an AI explanation grounded in matching lessons.</p>
    <form className="as-ai-form" onSubmit={e=>{e.preventDefault();submit();}}>
     <label className="as-ai-label" htmlFor="ascend-search-query">Search a mechanism, concept, question or lab method</label>
     <textarea id="ascend-search-query" rows={3} maxLength={600} value={query} onChange={e=>setQuery(e.target.value)} placeholder="e.g. Explain how the Frank–Starling mechanism affects cardiac output..." onKeyDown={e=>{if(e.key==="Enter"&&(e.ctrlKey||e.metaKey)){e.preventDefault();submit();}}}/>
-    <div className="as-ai-form-bottom"><div className="as-ai-controls"><label>Course<select value={scope} disabled={busy} onChange={e=>setScope(e.target.value)}><option value="all">All courses</option>{courseOptions.map(c=><option key={c.id} value={c.id}>{c.label}</option>)}</select></label><label>Search mode<select value={mode} disabled={busy} onChange={e=>setMode(e.target.value)}><option value="ai">AI + course library</option><option value="library">Course library only</option></select></label></div><div className="as-ai-actions">{busy?<button type="button" className="btn btn-g" onClick={cancel}>Stop waiting</button>:<button className="btn btn-a as-ai-submit" type="submit" disabled={query.trim().length<2}>Search <span aria-hidden="true">→</span></button>}</div></div>
+    <div className="as-ai-form-bottom"><div className="as-ai-controls"><label>Course<select value={scope} disabled={busy} onChange={e=>setScope(e.target.value)}><option value="all">All courses</option>{courseOptions.map(c=><option key={c.id} value={c.id}>{c.label}</option>)}</select></label><label>Search mode<select value={mode} disabled={busy} onChange={e=>setMode(e.target.value)}><option value="ai">AI + course library</option><option value="library">Course library only</option></select></label></div><div className="as-ai-actions">{busy?<button type="button" className="btn btn-g" onClick={cancel}>Cancel search</button>:<button className="btn btn-a as-ai-submit" type="submit" disabled={query.trim().length<2}>Search <span aria-hidden="true">→</span></button>}</div></div>
     <small>AI uses the existing online service. Library-only search works with loaded notes, without an AI request.</small>
    </form>
   </section>
