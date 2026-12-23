@@ -1,58 +1,72 @@
-ASCEND — FINAL FEATURE RELEASE: VITRO + UNIFIED ATLAS
+ASCEND — FINAL EXPERIENCE UPDATE
 December 23, 2026
 
-This release is cumulative for Stage 2 (topic animation sources) and Stage 3
-(VITRO + Atlas consolidation). Apply after the Functionality Completion and
-Stage 1 Anatomy Visibility packages. No public assets were removed or changed.
+Apply after the Functionality Completion and Stage 1 Anatomy Visibility updates.
+This package supersedes Stage 2 and Stage 3 (VITRO + unified Atlas).
+It includes 14 full replacement/addition source files, not a complete project.
 
 INSTALL
-1. Back up your existing project.
-2. Merge all 12 files in this archive's src/ folder into your existing src/.
-   Replace matching files and add files that do not currently exist.
-   Keep ALL other files, including contentData.js, API routes, Supabase
-   configuration, environment files, original anatomy meshes and public assets.
-3. No new npm package, API, database column or SQL migration is required.
-4. From your own project root, run npm run build. Then npm start if needed.
-5. Verify the following in your local browser before deploying:
-   - Sidebar > Atlas: all course groups, search, new 4-stage animations, original
-     detailed diagrams and general mechanisms. Anatomy II Cardiovascular
-     (an2:8) and Digestive System (an2:10) must show the correct material.
-   - Open a lesson from Atlas and open an inline animation. Original detailed
-     diagrams must still support labels, zoom, narration and drill-downs.
-   - Sidebar > VITRO Lab: all six practical course groups. From courses or
-     a lesson, open a practical; the correct scenario should automatically load.
-   - Choose scientist and PPE; verify the four checks gate entry.
-   - In PCV, select an incorrect option, review the explanation, then select the
-     correct one. Finish and check first-pass score, progress and XP. Repeat
-     all-correct; only new competencies should award 10 XP each.
-   - Open the microscopy, sample, spirometry, analyser, pipette and grouping
-     stations and check the equipment and fictional evidence change by topic.
-   - Test at mobile 320/375/390px and desktop; light/dark and reduced-motion.
-   - Check auth, XP, notes and existing 3D anatomy remain available.
-6. Deploy after passing these checks.
+1. Back up your current project and commit existing work.
+2. Copy all 14 files in src/ into your existing src/ directory. Replace matching
+   files and add new files. Do not replace the src directory itself.
+3. Keep all other files, including contentData.js, existing public anatomy
+   mesh assets, API routes, database configurations, and environment files.
+4. No new npm dependency, API key, database schema, or SQL migration is required.
+5. Run npm run build from the existing project root, then npm start if supported.
+6. Complete the checks below before publishing.
 
-WHAT CHANGED
-- 54 practical stations over all six existing practical courses, including
-  all 37 Level 200 Semester 1 practicals; 164 scored decision prompts.
-- Original illustrated lab room, selectable scientist, PPE, animated articulated
-  right arm, equipment-specific actions, evidence, narration and review.
-- Existing PCV competency identifiers and 10 XP first-pass award logic retained.
-  Previously passed competencies remain passed; a repeated award is suppressed
-  by existing ASCEND persistence. New competencies are validated before awards.
-- Atlas groups 117 topic entries: 98 topic-specific schematic SVG sequences,
-  24 original detailed Atlas illustrations (5 shared topic entries), plus
-  previously existing general mechanism players. Original Atlas viewers retained.
-- Stage 1 ash-grey 3D model visibility and all academic content are preserved.
-- No claims of clinical procedural competence: VITRO uses fictional teaching
-  observations, schematic images and decision practice, not real laboratory
-  protocols or diagnostic tools. It is not a photorealistic 3D laboratory.
+NAVIGATION
+- Atlas: illustrated notes and mechanism animations.
+- VITRO Lab: practical simulation and competency practice.
+- Human Lab: anatomy, regional 3D exploration, dissection and histology.
+- Different SVG icons, descriptions, grouped secondary destinations.
+- Topic tools and account settings organized separately.
+- ASCEND gold and blue remain the interface colors; anatomical materials use
+  illustrative biological colors; Google uses its standard brand mark.
+
+AUTHENTICATION
+- Google placed first and marked recommended.
+- Email code and legacy sign-in remain available.
+- Account > password setting uses existing authenticated account; it supports
+  additional verification with a code where Supabase requires it.
+- No changes to existing database identities, marks or XP records.
+- Actual OAuth redirects, email delivery and password changes depend on your
+  live project settings; mocked verification passed, but not live testing.
+
+VITRO
+- Enter lab gate, select scientist and PPE, enter bench, review results,
+  remove PPE within the simulation and exit.
+- Larger first-person bench view; switch back to original animated scientist.
+- Training arm with selectable superficial vein overlay and simulated sample
+  collection evidence in the relevant stations.
+- Phlebotomy is withdrawal of a specimen, not an injection. Educational
+  illustration only, not a real needle technique or clinical protocol.
+- 54 registered stations, 37 in Level 200 Semester 1, 164 decision prompts.
+- Existing competency IDs, first-pass scoring and XP persistence preserved.
+- 2D illustrated, interactive simulation; not photorealistic or headset VR.
+- Exit workflow applies when using VITRO's own controls; normal site navigation
+  can leave the simulation.
+
+PRE-DEPLOYMENT CHECKLIST
+[ ] npm run build succeeds.
+[ ] Mobile 320, 375 and 390px and desktop: check sidebar, home, notes and labs.
+[ ] Expand each secondary group; verify all existing routes.
+[ ] Google login with existing account, then email login / legacy recovery.
+[ ] Set password, sign out, verify sign-in and account data; test security code
+    flow if enabled. Check correct Google redirect URL settings on Supabase.
+[ ] Atlas search, 117 topic entries, existing detailed diagrams and animations.
+[ ] Human Lab 3D meshes and labels, ash visibility update still applied.
+[ ] VITRO entrance, four PPE checks, first-person/third-person toggle,
+    microscopy, training arm overlay, sample station and results.
+[ ] Incorrect option, retry, competency XP, replay without duplicate XP.
+[ ] Doff, hygiene confirmation, exit gate; test navigation back to notes.
+[ ] Light/dark appearance and reduced-motion setting.
+[ ] Deploy only after the above are successful.
 
 AUDITS
-VITRO_STATION_AUDIT.csv: every practical's course/topic, equipment and competencies.
-TOPIC_ANIMATION_AUDIT.csv: all 117 topic placements.
-QA_RESULTS.txt: source, registry, mocked-render and mock-hook interaction checks.
-VITRO_Scene_Preview.png: actual static render of the original scene.
-Full production build/browser test still required in your own project.
-
-This is the final planned UI/feature package. Expanded academic notes and
-question banks remain a separate next stage.
+QA_RESULTS.txt: source transformation, render, registry and mocked interactions.
+VITRO_STATION_AUDIT.csv: all registered stations.
+TOPIC_ANIMATION_AUDIT.csv: Atlas topic placements.
+PREVIEWS/: actual static renders of three new illustrations.
+Full project browser and production Supabase tests remain to be done.
+Academic content expansion is deliberately outside this release.

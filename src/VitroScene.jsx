@@ -46,7 +46,7 @@ function Scientist({avatar,gear,reach,action,dressed=true}){
 function Screen({x=534,y=141,w=152,h=111,children,lit}){
  return <g><path d={`M${x+w/2-7} ${y+h}v23h-29v5h72v-5h-29v-23`} fill={ink}/><rect x={x} y={y} width={w} height={h} rx="9" fill={ink} stroke={steel} strokeWidth="2"/><rect x={x+7} y={y+7} width={w-14} height={h-17} rx="4" fill="#0B2343"/><circle cx={x+w-9} cy={y+h-5} r="2.4" fill={lit?G:steel}/>{children}</g>;
 }
-function SampleRack({active}){
+export function SampleRack({active}){
  return <g><path d="M400 280L448 280L462 291H390Z" fill={steel} stroke={ink}/>{[403,421,439].map((x,i)=><g key={x} transform={active&&i===0?"translate(20 -10)":""} style={{transition:"transform .45s ease"}}><path d={`M${x-6} 242h12v32q-6 9 -12 0Z`} stroke={ink} fill={co} fillOpacity=".9"/><path d={`M${x-5} 261h10v13q-5 6 -10 0Z`} fill={B} opacity=".65"/><rect x={x-7} y="238" width="14" height="8" rx="2" fill={i===0?G:B}/><rect x={x-5} y="251" width="10" height="5" rx="1" fill={co}/></g>)}<path d="M390 284H461V295H390Z" fill={ink}/><path d="M393 288H458" stroke={steel}/></g>;
 }
 function Field({variant,phase=0,active}){
@@ -72,7 +72,7 @@ function Microscope({active,tool,variant,phase}){
  {isCounter?<g opacity={active?1:.4}>{[641,653,665,677].map(x=><path key={x} d={`M${x} 98V146`} stroke={steel}/>)}{[98,110,122,134,146].map(y=><path key={y} d={`M635 ${y}H682`} stroke={steel}/>)}{[[645,104],[671,112],[653,131],[676,141],[642,143]].map(([x,y])=><circle key={x+":"+y} cx={x} cy={y} r="3" fill={G}/>)}</g>:<Field variant={variant} phase={phase} active={active}/>}
  <text x="659" y="178" fontSize="9" textAnchor="middle" fill={ink} fontWeight="700">SCHEMATIC FIELD</text></g>;
 }
-function Instrument({tool,active,report,variant,phase}){
+export function Instrument({tool,active,report,variant,phase}){
  if(["microscope","counter"].includes(tool))return <Microscope active={active} tool={tool} variant={variant} phase={phase}/>;
  if(tool==="centrifuge")return <g><ellipse cx="607" cy="223" rx="79" ry="34" fill={steel} stroke={ink} strokeWidth="2"/><path d="M528 225V272Q530 288 606 289Q683 287 686 272V225" fill={co} stroke={ink} strokeWidth="2"/><ellipse cx="607" cy="224" rx="66" ry="26" fill={ink}/><g className={active&&!report?"vt-spin":""} style={{transformOrigin:"607px 224px"}}><ellipse cx="607" cy="224" rx="48" ry="17" fill={steel}/>{[0,60,120,180,240,300].map(a=><g key={a} transform={`rotate(${a} 607 224)`}><rect x="603" y="206" width="8" height="18" rx="3" fill={G} stroke={ink}/></g>)}</g><rect x="567" y="257" width="62" height="17" rx="3" fill="#0B2343"/><text x="598" y="269" fontSize="9" textAnchor="middle" fill={G}>{report?"PCV 31%":active?"SEPARATING":"READY"}</text><circle cx="650" cy="267" r="10" fill={active?G:steel} stroke={ink}/>{report&&<g><rect x="699" y="185" width="14" height="80" rx="3" fill={co} stroke={ink}/><path d="M701 188h10v47h-10Z" fill={G} opacity=".75"/><path d="M701 235h10v3h-10Z" fill={co}/><path d="M701 238h10v25h-10Z" fill={B}/><text x="706" y="280" textAnchor="middle" fontSize="9" fill={ink}>PCV</text></g>}</g>;
  if(["pipette","tubes","strip","grouping","waste"].includes(tool))return <g>

@@ -16,6 +16,7 @@ import ascendSearchStyles from "./ascendSearchStyles";
 import TopicAnimation,{InlineAtlasAnimation} from "./TopicAnimation";
 import {TOPIC_ANIMATIONS,animationForTopic,findAnimationAnchor,atlasAnchorForTopic} from "./topicAnimationData";
 import topicAnimationStyles from "./topicAnimationStyles";
+import usabilityStyles from "./usabilityStyles";
 import InteractiveStations, {stationsForTopic} from "./InteractiveStations";
 import { MasteryDashboard, SmartFlashcards } from "./StudyIntelligence";
 import VisualLab, { MechanismPlayer, mechanismForTopic, inlineMechanismStep } from "./VisualLab";
@@ -1080,6 +1081,9 @@ const I = ({ d, s = 20, fill = "none", w = 1.9, style }) => (
 const Ic = {
   home: ({ p = 20, style }) => <I s={p} style={style} d={<><path d="M3 10.5 12 4l9 6.5" /><path d="M5 9.5V20h14V9.5" /></>} />,
   book: ({ p = 20, style }) => <I s={p} style={style} d={<><path d="M4 5.5A2 2 0 0 1 6 4h13v15H6.5A2.5 2.5 0 0 0 4 21.5z" /><path d="M4 5.5v16" /></>} />,
+  vitro: ({ p = 20, style }) => <I s={p} style={style} d={<><path d="M9 3h6M10 3v6l-6 10a1.4 1.4 0 0 0 1.2 2h13.6a1.4 1.4 0 0 0 1.2-2L14 9V3M7 15h10"/><circle cx="10" cy="18" r=".8"/><circle cx="14" cy="12" r=".7"/></>} />,
+  human: ({ p = 20, style }) => <I s={p} style={style} d={<><circle cx="12" cy="4.5" r="2.2"/><path d="M4 8l5 2h6l5-2M9 10l.6 5-2.5 6M15 10l-.6 5 2.5 6M9.6 15h4.8"/></>} />,
+  account: ({ p = 20, style }) => <I s={p} style={style} d={<><circle cx="12" cy="8" r="3.2"/><path d="M4.5 21v-2a7.5 7.5 0 0 1 15 0v2"/></>} />,
   atlas: ({ p = 20, style }) => <I s={p} style={style} d={<><path d="M3 5.5A2 2 0 0 1 5 4h6v16H5a2 2 0 0 0-2 2z" /><path d="M21 5.5A2 2 0 0 0 19 4h-6v16h6a2 2 0 0 1 2 2z" /><path d="M12 4v16" /></>} />,
   flame: ({ p = 20, style }) => <I s={p} style={style} d={<path d="M12 3c1 3 4 4.2 4 8a4 4 0 1 1-8 0c0-1.4.6-2.4 1.2-3.2C10 9 11 7 12 3z" />} />,
   calendar: ({ p = 20, style }) => <I s={p} style={style} d={<><rect x="3.5" y="5" width="17" height="15.5" rx="2.5" /><path d="M3.5 10h17M8 3v4M16 3v4" /></>} />,
@@ -5947,16 +5951,18 @@ function TopicView({ app, rootCls }) {
       </section>
       <nav className="learn-jump" aria-label="Lesson sections">
         {notes.length > 0 && <button type="button" onClick={() => scrollToLearning(stepRefs.current[0])}>Read lesson</button>}
-        {(topicAnimation||atlasAnchor)&&<button type="button" onClick={()=>scrollToLearning(document.getElementById("learn-topic-animation"))}>Topic animation</button>}
-        <button type="button" onClick={() => scrollToLearning(document.getElementById("learn-visual"))}>Visualise</button>
-        {(abdominalContext||regionalContext)&&<button type="button" onClick={()=>app.go("visual-lab",{courseId:t.courseId,topicId:t.topicIndex})}>{regionalContext?"Regional 3D atlas":"3D abdominal lab"}</button>}
-        {PRACTICAL_COURSE_IDS.has(t.courseId)&&<button type="button" onClick={()=>app.go("vitro",{courseId:t.courseId,practicalId:t.topicIndex,practicalTitle:t.title})}>VITRO practical</button>}
-      {practicalStations.length>0&&<button type="button" onClick={()=>scrollToLearning(document.getElementById("learn-practical"))}>Interactive practical</button>}
-        {histologySlide&&<button type="button" onClick={()=>scrollToLearning(document.getElementById("learn-histology"))}>Microscopy slide</button>}
-        <button type="button" onClick={() => scrollToLearning(document.getElementById("learn-tutor"))}>AI tutor</button>
+        {(topicAnimation||atlasAnchor)&&<button type="button" onClick={()=>scrollToLearning(document.getElementById("learn-topic-animation"))}>Illustration</button>}
         {theory.length > 0 && <button type="button" onClick={() => scrollToLearning(document.getElementById("learn-theory"))}>Active recall</button>}
         <button type="button" onClick={() => scrollToLearning(document.getElementById("learn-assess"))}>Assessment</button>
       </nav>
+      <details className="ux-topic-more"><summary>More learning tools</summary><div>
+        <button className="btn btn-g btn-sm" type="button" onClick={()=>scrollToLearning(document.getElementById("learn-visual"))}>Visualise</button>
+        {(abdominalContext||regionalContext)&&<button className="btn btn-g btn-sm" type="button" onClick={()=>app.go("visual-lab",{courseId:t.courseId,topicId:t.topicIndex})}>Human Lab</button>}
+        {PRACTICAL_COURSE_IDS.has(t.courseId)&&<button className="btn btn-g btn-sm" type="button" onClick={()=>app.go("vitro",{courseId:t.courseId,practicalId:t.topicIndex,practicalTitle:t.title})}>VITRO practical</button>}
+        {practicalStations.length>0&&<button className="btn btn-g btn-sm" type="button" onClick={()=>scrollToLearning(document.getElementById("learn-practical"))}>Interactive practice</button>}
+        {histologySlide&&<button className="btn btn-g btn-sm" type="button" onClick={()=>scrollToLearning(document.getElementById("learn-histology"))}>Microscopy slide</button>}
+        <button className="btn btn-g btn-sm" type="button" onClick={()=>scrollToLearning(document.getElementById("learn-tutor"))}>AI tutor</button>
+      </div></details>
       {notes.length > 0 && (
         <section className="learn-journey" aria-label="Lesson navigation">
           <div className="learn-section-head"><h3>Learning sequence</h3><span className="mono">Step {Math.min(activeStep + 1, notes.length)} of {notes.length}</span></div>
@@ -6034,7 +6040,7 @@ function TopicView({ app, rootCls }) {
       {PRACTICAL_COURSE_IDS.has(t.courseId)&&<div className="vl-home-card"><div><h3>Practise in VITRO</h3><p>Enter the virtual clinical laboratory and assess your practical competencies.</p></div><button className="btn btn-a" type="button" onClick={()=>app.go("vitro",{courseId:t.courseId,practicalId:t.topicIndex,practicalTitle:t.title})}>Open VITRO</button></div>}
       {practicalStations.length>0&&<div id="learn-practical" className="learn-anchor">{practicalStations.map(station=><InteractiveStations key={station.id} initial={station.id} compact/>)}</div>}
       {mechanism && mechanismStep < 0 && <MechanismPlayer key={mechanism.id} mechanism={mechanism}/>}
-      <div className="vl-home-card"><div><h3>Visual Lab</h3><p>Explore anatomical structures and interactive mechanisms.</p></div><button type="button" className="btn btn-g" onClick={()=>app.go("visual-lab",{courseId:t.courseId,topicId:t.topicIndex})}>Open Visual Lab <Ic.chevR p={15}/></button></div>
+      <div className="vl-home-card"><div><h3>Human Lab</h3><p>Explore 3D anatomy, histology and reference plates.</p></div><button type="button" className="btn btn-g" onClick={()=>app.go("visual-lab",{courseId:t.courseId,topicId:t.topicIndex})}>Open Human Lab <Ic.chevR p={15}/></button></div>
       <TopicFlowDiagram title={t.title} context={noteContext} />
       {!hasInlineHotspot && <HotspotDiagram courseId={t.courseId} topicIndex={t.topicIndex} />}
             {ATLAS_TOPICS.has(`${t.courseId}:${t.topicIndex}`) && (
@@ -12326,7 +12332,8 @@ function HomeView({ app }) {
     { name: "Passco", detail: "Past questions", icon: Ic.file, route: "papers" },
     { name: "LAMLA", detail: "Last-minute revision", icon: Ic.clock, route: "lamla" },
     { name: "Resources", detail: "Study your own notes", icon: Ic.book, route: "resources" },
-    { name: "Ranks", detail: "Leaderboard", icon: Ic.trophy, route: "ranks" },
+    { name: "Course mastery", detail: "Exam preparation", icon: Ic.target, route: "mastery" },
+    { name: "Smart flashcards", detail: "Active recall", icon: Ic.book, route: "flashcards" },
   ];
   return (
     <div className="view home-view study-ui">
@@ -12353,14 +12360,9 @@ function HomeView({ app }) {
         </section>
         <SemesterExamCountdown />
       </div>
-      <section className="vl-home-card">
-        <div><span className="vl-kicker">Visual Lab</span><h3>See how the body works.</h3><p>Explore detailed abdominal-wall surface meshes, anatomy structures and animated physiological mechanisms.</p></div>
-        <button type="button" className="btn btn-a" onClick={()=>app.go("visual-lab")}>Explore Visual Lab <Ic.chevR p={17}/></button>
-      </section>
-      <section className="vl-home-card">
-        <div><span className="vl-kicker">Adaptive study</span><h3>Know where to focus.</h3><p>Review weak areas, recall theory using smart flashcards and inspect exam preparation evidence.</p></div>
-        <div className="study-actions"><button type="button" className="btn btn-a" onClick={()=>app.go("mastery")}>Course mastery</button><button type="button" className="btn btn-g" onClick={()=>app.go("flashcards")}>Smart flashcards</button></div>
-      </section>
+      <section className="ux-spaces"><h2>Learning spaces</h2><div className="ux-space-grid">
+        {[["atlas","Atlas","Illustrations & mechanisms",Ic.atlas],["vitro","VITRO Lab","Clinical laboratory practice",Ic.vitro],["visual-lab","Human Lab","3D anatomy & histology",Ic.human]].map(([route,label,desc,Icon])=><button type="button" key={route} className="ux-space" onClick={()=>app.go(route)}><span className="ux-space-icon"><Icon p={22}/></span><strong>{label}</strong><small>{desc}</small></button>)}
+      </div></section>
       <div className="study-metrics">
         <button className="card hover study-metric" data-tour="cal-streak" onClick={() => app.go("daily")}><span className="study-metric-label"><Ic.flame p={16} /> Study streak</span><span className="study-metric-value"><AnimatedCounter value={app.progress.streak || 0} /> days</span><span className="study-meta">{doneToday ? "Logged today" : "Keep it going"}{app.progress.lifetimeStreak > 0 ? " · Lifetime " + app.progress.lifetimeStreak : ""}</span></button>
         <button className="card hover study-metric" data-tour="xp" onClick={() => app.go("ranks")}><span className="study-metric-label"><Ic.trophy p={16} /> Total XP</span><span className="study-metric-value"><AnimatedCounter value={app.progress.xp || 0} /></span><StudyMeter label="Rank progress" percent={rankPercent} /><span className="study-meta">{r.name}</span></button>
@@ -12408,10 +12410,9 @@ function HomeView({ app }) {
         </div>
         <div className="study-two study-widgets"><ReviewDueCard app={app} /><WeakTopicCard app={app} /></div>
       </section>
-      <section className="study-section" data-tour="quick-actions">
-        <div className="study-section-head"><h2>Study tools</h2></div>
+      <details className="card ux-secondary" data-tour="quick-actions"><summary>More study tools <Ic.chevR p={18}/></summary>
         <div className="study-quick-grid">{actions.map(({name,detail,icon:Icon,route}) => <button type="button" className="card hover study-quick" key={route} onClick={() => app.go(route)}><span className="study-icon"><Icon p={20} /></span><span><strong>{name}</strong><small>{detail}</small></span></button>)}</div>
-      </section>
+      </details>
       <section className="study-section">
         <div className="study-section-head"><div><h2>Your courses</h2><p>Track progress through available lessons.</p></div><button className="study-link" onClick={() => app.go("courses")}>View all <Ic.chevR p={15} /></button></div>
         {shownCourses.length ? <div className="study-course-grid">{shownCourses.map((s) => <StudyCourseCard stats={s} app={app} key={s.course.id} />)}</div> : <p className="study-empty">No courses available for this semester.</p>}
@@ -12424,13 +12425,6 @@ function HomeView({ app }) {
         <details className="card study-detail study-calendar-detail"><summary>Study calendar <Ic.chevR p={18} /></summary><div><StudyCalendar progress={app.progress} /></div></details>
         <div className="card" style={{ borderLeft: "3px solid var(--amber)" }}><span className="study-course-code">Daily fuel</span><p style={{ marginTop: 5, fontWeight: 600 }}>"{mq.q}"</p><p className="study-meta" style={{ marginTop: 5 }}>— {mq.a}</p></div>
       </section>
-      <details className="card study-detail">
-        <summary>Account settings <Ic.chevR p={18} /></summary>
-        <div className="study-section">
-          <div className="study-section-head"><div><strong>{app.progress.name}</strong><p>Username shown on your leaderboard profile.</p></div><button className="btn btn-g" onClick={() => app.setName && app.setName()}>Change name</button></div>
-          {app.supaUid && <AccountPasswordPanel key={app.supaUid} uid={app.supaUid} />}
-        </div>
-      </details>
       <footer className="study-footer">Built by Prince, Ansah, Jeffery and Dacosta.<br />Built for students. No gatekeeping.<br /><button className="study-link" onClick={() => { if (window.confirm("View student feedback? (Admin only)")) app.go("viewfeedback"); }}>View feedback</button></footer>
     </div>
   );
@@ -12768,13 +12762,20 @@ function AuthScreen({ onAuthed }) {
         <p className="auth-tag">The climb to First Class, together. <strong>No gatekeeping.</strong></p>
       </div>
       <div className="auth-card">
+        <div className="ux-recommended">RECOMMENDED SIGN-IN</div>
+        <button type="button" className="ux-google" disabled={busy} onClick={google}>
+          <svg width="21" height="21" viewBox="0 0 48 48" aria-hidden="true"><path fill="#4285F4" d="M43.6 24.5c0-1.4-.1-2.8-.4-4.1H24v7.8h11a9.4 9.4 0 0 1-4.1 6.2v5.2h6.7c3.9-3.6 6-8.8 6-15.1Z"/><path fill="#34A853" d="M24 44c5.5 0 10.1-1.8 13.5-4.9l-6.7-5.2A12 12 0 0 1 24 36c-5.3 0-9.8-3.6-11.4-8.4H5.7v5.4A20 20 0 0 0 24 44Z"/><path fill="#FBBC05" d="M12.6 27.6a12 12 0 0 1 0-7.2V15H5.7a20 20 0 0 0 0 18Z"/><path fill="#EA4335" d="M24 12c3 0 5.7 1 7.8 3.1l5.9-5.9A19.2 19.2 0 0 0 24 4 20 20 0 0 0 5.7 15l6.9 5.4C14.2 15.6 18.7 12 24 12Z"/></svg>
+          {busy?"Please wait…":"Continue with Google"}
+        </button>
+        <p className="ux-auth-lead">Use the same Google account you originally used for ASCEND to keep your progress. {isStandalone?"If Google cannot return to the installed app, open ASCEND in your regular browser.":""}</p>
+        <div className="ux-auth-divider">Or continue with email</div>
         <div className="seg">
           <button disabled={busy} className={tab === "login" ? "on" : ""} onClick={() => switchTab("login")}>Log in</button>
           <button disabled={busy} className={tab === "signup" ? "on" : ""} onClick={() => switchTab("signup")}>Create account</button>
         </div>
         <h2 style={{fontSize: 20, margin: "14px 0 6px"}}>{tab === "signup" ? "Join ASCEND" : tab === "legacy" ? "Existing username account" : tab === "code" ? "Sign in without a password" : "Welcome back"}</h2>
         <p className="note-hint" style={{ margin: "0 0 14px", lineHeight: 1.5 }}>
-          {tab === "signup" ? "Already registered? Use your existing account to keep your progress. Old username accounts should use the username option below." : tab === "legacy" ? "Use the username or email and password from your original ASCEND account." : tab === "code" ? "For an existing email/Google account. Once signed in, you can set an ASCEND password on Home." : "Use the email and ASCEND password you registered with."}
+          {tab === "signup" ? "Already registered? Use your existing account to keep your progress. Old username accounts should use the username option below." : tab === "legacy" ? "Use the username or email and password from your original ASCEND account." : tab === "code" ? "For an existing email/Google account. Once signed in, you can set an ASCEND password in Account settings." : "Use the email and ASCEND password you registered with."}
         </p>
         {tab === "code" ? (
           <form onSubmit={e => { e.preventDefault(); sentTo ? verifyCode() : sendCode(); }}>
@@ -12796,50 +12797,61 @@ function AuthScreen({ onAuthed }) {
         {ok && <div role="status" style={{color:"var(--good)", fontSize:13, marginTop:10, lineHeight:1.5}}>{ok}</div>}
         {tab === "login" && <button className="btn btn-g btn-sm" style={{width:"100%",marginTop:8}} disabled={busy} onClick={() => switchTab("code")}>Forgot password? Sign in with email instead</button>}
         {tab === "legacy" && <p className="note-hint" style={{lineHeight:1.5}}>Forgot your old password? Contact the ASCEND team to recover your original account. Don't create another account.</p>}
-        <div style={{display:"flex",alignItems:"center",gap:10,margin:"16px 0 10px"}}><div style={{flex:1,height:1,background:"var(--line)"}}/><span style={{color:"var(--text-3)",fontSize:12}}>Other sign-in options</span><div style={{flex:1,height:1,background:"var(--line)"}}/></div>
-        {tab !== "legacy" && <button className="btn btn-g auth-btn" style={{marginBottom:8}} disabled={busy} onClick={() => switchTab("legacy")}>I already have a username account</button>}
-        {tab !== "code" && <button className="btn btn-g auth-btn" style={{marginBottom:8}} disabled={busy} onClick={() => switchTab("code")}>Sign in with email code</button>}
-        {!isStandalone && <button className="btn btn-g auth-btn" disabled={busy} onClick={google}>Continue with Google</button>}
-        {tab === "legacy" || tab === "code" ? <button className="btn btn-g btn-sm" style={{width:"100%",marginTop:8}} disabled={busy} onClick={() => switchTab("login")}>Back to log in</button> : null}
+        <div className="ux-auth-other">
+          <details open={tab==="legacy"||tab==="code"?true:undefined}><summary className="ux-auth-more">More sign-in options ▾</summary>
+            {tab !== "legacy" && <button type="button" className="btn btn-g auth-btn" style={{marginBottom:8}} disabled={busy} onClick={() => switchTab("legacy")}>Existing username account</button>}
+            {tab !== "code" && tab !== "login" && <button type="button" className="btn btn-g auth-btn" disabled={busy} onClick={() => switchTab("code")}>Sign in with email code</button>}
+          </details>
+          {tab === "legacy" || tab === "code" ? <button type="button" className="btn btn-g btn-sm" disabled={busy} onClick={() => switchTab("login")}>Back to email log in</button> : null}
+        </div>
       </div>
     </div>
   );
 }
 
+function AccountSettingsView({app}){
+ return <div className="view"><span className="eyebrow">Your account</span><h1 style={{fontSize:"clamp(22px,4vw,30px)",margin:"7px 0 16px"}}>Account settings</h1>
+ <div className="card"><div className="study-section-head"><div><strong>{app.progress.name}</strong><p className="note-hint">Display name on your leaderboard profile.</p></div><button className="btn btn-g" type="button" onClick={()=>app.setName&&app.setName()}>Change name</button></div></div>
+ {app.supaUid?<AccountPasswordPanel key={app.supaUid} uid={app.supaUid}/>:<div className="card" style={{marginTop:12}}><h3>Original username account</h3><p className="note-hint">Keep using your original account credentials. Contact the ASCEND team for help with recovery; do not create a second account.</p></div>}
+ </div>;
+}
 function AccountPasswordPanel({ uid }) {
-  const [open, setOpen] = useState(false);
-  const [pw, setPw] = useState("");
-  const [again, setAgain] = useState("");
-  const [busy, setBusy] = useState(false);
-  const [msg, setMsg] = useState("");
-  const [failed, setFailed] = useState(false);
-  const saving = useRef(false);
-  const change = async (e) => {
-    e.preventDefault();
-    if (saving.current) return;
-    setMsg(""); setFailed(true);
-    if (pw.length < 8 || pw !== again) { setMsg("Use at least 8 characters and make sure both passwords match."); return; }
-    saving.current = true; setBusy(true);
-    try {
-      const { data, error } = await supabase.auth.getUser();
-      if (error || data?.user?.id !== uid) throw new Error("Your session has expired. Sign in again using an email code.");
-      const { error: updateError } = await supabase.auth.updateUser({ password: pw });
-      if (updateError) throw updateError;
-      setFailed(false); setMsg("Password saved. Next time you can sign in with your email and ASCEND password.");
-      setOpen(false); setPw(""); setAgain("");
-    } catch (err) { setMsg(err?.message || "Could not set your password. Sign in again and retry."); }
-    finally { saving.current = false; setBusy(false); }
+  const [open,setOpen]=useState(false),[pw,setPw]=useState(""),[again,setAgain]=useState(""),[nonce,setNonce]=useState(""),[needsCode,setNeedsCode]=useState(false),[sent,setSent]=useState(false),[busy,setBusy]=useState(false),[msg,setMsg]=useState(""),[failed,setFailed]=useState(false);
+  const saving=useRef(false);
+  const currentUser=async()=>{const {data,error}=await supabase.auth.getUser();if(error||data?.user?.id!==uid)throw new Error("Your session has expired. Sign in again with Google or an email code.");return data.user;};
+  const withLock=async(action)=>{if(saving.current)return;saving.current=true;setBusy(true);setMsg("");setFailed(false);try{await currentUser();await action();}catch(e){setFailed(true);setMsg(e?.message||"Could not complete the request. Try again.");}finally{setBusy(false);saving.current=false;}};
+  const reset=()=>{setPw("");setAgain("");setNonce("");setNeedsCode(false);setSent(false);};
+  const sendConfirmation=()=>withLock(async()=>{
+    const {error}=await supabase.auth.reauthenticate();
+    if(error)throw new Error(error.message||"Unable to send a confirmation code. Sign in again and retry.");
+    setNeedsCode(true);setSent(true);setNonce("");setMsg("Check your registered email for the security confirmation code.");
+  });
+  const change=e=>{
+    e.preventDefault();if(saving.current)return;
+    if(pw.length<8||pw!==again){setFailed(true);setMsg("Use at least eight characters and make sure both passwords match.");return;}
+    if(needsCode&&!/^\d{6}$/.test(nonce)){setFailed(true);setMsg("Request and enter the six-digit confirmation code.");return;}
+    withLock(async()=>{
+      const {error}=await supabase.auth.updateUser(needsCode?{password:pw,nonce}:{password:pw});
+      if(error){
+        if(error.code==="reauthentication_needed"||error.code==="reauthentication_not_valid"||/reauthenticat|nonce/i.test(error.message||"")){
+          setNeedsCode(true);setSent(false);setNonce("");throw new Error("ASCEND needs to verify your identity before changing your password. Request a confirmation code below.");
+        }
+        if(error.code==="same_password")throw new Error("Choose a password different from your current one.");
+        throw error;
+      }
+      reset();setOpen(false);setMsg("Password saved. You can now sign in using your existing registered email and new ASCEND password.");
+    });
   };
-  return <div className="card" style={{marginTop:16}}>
-    <div style={{fontWeight:700}}>Email and password</div>
-    <p className="note-hint">Set an ASCEND password so you can sign in without Google or an email code.</p>
-    {!open ? <button className="btn btn-g btn-sm" onClick={() => { setOpen(true); setMsg(""); }}>Set or change password</button> : <form onSubmit={change}>
-      <PasswordInput label="New password" id="account-password" autoComplete="new-password" value={pw} onChange={e => setPw(e.target.value)} placeholder="At least 8 characters" />
-      <PasswordInput label="Confirm password" id="account-password-confirm" autoComplete="new-password" value={again} onChange={e => setAgain(e.target.value)} placeholder="Repeat password" />
-      <button type="submit" className="btn btn-a" disabled={busy}>{busy ? "Saving…" : "Save password"}</button>
-      <button type="button" className="btn btn-g" disabled={busy} style={{marginLeft:8}} onClick={() => { setOpen(false); setPw(""); setAgain(""); setMsg(""); }}>Cancel</button>
+  return <div className="card" style={{marginTop:14}}>
+    <h3>Email and password</h3><p className="note-hint">Create or change an ASCEND password for the account you are signed into. Google sign-in will still work.</p>
+    {!open?<button type="button" className="btn btn-a" onClick={()=>{reset();setOpen(true);setMsg("");}}>Set or change password</button>:<form className="ux-password-form" onSubmit={change}>
+      <PasswordInput label="New password" id="account-password" autoComplete="new-password" value={pw} onChange={e=>setPw(e.target.value)} placeholder="At least 8 characters"/>
+      <PasswordInput label="Confirm password" id="account-password-confirm" autoComplete="new-password" value={again} onChange={e=>setAgain(e.target.value)} placeholder="Repeat password"/>
+      <p className="ux-hint">Choose a unique password that you do not use for your Google account.</p>
+      {needsCode&&<div className="ux-nonce"><p>Some sessions require additional security verification. The code is sent to your registered contact.</p><button type="button" className="btn btn-g btn-sm" disabled={busy} onClick={sendConfirmation}>{sent?"Resend confirmation code":"Send confirmation code"}</button>{sent&&<label className="field"><span>Security confirmation code</span><input className="auth-input" autoComplete="one-time-code" inputMode="numeric" maxLength={6} value={nonce} onChange={e=>setNonce(e.target.value.replace(/\D/g,"").slice(0,6))} required/></label>}</div>}
+      <div className="ux-password-actions"><button type="submit" className="btn btn-a" disabled={busy||pw.length<8||pw!==again||(needsCode&&(!sent||nonce.length!==6))}>{busy?"Please wait…":"Save password"}</button><button type="button" className="btn btn-g" disabled={busy} onClick={()=>{reset();setOpen(false);setMsg("");}}>Cancel</button></div>
     </form>}
-    {msg && <div role={failed ? "alert" : "status"} style={{fontSize:13,marginTop:8,color:failed ? "var(--text)" : "var(--good)"}}>{msg}</div>}
+    {msg&&<div role={failed?"alert":"status"} style={{fontSize:13,marginTop:9,color:failed?"var(--text)":"var(--good)"}}>{msg}</div>}
   </div>;
 }
 
@@ -14018,29 +14030,40 @@ function ForumView({ app }) {
 }
 
 const NAV = [
-  { key: "home", label: "Home", icon: "home", group: "Learn" },
-  { key: "courses", label: "Courses", icon: "book", group: "Learn" },
-  { key: "askai", label: "ASCEND AI", icon: "ai", group: "Learn" },
-  { key: "daily", label: "Daily", icon: "flame", group: "Learn" },
-  { key: "slides", label: "Slides", icon: "slides", group: "Learn" },
-  { key: "atlas", label: "Atlas", icon: "atlas", group: "Learn" },
-  { key: "vitro", label: "VITRO Lab", icon: "atlas", group: "Learn" },
-  { key: "visual-lab", label: "Visual Lab", icon: "atlas", group: "Learn" },
-  { key: "resources", label: "Resources", icon: "upload", group: "Learn" },
-
-  { key: "review", label: "Review", icon: "target", group: "Practice" },
-  { key: "flashcards", label: "Smart flashcards", icon: "book", group: "Practice" },
-  { key: "mastery", label: "Course mastery", icon: "target", group: "Practice" },
-  { key: "tools", label: "Study Tools", icon: "star", group: "Practice" },
-  { key: "papers", label: "Passco", icon: "file", group: "Practice" },
-  { key: "lamla", label: "LAMLA", icon: "clock", group: "Practice" },
-
+  { key: "home", label: "Home", icon: "home", group: "Start" },
+  { key: "courses", label: "Courses", icon: "book", group: "Start" },
+  { key: "askai", label: "ASCEND AI", icon: "ai", group: "Start" },
+  { key: "daily", label: "Daily challenge", icon: "flame", group: "Start" },
+  { key: "atlas", label: "Atlas", icon: "atlas", group: "Explore", detail: "Illustrations & mechanisms" },
+  { key: "vitro", label: "VITRO Lab", icon: "vitro", group: "Explore", detail: "Clinical laboratory practice" },
+  { key: "visual-lab", label: "Human Lab", icon: "human", group: "Explore", detail: "3D anatomy & histology" },
+  { key: "review", label: "Review", icon: "target", group: "Study & exams" },
+  { key: "flashcards", label: "Smart flashcards", icon: "book", group: "Study & exams" },
+  { key: "mastery", label: "Course mastery", icon: "target", group: "Study & exams" },
+  { key: "papers", label: "Passco", icon: "file", group: "Study & exams" },
+  { key: "lamla", label: "LAMLA", icon: "clock", group: "Study & exams" },
+  { key: "tools", label: "Study tools", icon: "star", group: "Materials & tools" },
+  { key: "slides", label: "Slides", icon: "slides", group: "Materials & tools" },
+  { key: "resources", label: "Resources", icon: "upload", group: "Materials & tools" },
+  { key: "plan", label: "CWA planner", icon: "target", group: "Materials & tools" },
   { key: "ranks", label: "Ranks", icon: "trophy", group: "Community" },
   { key: "forum", label: "Forum", icon: "chat", group: "Community" },
-
-  { key: "plan", label: "CWA", icon: "target", group: "More" },
-  { key: "feedback", label: "Feedback", icon: "star", group: "More" }
+  { key: "account", label: "Account settings", icon: "account", group: "Account & support" },
+  { key: "feedback", label: "Feedback", icon: "star", group: "Account & support" },
 ];
+
+function GroupedNavigation({activeNav,onNav,forceOpen=false}){
+  const activeGroup=NAV.find(n=>n.key===activeNav)?.group;
+  const [expanded,setExpanded]=useState(()=>activeGroup?{[activeGroup]:true}:{});
+  useEffect(()=>{if(activeGroup)setExpanded(prev=>({...prev,[activeGroup]:true}));},[activeGroup]);
+  const button=n=>{const Icon=Ic[n.icon];return <button type="button" key={n.key} data-tour={"nav-"+n.key} aria-current={activeNav===n.key?"page":undefined} className={"navi "+(activeNav===n.key?"on":"")} onClick={()=>onNav(n.key)}><Icon p={19}/><span>{n.label}{n.detail&&<small>{n.detail}</small>}</span></button>};
+  const group=g=>NAV.filter(n=>n.group===g);
+  return <nav aria-label="ASCEND navigation">
+    <div className="ux-nav-primary">{group("Start").map(button)}</div>
+    <div className="ux-nav-label">Learning spaces</div><div className="ux-nav-spaces">{group("Explore").map(button)}</div>
+    {["Study & exams","Materials & tools","Community","Account & support"].map(g=><details key={g} className="ux-nav-section" open={forceOpen||Boolean(expanded[g])} onToggle={e=>{if(forceOpen)return;const open=e.currentTarget.open;setExpanded(prev=>Boolean(prev[g])===open?prev:{...prev,[g]:open});}}><summary>{g}<Ic.chevR p={15}/></summary>{group(g).map(button)}</details>)}
+  </nav>;
+}
 
 const DEFAULT_PROGRESS = { name: "", xp: 0, streak: 0, lifetimeStreak: 0, lastSemesterKey: null, level: null, semester: null, lastActive: shift(-1), dailyDone: {}, completed: {}, review: [], scores: {}, bookmarks: [], passcoCompleted: 0, passcoScores: {}, achievements: [], streakFreezes: 1, frozenDays: {} };
 
@@ -15463,23 +15486,12 @@ export default function App() {
 
   const activeNav = ["course", "topic", "quiz"].includes(route.view) ? "courses" : route.view;
 
-  const navButtons = (onNav) => {
-    const out = [];
-    let lastGroup = null;
-    NAV.forEach((n) => {
-      if (n.group && n.group !== lastGroup) {
-        out.push(<div key={"g_" + n.group} className="mono" style={{ fontSize: 10, letterSpacing: "0.12em", textTransform: "uppercase", color: "var(--text-3)", padding: "12px 10px 4px", fontWeight: 700 }}>{n.group}</div>);
-        lastGroup = n.group;
-      }
-      const Icon = Ic[n.icon];
-      out.push(<button key={n.key} data-tour={"nav-" + n.key} className={"navi " + (activeNav === n.key ? "on" : "")} onClick={() => onNav(n.key)}><Icon p={19} />{n.label}</button>);
-    });
-    return out;
-  };
+  const navButtons = (onNav) => <GroupedNavigation activeNav={activeNav} onNav={onNav} forceOpen={showWelcomeTour}/>;
 
   const render = () => {
     switch (route.view) {
       case "home": return <HomeView app={app} />;
+      case "account": return <AccountSettingsView app={app} />;
       case "courses": return <CoursesView app={app} />;
       case "course": return <CourseView app={app} />;
       case "topic": return <TopicView app={app} rootCls={rootCls} />;
@@ -15600,7 +15612,7 @@ export default function App() {
 
   if (!loaded) return (
     <div className={rootCls}>
-      <style>{CSS + dashboardStyles + learningStyles + immersiveStyles + masteryStyles + finalLearningStyles + ascendSearchStyles + topicAnimationStyles}</style>
+      <style>{CSS + dashboardStyles + learningStyles + immersiveStyles + masteryStyles + finalLearningStyles + ascendSearchStyles + topicAnimationStyles + usabilityStyles}</style>
       <div className="vl-intro">
         <div className="vl-intro-rings" aria-hidden="true" />
         <div className="vl-intro-inner">
@@ -15616,7 +15628,7 @@ export default function App() {
 
   if (!auth) return (
   <div className={rootCls}>
-    <style>{CSS + dashboardStyles + learningStyles + immersiveStyles + masteryStyles + finalLearningStyles + ascendSearchStyles + topicAnimationStyles}</style>
+    <style>{CSS + dashboardStyles + learningStyles + immersiveStyles + masteryStyles + finalLearningStyles + ascendSearchStyles + topicAnimationStyles + usabilityStyles}</style>
 
     <SeasonalExperience />
 
@@ -15765,7 +15777,7 @@ export default function App() {
 
   return (
     <div className={rootCls}>
-      <style>{CSS + dashboardStyles + learningStyles + immersiveStyles + masteryStyles + finalLearningStyles + ascendSearchStyles + topicAnimationStyles}</style>
+      <style>{CSS + dashboardStyles + learningStyles + immersiveStyles + masteryStyles + finalLearningStyles + ascendSearchStyles + topicAnimationStyles + usabilityStyles}</style>
       <style>{`@keyframes rankUpPop{0%{transform:scale(.75);opacity:0}60%{transform:scale(1.04);opacity:1}100%{transform:scale(1)}}`}</style>
       <style>{`@keyframes updateToastIn{0%{transform:translateY(-16px);opacity:0}100%{transform:translateY(0);opacity:1}}`}</style>
       <style>{`@keyframes ascendBounceDown { 0%,100% { transform: translateY(0); } 50% { transform: translateY(6px); } } @keyframes ascendBounceUp { 0%,100% { transform: translateY(0) rotate(180deg); } 50% { transform: translateY(-6px) rotate(180deg); } }`}</style>
