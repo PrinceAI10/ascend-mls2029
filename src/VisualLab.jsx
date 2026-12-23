@@ -295,7 +295,7 @@ function drawBody(canvas,system,angle,zoom,selected) {
   const ctx=canvas.getContext("2d"); if(!ctx) return [];
   const w=canvas.width,h=canvas.height,scale=Math.min(w/120,h/220)*zoom,cx=w/2,cy=h*.49;
   const css=getComputedStyle(canvas), color=name=>css.getPropertyValue(name).trim();
-  const gold=color("--amber"), goldLight=color("--amber-2"), blue=color("--live"), body=color("--text-3"), background=color("--bg-2");
+  const gold=color("--amber"), goldLight=color("--amber-2"), blue=color("--live"), body="#66788C", background="#A4B0BE";
   ctx.clearRect(0,0,w,h);
   const p = point => projectPoint(point,angle,scale,cx,cy);
   const all=[...BODY.map(item=>({...item,shell:true})),...SYSTEMS[system].items];
@@ -306,7 +306,7 @@ function drawBody(canvas,system,angle,zoom,selected) {
   for(const item of all){
     const active=!item.shell && item.name===selected;
     const shade=item.shell?body:active?goldLight:system==="skeletal"?gold:blue;
-    ctx.globalAlpha=item.shell ? .12 : active ? 1 : .81;
+    ctx.globalAlpha=item.shell ? .22 : active ? 1 : .96;
     ctx.lineCap="round";ctx.lineJoin="round";
     if(item.type==="line"){
       const a=p(item.a),b=p(item.b);ctx.beginPath();ctx.moveTo(a.x,a.y);ctx.lineTo(b.x,b.y);ctx.lineWidth=item.r*scale*2;ctx.strokeStyle=shade;ctx.stroke();
@@ -316,7 +316,7 @@ function drawBody(canvas,system,angle,zoom,selected) {
       const rx=Math.sqrt(item.rx**2*Math.cos(a)**2+item.rz**2*Math.sin(a)**2)*scale,ry=item.ry*scale;
       ctx.beginPath();ctx.ellipse(center.x,center.y,rx,ry,0,0,Math.PI*2);
       const gradient=ctx.createRadialGradient(center.x-rx*.25,center.y-ry*.28,0,center.x,center.y,Math.max(rx,ry));
-      gradient.addColorStop(0,shade);gradient.addColorStop(1,item.shell?body:background);ctx.fillStyle=gradient;ctx.fill();ctx.strokeStyle=shade;ctx.lineWidth=active?2.5:1;ctx.stroke();
+      gradient.addColorStop(0,shade);gradient.addColorStop(1,item.shell?body:active?gold:background);ctx.fillStyle=gradient;ctx.fill();ctx.strokeStyle=shade;ctx.lineWidth=active?2.5:1;ctx.stroke();
       if (!item.shell)hits.push({name:item.name,a:center,b:center,r:Math.max(7,Math.min(rx,ry))});
     }
   }

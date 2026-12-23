@@ -13,7 +13,7 @@ const masteryStyles=`
 .am-workspace{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(210px,.85fr);gap:14px;align-items:start}
 .am-viewport{position:relative;border:1px solid var(--line-2);background:radial-gradient(ellipse at 50% 45%,var(--live-dim),transparent 68%),var(--bg);border-radius:15px;overflow:hidden;min-width:0}
 .am-view-head{display:flex;justify-content:space-between;gap:8px;padding:11px 12px;font-size:11px;color:var(--text-2)}
-.am-viewport canvas{width:100%;height:clamp(390px,62vw,580px);display:block;touch-action:pan-y;cursor:grab}
+.am-viewport canvas{background:radial-gradient(ellipse at 50% 42%,#C3CCD6 0%,#A4B0BE 58%,#8998A9 100%);width:100%;height:clamp(390px,62vw,580px);display:block;touch-action:pan-y;cursor:grab}
 .am-viewport canvas:active{cursor:grabbing}
 .am-loading{position:absolute;inset:40px 0 130px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;text-align:center;background:var(--bg-2);padding:18px;color:var(--text-2);pointer-events:auto}
 .am-view-controls{display:flex;gap:7px;flex-wrap:wrap;padding:9px;justify-content:center}

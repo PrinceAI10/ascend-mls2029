@@ -39,7 +39,7 @@ const immersiveStyles = `
 .vl-explorer,.vl-mechanism{padding:clamp(12px,2.5vw,22px);margin:14px 0}
 .vl-body-grid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(190px,.8fr);gap:12px}
 .vl-viewport{background:radial-gradient(ellipse at 50% 45%,var(--live-dim),transparent 70%),var(--bg-3);border:1px solid var(--line);border-radius:14px;position:relative;overflow:hidden;min-width:0}
-.vl-viewport canvas{width:100%;height:clamp(340px,57vw,520px);display:block;touch-action:pan-y;cursor:grab}
+.vl-viewport canvas{background:radial-gradient(ellipse at 50% 42%,#C3CCD6 0%,#A4B0BE 58%,#8998A9 100%);width:100%;height:clamp(340px,57vw,520px);display:block;touch-action:pan-y;cursor:grab}
 .vl-viewport canvas:active{cursor:grabbing}
 .vl-orientation{position:absolute;top:10px;left:10px;font-size:11px;color:var(--text-2);pointer-events:none}
 .vl-rotate{padding:12px;display:grid;gap:10px}

@@ -2,7 +2,7 @@ import React,{useState,useEffect,useRef} from "react";
 import {REGION_DATA} from "./regionData";
 import {REFERENCE_PLATES} from "./ReferencePlates";
 import {MICROGRAPHS} from "./HistologyLab";
-export const ATLAS_CACHE="ascend-v8-assets";
+export const ATLAS_CACHE="ascend-v9-assets";
 export const atlasFiles=()=>[
  "abdomen/abdomen.meshpack","abdomen/SOURCES.txt","abdomen/psoas-minor.png",
  ...["posterior","renal","superficial","vessels","visceral"].map(x=>"abdomen/"+x+"-preview.png"),

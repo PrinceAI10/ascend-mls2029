@@ -1,29 +1,32 @@
-ASCEND — FUNCTIONALITY COMPLETION RELEASE
-23 December 2026
-========================================
-Cumulative UI and visual-learning replacement package, superseding Search & Atlas Complete.
-This package is not a standalone repository, not a deployment and not an academic-content release.
+ASCEND — STAGE 1: ANATOMY VISIBILITY UPDATE
+December 23, 2026
 
-INSTALL
-1. Back up the actual project.
-2. Copy all 16 files in src/ to the existing src/ directory, replacing same-name files and adding new ones.
-3. Merge public/ into existing public/, retaining other files. Included: updated sw.js (cache v8), repaired PWA icons and manifest, anatomy assets.
-4. Keep existing contentData.js (231 authored entries in preceding academic update), diagrams.js, AtlasView.jsx, VitroView.jsx, avatarConstants.js, speech.js, SeasonalExperience.jsx, dashboardStyles.js, progressSync.js, supabaseClient.js, API server, env settings and other files. Do not replace the whole project. The earlier auth/reliability improvements and SQL migration must already be installed. No new dependency, no further SQL required for these additions.
-5. Run npm run build and preview with your actual repository and its installed dependencies. Test mobile (360–430px) and desktop, sign-in, search/cancel, anatomy views, offline download, new reference plates, adaptive practice, CBT, XP award and cross-device sync. Use a staging account for test data.
-6. Verify service worker updates once and the app can reload. Confirm all meshpack paths serve binary content, not the generic HTML fallback, and that images load.
-7. Deploy only after staging passes. The release has not been deployed.
+Apply on top of ASCEND_Functionality_Completion.zip.
+1. Back up the project.
+2. Merge the five files under src/ into existing src/.
+3. Merge public/ into existing public/. The updated preview PNGs replace
+   previous same-name images; keep the meshpacks, original histology and
+   reference plates, icons, all other assets and application files.
+4. Keep contentData.js, API settings, auth and XP code unchanged.
+5. npm run build, preview both light and dark themes on desktop and mobile.
+   Open abdominal lab, regional body model, heart, skeletal and schematic
+   overview; rotate, select, isolate, and focus on small structures.
+6. Deploy once satisfied. Reload after the service worker updates.
+   Cache changes from v8 to v9 to refresh prior dark preview renders;
+   offline anatomy users may need to download their assets again.
 
-NEW
-- Nine regional models plus existing abdominal lab: combined whole-body (289 meshes), thorax, heart/coronary, digestive, expanded male pelvis/pelvic floor, urinary, major skeleton, hands and feet. Across all models there are 291 distinct source IDs. Overlapping models have 647 regional records and 55 abdominal records; do not count each copy of an ID as a different structure.
-- Selection focus fits tiny structures, camera rotation, isolate/hide groups, high-capacity two-channel structure picking, anatomy spotter with four choices for every regional mesh, static previews when WebGL is unavailable.
-- Female-pelvis and peritoneal illustrated reference plates with digital zoom and concept checks. Source 3D is male-only (not a complete cadaver replacement); 2D plates complement missing structures.
-- Offline asset download is opt-in (about 32 MB). Download, pause/resume and progress. Updated service worker recognizes anatomy paths and rejects HTML fallback. Browser may evict data; offline startup still depends on existing cached app/account.
-- ASCEND AI search over 231 published lesson entries, automatic offline library search, Cancel search aborts client fetch and prevents subsequent retry; server-side execution may already have started. API endpoint/payload/config unchanged.
-- Existing intro, focus mode, gold/blue branding, exam countdown, mechanism animations, practicals, flashcards, course mastery, adaptive revision, quiz features kept. New visual practice remains formative and does not write XP or alter academic data.
+Changes: ash-grey neutral canvas in all anatomical viewers, fixed pale bone
+colour independent of theme, raised ambient lighting for visible surfaces,
+preserved existing theme gold and blue and selected-structure colour.
+Fourteen preview PNGs rendered from the same anatomical models and new
+neutral backdrop. All geometry, notes and app features are unchanged.
+Reference and histology images are not recoloured.
 
-VALIDATION
-See QA_RESULTS.txt. Static Babel transforms and fixture checks cover all source files, 231 entries, exact course/topic registry, all model triangle and vertex bounds, source identifiers, camera framing, spotter choices, reference plates, offline assets and response validation, picking ID round trips, AI cancellation, auth unit tests and mocked atomic XP sync. No live service calls or real student accounts used.
+Validation: Babel passed for five source files; original 702 mesh records
+parsed; picking ID roundtrip and gold/blue palette references retained;
+matching service worker and offline cache version. CPU projections reviewed.
+Full live WebGL and responsive application rendering require the actual
+project build and browser. No deployment performed here.
 
-LIMITATIONS
-The full production React build requires the actual repository (including supabaseClient and API server) and installed npm dependencies. Local Chromium executable is a wrapper without the actual browser binary; visual/WebGL/mobile and live auth/API/XP staging checks could not be completed here. All anatomy data is simplified, source-limited and educational. Female reproductive organs lack true 3D meshes. Flashcard and revision scheduling remain device-local by design. These are explicit limitations, not hidden marks of completion.
-No academic note content modified. The next development phase is the academic expansion.
+This is only stage 1. Topic-animation expansion and VITRO redesign will be
+separate releases after your deployment confirmation.

@@ -44,3 +44,5 @@ renal-preview.png and vessels-preview.png are CPU projections of the
 same registered adapted BodyParts3D surface meshes. Derived figures
 retain CC BY-SA 2.1 Japan; educational colour coding, not natural tissue
 colour. They are renderings, not cadaver photographs or browser screenshots.
+
+ASCEND visibility update (2026-12-23): preview figures re-rendered with a neutral ash background and brighter ambient lighting. Source geometry, coordinate registration and original mesh license are unchanged.
