@@ -13,6 +13,9 @@ import AscendSearch from "./AscendSearch";
 import HistologyLab,{micrographForTopic} from "./HistologyLab";
 import ReferencePlates,{plateForTopic} from "./ReferencePlates";
 import ascendSearchStyles from "./ascendSearchStyles";
+import TopicAnimation,{InlineAtlasAnimation} from "./TopicAnimation";
+import {animationForTopic,findAnimationAnchor,atlasAnchorForTopic} from "./topicAnimationData";
+import topicAnimationStyles from "./topicAnimationStyles";
 import InteractiveStations, {stationsForTopic} from "./InteractiveStations";
 import { MasteryDashboard, SmartFlashcards } from "./StudyIntelligence";
 import VisualLab, { MechanismPlayer, mechanismForTopic, inlineMechanismStep } from "./VisualLab";
@@ -5697,7 +5700,10 @@ function TopicView({ app, rootCls }) {
 
   const notes = t.note || [];
   const theory = t.theory || [];
-  const mechanism = mechanismForTopic(t.title);
+  const topicAnimation=animationForTopic(t.courseId,t.topicIndex);
+  const animationStep=findAnimationAnchor(notes,topicAnimation);
+  const atlasAnchor=atlasAnchorForTopic(t.courseId,t.topicIndex);
+  const mechanism = topicAnimation||atlasAnchor?null:mechanismForTopic(t.title);
   const practicalStations = stationsForTopic(t.courseId,t.topicIndex);
   const abdominalContext=t.courseId==="an2"&&[0,1,2,3,10,11].includes(t.topicIndex);
   const histologySlide=micrographForTopic(t.courseId,t.topicIndex);
@@ -5728,7 +5734,7 @@ function TopicView({ app, rootCls }) {
   const inlineAtlas = atlasDiagramForTopic(t.courseId, t.topicIndex);
   const atlasPreview = inlineAtlas?.type === "diagram" && typeof inlineAtlas.render === "function" ? inlineAtlas : null;
   const matchedAtlasStep = notes.findIndex(n => (atlasPreview?.labels || []).some(label => typeof label.name === "string" && label.name.length > 5 && String(n.q || "").toLowerCase().includes(label.name.toLowerCase())));
-  const atlasStep = atlasPreview && notes.length ? Math.max(0, matchedAtlasStep) : -1;
+  const atlasStep = atlasPreview && notes.length ? (atlasAnchor?findAnimationAnchor(notes,atlasAnchor):Math.max(0,matchedAtlasStep)) : -1;
   const hasInlineHotspot = !atlasPreview && notes.length > 0 && !!HOTSPOT_LIBRARY[`${t.courseId}:${t.topicIndex}`];
   const openCount = theory.filter((_, idx) => theoryOpen[idx]).length;
   const scrollToLearning = (el) => {
@@ -5945,6 +5951,7 @@ function TopicView({ app, rootCls }) {
       </section>
       <nav className="learn-jump" aria-label="Lesson sections">
         {notes.length > 0 && <button type="button" onClick={() => scrollToLearning(stepRefs.current[0])}>Read lesson</button>}
+        {(topicAnimation||atlasAnchor)&&<button type="button" onClick={()=>scrollToLearning(document.getElementById("learn-topic-animation"))}>Topic animation</button>}
         <button type="button" onClick={() => scrollToLearning(document.getElementById("learn-visual"))}>Visualise</button>
         {(abdominalContext||regionalContext)&&<button type="button" onClick={()=>app.go("visual-lab",{courseId:t.courseId,topicId:t.topicIndex})}>{regionalContext?"Regional 3D atlas":"3D abdominal lab"}</button>}
         {practicalStations.length>0&&<button type="button" onClick={()=>scrollToLearning(document.getElementById("learn-practical"))}>Interactive practical</button>}
@@ -6009,13 +6016,14 @@ function TopicView({ app, rootCls }) {
             {idx===0&&referencePlate&&<ReferencePlates key={referencePlate.id} app={app} compact/>}
             {idx===0&&extraRegionImage&&<figure className="vl-inline-figure"><figcaption>{extraRegionImage[1]}</figcaption><div className="as-image-grid"><img loading="lazy" decoding="async" src={(process.env.PUBLIC_URL||"")+"/anatomy/regions/"+extraRegionImage[0]} alt={extraRegionImage[2]}/></div><p className="am-note">{extraRegionImage[2]} BodyParts3D, CC BY-SA 2.1 Japan; simplified registered surfaces.</p><button className="btn btn-g btn-sm" type="button" onClick={()=>app.go("visual-lab",{courseId:t.courseId,topicId:t.topicIndex})}>Explore regional 3D atlas</button></figure>}
             {idx===0&&regionalImage&&!extraRegionImage&&<figure className="vl-inline-figure"><figcaption>{regionalImage[1]}</figcaption><div className="as-image-grid"><figure><img loading="lazy" decoding="async" src={(process.env.PUBLIC_URL||"")+"/anatomy/abdomen/"+regionalImage[0]} alt={regionalImage[2]}/><figcaption>{regionalImage[2]}</figcaption></figure></div><p className="am-note">BodyParts3D, CC BY-SA 2.1 Japan; regional web mesh; ASCEND learning palette.</p><button className="btn btn-g btn-sm" type="button" onClick={()=>app.go("visual-lab",{courseId:t.courseId,topicId:t.topicIndex})}>Inspect regional 3D surfaces</button></figure>}
-            {idx === atlasStep && atlasPreview && (
+            {idx === animationStep && topicAnimation && <div id="learn-topic-animation" className="learn-anchor"><TopicAnimation key={t.courseId+":"+t.topicIndex} id={t.courseId+":"+t.topicIndex} data={topicAnimation}/></div>}
+            {idx === atlasStep && atlasPreview && (atlasAnchor?<div id={!topicAnimation?"learn-topic-animation":undefined} className="learn-anchor"><InlineAtlasAnimation key={atlasPreview.id} diagram={atlasPreview} app={app} courseId={t.courseId} topicId={t.topicIndex}/></div>:(
               <figure className="vl-inline-figure">
                 <figcaption>{atlasPreview.title} · topic illustration</figcaption>
                 <div className="vl-illustration" role="img" aria-label={atlasPreview.title}>{atlasPreview.render({ onLabelClick: () => {}, activeLabelId: null, activeStep: 0, preview: true })}</div>
                 <button type="button" className="btn btn-g btn-sm" onClick={() => app.go("atlas", { courseId: t.courseId, topicId: t.topicIndex })}>Explore illustration in Atlas <Ic.chevR p={14}/></button>
               </figure>
-            )}
+            ))}
             {idx === 0 && hasInlineHotspot && <HotspotDiagram courseId={t.courseId} topicIndex={t.topicIndex}/>}
             {idx === mechanismStep && mechanism && <MechanismPlayer key={mechanism.id} mechanism={mechanism}/>}
           </div>
@@ -15484,7 +15492,7 @@ export default function App() {
       case "resources": return <ResourcesView />;
       case "slides": return <SlidesView app={app} />;
       case "atlas": return <AtlasView app={app} />;
-      case "visual-lab": return <VisualLab app={app} />;
+      case "visual-lab": return <VisualLab app={app} courses={COURSES} topics={TOPICS} />;
       case "mastery": return <MasteryDashboard app={app} stats={visibleCoursesFor(app.progress).map(c=>studyCourseStats(c,app.progress))}/>;
       case "flashcards": return <SmartFlashcards key={app.accountId + ":" + (app.courseId || "all")} app={app} stats={visibleCoursesFor(app.progress).map(c=>studyCourseStats(c,app.progress))}/>;
       case "vitro": return <VitroView app={app} />;
@@ -15589,7 +15597,7 @@ export default function App() {
 
   if (!loaded) return (
     <div className={rootCls}>
-      <style>{CSS + dashboardStyles + learningStyles + immersiveStyles + masteryStyles + finalLearningStyles + ascendSearchStyles}</style>
+      <style>{CSS + dashboardStyles + learningStyles + immersiveStyles + masteryStyles + finalLearningStyles + ascendSearchStyles + topicAnimationStyles}</style>
       <div className="vl-intro">
         <div className="vl-intro-rings" aria-hidden="true" />
         <div className="vl-intro-inner">
@@ -15605,7 +15613,7 @@ export default function App() {
 
   if (!auth) return (
   <div className={rootCls}>
-    <style>{CSS + dashboardStyles + learningStyles + immersiveStyles + masteryStyles + finalLearningStyles + ascendSearchStyles}</style>
+    <style>{CSS + dashboardStyles + learningStyles + immersiveStyles + masteryStyles + finalLearningStyles + ascendSearchStyles + topicAnimationStyles}</style>
 
     <SeasonalExperience />
 
@@ -15754,7 +15762,7 @@ export default function App() {
 
   return (
     <div className={rootCls}>
-      <style>{CSS + dashboardStyles + learningStyles + immersiveStyles + masteryStyles + finalLearningStyles + ascendSearchStyles}</style>
+      <style>{CSS + dashboardStyles + learningStyles + immersiveStyles + masteryStyles + finalLearningStyles + ascendSearchStyles + topicAnimationStyles}</style>
       <style>{`@keyframes rankUpPop{0%{transform:scale(.75);opacity:0}60%{transform:scale(1.04);opacity:1}100%{transform:scale(1)}}`}</style>
       <style>{`@keyframes updateToastIn{0%{transform:translateY(-16px);opacity:0}100%{transform:translateY(0);opacity:1}}`}</style>
       <style>{`@keyframes ascendBounceDown { 0%,100% { transform: translateY(0); } 50% { transform: translateY(6px); } } @keyframes ascendBounceUp { 0%,100% { transform: translateY(0) rotate(180deg); } 50% { transform: translateY(-6px) rotate(180deg); } }`}</style>

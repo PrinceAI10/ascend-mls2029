@@ -1,32 +1,37 @@
-ASCEND — STAGE 1: ANATOMY VISIBILITY UPDATE
+ASCEND — STAGE 2: TOPIC-MATCHED INTERACTIVE SVG ANIMATIONS
 December 23, 2026
 
-Apply on top of ASCEND_Functionality_Completion.zip.
-1. Back up the project.
-2. Merge the five files under src/ into existing src/.
-3. Merge public/ into existing public/. The updated preview PNGs replace
-   previous same-name images; keep the meshpacks, original histology and
-   reference plates, icons, all other assets and application files.
-4. Keep contentData.js, API settings, auth and XP code unchanged.
-5. npm run build, preview both light and dark themes on desktop and mobile.
-   Open abdominal lab, regional body model, heart, skeletal and schematic
-   overview; rotate, select, isolate, and focus on small structures.
-6. Deploy once satisfied. Reload after the service worker updates.
-   Cache changes from v8 to v9 to refresh prior dark preview renders;
-   offline anatomy users may need to download their assets again.
+APPLY ON TOP OF ASCEND_Functionality_Completion.zip AND Stage 1 Anatomy
+Visibility Update. Keep all previous files and public assets.
 
-Changes: ash-grey neutral canvas in all anatomical viewers, fixed pale bone
-colour independent of theme, raised ambient lighting for visible surfaces,
-preserved existing theme gold and blue and selected-structure colour.
-Fourteen preview PNGs rendered from the same anatomical models and new
-neutral backdrop. All geometry, notes and app features are unchanged.
-Reference and histology images are not recoloured.
+1. Back up your project.
+2. Merge these six files in src/ into your project's existing src/:
+   REPLACE: App.js, VisualLab.jsx, diagrams.js
+   ADD: TopicAnimation.jsx, topicAnimationData.js, topicAnimationStyles.js
+3. DO NOT replace contentData.js, any public assets, .env files, auth settings,
+   Supabase database, API routes or existing notes. No new dependencies or SQL.
+4. Run npm run build from your project's root.
+5. Open Level 200 Semester 1, then open notes for Anatomy II's Abdominal Wall,
+   Cardiovascular System and Digestive System; Biochemistry II's urea cycle;
+   Physiology II's renal physiology; and a practical topic. Check inline
+   Previous / Play / Next / Reset, labels, speed, note anchor, and mobile layout.
+6. Open Visual Lab > Topic animations. Search by course and topic, then open a
+   lesson. The 24 detailed original Atlas diagrams remain accessible in Atlas,
+   and are now playable inline. The Visual Lab animation library lists the
+   98 new sequences; the original Atlas remains its own separate library.
+7. Deploy only after checking your local build. If you see an older cached
+   version after deployment, reload the page.
 
-Validation: Babel passed for five source files; original 702 mesh records
-parsed; picking ID roundtrip and gold/blue palette references retained;
-matching service worker and offline cache version. CPU projections reviewed.
-Full live WebGL and responsive application rendering require the actual
-project build and browser. No deployment performed here.
+117/117 registered topics in 11 courses covered (98 new 4-stage schematics,
+24 existing detailed Atlas illustrations; 5 overlap for complementary concepts).
+All new diagrams use existing theme variables and original vector symbols.
+Illustrations are explanatory schematics, not clinical procedures, not fully
+anatomically realistic simulations. Original 3D anatomy and ash model update
+are preserved. Existing cardiovascular Atlas topic link corrected from
+an2:10 (Digestive System) to an2:8 (Cardiovascular System).
 
-This is only stage 1. Topic-animation expansion and VITRO redesign will be
-separate releases after your deployment confirmation.
+TOPIC_ANIMATION_AUDIT.csv lists the exact placement and topic IDs.
+QA_RESULTS.txt reports source transformation, virtual-render and registry tests.
+Full dependency build and real-device testing are still required in your project
+because the complete npm project and installed dependencies were not available.
+Next stage: VITRO virtual laboratory redesign, not included in this package.

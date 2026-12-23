@@ -9138,7 +9138,7 @@ export const DIAGRAMS = {
     id: "an2:cardiovascular-system",
     type: "diagram",
     title: "The Cardiovascular System — Pipes, Pressure, and Flow",
-    topic: { courseId: "an2", topicIndex: 10 },
+    topic: { courseId: "an2", topicIndex: 8 },
     parent: null,
     summary: "The heart is only half of the cardiovascular system. The other half is the vessel network that delivers blood to every tissue and brings it back — arteries that carry blood away under pressure, capillaries that are one cell thick and allow exchange, and veins that return blood to the heart at low pressure with the help of valves and muscle pumps. Blood pressure is the product of how much blood the heart pumps and how strongly the arterioles resist it, and the body adjusts both constantly. The lymphatic system runs alongside it all, returning the fluid that leaks out of the capillaries.",
     labels: [
