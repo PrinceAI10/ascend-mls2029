@@ -77,16 +77,16 @@ export function rotationMatrix(yaw,pitch){
  return new Float32Array([cy,sp*sy,-cp*sy,0,cp,sp,sy,-sp*cy,cp*cy]);
 }
 function rgb(v){const s=v.trim();if(/^#[0-9a-f]{6}$/i.test(s))return [1,3,5].map(i=>parseInt(s.slice(i,i+2),16)/255);return [.64,.68,.75];}
-const VS=`attribute vec3 aPos;attribute vec3 aNorm;uniform mat3 uRot;uniform float uScale;uniform float uAspect;varying vec3 n;varying vec3 p;void main(){p=uRot*(aPos-vec3(0.,980.,115.));n=normalize(uRot*aNorm);gl_Position=vec4(p.x*uScale/uAspect,p.y*uScale,-p.z*uScale*.65,1.);}`;
+const VS=`attribute vec3 aPos;attribute vec3 aNorm;uniform mat3 uRot;uniform float uScale;uniform float uAspect;uniform vec3 uCenter;uniform float uDepth;varying vec3 n;varying vec3 p;void main(){p=uRot*(aPos-uCenter);n=normalize(uRot*aNorm);gl_Position=vec4(p.x*uScale/uAspect,p.y*uScale,-p.z*uDepth,1.);}`;
 const FS=`precision mediump float;varying vec3 n;varying vec3 p;uniform vec3 uColor;uniform bool uPick;void main(){if(uPick){gl_FragColor=vec4(uColor,1.);return;}vec3 normal=normalize(n);if(!gl_FrontFacing)normal=-normal;vec3 light=normalize(vec3(-.45,.65,1.));float diffuse=max(dot(normal,light),0.);float rim=pow(1.-abs(normal.z),2.);float shine=pow(max(dot(normal,normalize(light+vec3(0.,0.,1.))),0.),24.);gl_FragColor=vec4(uColor*(.34+.62*diffuse)+vec3(.13)*rim+vec3(.16)*shine,1.);}`;
-function createRenderer(canvas,models){
+export function createRenderer(canvas,models,parts=PARTS,framing=null){
  const gl=canvas.getContext("webgl",{antialias:true,alpha:true,preserveDrawingBuffer:true});
  if(!gl)throw new Error("WebGL is unavailable on this device.");
  const shader=(type,source)=>{const sh=gl.createShader(type);gl.shaderSource(sh,source);gl.compileShader(sh);if(!gl.getShaderParameter(sh,gl.COMPILE_STATUS))throw new Error(gl.getShaderInfoLog(sh));return sh;};
  const v=shader(gl.VERTEX_SHADER,VS),f=shader(gl.FRAGMENT_SHADER,FS),program=gl.createProgram();gl.attachShader(program,v);gl.attachShader(program,f);gl.linkProgram(program);if(!gl.getProgramParameter(program,gl.LINK_STATUS))throw new Error(gl.getProgramInfoLog(program));
  const aPos=gl.getAttribLocation(program,"aPos"),aNorm=gl.getAttribLocation(program,"aNorm");
- const uniforms=Object.fromEntries(["uRot","uScale","uAspect","uColor","uPick"].map(n=>[n,gl.getUniformLocation(program,n)]));
- const byId=new Map(PARTS.map((p,i)=>[p.id,{...p,pick:i+1}]));
+ const uniforms=Object.fromEntries(["uRot","uScale","uAspect","uColor","uPick","uCenter","uDepth"].map(n=>[n,gl.getUniformLocation(program,n)]));
+ const byId=new Map(parts.map((p,i)=>[p.id,{...p,pick:i+1}]));
  const buffers=models.filter(m=>byId.has(m.id)).map(m=>{const vb=gl.createBuffer(),ib=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,vb);gl.bufferData(gl.ARRAY_BUFFER,m.vertices,gl.STATIC_DRAW);gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER,ib);gl.bufferData(gl.ELEMENT_ARRAY_BUFFER,m.indices,gl.STATIC_DRAW);return {...byId.get(m.id),vb,ib,count:m.indices.length};});
  function draw(state,picking=false){
   if(gl.isContextLost())return;
@@ -97,15 +97,15 @@ function createRenderer(canvas,models){
   const gold=rgb(css.getPropertyValue("--amber")),amber=rgb(css.getPropertyValue("--amber-2")),blue=rgb(css.getPropertyValue("--live")),bone=rgb(css.getPropertyValue("--text"));
   gl.viewport(0,0,w,h);gl.clearColor(0,0,0,0);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);gl.enable(gl.DEPTH_TEST);gl.disable(gl.BLEND);if(picking)gl.disable(gl.DITHER);else gl.enable(gl.DITHER);
   gl.useProgram(program);gl.uniformMatrix3fv(uniforms.uRot,false,rotationMatrix(state.yaw,state.pitch));
-  gl.uniform1f(uniforms.uScale,.00335*state.zoom*Math.min(1,w/h*1.65));gl.uniform1f(uniforms.uAspect,w/h);gl.uniform1i(uniforms.uPick,picking?1:0);
+  const scale=(framing?.scale||.00335)*state.zoom*Math.min(1,w/h*1.65);gl.uniform1f(uniforms.uScale,scale);gl.uniform3fv(uniforms.uCenter,framing?.center||[0,980,115]);gl.uniform1f(uniforms.uDepth,framing?.depth||scale*.65);gl.uniform1f(uniforms.uAspect,w/h);gl.uniform1i(uniforms.uPick,picking?1:0);
   gl.enableVertexAttribArray(aPos);gl.enableVertexAttribArray(aNorm);
   for(const b of buffers){
    if(!state.groups.includes(b.group)||state.hidden.includes(b.id)||state.isolated&&b.id!==state.selected)continue;
-   const shade=picking?[b.pick/255,0,0]:b.id===state.selected?amber:state.spotter?blue.map(v=>v*.48):b.group==="bones"?bone:b.group==="vessels"||b.group==="organs"?blue:gold;
+   const shade=picking?[b.pick/255,0,0]:b.id===state.selected?amber:state.spotter?blue.map(v=>v*.48):["bones","skull","spine","thorax","upper limb","lower limb"].includes(b.group)?bone:["vessels","organs","urinary","respiratory"].includes(b.group)?blue:gold;
    gl.uniform3fv(uniforms.uColor,shade);gl.bindBuffer(gl.ARRAY_BUFFER,b.vb);gl.vertexAttribPointer(aPos,3,gl.FLOAT,false,24,0);gl.vertexAttribPointer(aNorm,3,gl.FLOAT,false,24,12);gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER,b.ib);gl.drawElements(gl.TRIANGLES,b.count,gl.UNSIGNED_SHORT,0);
   }
  }
- function pick(state,x,y){draw(state,true);const rect=canvas.getBoundingClientRect(),pixel=new Uint8Array(4);gl.readPixels(Math.max(0,Math.min(canvas.width-1,Math.floor((x-rect.left)*canvas.width/rect.width))),Math.max(0,Math.min(canvas.height-1,Math.floor((rect.bottom-y)*canvas.height/rect.height))),1,1,gl.RGBA,gl.UNSIGNED_BYTE,pixel);draw(state);return PARTS[pixel[0]-1]?.id;}
+ function pick(state,x,y){draw(state,true);const rect=canvas.getBoundingClientRect(),pixel=new Uint8Array(4);gl.readPixels(Math.max(0,Math.min(canvas.width-1,Math.floor((x-rect.left)*canvas.width/rect.width))),Math.max(0,Math.min(canvas.height-1,Math.floor((rect.bottom-y)*canvas.height/rect.height))),1,1,gl.RGBA,gl.UNSIGNED_BYTE,pixel);draw(state);return parts[pixel[0]-1]?.id;}
  return {draw,pick,dispose:()=>{for(const b of buffers){gl.deleteBuffer(b.vb);gl.deleteBuffer(b.ib);}gl.deleteProgram(program);gl.deleteShader(v);gl.deleteShader(f);}};
 }
 let cachedPack=null;

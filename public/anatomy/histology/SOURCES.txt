@@ -1,0 +1,17 @@
+Images are redistributed unchanged; digital zoom in ASCEND is display-only.
+
+cardiac.jpg: Netha Hussain, Cardiac muscle histology, CC BY-SA 3.0.
+https://commons.wikimedia.org/wiki/File:Cardiac_muscle_histology.jpg
+https://creativecommons.org/licenses/by-sa/3.0/
+
+bronchial.jpg: OpenStax College, 2311 Lung Tissue, CC BY 3.0.
+https://commons.wikimedia.org/wiki/File:2311_Lung_Tissue.jpg
+https://creativecommons.org/licenses/by/3.0/
+
+ileum.jpg: Mikael Häggström, MD, terminal ileum villi cross-section, CC0 1.0.
+https://commons.wikimedia.org/wiki/File:Cross-section_histology_of_small_intestinal_villi_of_the_terminal_ileum.jpg
+https://creativecommons.org/publicdomain/zero/1.0/
+
+renal.jpg: Josef Reischig, CSc., Human kidney cortex, CC BY-SA 3.0.
+https://commons.wikimedia.org/wiki/File:Kidney_cortex_(947_21)_Human.jpg
+https://creativecommons.org/licenses/by-sa/3.0/

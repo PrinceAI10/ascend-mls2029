@@ -1,74 +1,27 @@
-ASCEND — IMMERSIVE LEARNING & EXAM PREP COMPLETION UPDATE
-22 December 2026
-========================================================
-Cumulative learning/UI release based on the last Anatomy & Mastery package.
-It is NOT a replacement of the entire project or a new deployment.
+ASCEND — SEARCH & ATLAS COMPLETION UPDATE
+23 December 2026
+========================================
+Cumulative learning/UI update, superseding the Immersive Final Features UI ZIP.
+Not a full project replacement or deployment.
 
 INSTALL
-1. Back up your project (especially src and public).
-2. Extract the archive and copy all nine files from its src/ to your
-   project's src/, replacing files of the same name and adding new ones.
-3. Copy all files from its public/anatomy/abdomen/ into the same path
-   inside your existing project (do not replace the whole public folder).
-4. Keep the contentData.js from ASCEND_Level200_Sem1_Complete.zip. This
-   release DOES NOT edit the notes; the short practical notes will be
-   rewritten later. Keep diagrams.js and other app files unchanged.
-5. Keep previous auth, Supabase, progressSync, dashboard and seasonal
-   files unchanged. Do not run extra SQL or change keys. No new dependency.
-6. npm run build
-   Verify Home, a topic with a practical station, Visual Lab, Course
-   mastery, Smart flashcards and quiz mode in a local preview. Confirm
-   the anatomy meshpack and PNGs serve correctly and test small screens.
-7. Deploy after the actual repository build and preview succeed.
+1. Back up your existing project.
+2. Copy ALL fourteen files in src/ into your existing src/, replacing same-name files and adding new ones.
+3. Merge public/anatomy/ into your existing public/anatomy/. Do not replace the entire public folder.
+4. Keep the latest contentData.js from the Level 200 Semester 1 academic release unchanged, along with diagrams.js and all unrelated code. This package is not an academic content update.
+5. Preserve the earlier auth, progressSync, Supabase, dashboard and seasonal updates, existing AI proxy, API settings and keys. No new dependency or extra SQL.
+6. Run npm run build in the actual project. Preview and check mobile and desktop, login, XP, navigation, AI search, library-only mode, anatomy controls, animation, histology and exams.
+7. Deploy only after those tests succeed.
 
-NEW IN THIS RELEASE
-- Interactive practical stations: adjustable cardiac pump, arterial
-  pressure, illustrative spirometry, PCV column and simulated ABO/RhD.
-  Live calculations, interactive self-checks, keyboard-accessible inputs
-  and reduced-motion styling. These are educational simulations, not
-  measurements or clinical decision tools.
-- Four additional mechanism sequences: acute inflammation, haemostasis,
-  fatty acid synthesis and drug disposition (10 total). Simplified
-  flows with 6 stages each; not comprehensive kinetic simulations.
-- Anatomy: topic-aware abdominal-region presets, eight highlighted
-  identification questions on real BodyParts3D meshes, contextual PNG
-  figures inserted into six Anatomy II lessons. Existing 55 meshes
-  retained, with selection highlight and spotter feedback. Full body
-  anatomy is still a schematic explorer; this dataset does not include
-  all nerves, peritoneal membranes, pelvic/thoracic organs or psoas minor.
-- Mastery: flexible 30–180 minute daily revision plan based on low scores
-  and unassessed content; bounded by time budget and balanced across
-  courses when possible. Daily checks are self-reported and local.
-- Adaptive formative practice: ten questions from existing banks, no
-  repeated item in a session; a wrong answer favours a fresh item from
-  the same topic. Results give links to weak topics. These are reused
-  bank questions, not newly generated exam items. New activities do not
-  award XP or write cloud scores. Existing CBT, XP and auth unchanged.
-- Existing Intro, Focus Mode, displayed countdown, smart flashcards,
-  mastery, notes registry, and app colour variables preserved.
+NEW
+ASCEND AI: dedicated full-width search view, no chat feed, full course filter, independent queries and related published lesson excerpts with open-lesson links. AI mode calls the existing proxy with matched evidence; library-only mode does not make an AI request. 231 published lessons indexed against the preceding content release. No live internet search. Recent searches stored locally per account. Stop waiting discards late results but does not abort the underlying network request. Existing topic-level AI tutor retained separately. AI explanations need review against course materials.
+
+Anatomy: existing 55 abdominal meshes plus thorax (64), pelvis (21), urinary/abdominal vessels (32), major skeleton (84); 163 distinct source IDs in total. Models are regionally simplified registered anatomical surfaces, not a complete cadaver substitute. Rotation, tilt, zoom, structure search, visibility controls, isolate and selected lesson illustrations. Source male pelvis, incomplete nerves, female organs and fine structures.
+
+Histology: four original, open-licensed microscope image resources, digital zoom and concept checks linked to relevant Anatomy II topics.
+Preserved: animated intro, Focus Mode, seasonal greeting and exam countdown, 10 mechanism animations, 5 practical stations, smart flashcards, daily revision planning, mastery, adaptive practice, CBT and previous topic registry. No academic notes edited. New study activities do not modify cloud XP or cloud scores; locally stored study enhancements retain their prior behaviour.
 
 VALIDATION
-PASS: Babel transformations of all nine files; original registry
-matches exactly (117/117 Level 200 Semester 1 topics; 231 content entries
-when paired with preceding academic update). 55 anatomy surface IDs
-and triangle/vertex bounds verified. Station formulas, ABO reactions,
-topic mapping, anatomical preset mapping, study budget balancing,
-adaptive follow-up/no-repeat ordering, existing CBT mode/map/submit
-regression smoke checks passed.
-LIMITATION: Local Chromium launcher was present but browser binary
-was missing, so browser-level visual/mobile verification was blocked.
-The complete CRA React build requires your actual repo and dependency
-installation. No claim of production, device-specific or live WebGL
-verification. Verify new features before deploying.
-
-SOURCE ATTRIBUTION
-See public/anatomy/abdomen/SOURCES.txt and LICENSE.txt.
-Selected educational references (original explanations):
-OpenStax Anatomy & Physiology, Cardiac Physiology:
-https://openstax.org/books/anatomy-and-physiology/pages/19-4-cardiac-physiology
-OpenStax Anatomy & Physiology 2e, Blood Typing:
-https://openstax.org/books/anatomy-and-physiology-2e/pages/18-6-blood-typing
-ATS/ERS technical statement, Standardization of Spirometry:
-https://pmc.ncbi.nlm.nih.gov/articles/PMC6794117/
-AHA, Measurement of Blood Pressure in Humans:
-https://doi.org/10.1161/HYP.0000000000000087
+All fourteen JS/JSX files transformed with Babel. Exact course/topic registry invariance, 231 content entries and 117 Level 200 Semester 1 topics, course-specific search, matched excerpts, no-match handling, anatomy mesh identifiers and index bounds, station formula checks, revision budgeting, adaptive question selection, flashcard scheduling and existing quiz mode checks passed. Four microscopy asset files and mappings verified.
+Limitations: local Chromium binary absent. Full React production build, responsive layout in actual browsers, live WebGL drawing, AI proxy, production login, synchronization and XP not verified here. No deployment performed.
+Attribution: public/anatomy/{abdomen,regions,histology}/SOURCES.txt.

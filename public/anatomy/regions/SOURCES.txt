@@ -1,0 +1,11 @@
+BodyParts3D, (c) The Database Center for Life Science, licensed under CC Attribution-Share Alike 2.1 Japan.
+Original project: https://dbarchive.biosciencedbc.jp/en/bodyparts3d/desc.html
+Source STL conversion (BodyParts3D 3.0, 20110915): https://github.com/Kevin-Mattheus-Moerman/BodyParts3D
+Original study: https://pmc.ncbi.nlm.nih.gov/articles/PMC2686534/
+License: https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en
+https://creativecommons.org/licenses/by-sa/2.1/jp/legalcode
+Source files: https://raw.githubusercontent.com/Kevin-Mattheus-Moerman/BodyParts3D/main/assets/BodyParts3D_data/stl/FMA-ID.stl (substitute each FMA identifier in region-manifest.json).
+
+ASCEND adaptations, December 23, 2026: selected, cropped where appropriate, decimated and encoded in indexed meshpack; original common anatomical registration retained, with coordinate orientation (x=x, y=z, z=-y). Some long vessels, ureters and bones are regionally cropped. The PNGs are derived CPU surface projections, not photographs. Both adapted model data and renders retain CC BY-SA 2.1 Japan; the app code is separate.
+Thorax: 64; pelvis: 21; urinary and abdominal vessels: 32; major skeleton: 84. 201 mesh records with 139 distinct regional concept identifiers (some appear in multiple models). Together with the existing 55 abdominal meshes, 163 distinct concept identifiers.
+Limitations: Source male reference body; incomplete fine vessels, nerves, fascia, cardiac valves, pelvic floor, female reproductive organs and small bones. Educational use, not a diagnostic or full cadaver-replacement model.

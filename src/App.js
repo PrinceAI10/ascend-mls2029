@@ -9,6 +9,9 @@ import learningStyles from "./learningStyles";
 import immersiveStyles from "./immersiveStyles";
 import masteryStyles from "./masteryStyles";
 import finalLearningStyles from "./finalLearningStyles";
+import AscendSearch from "./AscendSearch";
+import HistologyLab,{micrographForTopic} from "./HistologyLab";
+import ascendSearchStyles from "./ascendSearchStyles";
 import InteractiveStations, {stationsForTopic} from "./InteractiveStations";
 import { MasteryDashboard, SmartFlashcards } from "./StudyIntelligence";
 import VisualLab, { MechanismPlayer, mechanismForTopic, inlineMechanismStep } from "./VisualLab";
@@ -5687,7 +5690,19 @@ function TopicView({ app, rootCls }) {
   const mechanism = mechanismForTopic(t.title);
   const practicalStations = stationsForTopic(t.courseId,t.topicIndex);
   const abdominalContext=t.courseId==="an2"&&[0,1,2,3,10,11].includes(t.topicIndex);
+  const histologySlide=micrographForTopic(t.courseId,t.topicIndex);
+  const regionalContext=t.courseId==="an2"&&[3,4,5,6,7,8,9,11].includes(t.topicIndex);
   const anatomyImages=t.courseId==="an2"&&t.topicIndex===0;
+  const extraRegionImage=t.courseId==="an2"?({
+    3:["urinary-preview.png","Selected abdominal vascular structures","Registered renal and gastrointestinal arteries and surrounding urinary structures; nerves are not represented."],
+    4:["pelvis-preview.png","Male reproductive regional anatomy","Selected male pelvic organs and bony support; no female organs are represented."],
+    5:["pelvis-preview.png","Pelvic regional anatomy","Bony pelvis, selected pelvic musculature and visceral surfaces; not the complete perineum."],
+    6:["thorax-preview.png","Thoracic organs and great vessels","Registered thoracic organs; rib cage hidden for visualization."],
+    7:["thorax-preview.png","Cardiopulmonary relationships","Heart wall, pulmonary lobes and selected great vessels."],
+    8:["thorax-preview.png","Cardiovascular regional anatomy","Selected heart and pulmonary vascular surfaces; not a complete coronary or valve model."],
+    9:["thorax-preview.png","Respiratory regional anatomy","Pulmonary lobes, trachea and bronchus in thoracic context."],
+    11:["urinary-preview.png","Urinary system and renal vascular context","Registered kidneys, ureters and bladder with selected surrounding vessels and bony landmarks."]
+  })[t.topicIndex]:null;
   const regionalImage=t.courseId==="an2"?({
     1:["visceral-preview.png","Abdominal visceral relations","Anterior view of abdominal viscera with skeletal support and posterior wall. Peritoneal membranes are not modeled."],
     2:["visceral-preview.png","Gastrointestinal tract and accessory organs","Registered surfaces of the abdominal viscera. This view is not a complete map of the GI tract."],
@@ -5918,8 +5933,9 @@ function TopicView({ app, rootCls }) {
       <nav className="learn-jump" aria-label="Lesson sections">
         {notes.length > 0 && <button type="button" onClick={() => scrollToLearning(stepRefs.current[0])}>Read lesson</button>}
         <button type="button" onClick={() => scrollToLearning(document.getElementById("learn-visual"))}>Visualise</button>
-        {abdominalContext&&<button type="button" onClick={()=>app.go("visual-lab",{courseId:t.courseId,topicId:t.topicIndex})}>3D abdominal lab</button>}
+        {(abdominalContext||regionalContext)&&<button type="button" onClick={()=>app.go("visual-lab",{courseId:t.courseId,topicId:t.topicIndex})}>{regionalContext?"Regional 3D atlas":"3D abdominal lab"}</button>}
         {practicalStations.length>0&&<button type="button" onClick={()=>scrollToLearning(document.getElementById("learn-practical"))}>Interactive practical</button>}
+        {histologySlide&&<button type="button" onClick={()=>scrollToLearning(document.getElementById("learn-histology"))}>Microscopy slide</button>}
         <button type="button" onClick={() => scrollToLearning(document.getElementById("learn-tutor"))}>AI tutor</button>
         {theory.length > 0 && <button type="button" onClick={() => scrollToLearning(document.getElementById("learn-theory"))}>Active recall</button>}
         <button type="button" onClick={() => scrollToLearning(document.getElementById("learn-assess"))}>Assessment</button>
@@ -5977,7 +5993,8 @@ function TopicView({ app, rootCls }) {
               );
             })}
             {anatomyImages&&idx===0&&<figure className="vl-inline-figure"><figcaption>Abdominal-wall dissection — actual surface model</figcaption><div className="as-image-grid"><figure><img loading="lazy" decoding="async" src={(process.env.PUBLIC_URL||"")+"/anatomy/abdomen/superficial-preview.png"} alt="Anterior abdominal surface model showing the superficial abdominal wall and skeleton."/><figcaption>Superficial wall</figcaption></figure><figure><img loading="lazy" decoding="async" src={(process.env.PUBLIC_URL||"")+"/anatomy/abdomen/posterior-preview.png"} alt="Registered posterior abdominal wall muscles in relation to lumbar vertebrae and pelvis."/><figcaption>Posterior wall</figcaption></figure></div><p className="am-note">BodyParts3D surface model, CC BY-SA 2.1 Japan; simplified web mesh, ASCEND teaching colours.</p><button className="btn btn-g btn-sm" type="button" onClick={()=>app.go("visual-lab",{courseId:"an2",topicId:0})}>Rotate and dissect</button></figure>}
-            {idx===0&&regionalImage&&<figure className="vl-inline-figure"><figcaption>{regionalImage[1]}</figcaption><div className="as-image-grid"><figure><img loading="lazy" decoding="async" src={(process.env.PUBLIC_URL||"")+"/anatomy/abdomen/"+regionalImage[0]} alt={regionalImage[2]}/><figcaption>{regionalImage[2]}</figcaption></figure></div><p className="am-note">BodyParts3D, CC BY-SA 2.1 Japan; regional web mesh; ASCEND learning palette.</p><button className="btn btn-g btn-sm" type="button" onClick={()=>app.go("visual-lab",{courseId:t.courseId,topicId:t.topicIndex})}>Inspect regional 3D surfaces</button></figure>}
+            {idx===0&&extraRegionImage&&<figure className="vl-inline-figure"><figcaption>{extraRegionImage[1]}</figcaption><div className="as-image-grid"><img loading="lazy" decoding="async" src={(process.env.PUBLIC_URL||"")+"/anatomy/regions/"+extraRegionImage[0]} alt={extraRegionImage[2]}/></div><p className="am-note">{extraRegionImage[2]} BodyParts3D, CC BY-SA 2.1 Japan; simplified registered surfaces.</p><button className="btn btn-g btn-sm" type="button" onClick={()=>app.go("visual-lab",{courseId:t.courseId,topicId:t.topicIndex})}>Explore regional 3D atlas</button></figure>}
+            {idx===0&&regionalImage&&!extraRegionImage&&<figure className="vl-inline-figure"><figcaption>{regionalImage[1]}</figcaption><div className="as-image-grid"><figure><img loading="lazy" decoding="async" src={(process.env.PUBLIC_URL||"")+"/anatomy/abdomen/"+regionalImage[0]} alt={regionalImage[2]}/><figcaption>{regionalImage[2]}</figcaption></figure></div><p className="am-note">BodyParts3D, CC BY-SA 2.1 Japan; regional web mesh; ASCEND learning palette.</p><button className="btn btn-g btn-sm" type="button" onClick={()=>app.go("visual-lab",{courseId:t.courseId,topicId:t.topicIndex})}>Inspect regional 3D surfaces</button></figure>}
             {idx === atlasStep && atlasPreview && (
               <figure className="vl-inline-figure">
                 <figcaption>{atlasPreview.title} · topic illustration</figcaption>
@@ -5993,7 +6010,8 @@ function TopicView({ app, rootCls }) {
       </div>
       <div className="divider" />
       <div id="learn-visual" className="eyebrow learn-anchor" style={{ marginBottom: 12 }}>Visualise it</div>
-      {abdominalContext&&<div className="vl-home-card"><div><h3>Abdominal region · 3D dissection</h3><p>Inspect actual registered surface meshes and regional relationships.</p></div><button type="button" className="btn btn-a" onClick={()=>app.go("visual-lab",{courseId:t.courseId,topicId:t.topicIndex})}>Open 3D dissection</button></div>}
+      {(abdominalContext||regionalContext)&&<div className="vl-home-card"><div><h3>{regionalContext?"Regional 3D anatomy":"Abdominal region · 3D dissection"}</h3><p>Inspect actual registered surface meshes and regional relationships.</p></div><button type="button" className="btn btn-a" onClick={()=>app.go("visual-lab",{courseId:t.courseId,topicId:t.topicIndex})}>Open 3D dissection</button></div>}
+      {histologySlide&&<div id="learn-histology" className="learn-anchor"><HistologyLab key={histologySlide.id} app={app} compact/></div>}
       {practicalStations.length>0&&<div id="learn-practical" className="learn-anchor">{practicalStations.map(station=><InteractiveStations key={station.id} initial={station.id} compact/>)}</div>}
       {mechanism && mechanismStep < 0 && <MechanismPlayer key={mechanism.id} mechanism={mechanism}/>}
       <div className="vl-home-card"><div><h3>Visual Lab</h3><p>Explore anatomical structures and interactive mechanisms.</p></div><button type="button" className="btn btn-g" onClick={()=>app.go("visual-lab",{courseId:t.courseId,topicId:t.topicIndex})}>Open Visual Lab <Ic.chevR p={15}/></button></div>
@@ -6687,7 +6705,7 @@ function SpotlightTour({ onDone, menuOpen, setMenuOpen }) {
     // the streak pill on the Home study calendar - findVisible() picks the
     // first match that is actually on screen.
     { selector: '[data-tour="streak"], [data-tour="cal-streak"]', title: "Keep your streak alive", body: "Answer the Daily question correctly and your streak grows by one. Miss a day and it resets. Your study calendar on Home shows every day you studied." },
-    { selector: '[data-tour="nav-askai"]', title: "Ask ASCEND AI anything", body: "Stuck on a concept? Open Ask ASCEND AI to chat about any course - no topic needed, and your conversation is kept for you." },
+    { selector: '[data-tour="nav-askai"]', title: "ASCEND AI search", body: "Search published lessons and receive an independent AI explanation with matching course materials." },
     { selector: '[data-tour="nav-tools"]', title: "Study Tools, on demand", body: "Generate flashcards, mind maps, and flow diagrams for any topic here - type one in, or paste your own notes." },
     { selector: '[data-tour="nav-papers"]', title: "Drill real past questions", body: "Passco holds real past exam papers, broken into sets. Practice mode reveals answers instantly; Exam mode times you and reviews at the end." },
     { selector: '[data-tour="quick-actions"]', title: "Jump back in fast", body: "These study tools open Passco, last-minute revision, your resources, and the leaderboard. Continue studying and the daily challenge are just above them." },
@@ -12241,180 +12259,7 @@ function StudyCalendar({ progress }) {
    History is kept per student on this device so a refresh or app switch
    doesn't wipe the conversation. */
 function AskAIView({ app }) {
-  const who = String((app.progress && app.progress.name) || "guest").toLowerCase();
-  const storeKey = "ascend_askai_history:" + who;
-  const [msgs, setMsgs] = useState(() => {
-    try {
-      const raw = JSON.parse(localStorage.getItem(storeKey) || "[]");
-      return Array.isArray(raw) ? raw.slice(-60) : [];
-    } catch { return []; }
-  });
-    const [input, setInput] = useState("");
-  const [busy, setBusy] = useState(false);
-  const [speakingIdx, setSpeakingIdx] = useState(null);
-  const bodyRef = useRef(null);
-  const taRef = useRef(null);
-  const askVoiceRef = useRef(null);
-  const askSpeakTokenRef = useRef(0);
-  const myCourses = visibleCoursesFor(app.progress);
-
-  useEffect(() => {
-    try { localStorage.setItem(storeKey, JSON.stringify(msgs.slice(-60))); } catch {}
-  }, [msgs]);
-    useEffect(() => {
-    if (bodyRef.current) bodyRef.current.scrollTop = bodyRef.current.scrollHeight;
-  }, [msgs, busy]);
-
-  // Stop any in-progress reading when the tab is closed or the student
-  // navigates away, so audio never keeps playing over a screen they left.
-  useEffect(() => () => { try { window.speechSynthesis.cancel(); } catch {} }, []);
-
-  // Read an AI reply aloud. Same voice-picking logic and "ascend_voice_gender"
-  // preference as the Listen/podcast feature, so a student's chosen voice
-  // carries over automatically. Tapping the button while it's already
-  // reading stops it; tapping a different reply's button switches to that
-  // one instead of stacking.
-  const speak = async (text, idx) => {
-    if (typeof window === "undefined" || !("speechSynthesis" in window)) return;
-    const myToken = ++askSpeakTokenRef.current;
-    window.speechSynthesis.cancel();
-    if (speakingIdx === idx) { setSpeakingIdx(null); return; }
-    let gender = "female";
-    try { gender = localStorage.getItem("ascend_voice_gender") || "female"; } catch {}
-    if (!askVoiceRef.current) askVoiceRef.current = await ascendPickVoice(gender);
-    if (askSpeakTokenRef.current !== myToken) return;
-    const clean = text.replace(/\s*→\s*/g, " — ");
-    const utter = new SpeechSynthesisUtterance(clean);
-    if (askVoiceRef.current) utter.voice = askVoiceRef.current;
-    utter.pitch = gender === "male" ? 0.82 : 1.12;
-    utter.rate = gender === "male" ? 0.97 : 1;
-    utter.onend = () => { if (askSpeakTokenRef.current === myToken) setSpeakingIdx(null); };
-    utter.onerror = () => { if (askSpeakTokenRef.current === myToken) setSpeakingIdx(null); };
-    setSpeakingIdx(idx);
-    window.speechSynthesis.speak(utter);
-  };
-
-  const levelLine = app.progress && app.progress.level
-    ? "The student is in Level " + app.progress.level + ", Semester " + (app.progress.semester || 1) + "."
-    : "";
-  const courseLine = myCourses.length
-    ? "Their courses this semester: " + myCourses.map((c) => c.name + " (" + c.code + ")").join(", ") + "."
-    : "";
-  const system =
-    "You are ASCEND AI, a friendly and rigorous study assistant for Medical Laboratory Science students. " +
-    "Answer questions on any course, concept, exam technique, or study planning. Teach the WHY and the mechanism, step by step, in clear plain language, and keep answers focused. " +
-    "Ask a short follow-up question when the request is too vague to answer well. No emojis. " +
-    "Write all mathematics and numbers in plain readable text. NEVER use LaTeX, markdown math, dollar signs, backslashes, or fraction commands. " +
-    "Use the caret ^ for exponents (e.g. 10^3 - the app will convert it). Use 'x' for multiplication. Write fractions as 'a/b' or in words. " +
-    "Accuracy is critical: only state specific facts, numbers, classifications, or mechanisms you are confident are correct, and describe the concept in general terms rather than inventing a precise figure you are unsure of. " +
-    "If a question is outside your knowledge or you are unsure, say so and suggest checking the lecture slides or asking the lecturer. " +
-    levelLine + " " + courseLine;
-
-  const send = async (override) => {
-    const text = String(override != null ? override : input).trim();
-    if (!text || busy) return;
-    const next = [...msgs, { role: "user", content: text }];
-    setMsgs(next);
-    setInput("");
-    if (taRef.current) taRef.current.style.height = "auto";
-    setBusy(true);
-    // Send only recent turns (keeps requests small on slow connections),
-    // skip error notices, and make sure the first turn is the student's.
-    let ctx = next.filter((m) => !m.err).slice(-14);
-    while (ctx.length && ctx[0].role !== "user") ctx = ctx.slice(1);
-    try {
-      const reply = await callClaude(system, ctx.map((m) => ({ role: m.role, content: m.content })), 2048);
-      setMsgs([...next, { role: "assistant", content: reply }]);
-    } catch (e) {
-      setMsgs([...next, { role: "assistant", err: true, content: ((e && e.message) ? e.message + " " : "") + "ASCEND AI couldn't respond just now. Please try again in a moment." }]);
-    }
-    setBusy(false);
-  };
-
-  const clearChat = () => {
-    if (!msgs.length) return;
-    if (window.confirm("Clear this whole conversation?")) setMsgs([]);
-  };
-
-  const firstCourse = myCourses[0] ? myCourses[0].name : null;
-  const chips = [
-    "Explain a hard concept to me like I'm new to it",
-    firstCourse ? "Quiz me with 5 questions on " + firstCourse : "Quiz me with 5 questions",
-    "How should I plan my study week before exams?",
-    "What's the difference between accuracy and precision in the lab?"
-  ];
-
-  const onKey = (e) => {
-    const coarse = typeof window !== "undefined" && window.matchMedia && window.matchMedia("(pointer: coarse)").matches;
-    if (e.key === "Enter" && !e.shiftKey && !coarse) { e.preventDefault(); send(); }
-  };
-  const onInput = (e) => {
-    setInput(e.target.value);
-    const el = e.target;
-    el.style.height = "auto";
-    el.style.height = Math.min(el.scrollHeight, 140) + "px";
-  };
-
-  return (
-    <div className="view askai">
-      <div className="askai-head">
-        <div>
-          <div className="eyebrow">Ask ASCEND AI</div>
-          <h1 style={{ fontSize: "clamp(22px,4vw,28px)", margin: "6px 0 2px" }}>Ask anything.</h1>
-          <div style={{ color: "var(--text-3)", fontSize: 13.5 }}>Any course, any concept, any time - no topic needed.</div>
-        </div>
-        {msgs.length > 0 && <button className="btn btn-g btn-sm" onClick={clearChat}>New chat</button>}
-      </div>
-
-      <div className="askai-frame">
-        <div className="askai-body" ref={bodyRef}>
-          {msgs.length === 0 && !busy && (
-            <div className="askai-empty">
-              <div className="askai-orb"><Ic.ai p={26} /></div>
-              <div style={{ fontWeight: 700, fontSize: 17 }}>What are you stuck on?</div>
-              <p style={{ color: "var(--text-2)", fontSize: 13.5, margin: "6px 0 0", lineHeight: 1.6 }}>
-                Ask about a concept, a mechanism, a lab method, or how to prepare for a paper. I'll walk you through it step by step.
-              </p>
-              <div className="askai-chips">
-                {chips.map((c) => <button key={c} className="askai-chip" onClick={() => send(c)}>{c}</button>)}
-              </div>
-            </div>
-          )}
-          {msgs.map((m, i) => (
-            <div key={i} className={"msg " + (m.role === "user" ? "u" : "a")} style={{ position: "relative" }}>
-              {m.role === "user" ? m.content : <AIText text={m.content} />}
-              {m.role === "assistant" && !m.err && (
-                <button
-                  title={speakingIdx === i ? "Stop reading" : "Read this reply aloud"}
-                  className="iconbtn"
-                  style={{ position: "absolute", top: 4, right: 4, width: 26, height: 26, color: speakingIdx === i ? "var(--amber-2)" : "var(--text-3)" }}
-                  onClick={() => speak(m.content, i)}
-                >
-                  {speakingIdx === i ? <Ic.pause p={13} /> : <Ic.play p={13} />}
-                </button>
-              )}
-            </div>
-          ))}
-          {busy && <div className="msg a dots"><span /><span /><span /></div>}
-        </div>
-        <div className="askai-in">
-          <textarea
-            ref={taRef}
-            rows={1}
-            value={input}
-            placeholder="Ask ASCEND AI anything..."
-            onChange={onInput}
-            onKeyDown={onKey}
-            aria-label="Message ASCEND AI"
-          />
-          <button className="btn btn-a askai-send" onClick={() => send()} disabled={busy || !input.trim()} aria-label="Send">
-            <Ic.send p={18} />
-          </button>
-        </div>
-      </div>
-      <div className="askai-note">ASCEND AI can make mistakes - check important facts against your study materials.</div>
-    </div>
-  );
+  return <AscendSearch key={app.accountId || "guest"} app={app} courses={COURSES} topics={TOPICS} contentFor={contentFor} ask={callClaude} AnswerText={AIText}/>;
 }
 
 function HomeView({ app }) {
@@ -14159,7 +14004,7 @@ function ForumView({ app }) {
 const NAV = [
   { key: "home", label: "Home", icon: "home", group: "Learn" },
   { key: "courses", label: "Courses", icon: "book", group: "Learn" },
-  { key: "askai", label: "Ask ASCEND AI", icon: "ai", group: "Learn" },
+  { key: "askai", label: "ASCEND AI", icon: "ai", group: "Learn" },
   { key: "daily", label: "Daily", icon: "flame", group: "Learn" },
   { key: "slides", label: "Slides", icon: "slides", group: "Learn" },
   { key: "atlas", label: "Atlas", icon: "atlas", group: "Learn" },
@@ -15734,7 +15579,7 @@ export default function App() {
 
   if (!loaded) return (
     <div className={rootCls}>
-      <style>{CSS + dashboardStyles + learningStyles + immersiveStyles + masteryStyles + finalLearningStyles}</style>
+      <style>{CSS + dashboardStyles + learningStyles + immersiveStyles + masteryStyles + finalLearningStyles + ascendSearchStyles}</style>
       <div className="vl-intro">
         <div className="vl-intro-rings" aria-hidden="true" />
         <div className="vl-intro-inner">
@@ -15750,7 +15595,7 @@ export default function App() {
 
   if (!auth) return (
   <div className={rootCls}>
-    <style>{CSS + dashboardStyles + learningStyles + immersiveStyles + masteryStyles + finalLearningStyles}</style>
+    <style>{CSS + dashboardStyles + learningStyles + immersiveStyles + masteryStyles + finalLearningStyles + ascendSearchStyles}</style>
 
     <SeasonalExperience />
 
@@ -15899,7 +15744,7 @@ export default function App() {
 
   return (
     <div className={rootCls}>
-      <style>{CSS + dashboardStyles + learningStyles + immersiveStyles + masteryStyles + finalLearningStyles}</style>
+      <style>{CSS + dashboardStyles + learningStyles + immersiveStyles + masteryStyles + finalLearningStyles + ascendSearchStyles}</style>
       <style>{`@keyframes rankUpPop{0%{transform:scale(.75);opacity:0}60%{transform:scale(1.04);opacity:1}100%{transform:scale(1)}}`}</style>
       <style>{`@keyframes updateToastIn{0%{transform:translateY(-16px);opacity:0}100%{transform:translateY(0);opacity:1}}`}</style>
       <style>{`@keyframes ascendBounceDown { 0%,100% { transform: translateY(0); } 50% { transform: translateY(6px); } } @keyframes ascendBounceUp { 0%,100% { transform: translateY(0) rotate(180deg); } 50% { transform: translateY(-6px) rotate(180deg); } }`}</style>

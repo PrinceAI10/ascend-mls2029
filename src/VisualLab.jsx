@@ -1,5 +1,7 @@
 import React, { useEffect, useRef, useState } from "react";
 import AnatomyLab from "./AnatomyLab";
+import RegionalAnatomy from "./RegionalAnatomy";
+import HistologyLab, {micrographForTopic} from "./HistologyLab";
 import InteractiveStations, {stationsForTopic} from "./InteractiveStations";
 
 // Local, curated teaching sequences. No network calls, account data or XP.
@@ -353,13 +355,14 @@ export function HumanExplorer() {
 export default function VisualLab({app}) {
   const contextualStations=stationsForTopic(app.courseId,app.topicId);
   const matchedMechanism=mechanismForTopic(app.topicTitle);
-  const relevant=app.courseId==="an2"&&[0,1,2,3,10,11].includes(app.topicId);
-  const [tab,setTab]=useState(()=>relevant?"anatomy":contextualStations.length?"practicals":matchedMechanism?"flows":app.courseId==="an2"?"body":"anatomy");
+  const relevant=app.courseId==="an2"&&[0,1,2,10].includes(app.topicId);
+  const regional=app.courseId==="an2"&&[3,4,5,6,7,8,9,11,12,13,15].includes(app.topicId);
+  const [tab,setTab]=useState(()=>micrographForTopic(app.courseId,app.topicId)?"histology":relevant?"anatomy":regional?"regions":contextualStations.length?"practicals":matchedMechanism?"flows":app.courseId==="an2"?"body":"anatomy");
   const [mechanism,setMechanism]=useState(matchedMechanism?.id||"circulation");
   return <div className="view vl-lab">
     <button type="button" className="back" onClick={()=>app.courseId!=null&&app.topicId!=null?app.go("topic",{courseId:app.courseId,topicId:app.topicId}):app.go("home")}>← Back</button>
     <header className="vl-lab-header"><span className="vl-kicker">ASCEND Visual Lab</span><h1>See the mechanism in action.</h1><p>Rotate the body, inspect a structure and follow a physiological process one step at a time.</p></header>
-    <div className="vl-tabs" role="group" aria-label="Visual lab mode"><button type="button" aria-pressed={tab==="anatomy"} onClick={()=>setTab("anatomy")}>Abdominal dissection</button><button type="button" aria-pressed={tab==="body"} onClick={()=>setTab("body")}>Body overview</button><button type="button" aria-pressed={tab==="flows"} onClick={()=>setTab("flows")}>Mechanism animations</button><button type="button" aria-pressed={tab==="practicals"} onClick={()=>setTab("practicals")}>Interactive practicals</button><button type="button" onClick={()=>app.go("atlas")}>Illustrated Atlas →</button></div>
-    {tab==="anatomy"?<AnatomyLab app={app}/>:tab==="body"?<HumanExplorer/>:tab==="practicals"?<InteractiveStations initial={contextualStations[0]?.id}/>:<><div className="vl-tabs" role="group" aria-label="Mechanisms">{MECHANISMS.map(m=><button type="button" key={m.id} aria-pressed={mechanism===m.id} onClick={()=>setMechanism(m.id)}>{m.title}</button>)}</div><MechanismPlayer key={mechanism} mechanism={MECHANISMS.find(m=>m.id===mechanism)}/></>}
+    <div className="vl-tabs" role="group" aria-label="Visual lab mode"><button type="button" aria-pressed={tab==="anatomy"} onClick={()=>setTab("anatomy")}>Abdominal dissection</button><button type="button" aria-pressed={tab==="body"} onClick={()=>setTab("body")}>Body overview</button><button type="button" aria-pressed={tab==="regions"} onClick={()=>setTab("regions")}>Regional 3D atlas</button><button type="button" aria-pressed={tab==="histology"} onClick={()=>setTab("histology")}>Histology slides</button><button type="button" aria-pressed={tab==="flows"} onClick={()=>setTab("flows")}>Mechanism animations</button><button type="button" aria-pressed={tab==="practicals"} onClick={()=>setTab("practicals")}>Interactive practicals</button><button type="button" onClick={()=>app.go("atlas")}>Illustrated Atlas →</button></div>
+    {tab==="anatomy"?<AnatomyLab app={app}/>:tab==="body"?<HumanExplorer/>:tab==="regions"?<RegionalAnatomy app={app}/>:tab==="histology"?<HistologyLab app={app}/>:tab==="practicals"?<InteractiveStations initial={contextualStations[0]?.id}/>:<><div className="vl-tabs" role="group" aria-label="Mechanisms">{MECHANISMS.map(m=><button type="button" key={m.id} aria-pressed={mechanism===m.id} onClick={()=>setMechanism(m.id)}>{m.title}</button>)}</div><MechanismPlayer key={mechanism} mechanism={MECHANISMS.find(m=>m.id===mechanism)}/></>}
   </div>;
 }
