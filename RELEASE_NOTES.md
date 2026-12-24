@@ -1,18 +1,15 @@
-# ASCEND — Production reliability update
+# ASCEND Exam Command Centre
 24 December 2026
 
-## Changes
-- Daily Challenge keeps each day's existing seeded question selection and independently shuffles option order using the course, date and source question identity. The correct answer index is remapped.
-- Safe migration of matching legacy same-day cached challenge answers to the new positions, with validation of question set, correct answer text and option set. Mismatched sessions are discarded, not scored.
-- Home progress checks the validated current/legacy session rather than counting stale answers.
-- Standard topic quiz shuffling and Adaptive Practice use the same meaning-preserving option ordering function. Position-dependent options or explicit answer-letter references keep their original order. Adaptive question identity and selection rules remain intact.
-- The 231-topic content registry, latest notes file, course routing, XP awards, attendance, database code and authentication functions are unchanged.
+The existing Course Mastery route is expanded and relabelled Exam centre, not duplicated.
+- January 25, 2027 countdown and daily suggested topic target derived from the number of available unassessed topics and topics below 70% divided by remaining calendar days. Unpublished topics are explicitly excluded. This is a planning heuristic, not a prediction.
+- Existing time-budgeted daily revision plan, adaptive practice, low-score recommendations, smart flashcards and course mastery. Past questions link to the existing Passco route.
+- Timed formative mock exams: all current courses or one course; 30, 60, or 100 questions with 36, 72 or 120 minutes respectively. If a bank has fewer unique valid questions, a shorter paper and proportional time are offered.
+- Round-robin across course/topic pools; normalized identical stems excluded, correct option text preserved. Options with positional dependencies are protected using the previous reliability release helper.
+- Question map, clear/change answer, navigation, submission confirmation, countdown, expiry, saved attempt, score and missed/unanswered question explanations. Weak-topic result links open the existing source notes.
+- Local persistence per account and semester. Changed question banks invalidate incompatible saved papers. Current attempt/result only; no cross-device sync, protected exam mode, proctoring or official exam prediction. Time is based on device wall clock. Scores remain formative and do not change XP, official topic best scores, leaderboard or attendance.
+- Gold/blue and existing theme variables only; no independent new colours or top-level tab.
 
-## Automated results
-See QA_RESULTS.txt. Tested 1,302 daily sets across 21 populated course IDs over 62 days (6,510 question instances), including correct-answer text, stable selections, all four old answer positions, migration and stale-state rejection. New option positions A/B/C/D: 1,652/1,565/1,677/1,616 in sampled instances. 30 position-dependent instances remained protected; some ordinary permutations also naturally retain their original order. Tested all three JavaScript/JSX transforms. Existing attendance and progress-sync unit tests passed.
-
-## Live smoke check
-The current deployed site loaded, displayed the Christmas greeting, and opened the login screen with recommended Google sign-in and email/password fields. Passwordless recovery opened, then returned to email login. No email was sent, no account was created, no password was entered and no student data was altered. The updated source here has not yet been deployed. Authenticated functional testing, mobile rendering, full production build and real database replication remain pending; the available source snapshot does not include the full repository and all required runtime dependencies/configuration. Test after applying the patch.
-
-## Scope
-Existing Course Mastery already provides an adaptive session, daily revision plan and readiness estimates. This release strengthens those existing features rather than creating another overlapping screen. No complete academic accuracy claim or additional academic notes are included.
+## Verification
+JavaScript/JSX transform, source preservation, 288 simulated mock papers (18,240 question instances) from all eleven Level 200 Semester 1 modules, correct answer mapping, no identical normalized stems within papers, restoration, time expiry and simulated UI callback testing passed. See QA_RESULTS.txt.
+The available local source is not a full installable application repository. Full React production build, live authenticated workflow, responsive browser testing and real device persistence must be verified using the user's existing repo and Vercel preview. Academic validity of the existing banks is not re-audited in this release.

@@ -12381,7 +12381,7 @@ function HomeView({ app }) {
     { name: "Passco", detail: "Past questions", icon: Ic.file, route: "papers" },
     { name: "LAMLA", detail: "Last-minute revision", icon: Ic.clock, route: "lamla" },
     { name: "Resources", detail: "Study your own notes", icon: Ic.book, route: "resources" },
-    { name: "Course mastery", detail: "Exam preparation", icon: Ic.target, route: "mastery" },
+    { name: "Exam centre", detail: "Plan & mock exams", icon: Ic.target, route: "mastery" },
     { name: "Smart flashcards", detail: "Active recall", icon: Ic.book, route: "flashcards" },
   ];
   return (
@@ -14090,7 +14090,7 @@ const NAV = [
   { key: "visual-lab", label: "Human Lab", icon: "human", group: "Explore", detail: "3D anatomy & histology" },
   { key: "review", label: "Review", icon: "target", group: "Study & exams" },
   { key: "flashcards", label: "Smart flashcards", icon: "book", group: "Study & exams" },
-  { key: "mastery", label: "Course mastery", icon: "target", group: "Study & exams" },
+  { key: "mastery", label: "Exam centre", icon: "target", group: "Study & exams" },
   { key: "papers", label: "Passco", icon: "file", group: "Study & exams" },
   { key: "lamla", label: "LAMLA", icon: "clock", group: "Study & exams" },
   { key: "tools", label: "Study tools", icon: "star", group: "Materials & tools" },
@@ -15521,7 +15521,7 @@ export default function App() {
       case "slides": return <SlidesView app={app} />;
       case "atlas": return <AtlasView key={route.courseId+":"+route.topicId+":"+route.atlasMode} app={app} courses={COURSES} topics={TOPICS} />;
       case "visual-lab": return <VisualLab app={app} />;
-      case "mastery": return <MasteryDashboard app={app} stats={visibleCoursesFor(app.progress).map(c=>studyCourseStats(c,app.progress))}/>;
+      case "mastery": return <MasteryDashboard key={app.accountId + ":" + visibleCoursesFor(app.progress).map(c=>c.id).join(",")} app={app} stats={visibleCoursesFor(app.progress).map(c=>studyCourseStats(c,app.progress))}/>;
       case "flashcards": return <SmartFlashcards key={app.accountId + ":" + (app.courseId || "all")} app={app} stats={visibleCoursesFor(app.progress).map(c=>studyCourseStats(c,app.progress))}/>;
       case "vitro": return <VitroView key={route.courseId+":"+route.practicalId} app={app} courses={COURSES} topics={TOPICS} />;
       case "askai": return <AskAIView app={app} />;

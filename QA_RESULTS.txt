@@ -1,15 +1,8 @@
-PASS JSX/JS transform: App.js
-PASS JSX/JS transform: StudyIntelligence.jsx
-PASS JSX/JS transform: questionOrder.js
-PASS preserved course registries, authentication, API, XP/attendance and countdown functions
-{
-  sets: 1302,
-  questions: 6510,
-  changed: 6224,
-  protectedCount: 30,
-  optionPositions: [ 1652, 1565, 1677, 1616 ]
-}
-PASS migration (all options), invalid/stale rejection, adaptive correctness and positional question protection
-PASS: same-day idempotence, consecutive visits, independent XP/CBT, one-day freeze, real gap, historical anchor, missing-history best, milestone bank, semester floor, UTC date boundary.
-PASS: rapid saves, retries, offline/reload recovery, lost response, account separation, simultaneous devices, one-time award deduplication.
-PASS: stale acknowledged response and cross-tab cached outbox recovery.
+PASS transform: App.js
+PASS transform: StudyIntelligence.jsx
+PASS transform: ExamCommandCentre.jsx
+PASS transform: examEngine.js
+PASS App.js byte-for-byte aside from existing route label and account/semester mount key
+PASS 288 mock papers, 18240 question instances; all eleven courses represented, correct scoring, nonduplicate stems, resume, expiration and stale-session guards
+PASS 30/60/100 question options, 36/72/120 minute allowances and no XP mutation in exam engine.
+PASS simulated exam UI callbacks: start, choose, next, restore, clear, submit confirmation, report, new mock confirmation.

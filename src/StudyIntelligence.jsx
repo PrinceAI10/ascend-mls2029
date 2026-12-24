@@ -1,5 +1,6 @@
 import React,{useState,useMemo,useEffect} from "react";
 import { reorderQuestion } from "./questionOrder";
+import { ExamHeader, ExamMock } from "./ExamCommandCentre";
 
 const DAY=86400000;
 export const PROFICIENCY_THRESHOLD=70;
@@ -57,23 +58,27 @@ function getSchedule(key){
 function Meter({value,label}){return <div role="progressbar" aria-label={label} aria-valuemin={0} aria-valuemax={100} aria-valuenow={value} className="am-meter"><i style={{width:value+"%"}}/></div>;}
 function percent(n,d){return d?Math.round(n/d*100):0}
 export function MasteryDashboard({app,stats}){
- const [show,setShow]=useState("all");
+ const [show,setShow]=useState("all"),[section,setSection]=useState("plan"),[now,setNow]=useState(Date.now);
+ useEffect(()=>{const tick=()=>setNow(Date.now());const t=setInterval(tick,60000);window.addEventListener("focus",tick);return()=>{clearInterval(t);window.removeEventListener("focus",tick);};},[]);
  const data=useMemo(()=>studySnapshot(stats,app.progress),[stats,app.progress]);
- const days=Math.max(0,Math.ceil((EXAM_DATE-Date.now())/DAY));
  return <div className="view am-study">
   <button className="back" onClick={()=>app.go("home")}>← Dashboard</button>
-  <div className="am-header"><p className="am-kicker">EXAM PREPARATION</p><h1>Course mastery</h1><p>Use assessed knowledge, rather than XP alone, to decide what to study next.</p></div>
-  <div className="am-stat-grid"><div className="card"><span>Exam starts</span><strong>{days}</strong><small>days until 25 Jan 2027</small></div><div className="card"><span>Quiz coverage</span><strong>{data.assessed}/{data.available}</strong><small>available topics assessed</small></div><div className="card"><span>At least 70%</span><strong>{data.proficient}</strong><small>topics with qualifying best score</small></div><div className="card"><span>Best-score average</span><strong>{data.average===null?"—":data.average+"%"}</strong><small>assessed topics only</small></div></div>
-  <section className="card am-panel"><h3>Preparation evidence</h3><p>Coverage {data.available}/{data.total} syllabus topics authored · {data.assessed} assessed · {data.unassessed} not assessed · {data.needsPractice} below 70%.</p><Meter value={percent(data.assessed,data.total)} label="Assessed share of full syllabus"/><p className="am-note">Evidence only: historical best quiz scores are not a predicted exam mark. Unpublished topics and unassessed topics remain visible rather than counting as mastered.</p></section>
+  <ExamHeader data={data} now={now} app={app}/>
+  <div className="am-tabs ec-nav" role="group" aria-label="Exam preparation sections">{[["plan","Revision plan"],["mock","Mock exam"],["courses","Course mastery"]].map(([id,label])=><button type="button" key={id} aria-pressed={section===id} onClick={()=>setSection(id)}>{label}</button>)}</div>
+  <div className="am-stat-grid"><div className="card"><span>Quiz coverage</span><strong>{data.assessed}/{data.available}</strong><small>available topics assessed</small></div><div className="card"><span>At least 70%</span><strong>{data.proficient}</strong><small>topics with qualifying best score</small></div><div className="card"><span>Best-score average</span><strong>{data.average===null?"—":data.average+"%"}</strong><small>assessed topics only</small></div></div>
+  {section==="plan"&&<><section className="card am-panel"><h3>Preparation evidence</h3><p>Coverage {data.available}/{data.total} syllabus topics authored · {data.assessed} assessed · {data.unassessed} not assessed · {data.needsPractice} below 70%.</p><Meter value={percent(data.assessed,data.total)} label="Assessed share of full syllabus"/><p className="am-note">Evidence only: historical best quiz scores are not a predicted exam mark. Unpublished topics and unassessed topics remain visible rather than counting as mastered.</p></section>
   <DailyRevisionPlan key={app.accountId||"guest"} app={app} snapshot={data}/>
   <AdaptivePractice key={(app.accountId||"guest")+":adaptive"} app={app} snapshot={data}/>
   <section className="card am-panel"><div className="am-head"><div><h3>Recommended next topics</h3><p>Low-scoring assessed topics first, then topics not yet assessed.</p></div><button className="btn btn-a btn-sm" onClick={()=>app.go("flashcards")}>Start smart flashcards</button></div>
   {data.recommendations.length?data.recommendations.slice(0,8).map(t=><button className="am-topic" key={t.course.id+":"+t.idx} onClick={()=>app.go("topic",{courseId:t.course.id,topicId:t.idx})}><span><b>{t.title}</b><small>{t.course.name}</small></span><strong>{t.score===null?"Not assessed":t.score+"%"}</strong></button>):<p>No available topics require initial assessment or a score improvement using this threshold.</p>}</section>
-  <h2 className="am-section">By course</h2>
+  </>}
+  {section==="mock"&&<ExamMock key={(app.accountId||"guest")+":"+data.courses.map(c=>c.course.id).join(",")} app={app} snapshot={data}/>}
+  {section==="courses"&&<><h2 className="am-section">By course</h2>
   <div className="am-tabs"><button aria-pressed={show==="all"} onClick={()=>setShow("all")}>All topics</button><button aria-pressed={show==="practice"} onClick={()=>setShow("practice")}>Needs practice</button><button aria-pressed={show==="unassessed"} onClick={()=>setShow("unassessed")}>Not assessed</button><button aria-pressed={show==="proficient"} onClick={()=>setShow("proficient")}>70% and above</button></div>
   {data.courses.map(c=><section className="card am-panel" key={c.course.id}><div className="am-head"><div><span className="am-kicker">{c.course.code}</span><h3>{c.course.name}</h3></div><span className="am-pill">{c.assessed}/{c.available} assessed</span></div><Meter value={percent(c.assessed,c.total)} label={c.course.name+" assessed share of syllabus"}/><p className="am-note">{c.total-c.available} not authored · {c.unassessed} unassessed · {c.needsPractice} below 70% · {c.proficient} at least 70%</p>
   {c.topics.filter(t=>show==="all"||show===t.status).map(t=><button type="button" className="am-topic" key={t.idx} onClick={()=>app.go("topic",{courseId:c.course.id,topicId:t.idx})}><span>{t.title}</span><strong>{t.status==="unavailable"?"Not published":t.score===null?"Not assessed":t.score+"%"}</strong></button>)}
   </section>)}
+  </>}
  </div>;
 }
 export function SmartFlashcards({app,stats}){
@@ -90,7 +95,7 @@ export function SmartFlashcards({app,stats}){
   try{if(!app.accountId)throw new Error("No account");localStorage.setItem(key,JSON.stringify(updated));setError("");}catch{setError("This device could not save the schedule. Reviews will work in this session, but may be lost when the app closes.");}
  };
  return <div className="view am-study">
-  <button className="back" onClick={()=>app.go("mastery")}>← Course mastery</button>
+  <button className="back" onClick={()=>app.go("mastery")}>← Exam Command Centre</button>
   <div className="am-header"><p className="am-kicker">ACTIVE RECALL · SPACED REPETITION</p><h1>Smart flashcards</h1><p>Recall before revealing. Rate how easily you remembered; ASCEND schedules another review.</p></div>
   <div className="am-stat-grid"><div className="card"><span>Due or new</span><strong>{queue.length}</strong></div><div className="card"><span>Scheduled</span><strong>{revisit}</strong></div><div className="card"><span>Reviewed this session</span><strong>{reviewed}</strong></div></div>
   <label className="am-search">Course<select value={course} onChange={e=>{setCourse(e.target.value);setRevealedId(null);}}><option value="all">All my courses</option>{snapshot.courses.map(c=><option value={c.course.id} key={c.course.id}>{c.course.name}</option>)}</select></label>

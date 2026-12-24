@@ -1,24 +1,27 @@
-ASCEND — Production Reliability Update (24 December 2026)
+ASCEND | EXAM COMMAND CENTRE
+24 December 2026
 
-Applies on top of the latest Muscle Action Update and the Level 200 Semester 1 Final Audit.
-1. Commit/back up your current files.
-2. Copy the three files inside src/ into your project's existing src/ directory:
-   - App.js (replace)
-   - StudyIntelligence.jsx (replace)
-   - questionOrder.js (new)
-3. Keep the final-audit contentData.js, existing visual-lab modules, authentication configuration,
-   attendance.js and progressSync.js unchanged. Merge rather than replace if you edited either file
-   independently since the last release.
-4. Run npm run build and deploy to a Vercel preview first.
-5. On a test account, open today's Daily Challenge, choose an answer, refresh and check that the
-   selection remains on the same answer text. Complete once, reopen and ensure XP is not credited
-   a second time. Try a normal topic quiz and adaptive practice from Course Mastery.
-6. Check Google sign-in, email login, password setup and recovery with a test account; check
-   attendance on the Ghana/UTC day, online/offline XP sync, mobile and desktop, Atlas, VITRO
-   and Human Lab before making the deployment production.
-7. Do not clear localStorage; it can contain pending sync events or quiz state.
-No SQL, database, credential, API or academic content edits are required.
+1. Back up or commit your current code.
+2. Extract this ZIP and copy these files to your existing project src/ directory:
+   App.js                    REPLACE (based on the Production Reliability Update)
+   StudyIntelligence.jsx     REPLACE
+   ExamCommandCentre.jsx     ADD
+   examEngine.js             ADD
+   questionOrder.js          KEEP if identical, otherwise merge (same file as Production Reliability Update)
+3. Keep contentData.js from the Final Academic Audit, and keep all existing visual,
+   attendance, authentication, sync and database files. If you have modified App.js or
+   StudyIntelligence.jsx independently, merge before replacing.
+4. Run npm run build and test a Vercel preview. The existing Course Mastery route
+   is now labelled Exam centre. No new top-level navigation route.
+5. Sign in with a test account. Open Exam centre, check the revision target and
+   course scores, select 30/60/100 questions, answer, navigate, refresh, switch
+   tabs, return, submit, inspect explanations and open a recommended lesson.
+   Test timer expiration with an appropriate staging/mock clock; do not change
+   production data. Test both mobile and desktop.
+6. Deploy only after these tests pass. No Supabase SQL or API key changes.
+   Do not clear browser storage.
 
-An unfinished or finished same-day legacy daily session migrates if it matches the exact previous
-question set. If the underlying content/course changed, the mismatched session is intentionally not
-scored or migrated. Already credited rewards are governed by the unchanged event ledger.
+This update is formative: mock scores and self-reported tasks do not award
+XP or overwrite topic quiz grades. A mock is saved locally, per account and
+semester, and its wall-clock timer continues when away. A new mock replaces
+the saved result after confirmation. Mock data is not synced across devices.
