@@ -1,48 +1,50 @@
-ASCEND — PHYSIOLOGY II PRACTICALS (SMS 283P)
-Expanded academic notes, 24 December 2026
+ASCEND — MICROBIOLOGY I PRACTICALS
+Level 200 Semester 1 — Topics 4–12 (24 December 2026)
 
-OPTION A — full file replacement
-1. Back up or commit your current source.
-2. Extract this ZIP. Replace only your src/contentData.js with the supplied src/contentData.js.
-   This is based on the latest available ASCEND contentData.js from the Level 200 release.
-   If you have made any content edits since then, use Option B instead to preserve them.
-3. Leave App.js, all visual labs, auth, XP, streak, registries and database untouched.
-4. Run npm run build, check the seven notes in the specified order, and deploy if successful.
+Full replacement
+1. Back up your current project.
+2. Extract this ZIP and replace src/contentData.js with the supplied file.
+   This version includes the seven previous Physiology II Practicals updates.
+   If you changed any content since then, use the targeted method below instead.
+3. Leave App.js, all other source files, database and configuration untouched.
+4. Run npm run build. Open all nine practical notes and sample their MCQs
+   before deploying your build.
 
-OPTION B — targeted find and replace (if contentData.js changed independently)
-1. Open current src/contentData.js. Find "const T_L200_PH2P_0 = {".
-2. Select that declaration and the following six complete topic declarations ending
-   at the terminating }; for T_L200_PH2P_6. Do NOT select the next declaration.
-3. Replace only that selected region with the entire PH2P_REPLACEMENT.js.txt contents.
-   Alternatively replace each of the seven named declarations separately.
-4. Do not append the new declarations on top of the old ones: duplicate declaration
-   errors will result. Do not change CONTENT registry entries.
-5. Run npm run build.
+Targeted find and replace
+1. Open src/contentData.js and find: const T_L200_MICP_3 = {
+2. Select all nine consecutive topic declarations through T_L200_MICP_11,
+   including the final closing }; of T_L200_MICP_11. Stop before the following
+   declaration (T_L200_HEMP_7 in the checked base file).
+3. Replace that selected region with the entire MICP_REPLACEMENT.js.txt.
+   Do not append the declarations or modify the registry.
+4. Run npm run build.
 
-Existing registry mapping (already verified; do NOT add again):
- "ph2p:0": T_L200_PH2P_0,
- "ph2p:1": T_L200_PH2P_1,
- "ph2p:2": T_L200_PH2P_2,
- "ph2p:3": T_L200_PH2P_3,
- "ph2p:4": T_L200_PH2P_4,
- "ph2p:5": T_L200_PH2P_5,
- "ph2p:6": T_L200_PH2P_6,
+Registry entries already exist:
+ "micp:3": T_L200_MICP_3,
+ "micp:4": T_L200_MICP_4,
+ "micp:5": T_L200_MICP_5,
+ "micp:6": T_L200_MICP_6,
+ "micp:7": T_L200_MICP_7,
+ "micp:8": T_L200_MICP_8,
+ "micp:9": T_L200_MICP_9,
+ "micp:10": T_L200_MICP_10,
+ "micp:11": T_L200_MICP_11,
 
-No SQL or package changes required. The seven titles retain their original course
-ID and zero-based topic indices; App.js topic titles were checked against them.
-No new API, diagram or account changes.
+No SQL, API or package changes. The separate Microbiology I theory topics,
+first three Microbiology I Practicals, and all unrelated topics are unchanged.
+No application feature updates are included.
 
-Notes are original expansions based on the supplied topic overviews and the
-uploaded Stimulus Frequency and Skeletal Muscle rendered-note sample. Actual
-lecture slide documents were not supplied in this turn, so the course-specific
-apparatus and any unreported local reference limits should be verified by the
-lecturer. See REFERENCES_AND_CLARIFICATIONS.txt for evidence and protocol caveats.
-All practicals are educational and supervised, not personal medical advice.
+QA: checked original and modified modules: 231 registry entries, exactly nine
+changed objects/declarations; replacing those declarations with the originals
+reproduces the base source byte-for-byte. Each lesson has 10 narrative steps,
+10 Socratic prompts/answers, 10 crucial insights, 10 theory Q&As, 30 MCQs with
+rationales, four distinct options, balanced keys and three YouTube search
+suggestions. All 270 stems are distinct. Syntax check and real ES-module import
+passed. No full React production build or authenticated live test performed.
+The video links are topic searches, not individually vetted videos.
 
-QA (local): JS syntax check and actual ES-module import passed. 231 registry
-entries; exactly seven topic declarations changed. Undoing those seven changes
-reproduces original source byte-for-byte. All 210 MCQ stems distinct, each with
-four unique choices, valid zero-based key and explanation. Each topic includes
-10 sequential sections, 10 Socratic prompts with answers, 10 crucial insights,
-10 theory Q&As, 30 MCQs and three YouTube search suggestions. No full React
-production build or live authenticated browser test was performed here.
+Academic scope: existing Microbiology I theory notes and the first three
+practical topics were used for structure and coverage. Full practical lecture
+slides and local SOPs were not supplied for these nine topics. Exercises use
+prepared microscopy, simulated records and safe diagnostic interpretation,
+with specialist referral for hazardous organisms. See references file.

@@ -46662,422 +46662,441 @@ const T_L200_MICP_3 = {
  "courseId": "micp",
  "topicIndex": 3,
  "title": "Bacterial Genetics — Practical Approach",
- "minutes": 35,
+ "minutes": 20,
  "note": [
   {
-   "q": "Which term refers to inherited nucleotide information rather than observable traits?",
-   "body": "Bacterial genomes encode functions that may or may not be expressed in a particular environment. A genetic variant can be present without producing a detectable phenotype. Practical genetics examines the relationship between sequence, expression and observed test results.\n\nMy Socratic question: A simulated isolate carries a resistance gene but tests phenotypically susceptible. What is the cautious interpretation?\n\nThe answer: Genotype and phenotype may be discordant.\n\nCrucial insight: Gene presence does not prove expression or functional resistance in the tested condition."
+   "q": "A bacterium arrives at the bench: what does a gene explain?",
+   "body": "A report about a bacterial isolate has two different kinds of information. The Gram stain and biochemical profile describe what the cells look like or what they can do. A molecular assay tells us whether particular nucleic acid sequences have been detected. These are the phenotype and genotype. The two are connected, but they are not identical. A resistance gene may be carried without being expressed strongly under the conditions of the phenotypic test, and resistance may occur through a mechanism that the molecular assay does not target.\n\nMost bacteria have a principal chromosome containing the genes needed for essential cell functions; many also contain additional DNA molecules called plasmids. The chromosome is usually circular, although exceptions exist. A plasmid can carry accessory characteristics, such as resistance determinants or metabolic traits, without being essential to the ordinary survival of the cell. Plasmids replicate independently of the chromosome and can be lost or transmitted. Our practical is about reading evidence of genetic variation, transfer and gene expression, rather than carrying out genetic modification of infectious organisms.\n\nMy Socratic question: Two isolates share the same species identification but one is resistant to an antimicrobial and the other is susceptible. Must one species identification be wrong?\n\nThe answer is: No. Species identification and the presence of a resistance determinant investigate different questions. Cells of the same species can carry different accessory genes or chromosomal mutations. A validated susceptibility result must be interpreted for that particular isolate, not assumed from its name.\n\nCrucial insight: Genotype is inherited information; phenotype is its observable expression in a particular environment. Neither a species name nor a single marker predicts every trait."
   },
   {
-   "q": "Which DNA element can replicate independently from a bacterial chromosome?",
-   "body": "Many bacteria contain extrachromosomal plasmids that may encode accessory functions, including resistance. Not every bacterium carries a plasmid; chromosomal genes also contribute to resistance and metabolism.\n\nMy Socratic question: A nonessential circular DNA element is detected apart from the chromosome. Identify it.\n\nThe answer: Plasmid.\n\nCrucial insight: Independent replicons can carry accessory genes without constituting the main chromosome."
+   "q": "From sequence to a result we can actually measure.",
+   "body": "DNA stores hereditary information. During replication, the two strands serve as templates, so each daughter DNA molecule contains one parental and one newly synthesised strand. Transcription produces RNA, and translation converts messenger RNA information into protein. Bacterial regulation can increase or reduce gene expression according to circumstances. Because bacteria lack a membrane-bound nucleus, transcription and translation can be coupled.\n\nAt the diagnostic bench, a gene assay identifies a segment of nucleic acid through a validated detection system; it does not directly observe the protein's biological activity. A protein antigen assay detects a different target, and an enzyme test measures a biochemical effect. For instance, a genetic report indicating a resistance-associated sequence and a phenotypic report indicating enzyme activity may complement one another. An assay is limited to its validated targets and specimen types. Controls tell us whether the test system worked as intended; they do not prove that a patient's sample was representative.\n\nMy Socratic question: Why might a bacterial gene be detected while its expected enzyme activity is not demonstrated?\n\nThe answer is: Detection establishes the presence of a target sequence, not necessarily a functional intact gene expressed at detectable levels. Regulation, mutations, assay limitations or technical issues can alter the association. Review the control results and corroborating evidence instead of assigning a phenotype automatically.\n\nCrucial insight: Replication preserves DNA, transcription and translation express it, and diagnostic methods detect different levels of that information."
   },
   {
-   "q": "Which process creates a change in the nucleotide sequence of existing DNA?",
-   "body": "Mutations can change proteins, regulation or gene function. Some have no measurable effect; others alter traits. Selection changes relative abundance of preexisting or newly arisen variants; it does not intentionally direct mutations.\n\nMy Socratic question: Two related simulated isolates differ by one nucleotide in a target gene. What event is demonstrated?\n\nThe answer: Sequence mutation.\n\nCrucial insight: A nucleotide substitution alters genotype; its biological effect needs evidence."
+   "q": "Mutations: reading a change without guessing its effect.",
+   "body": "Consider a simplified coding sequence represented on a worksheet. Changing one base may leave the encoded amino acid unchanged (synonymous mutation), may replace an amino acid (missense), or may introduce a premature stop codon (nonsense). Insertions and deletions not in multiples of three in a coding region can shift the reading frame, altering downstream translation. Mutations may also occur outside coding regions and affect regulation.\n\nA mutation is not inherently harmful or useful to the bacterium. Its effect depends on its location, the resulting molecular change and the environment. Selection is distinct from mutation: an antimicrobial can favour the survival of pre-existing variants, while other mechanisms can also generate or acquire variation. A diagnostic sequencing report may identify a well-characterised variant, an unknown variant or no targeted change. Only appropriately validated evidence permits the laboratory to associate that finding with a defined resistance interpretation.\n\nMy Socratic question: If a coding change replaces one nucleotide but the protein sequence remains unchanged, has the bacterium still undergone a mutation?\n\nThe answer is: Yes. Its DNA sequence has changed, even though redundancy in the genetic code means the amino acid is preserved. The mutation is synonymous. It demonstrates that a genetic change and a change in protein or phenotype are not synonymous themselves.\n\nCrucial insight: Classify mutations by the actual sequence change and its predicted consequence. Do not equate any detected change with resistance."
   },
   {
-   "q": "Which horizontal transfer mechanism involves uptake of free DNA?",
-   "body": "Naturally competent bacteria can acquire extracellular DNA, with subsequent retention or recombination determining inheritance. This differs from direct cell-to-cell transfer and phage-mediated transfer. Use only approved nonpathogenic teaching datasets.\n\nMy Socratic question: A diagram depicts naked environmental DNA entering a recipient cell without donor contact. Identify the process.\n\nThe answer: Transformation.\n\nCrucial insight: Extracellular DNA uptake is the defining route of transfer."
+   "q": "Transformation: DNA from the surrounding environment.",
+   "body": "Bacteria may acquire new information without inheriting it from their immediate parent. Horizontal gene transfer refers to transfer between organisms outside ordinary cell division. Transformation is uptake of extracellular DNA by a competent cell. If this material becomes stably maintained or incorporated, descendants may acquire a new characteristic. Competence is a biological property and is not universal across all bacteria.\n\nIn a classroom evidence exercise, imagine an animation showing a cell releasing DNA after lysis and a neighbouring cell receiving the extracellular genetic information. There is no bacteriophage and no direct cellular connection. This is the distinguishing logic of transformation. In clinical reality, identifying a shared genetic marker does not prove how it arrived. A genomic similarity may be consistent with several transfer mechanisms or shared ancestry. Use approved nonpathogenic demonstrations, prepared data or simulations for studying the concept.\n\nMy Socratic question: A diagram shows naked DNA outside a bacterial cell, followed by uptake by another cell without a phage. What evidence makes transformation the appropriate name?\n\nThe answer is: The genetic material is extracellular and no viral carrier or direct donor-recipient contact is depicted. Those features distinguish transformation in the teaching diagram. A real isolate's detected gene alone would not establish that route of acquisition.\n\nCrucial insight: Transformation is uptake of free DNA. Identify the route from evidence, not merely from the presence of an acquired genetic sequence."
   },
   {
-   "q": "Which transfer route is mediated by bacteriophages?",
-   "body": "Bacteriophages infect bacteria. During some phage life cycles, bacterial DNA can be transferred to other cells. Generalized and specialized transduction differ in the DNA transferred; this does not mean every phage carries bacterial genes.\n\nMy Socratic question: A teaching diagram shows a phage transporting donor DNA into another bacterium. Identify it.\n\nThe answer: Transduction.\n\nCrucial insight: The bacteriophage is the vehicle of genetic transfer."
+   "q": "Transduction: a bacteriophage carries the message.",
+   "body": "A bacteriophage is a virus that infects bacteria. During infection, a phage may transfer genetic material between cells. Generalized transduction refers to transfer of bacterial DNA fragments through phage-associated processes; specialized transduction concerns particular neighbouring bacterial genes linked to the integration and excision of a temperate phage. The distinction is about the kind of material transferred, not the severity of infection.\n\nLysogeny describes a relationship in which phage genetic information persists in a bacterial host. In some bacteria, phage-associated genes alter clinically important phenotypes. This is why two related bacterial isolates need not have identical pathogenic characteristics. The practical examines diagrams or validated molecular findings; a phage-associated sequence does not itself tell us whether a toxin is expressed or whether a patient has a toxin-mediated illness. Clinical and public-health laboratory protocols determine appropriate confirmation.\n\nMy Socratic question: Why does phage involvement distinguish transduction from transformation even though both involve DNA moving between cells?\n\nThe answer is: In transduction the bacteriophage mediates the transfer; in transformation the recipient takes up extracellular DNA without that viral carrier. The destination may be another bacterial cell in both cases, but the vehicle is different.\n\nCrucial insight: Transduction uses a phage-associated vehicle, and phage-derived genetic findings must not be mistaken for proof of phenotype or disease."
   },
   {
-   "q": "Which transfer route generally requires donor-recipient contact?",
-   "body": "Conjugative elements can transfer genetic material via cell-associated machinery. A plasmid may carry transfer functions and accessory determinants. Recipient phenotype depends on acquisition, maintenance and expression of transferred DNA.\n\nMy Socratic question: A diagram shows DNA crossing directly between contacting bacterial cells. Which process is represented?\n\nThe answer: Conjugation.\n\nCrucial insight: Direct contact-dependent genetic transfer differs from environmental DNA uptake or phage transfer."
+   "q": "Conjugation and why plasmid information is important.",
+   "body": "Conjugation is a contact-dependent genetic transfer process. Conjugative elements may carry the functions that allow transfer between bacterial cells; other genetic elements may be mobilized by transfer machinery. Diagrams often represent a donor and recipient joined by a bridge. The concept differs from uptake of naked DNA and phage-mediated transfer. Plasmids, transposons and integrons are also distinct: a plasmid is a replicating DNA element, a transposon moves genetic material within or between DNA molecules, and an integron captures gene cassettes.\n\nIn the hospital a resistance determinant may occur in unrelated bacteria because mobile genetic elements can circulate, while clonal spread of the same strain may also explain repeated findings. A laboratory report showing an identical resistance gene in two patients is therefore not definitive proof of a transmission event. Epidemiological investigation combines dates, specimen types, locations and validated genomic relatedness. This lesson uses fictional data rather than performing gene transfer on clinical organisms.\n\nMy Socratic question: Why can identical resistance markers in two bacteria fail to establish that the two bacteria are the same strain?\n\nThe answer is: Mobile elements can carry the same determinant across unrelated bacterial backgrounds. A marker may also be common in the population. Whole-genome or other validated typing information and epidemiological context are needed to establish whether isolates are closely related.\n\nCrucial insight: Conjugation involves bacterial contact; mobile genetic elements can distribute traits across strains. A shared marker is not proof of clonal identity."
   },
   {
-   "q": "Which class of DNA elements can move within or between replicons?",
-   "body": "Transposons and related elements can move genetic sequences; integrons capture gene cassettes using site-specific recombination. They may be carried on plasmids or chromosomes. These mechanisms help explain the distribution of accessory genes.\n\nMy Socratic question: A sequence diagram shows a resistance determinant linked to a mobile DNA element in different genomic contexts. What is the implication?\n\nThe answer: Potential movement of accessory DNA.\n\nCrucial insight: Mobile elements can redistribute genes without requiring identical chromosomal lineages."
+   "q": "What a molecular report really says.",
+   "body": "The theory lesson introduces genetic engineering, recombinant DNA and pharmaceutical applications. In a clinical practical, the relevant transferable idea is specificity: an assay is designed to recognise a particular target, not to read every gene in every organism. A nucleic acid amplification test increases the detectable signal from a defined nucleic acid target; sequence analysis provides information about nucleotide order. A negative result means the target was not detected within the limitations of that test, not that every possible genetic determinant was absent.\n\nA positive control demonstrates expected detection, a negative control should remain negative, and an internal control can help identify inhibition or other failure in an individual specimen. A report with failed controls is not a clean positive or negative patient result. Contamination, inhibitors, specimen quality and the assay's target coverage all affect interpretation. In pharmacological biotechnology, recombinant products can be manufactured in appropriately regulated systems, which is a separate activity from diagnostic testing.\n\nMy Socratic question: Why should a sample with a negative target signal and a failed internal control not be called an uncomplicated negative?\n\nThe answer is: The internal control failure raises concern that inhibition or another technical problem prevented detection. A true absence of target cannot be confidently distinguished from test failure. The result may be invalid and should be resolved using the validated workflow.\n\nCrucial insight: Molecular detection answers a defined target question. Controls, specimen quality and target coverage govern whether a detected/not-detected result is meaningful."
   },
   {
-   "q": "Which test approach detects a selected nucleic-acid target rather than its expressed product?",
-   "body": "A validated amplification-based assay detects a chosen target sequence if controls are valid. A positive signal indicates detection of that target, not necessarily live cells or expressed resistance. False positives and negatives can arise from contamination, inhibition or sequence variation.\n\nMy Socratic question: A simulated assay has a failed internal amplification control. What is the interpretation?\n\nThe answer: Result is not valid until resolved.\n\nCrucial insight: Inhibition or assay failure could conceal the target; a negative result is not trustworthy."
+   "q": "Resistance is a phenotype, not a guess from the species.",
+   "body": "Antimicrobial resistance may arise from drug inactivation, altered targets, reduced entry, efflux or bypass mechanisms. The theory course explains these processes; the practical asks how they appear in a clinical report. Susceptibility testing classifies an organism's response to particular agents using a validated method, quality-control organisms and applicable breakpoints. A minimum inhibitory concentration (MIC) is the lowest concentration inhibiting visible growth under the specified test conditions. A zone diameter is a different observation; interpretation requires the relevant species, drug and method.\n\nA genotype result may help explain a phenotype, but one marker cannot exclude every alternative resistance mechanism. An unusual result must be checked rather than modified by intuition. A susceptibility category is not a prescription: patient factors, infection site, dosing/exposure and guidelines influence treatment decisions. Antimicrobial stewardship and infection prevention reduce the unnecessary selective and transmission pressures that contribute to resistance.\n\nMy Socratic question: A panel fails to detect a resistance gene, but a valid phenotypic result indicates resistance. What is the appropriate reasoning?\n\nThe answer is: The assay might not cover the relevant gene, mutation or non-targeted mechanism. Verify identity, controls and method, and resolve discordance under the laboratory protocol. Do not override a validated resistance finding merely because one tested marker was absent.\n\nCrucial insight: Genotype and phenotype provide complementary information. Interpret validated AST with appropriate breakpoints, and communicate discordance rather than assuming susceptibility."
   },
   {
-   "q": "Which laboratory measurement assesses response to an antimicrobial under validated test conditions?",
-   "body": "Phenotypic susceptibility tests measure growth inhibition or another validated response. Interpret against current method-specific breakpoints. Resistance mechanisms include target alteration, drug inactivation, reduced entry and efflux; do not infer treatment from a teaching example.\n\nMy Socratic question: A validated teaching report shows a resistance phenotype but no targeted gene detected. What is possible?\n\nThe answer: A different resistance mechanism or missed genetic target.\n\nCrucial insight: A limited molecular panel does not rule out all biological mechanisms."
+   "q": "The report, the patient and the transmission question.",
+   "body": "Laboratory investigation is a chain: establish the correct specimen and organism identity, obtain reliable phenotypic or molecular observations, check controls, interpret with approved standards, and communicate clinically relevant results. An infection-control investigation asks a different question: are organisms related and is there evidence of transmission? A shared susceptibility pattern is useful for screening a cluster, but unrelated isolates may share it. Genetic typing can increase discriminatory power, though genomic proximity still needs epidemiological context.\n\nKeep the names of the three transfer mechanisms separate in your mind. Transformation means extracellular DNA uptake, transduction phage-associated transfer, conjugation contact-dependent transfer. Vertical transmission occurs through division. Mutation changes sequence; selection favours some variants under a particular environment. The practical should make the student able to reason from an observation to a limited conclusion, and to state explicitly what the observation cannot establish.\n\nMy Socratic question: Three fictional isolates have the same susceptibility pattern. Why is this not enough to announce a confirmed outbreak?\n\nThe answer is: A pattern can occur independently in multiple strains. Confirm specimen details, dates and clinical links, verify susceptibility data and obtain higher-resolution typing where indicated. A laboratory pattern is a signal for investigation, not by itself a diagnosis of transmission.\n\nCrucial insight: An outbreak conclusion combines validated laboratory data with epidemiological evidence. Avoid confusing marker identity, organism identity and transmission."
   },
   {
-   "q": "Which principle distinguishes association from causal proof in bacterial genetics?",
-   "body": "Compare related isolates, assay controls, sequence context and phenotype before drawing a causal inference. Genetic similarity supports relatedness but is not proof of identical transmission histories. Practical reports should separate observed evidence from hypotheses.\n\nMy Socratic question: Two unrelated isolates share one resistance gene. Does that prove they are the same strain?\n\nThe answer: No; additional typing evidence is needed.\n\nCrucial insight: Mobile genes may occur in distinct lineages, so a single shared marker is insufficient."
+   "q": "Consolidation and your final test.",
+   "body": "Your cognitive map: chromosomes contain core hereditary information, plasmids can carry accessory traits, and gene expression produces the phenotype. Mutation changes sequence. Horizontal transfer can occur through free DNA (transformation), a phage (transduction), or contact-dependent conjugation. Clinical assays detect particular targets or expressed characteristics; controls and standards define meaningful results.\n\nMy Socratic question: If an isolate has a molecular target detected, a failed negative control and a resistant phenotype on a separate valid assay, what must happen first to the molecular result?\n\nThe answer is that the molecular run must be investigated according to its quality rules. A failed negative control can reflect contamination or another unwanted signal. Do not use that run to explain resistance.\n\nCrucial insight: Check analytical validity before joining genotypic and phenotypic findings into a story.\n\nNow your final test. A fictional laboratory dataset contains isolates A and B with the same species identification. A is susceptible in a validated AST report; B is resistant. A molecular report for B detects a known resistance-associated target, with valid controls. An animation shows free DNA entering a neighbouring competent cell.\nQuestion one: distinguish the two laboratory methods.\nQuestion two: name the process in the animation.\nQuestion three: can the clinical data prove that transformation was the actual route by which B acquired its marker?\n\nWork them through before reading on.\n\nMy answers. One: AST reports a tested growth-inhibition phenotype under defined conditions; molecular testing detects a defined genetic target. Two: transformation. Three: no; marker detection and the teaching animation do not demonstrate how acquisition happened in that particular isolate.\n\nIf those came cleanly, you can interpret bacterial genetics at the bench while distinguishing observation, mechanism and inference."
   }
  ],
  "theory": [
   {
-   "q": "A simulated isolate carries a resistance gene but tests phenotypically susceptible. What is the cautious interpretation? Explain the scientific or quality-control reasoning behind your answer.",
-   "a": "Genotype and phenotype may be discordant. Gene presence does not prove expression or functional resistance in the tested condition.\n\nBacterial genomes encode functions that may or may not be expressed in a particular environment. A genetic variant can be present without producing a detectable phenotype. Practical genetics examines the relationship between sequence, expression and observed test results."
+   "q": "Distinguish bacterial chromosomes, plasmids, genotype and phenotype using a clinical-laboratory example.",
+   "a": "Chromosomes encode core functions; plasmids can carry accessory traits and replicate independently. Genotype is the DNA composition and phenotype is the observed characteristic, e.g. detection of a resistance determinant versus an interpreted susceptibility result."
   },
   {
-   "q": "A nonessential circular DNA element is detected apart from the chromosome. Identify it. Explain the scientific or quality-control reasoning behind your answer.",
-   "a": "Plasmid. Independent replicons can carry accessory genes without constituting the main chromosome.\n\nMany bacteria contain extrachromosomal plasmids that may encode accessory functions, including resistance. Not every bacterium carries a plasmid; chromosomal genes also contribute to resistance and metabolism."
+   "q": "Explain semiconservative replication, transcription and translation, and distinguish nucleic acid from phenotypic assays.",
+   "a": "Each new DNA double helix retains a parental strand. Transcription makes RNA; translation produces protein. A nucleic acid assay detects a target sequence, whereas phenotypic tests examine expressed characteristics or activity."
   },
   {
-   "q": "Two related simulated isolates differ by one nucleotide in a target gene. What event is demonstrated? Explain the scientific or quality-control reasoning behind your answer.",
-   "a": "Sequence mutation. A nucleotide substitution alters genotype; its biological effect needs evidence.\n\nMutations can change proteins, regulation or gene function. Some have no measurable effect; others alter traits. Selection changes relative abundance of preexisting or newly arisen variants; it does not intentionally direct mutations."
+   "q": "Explain substitution, synonymous, missense, nonsense and frameshift mutations and why interpretation needs evidence.",
+   "a": "A substitution replaces a base and may be synonymous, missense or nonsense; a non-triplet coding insertion/deletion may shift the reading frame. Consequences depend on location/function, requiring validated interpretation."
   },
   {
-   "q": "A diagram depicts naked environmental DNA entering a recipient cell without donor contact. Identify the process. Explain the scientific or quality-control reasoning behind your answer.",
-   "a": "Transformation. Extracellular DNA uptake is the defining route of transfer.\n\nNaturally competent bacteria can acquire extracellular DNA, with subsequent retention or recombination determining inheritance. This differs from direct cell-to-cell transfer and phage-mediated transfer. Use only approved nonpathogenic teaching datasets."
+   "q": "Define natural transformation and differentiate it from ordinary inheritance.",
+   "a": "Transformation is uptake of extracellular DNA by competent cells, which may stably retain/incorporate it. It is horizontal rather than parent-to-daughter transmission."
   },
   {
-   "q": "A teaching diagram shows a phage transporting donor DNA into another bacterium. Identify it. Explain the scientific or quality-control reasoning behind your answer.",
-   "a": "Transduction. The bacteriophage is the vehicle of genetic transfer.\n\nBacteriophages infect bacteria. During some phage life cycles, bacterial DNA can be transferred to other cells. Generalized and specialized transduction differ in the DNA transferred; this does not mean every phage carries bacterial genes."
+   "q": "Distinguish generalized and specialized transduction and contrast both with transformation.",
+   "a": "Transduction is phage-mediated transfer. Generalized transfer may involve various bacterial DNA fragments; specialized transfer involves genes adjacent to a prophage integration site. Transformation involves extracellular free DNA."
   },
   {
-   "q": "A diagram shows DNA crossing directly between contacting bacterial cells. Which process is represented? Explain the scientific or quality-control reasoning behind your answer.",
-   "a": "Conjugation. Direct contact-dependent genetic transfer differs from environmental DNA uptake or phage transfer.\n\nConjugative elements can transfer genetic material via cell-associated machinery. A plasmid may carry transfer functions and accessory determinants. Recipient phenotype depends on acquisition, maintenance and expression of transferred DNA."
+   "q": "Define conjugation and distinguish plasmids, transposons and integrons.",
+   "a": "Conjugation is contact-dependent DNA transfer. Plasmids are independently replicating DNA elements; transposons move DNA; integrons capture gene cassettes. These mechanisms can contribute to dispersal of resistance determinants."
   },
   {
-   "q": "A sequence diagram shows a resistance determinant linked to a mobile DNA element in different genomic contexts. What is the implication? Explain the scientific or quality-control reasoning behind your answer.",
-   "a": "Potential movement of accessory DNA. Mobile elements can redistribute genes without requiring identical chromosomal lineages.\n\nTransposons and related elements can move genetic sequences; integrons capture gene cassettes using site-specific recombination. They may be carried on plasmids or chromosomes. These mechanisms help explain the distribution of accessory genes."
+   "q": "Explain the purpose of positive, negative and internal controls in molecular diagnosis.",
+   "a": "Positive control demonstrates expected assay detection; negative control checks unwanted signal; internal control assesses specimen-level assay functioning/inhibition. Failed controls require investigation and appropriate repeat or referral."
   },
   {
-   "q": "A simulated assay has a failed internal amplification control. What is the interpretation? Explain the scientific or quality-control reasoning behind your answer.",
-   "a": "Result is not valid until resolved. Inhibition or assay failure could conceal the target; a negative result is not trustworthy.\n\nA validated amplification-based assay detects a chosen target sequence if controls are valid. A positive signal indicates detection of that target, not necessarily live cells or expressed resistance. False positives and negatives can arise from contamination, inhibition or sequence variation."
+   "q": "Define MIC, explain four resistance mechanisms and describe how genotype/phenotype discordance is handled.",
+   "a": "MIC is the lowest concentration inhibiting visible growth in the validated test. Inactivation, target change, reduced entry/efflux and bypass can yield resistance. Review quality and target coverage, confirm per SOP and report validated findings."
   },
   {
-   "q": "A validated teaching report shows a resistance phenotype but no targeted gene detected. What is possible? Explain the scientific or quality-control reasoning behind your answer.",
-   "a": "A different resistance mechanism or missed genetic target. A limited molecular panel does not rule out all biological mechanisms.\n\nPhenotypic susceptibility tests measure growth inhibition or another validated response. Interpret against current method-specific breakpoints. Resistance mechanisms include target alteration, drug inactivation, reduced entry and efflux; do not infer treatment from a teaching example."
+   "q": "Describe how bacterial genetic information can support investigation of antimicrobial resistance and suspected transmission.",
+   "a": "Confirm organism and phenotype, use validated target or typing assays where appropriate, verify controls, interpret relatedness alongside clinical and epidemiological context, and communicate limitations."
   },
   {
-   "q": "Two unrelated isolates share one resistance gene. Does that prove they are the same strain? Explain the scientific or quality-control reasoning behind your answer.",
-   "a": "No; additional typing evidence is needed. Mobile genes may occur in distinct lineages, so a single shared marker is insufficient.\n\nCompare related isolates, assay controls, sequence context and phenotype before drawing a causal inference. Genetic similarity supports relatedness but is not proof of identical transmission histories. Practical reports should separate observed evidence from hypotheses."
+   "q": "Interpret a validated positive resistance marker and phenotypic resistance, and explain why dissemination route cannot be inferred from those results alone.",
+   "a": "They support a corresponding genetic and phenotypic association within assay limits, but the marker might have arisen or spread by several routes. Transfer mechanism and clonal spread need additional evidence."
   }
  ],
- "videos": [],
+ "videos": [
+  {
+   "channel": "YouTube search",
+   "title": "Bacterial genetics chromosome plasmid and mutation",
+   "note": "Connect genetic information to bacterial phenotypes.",
+   "url": "https://www.youtube.com/results?search_query=Bacterial+genetics+chromosome+plasmid+and+mutation"
+  },
+  {
+   "channel": "YouTube search",
+   "title": "Transformation transduction and conjugation animation",
+   "note": "Identify the three transfer mechanisms.",
+   "url": "https://www.youtube.com/results?search_query=Transformation+transduction+and+conjugation+animation"
+  },
+  {
+   "channel": "YouTube search",
+   "title": "Antimicrobial resistance genotype phenotype and diagnostic controls",
+   "note": "Interpret laboratory evidence and its limitations.",
+   "url": "https://www.youtube.com/results?search_query=Antimicrobial+resistance+genotype+phenotype+and+diagnostic+controls"
+  }
+ ],
  "mcqs": [
   {
-   "q": "Which term refers to inherited nucleotide information rather than observable traits?",
+   "q": "Which term describes an observed response to an antibiotic?",
    "o": [
-    "Antimicrobial susceptibility testing",
-    "Conjugation",
-    "Corroboration of genetic and phenotypic evidence",
-    "Genotype"
+    "Codon",
+    "Phenotype",
+    "Genotype",
+    "Chromosome"
    ],
-   "a": 3,
-   "w": "Bacterial genomes encode functions that may or may not be expressed in a particular environment. A genetic variant can be present without producing a detectable phenotype. Practical genetics examines the relationship between sequence, expression and observed test results."
+   "a": 1,
+   "w": "The observed response is phenotypic."
   },
   {
-   "q": "A simulated isolate carries a resistance gene but tests phenotypically susceptible. What is the cautious interpretation?",
-   "o": [
-    "Genotype and phenotype may be discordant",
-    "Transformation",
-    "Result is not valid until resolved",
-    "No; additional typing evidence is needed"
-   ],
-   "a": 0,
-   "w": "Gene presence does not prove expression or functional resistance in the tested condition."
-  },
-  {
-   "q": "Consider this practical scenario: A simulated isolate carries a resistance gene but tests phenotypically susceptible. What is the cautious interpretation? The proposed interpretation is “Genotype and phenotype may be discordant”. Which explanation best supports it?",
-   "o": [
-    "Gene presence does not prove expression or functional resistance in the tested condition.",
-    "A limited molecular panel does not rule out all biological mechanisms.",
-    "Extracellular DNA uptake is the defining route of transfer.",
-    "Inhibition or assay failure could conceal the target; a negative result is not trustworthy."
-   ],
-   "a": 0,
-   "w": "Gene presence does not prove expression or functional resistance in the tested condition. Bacterial genomes encode functions that may or may not be expressed in a particular environment. A genetic variant can be present without producing a detectable phenotype. Practical genetics examines the relationship between sequence, expression and observed test results."
-  },
-  {
-   "q": "Which DNA element can replicate independently from a bacterial chromosome?",
+   "q": "Which bacterial structure may carry accessory resistance genes?",
    "o": [
     "Plasmid",
-    "Transformation",
-    "Transduction",
-    "Mutation"
+    "Ribosome alone",
+    "Capsule polysaccharide alone",
+    "Peptidoglycan alone"
    ],
    "a": 0,
-   "w": "Many bacteria contain extrachromosomal plasmids that may encode accessory functions, including resistance. Not every bacterium carries a plasmid; chromosomal genes also contribute to resistance and metabolism."
+   "w": "Plasmids can carry accessory genes."
   },
   {
-   "q": "A nonessential circular DNA element is detected apart from the chromosome. Identify it.",
+   "q": "A sequence alteration that does not change an encoded amino acid is:",
    "o": [
-    "Plasmid",
-    "Sequence mutation",
-    "Transformation",
+    "Synonymous",
+    "Frameshift necessarily",
+    "Nonsense",
     "Transduction"
    ],
    "a": 0,
-   "w": "Independent replicons can carry accessory genes without constituting the main chromosome."
+   "w": "Synonymous changes preserve amino acid identity."
   },
   {
-   "q": "Consider this practical scenario: A nonessential circular DNA element is detected apart from the chromosome. Identify it. The proposed interpretation is “Plasmid”. Which explanation best supports it?",
+   "q": "A coding substitution introducing a stop codon is:",
    "o": [
-    "Extracellular DNA uptake is the defining route of transfer.",
-    "Mobile elements can redistribute genes without requiring identical chromosomal lineages.",
-    "Independent replicons can carry accessory genes without constituting the main chromosome.",
-    "Gene presence does not prove expression or functional resistance in the tested condition."
+    "Conjugative",
+    "Synonymous",
+    "A phenotypic assay",
+    "Nonsense"
+   ],
+   "a": 3,
+   "w": "A premature stop is a nonsense mutation."
+  },
+  {
+   "q": "A one-base deletion in a coding region can cause:",
+   "o": [
+    "Guaranteed silent mutation",
+    "Frameshift",
+    "No sequence change",
+    "Transformation exclusively"
+   ],
+   "a": 1,
+   "w": "A non-triplet indel may shift the frame."
+  },
+  {
+   "q": "A new double-stranded DNA molecule during semiconservative replication contains:",
+   "o": [
+    "RNA alone",
+    "Two old strands only",
+    "Two unrelated proteins",
+    "One old and one new strand"
+   ],
+   "a": 3,
+   "w": "Each parental strand templates a new one."
+  },
+  {
+   "q": "Transcription produces:",
+   "o": [
+    "Lipid A",
+    "DNA from protein",
+    "RNA",
+    "Peptidoglycan directly"
    ],
    "a": 2,
-   "w": "Independent replicons can carry accessory genes without constituting the main chromosome. Many bacteria contain extrachromosomal plasmids that may encode accessory functions, including resistance. Not every bacterium carries a plasmid; chromosomal genes also contribute to resistance and metabolism."
+   "w": "RNA is produced from a DNA template."
   },
   {
-   "q": "Which process creates a change in the nucleotide sequence of existing DNA?",
+   "q": "Extracellular free DNA uptake is called:",
    "o": [
-    "Mutation",
-    "Conjugation",
-    "Transformation",
-    "Transduction"
-   ],
-   "a": 0,
-   "w": "Mutations can change proteins, regulation or gene function. Some have no measurable effect; others alter traits. Selection changes relative abundance of preexisting or newly arisen variants; it does not intentionally direct mutations."
-  },
-  {
-   "q": "Two related simulated isolates differ by one nucleotide in a target gene. What event is demonstrated?",
-   "o": [
-    "Transformation",
-    "Transduction",
-    "Conjugation",
-    "Sequence mutation"
-   ],
-   "a": 3,
-   "w": "A nucleotide substitution alters genotype; its biological effect needs evidence."
-  },
-  {
-   "q": "Consider this practical scenario: Two related simulated isolates differ by one nucleotide in a target gene. What event is demonstrated? The proposed interpretation is “Sequence mutation”. Which explanation best supports it?",
-   "o": [
-    "A nucleotide substitution alters genotype; its biological effect needs evidence.",
-    "Mobile genes may occur in distinct lineages, so a single shared marker is insufficient.",
-    "A limited molecular panel does not rule out all biological mechanisms.",
-    "Inhibition or assay failure could conceal the target; a negative result is not trustworthy."
-   ],
-   "a": 0,
-   "w": "A nucleotide substitution alters genotype; its biological effect needs evidence. Mutations can change proteins, regulation or gene function. Some have no measurable effect; others alter traits. Selection changes relative abundance of preexisting or newly arisen variants; it does not intentionally direct mutations."
-  },
-  {
-   "q": "Which horizontal transfer mechanism involves uptake of free DNA?",
-   "o": [
-    "Mutation",
-    "Transformation",
-    "Conjugation",
-    "Transduction"
-   ],
-   "a": 1,
-   "w": "Naturally competent bacteria can acquire extracellular DNA, with subsequent retention or recombination determining inheritance. This differs from direct cell-to-cell transfer and phage-mediated transfer. Use only approved nonpathogenic teaching datasets."
-  },
-  {
-   "q": "A diagram depicts naked environmental DNA entering a recipient cell without donor contact. Identify the process.",
-   "o": [
-    "Conjugation",
-    "Transduction",
-    "Sequence mutation",
-    "Transformation"
-   ],
-   "a": 3,
-   "w": "Extracellular DNA uptake is the defining route of transfer."
-  },
-  {
-   "q": "Consider this practical scenario: A diagram depicts naked environmental DNA entering a recipient cell without donor contact. Identify the process. The proposed interpretation is “Transformation”. Which explanation best supports it?",
-   "o": [
-    "Inhibition or assay failure could conceal the target; a negative result is not trustworthy.",
-    "Extracellular DNA uptake is the defining route of transfer.",
-    "The bacteriophage is the vehicle of genetic transfer.",
-    "Direct contact-dependent genetic transfer differs from environmental DNA uptake or phage transfer."
-   ],
-   "a": 1,
-   "w": "Extracellular DNA uptake is the defining route of transfer. Naturally competent bacteria can acquire extracellular DNA, with subsequent retention or recombination determining inheritance. This differs from direct cell-to-cell transfer and phage-mediated transfer. Use only approved nonpathogenic teaching datasets."
-  },
-  {
-   "q": "Which transfer route is mediated by bacteriophages?",
-   "o": [
-    "Mutation",
+    "Binary fission",
     "Transduction",
     "Transformation",
     "Conjugation"
    ],
-   "a": 1,
-   "w": "Bacteriophages infect bacteria. During some phage life cycles, bacterial DNA can be transferred to other cells. Generalized and specialized transduction differ in the DNA transferred; this does not mean every phage carries bacterial genes."
-  },
-  {
-   "q": "A teaching diagram shows a phage transporting donor DNA into another bacterium. Identify it.",
-   "o": [
-    "Transformation",
-    "Transduction",
-    "Conjugation",
-    "Sequence mutation"
-   ],
-   "a": 1,
-   "w": "The bacteriophage is the vehicle of genetic transfer."
-  },
-  {
-   "q": "Consider this practical scenario: A teaching diagram shows a phage transporting donor DNA into another bacterium. Identify it. The proposed interpretation is “Transduction”. Which explanation best supports it?",
-   "o": [
-    "Direct contact-dependent genetic transfer differs from environmental DNA uptake or phage transfer.",
-    "Inhibition or assay failure could conceal the target; a negative result is not trustworthy.",
-    "The bacteriophage is the vehicle of genetic transfer.",
-    "Extracellular DNA uptake is the defining route of transfer."
-   ],
    "a": 2,
-   "w": "The bacteriophage is the vehicle of genetic transfer. Bacteriophages infect bacteria. During some phage life cycles, bacterial DNA can be transferred to other cells. Generalized and specialized transduction differ in the DNA transferred; this does not mean every phage carries bacterial genes."
+   "w": "No phage/contact route is defined."
   },
   {
-   "q": "Which transfer route generally requires donor-recipient contact?",
-   "o": [
-    "Mutation",
-    "Transformation",
-    "Conjugation",
-    "Transduction"
-   ],
-   "a": 2,
-   "w": "Conjugative elements can transfer genetic material via cell-associated machinery. A plasmid may carry transfer functions and accessory determinants. Recipient phenotype depends on acquisition, maintenance and expression of transferred DNA."
-  },
-  {
-   "q": "A diagram shows DNA crossing directly between contacting bacterial cells. Which process is represented?",
-   "o": [
-    "Conjugation",
-    "Sequence mutation",
-    "Transduction",
-    "Transformation"
-   ],
-   "a": 0,
-   "w": "Direct contact-dependent genetic transfer differs from environmental DNA uptake or phage transfer."
-  },
-  {
-   "q": "Consider this practical scenario: A diagram shows DNA crossing directly between contacting bacterial cells. Which process is represented? The proposed interpretation is “Conjugation”. Which explanation best supports it?",
-   "o": [
-    "Extracellular DNA uptake is the defining route of transfer.",
-    "Direct contact-dependent genetic transfer differs from environmental DNA uptake or phage transfer.",
-    "The bacteriophage is the vehicle of genetic transfer.",
-    "Gene presence does not prove expression or functional resistance in the tested condition."
-   ],
-   "a": 1,
-   "w": "Direct contact-dependent genetic transfer differs from environmental DNA uptake or phage transfer. Conjugative elements can transfer genetic material via cell-associated machinery. A plasmid may carry transfer functions and accessory determinants. Recipient phenotype depends on acquisition, maintenance and expression of transferred DNA."
-  },
-  {
-   "q": "Which class of DNA elements can move within or between replicons?",
-   "o": [
-    "Corroboration of genetic and phenotypic evidence",
-    "Antimicrobial susceptibility testing",
-    "Mobile genetic elements such as transposons",
-    "Targeted nucleic-acid testing"
-   ],
-   "a": 2,
-   "w": "Transposons and related elements can move genetic sequences; integrons capture gene cassettes using site-specific recombination. They may be carried on plasmids or chromosomes. These mechanisms help explain the distribution of accessory genes."
-  },
-  {
-   "q": "A sequence diagram shows a resistance determinant linked to a mobile DNA element in different genomic contexts. What is the implication?",
-   "o": [
-    "No; additional typing evidence is needed",
-    "A different resistance mechanism or missed genetic target",
-    "Result is not valid until resolved",
-    "Potential movement of accessory DNA"
-   ],
-   "a": 3,
-   "w": "Mobile elements can redistribute genes without requiring identical chromosomal lineages."
-  },
-  {
-   "q": "Consider this practical scenario: A sequence diagram shows a resistance determinant linked to a mobile DNA element in different genomic contexts. What is the implication? The proposed interpretation is “Potential movement of accessory DNA”. Which explanation best supports it?",
-   "o": [
-    "A limited molecular panel does not rule out all biological mechanisms.",
-    "Independent replicons can carry accessory genes without constituting the main chromosome.",
-    "Mobile elements can redistribute genes without requiring identical chromosomal lineages.",
-    "Mobile genes may occur in distinct lineages, so a single shared marker is insufficient."
-   ],
-   "a": 2,
-   "w": "Mobile elements can redistribute genes without requiring identical chromosomal lineages. Transposons and related elements can move genetic sequences; integrons capture gene cassettes using site-specific recombination. They may be carried on plasmids or chromosomes. These mechanisms help explain the distribution of accessory genes."
-  },
-  {
-   "q": "Which test approach detects a selected nucleic-acid target rather than its expressed product?",
+   "q": "Phage-mediated genetic transfer is:",
    "o": [
     "Transduction",
-    "Targeted nucleic-acid testing",
     "Transformation",
-    "Antimicrobial susceptibility testing"
-   ],
-   "a": 1,
-   "w": "A validated amplification-based assay detects a chosen target sequence if controls are valid. A positive signal indicates detection of that target, not necessarily live cells or expressed resistance. False positives and negatives can arise from contamination, inhibition or sequence variation."
-  },
-  {
-   "q": "A simulated assay has a failed internal amplification control. What is the interpretation?",
-   "o": [
-    "Result is not valid until resolved",
-    "Sequence mutation",
-    "Potential movement of accessory DNA",
-    "No; additional typing evidence is needed"
+    "Translation",
+    "Sporulation"
    ],
    "a": 0,
-   "w": "Inhibition or assay failure could conceal the target; a negative result is not trustworthy."
+   "w": "A bacteriophage carries genetic material."
   },
   {
-   "q": "Consider this practical scenario: A simulated assay has a failed internal amplification control. What is the interpretation? The proposed interpretation is “Result is not valid until resolved”. Which explanation best supports it?",
+   "q": "Specialized transduction is associated with:",
    "o": [
-    "Gene presence does not prove expression or functional resistance in the tested condition.",
-    "Mobile genes may occur in distinct lineages, so a single shared marker is insufficient.",
-    "Inhibition or assay failure could conceal the target; a negative result is not trustworthy.",
-    "The bacteriophage is the vehicle of genetic transfer."
+    "Genes adjacent to a prophage site",
+    "Peptidoglycan turnover",
+    "All DNA necessarily equally",
+    "No viral involvement"
+   ],
+   "a": 0,
+   "w": "Adjacent gene transfer characterizes the model."
+  },
+  {
+   "q": "Direct contact-associated DNA transfer is:",
+   "o": [
+    "Transformation",
+    "Conjugation",
+    "Transduction",
+    "Transcription"
+   ],
+   "a": 1,
+   "w": "Conjugation is contact-dependent."
+  },
+  {
+   "q": "Integrons are notable for:",
+   "o": [
+    "Destroying all plasmids",
+    "Producing ATP exclusively",
+    "Making flagellar filaments",
+    "Capturing gene cassettes"
+   ],
+   "a": 3,
+   "w": "Integrons capture and express gene cassettes."
+  },
+  {
+   "q": "A shared common resistance marker in two isolates proves:",
+   "o": [
+    "They came from the same patient",
+    "Neither clonal identity nor direct transmission by itself",
+    "They are identical strains",
+    "They have identical susceptibility to every drug"
+   ],
+   "a": 1,
+   "w": "Additional genomic and epidemiological data are needed."
+  },
+  {
+   "q": "A detected DNA target necessarily establishes:",
+   "o": [
+    "An exact treatment plan",
+    "Viability of all cells",
+    "Presence of the targeted sequence within assay limits",
+    "Expression of every encoded protein"
    ],
    "a": 2,
-   "w": "Inhibition or assay failure could conceal the target; a negative result is not trustworthy. A validated amplification-based assay detects a chosen target sequence if controls are valid. A positive signal indicates detection of that target, not necessarily live cells or expressed resistance. False positives and negatives can arise from contamination, inhibition or sequence variation."
+   "w": "Detection is target-specific."
   },
   {
-   "q": "Which laboratory measurement assesses response to an antimicrobial under validated test conditions?",
+   "q": "A positive control failing means:",
    "o": [
-    "Antimicrobial susceptibility testing",
-    "Corroboration of genetic and phenotypic evidence",
-    "Targeted nucleic-acid testing",
-    "Mobile genetic elements such as transposons"
+    "Investigate the run's analytical validity",
+    "All specimens are negative",
+    "Report automatically",
+    "All specimens are positive"
    ],
    "a": 0,
-   "w": "Phenotypic susceptibility tests measure growth inhibition or another validated response. Interpret against current method-specific breakpoints. Resistance mechanisms include target alteration, drug inactivation, reduced entry and efflux; do not infer treatment from a teaching example."
+   "w": "Failure means expected assay performance was not demonstrated."
   },
   {
-   "q": "A validated teaching report shows a resistance phenotype but no targeted gene detected. What is possible?",
+   "q": "An unexpected signal in a negative control suggests:",
    "o": [
-    "Result is not valid until resolved",
-    "Transformation",
-    "No; additional typing evidence is needed",
-    "A different resistance mechanism or missed genetic target"
+    "Greater specimen volume",
+    "Possible contamination or unwanted signal",
+    "Proof every patient is infected",
+    "Correct control behaviour"
+   ],
+   "a": 1,
+   "w": "Negative controls should not give target signal."
+  },
+  {
+   "q": "A target-negative test with failed internal control is best regarded as:",
+   "o": [
+    "Definitely negative",
+    "Definitely a novel species",
+    "Potentially invalid pending resolution",
+    "Definitely susceptible"
+   ],
+   "a": 2,
+   "w": "Inhibition/failure may prevent detection."
+  },
+  {
+   "q": "Which measurement denotes the lowest concentration inhibiting visible growth in a standard test?",
+   "o": [
+    "Molecular weight",
+    "Gram stain colour",
+    "Incubation temperature",
+    "MIC"
    ],
    "a": 3,
-   "w": "A limited molecular panel does not rule out all biological mechanisms."
+   "w": "MIC measures growth inhibition."
   },
   {
-   "q": "Consider this practical scenario: A validated teaching report shows a resistance phenotype but no targeted gene detected. What is possible? The proposed interpretation is “A different resistance mechanism or missed genetic target”. Which explanation best supports it?",
+   "q": "An antibiotic-inactivating enzyme is an example of:",
    "o": [
-    "A nucleotide substitution alters genotype; its biological effect needs evidence.",
-    "A limited molecular panel does not rule out all biological mechanisms.",
-    "Gene presence does not prove expression or functional resistance in the tested condition.",
-    "Inhibition or assay failure could conceal the target; a negative result is not trustworthy."
+    "A viral genome necessarily",
+    "A cell count",
+    "A resistance mechanism",
+    "A Gram-stain counterstain"
+   ],
+   "a": 2,
+   "w": "Inactivation can prevent drug action."
+  },
+  {
+   "q": "Efflux-mediated resistance involves:",
+   "o": [
+    "A higher patient heart rate",
+    "Reduced intracellular drug accumulation",
+    "Increased human antibody concentration",
+    "Absence of bacterial DNA"
    ],
    "a": 1,
-   "w": "A limited molecular panel does not rule out all biological mechanisms. Phenotypic susceptibility tests measure growth inhibition or another validated response. Interpret against current method-specific breakpoints. Resistance mechanisms include target alteration, drug inactivation, reduced entry and efflux; do not infer treatment from a teaching example."
+   "w": "Efflux pumps can export compounds."
   },
   {
-   "q": "Which principle distinguishes association from causal proof in bacterial genetics?",
+   "q": "A negative targeted resistance assay excludes:",
    "o": [
-    "Mobile genetic elements such as transposons",
-    "Corroboration of genetic and phenotypic evidence",
-    "Genotype",
-    "Targeted nucleic-acid testing"
+    "All mobile DNA",
+    "Only the covered targets within test limitations",
+    "Every chromosomal mutation",
+    "All possible resistance mechanisms"
    ],
    "a": 1,
-   "w": "Compare related isolates, assay controls, sequence context and phenotype before drawing a causal inference. Genetic similarity supports relatedness but is not proof of identical transmission histories. Practical reports should separate observed evidence from hypotheses."
+   "w": "No targeted assay is exhaustive."
   },
   {
-   "q": "Two unrelated isolates share one resistance gene. Does that prove they are the same strain?",
+   "q": "A genotype/phenotype disagreement should trigger:",
    "o": [
-    "Result is not valid until resolved",
-    "No; additional typing evidence is needed",
-    "A different resistance mechanism or missed genetic target",
-    "Potential movement of accessory DNA"
+    "Quality review and validated resolution",
+    "Automatic susceptibility",
+    "Invention of a new breakpoint",
+    "Deletion of the unwelcome value"
    ],
-   "a": 1,
-   "w": "Mobile genes may occur in distinct lineages, so a single shared marker is insufficient."
+   "a": 0,
+   "w": "Check identity, controls and assay scope."
   },
   {
-   "q": "Consider this practical scenario: Two unrelated isolates share one resistance gene. Does that prove they are the same strain? The proposed interpretation is “No; additional typing evidence is needed”. Which explanation best supports it?",
+   "q": "Selection by an antimicrobial favours:",
    "o": [
-    "Independent replicons can carry accessory genes without constituting the main chromosome.",
-    "Mobile elements can redistribute genes without requiring identical chromosomal lineages.",
-    "Inhibition or assay failure could conceal the target; a negative result is not trustworthy.",
-    "Mobile genes may occur in distinct lineages, so a single shared marker is insufficient."
+    "Guaranteed mutation in one gene",
+    "Identical survival of every cell",
+    "Elimination of all variation",
+    "Variants able to survive under the pressure"
    ],
    "a": 3,
-   "w": "Mobile genes may occur in distinct lineages, so a single shared marker is insufficient. Compare related isolates, assay controls, sequence context and phenotype before drawing a causal inference. Genetic similarity supports relatedness but is not proof of identical transmission histories. Practical reports should separate observed evidence from hypotheses."
+   "w": "Selection changes variant representation."
+  },
+  {
+   "q": "Which is vertical transmission of genes?",
+   "o": [
+    "Conjugation",
+    "Inheritance by daughter cells",
+    "Phage transfer between cells",
+    "Uptake of free DNA"
+   ],
+   "a": 1,
+   "w": "Division transmits inherited DNA."
+  },
+  {
+   "q": "A gene cassette and plasmid are:",
+   "o": [
+    "Both staining reagents",
+    "Both human antibodies",
+    "Distinct genetic concepts",
+    "Always identical entities"
+   ],
+   "a": 2,
+   "w": "Cassettes can be captured by integrons whereas plasmids replicate independently."
+  },
+  {
+   "q": "The presence of a toxin-associated gene does not necessarily establish:",
+   "o": [
+    "Toxin expression or clinical illness",
+    "Target detection",
+    "A reason to investigate when appropriate",
+    "A molecular observation"
+   ],
+   "a": 0,
+   "w": "Expression and disease require separate interpretation."
+  },
+  {
+   "q": "Which report is most appropriate?",
+   "o": [
+    "Validated result with defined target and limitations",
+    "A sequence without identity or controls",
+    "Gene result alone as a drug prescription",
+    "All bacteria resistant to all antibiotics"
+   ],
+   "a": 0,
+   "w": "Communicate the tested finding accurately."
+  },
+  {
+   "q": "Which additional evidence supports suspected transmission?",
+   "o": [
+    "Species name alone",
+    "Colour of the specimen container",
+    "Validated isolate typing and epidemiological context",
+    "Patient ABO type alone"
+   ],
+   "a": 2,
+   "w": "Relatedness and clinical links are needed."
+  },
+  {
+   "q": "Which method measures a protein product rather than nucleotide sequence?",
+   "o": [
+    "Sequence analysis",
+    "DNA genotyping",
+    "Targeted NAAT",
+    "A validated antigen assay"
+   ],
+   "a": 3,
+   "w": "Antigen assays detect protein targets where applicable."
+  },
+  {
+   "q": "Which is an appropriate student practical for gene-transfer concepts?",
+   "o": [
+    "Ignoring controls",
+    "Assuming a shared gene proves transmission",
+    "Genetic modification of an infectious isolate outside SOP",
+    "Interpretation of approved simulation data"
+   ],
+   "a": 3,
+   "w": "Use safe educational materials and supervised validated methods."
   }
  ]
 };
@@ -47086,422 +47105,441 @@ const T_L200_MICP_4 = {
  "courseId": "micp",
  "topicIndex": 4,
  "title": "Gram Positive Cocci — Practical Approach",
- "minutes": 35,
+ "minutes": 18,
  "note": [
   {
-   "q": "Which initial microscopic category describes purple spherical bacteria in a valid Gram stain?",
-   "body": "Gram-positive cell walls retain the crystal violet-iodine complex under appropriate staining conditions. Cocci may occur in clusters, pairs or chains. Morphology guides the next tests but does not identify a species alone.\n\nMy Socratic question: A valid image shows purple cocci in irregular clusters. Which initial category is suggested?\n\nThe answer: Gram-positive cocci, staphylococcal-like arrangement.\n\nCrucial insight: Cluster morphology is compatible with staphylococci but requires further testing."
+   "q": "Purple cocci: the first clue on the slide.",
+   "body": "A stained image from a wound specimen shows purple spherical cells, some arranged like bunches of grapes. A different image from a throat specimen shows purple cells in chains. Both belong to the broad Gram-positive coccal category. Gram-positive cells retain the crystal violet–iodine complex after differentiation because of their cell-envelope properties, particularly their thick peptidoglycan. The arrangement reflects how cells divide and remain attached. Staphylococci often form clusters, streptococci chains or pairs, and enterococci commonly pairs and short chains.\n\nMorphology helps choose a diagnostic direction, but it is not a final identification. Smear thickness, stain quality, age and sample composition can distort the appearance. Look also for inflammatory cells and epithelial contamination where relevant. An organism in a specimen may be a coloniser, contaminant or pathogen depending on site and clinical information. For this practical use prepared teaching images and validated result sets; real specimens must be handled by trained personnel under the institutional SOP.\n\nMy Socratic question: Why would two purple cocci in a pair not automatically be identified as Streptococcus pneumoniae?\n\nThe answer is: Several streptococci and enterococci can appear in pairs; staphylococci may also appear in small groups. The colour and arrangement establish a preliminary category, not a species. Biochemical, antigen-based or other validated identification results are required.\n\nCrucial insight: Colour, shape and arrangement narrow the possibilities but do not establish species or clinical significance."
   },
   {
-   "q": "Which biochemical activity breaks down hydrogen peroxide into water and oxygen?",
-   "body": "Catalase distinguishes many staphylococci (usually positive) from streptococci and enterococci (usually negative). Method performance and source material can cause misleading observations; use validated controls and existing teaching results.\n\nMy Socratic question: An approved result shows Gram-positive cocci with catalase positivity. Which branch is suggested?\n\nThe answer: Staphylococcus-like branch.\n\nCrucial insight: Catalase activity is characteristic of most staphylococci, not a species-level identification."
+   "q": "Catalase: the first biochemical separation.",
+   "body": "A validated worksheet shows two Gram-positive coccal isolates. The first has catalase activity and the second does not. Catalase decomposes hydrogen peroxide into water and oxygen. Oxygen evolution is the basis of the characteristic positive observation. Staphylococci are generally catalase-positive, while streptococci and enterococci are generally catalase-negative. This is a useful separation because similar morphology alone can cause uncertainty.\n\nThe test must be interpreted with a valid organism and method. Blood-derived material can introduce catalase activity and lead to a misleading positive reading; an inactive reagent or poor-quality observation can obscure a true result. Some bacteria outside these groups also have catalase, so the reaction does not establish a species. In a practical result sheet, record the actual observation, whether controls were acceptable and what the observation supports. Avoid directly comparing results from mixed colonies or an undefined specimen.\n\nMy Socratic question: A colony was described as chain-forming but the worksheet reports catalase-positive with possible blood carryover. Should it be immediately labelled Staphylococcus?\n\nThe answer is: No. The catalase observation may be affected by extraneous enzyme activity, and the arrangement is not definitive. Review specimen and test validity, then use confirmatory identification under the laboratory protocol.\n\nCrucial insight: Catalase separates common coccal groups through peroxide breakdown, but a valid result and compatible morphology are prerequisites."
   },
   {
-   "q": "Which activity is commonly associated with Staphylococcus aureus identification?",
-   "body": "Coagulase and validated clumping-factor/protein detection assays are useful in distinguishing S. aureus from many coagulase-negative staphylococci. Different test formats measure different reactions; atypical results need confirmation.\n\nMy Socratic question: A known teaching report says catalase positive and validated coagulase positive. Which species is strongly suggested?\n\nThe answer: Staphylococcus aureus.\n\nCrucial insight: The combination is characteristic of S. aureus, subject to confirmatory identification."
+   "q": "Coagulase, S. aureus and other staphylococci.",
+   "body": "Once a valid catalase-positive coccal profile is recognised, the next question is whether it is Staphylococcus aureus or another staphylococcus. S. aureus commonly expresses coagulase and clumping factor. Coagulase contributes to fibrin formation through interaction with prothrombin; bound clumping factor produces a related aggregation reaction. Validated tube coagulase and slide/latex methods test different aspects of this phenotype and require their specified interpretation.\n\nTypical S. aureus isolates may show pigmentation, haemolysis and mannitol utilization; none of these features alone is definitive. Coagulase-negative staphylococci (CoNS) include S. epidermidis, associated with device-related infection, and S. saprophyticus, associated with urinary tract infection. Historical teaching uses novobiocin susceptibility to help distinguish S. saprophyticus from common susceptible CoNS; definitive species testing uses accepted methods. S. lugdunensis and other exceptions remind us that coagulase or clumping reactions require contextual interpretation.\n\nMy Socratic question: Why can an isolate with a yellow colony and a mannitol reaction not automatically be called S. aureus?\n\nThe answer is: Pigmentation and metabolism can overlap among organisms, and appearance changes with conditions. A compatible microscopy and catalase profile plus validated species identification or confirmatory reactions provides stronger evidence. One characteristic does not prove a species.\n\nCrucial insight: S. aureus identification integrates morphology, catalase, relevant coagulase/latex findings and validated species identification. CoNS can be clinically significant."
   },
   {
-   "q": "Which category includes species that typically lack the coagulase reaction of S. aureus?",
-   "body": "Coagulase-negative staphylococci are diverse and may be normal skin flora or clinically significant in particular contexts. A single coagulase-negative result does not distinguish all species or prove contamination.\n\nMy Socratic question: A report identifies coagulase-negative staphylococci from a simulated sample. What is the limitation?\n\nThe answer: Clinical significance and species need further context.\n\nCrucial insight: Multiple species share this phenotype; result significance depends on specimen and other evidence."
+   "q": "Virulence explains the type of specimen and findings.",
+   "body": "S. aureus causes diverse syndromes because its structures, enzymes and toxins have distinct effects. Surface adhesins assist colonisation, protein A interacts with immunoglobulin, and coagulase-associated functions contribute to immune evasion. Cytotoxins and enzymes may damage tissues. Enterotoxins can cause food-associated illness, exfoliative toxins affect skin, and toxic shock syndrome toxin acts as a superantigen. A culture identifying S. aureus does not by itself demonstrate any particular toxin or syndrome.\n\nConnect this to the actual report. A deep tissue or abscess specimen from a compatible infection is interpreted differently from a nasal colonisation screen. A bloodstream isolate is a serious clinical finding and requires prompt communication according to the facility's policy. A device-associated CoNS isolate can be relevant even though related organisms live on skin. Clinical correlation, specimen source and repeat evidence are essential. Do not use organism detection as proof of the mechanism causing symptoms.\n\nMy Socratic question: Why can finding S. aureus in a nasal screen and in a blood culture have very different significance?\n\nThe answer is: The nose is a common colonisation site, while blood is normally sterile and bloodstream detection can represent invasive disease. The same organism name has different meaning according to source, patient context and quality of collection.\n\nCrucial insight: Virulence factors explain possibilities; specimen site, symptoms and validated results determine what can be reported."
   },
   {
-   "q": "Which observation distinguishes partial, complete and absent erythrocyte alteration on a blood agar image?",
-   "body": "Alpha haemolysis appears greenish, beta shows clearer zones and gamma indicates no haemolysis. These patterns support differentiation of streptococci but are not independently definitive. Interpret only approved images or reported observations.\n\nMy Socratic question: A teaching photograph shows a clear zone around colonies. Which pattern is indicated?\n\nThe answer: Beta haemolysis.\n\nCrucial insight: Complete red-cell lysis produces a clearer region around colonies."
+   "q": "MRSA: a species name plus a resistance classification.",
+   "body": "MRSA means methicillin-resistant S. aureus. Resistance commonly involves mecA or mecC-associated production of an altered penicillin-binding protein with reduced affinity for many beta-lactams. An ordinary species identification does not show whether an isolate is MRSA. Validated phenotypic susceptibility tests using applicable oxacillin or cefoxitin criteria and/or molecular or PBP2a detection establish the classification.\n\nCefoxitin is used in many accepted phenotypic methods because it can provide a clear indication of mec-mediated resistance. The clinical laboratory uses current organism-specific breakpoints and quality controls, not a memorised universal zone diameter. A marker may not be included in a limited assay; an unexpected genotype–phenotype result must be resolved. MRSA is not resistant to every antimicrobial, and treatment decisions depend on the entire validated susceptibility profile, clinical site and clinician guidance.\n\nMy Socratic question: A valid laboratory record identifies S. aureus and detects an accepted mec-mediated resistance result. Can you infer that it is resistant to every drug on the panel?\n\nThe answer is: No. The classification concerns methicillin/oxacillin resistance and related beta-lactam interpretation under applicable standards. Other drug categories require their own valid results; some agents have specific exceptions.\n\nCrucial insight: Species identity and resistance classification are separate evidence. MRSA does not mean pan-resistance."
   },
   {
-   "q": "Which paired features help differentiate typical pneumococci from viridans streptococci?",
-   "body": "Streptococcus pneumoniae is usually alpha haemolytic and often optochin susceptible and bile soluble; viridans streptococci typically differ. Confirmatory assays are needed for atypical results.\n\nMy Socratic question: An approved alpha-haemolytic result is bile soluble. Which organism is suggested?\n\nThe answer: Streptococcus pneumoniae.\n\nCrucial insight: Bile solubility supports pneumococcal identification in the correct context."
+   "q": "Haemolysis and Lancefield grouping: different observations.",
+   "body": "Streptococci are commonly catalase-negative cocci in chains or pairs. A haemolysis pattern on a prepared blood agar image describes the effect on erythrocytes: alpha shows partial haemolysis with greenish discoloration, beta shows a clear complete haemolysis zone, and gamma denotes no visible haemolysis. The haemolysis pattern is not the same as the Lancefield classification, which detects group-specific cell-wall carbohydrate antigens in relevant streptococci.\n\nGroup A S. pyogenes and group B S. agalactiae are commonly beta-haemolytic. Pneumococcus and many viridans streptococci are alpha-haemolytic, but pneumococcus is not assigned the usual Lancefield grouping. Enterococci may display variable haemolysis. Not all members of a species necessarily show a textbook pattern, and medium or interpretation can affect it. Identify the pattern and combine it with specific antigen, biochemical or validated identification results.\n\nMy Socratic question: A teaching image is beta-haemolytic. Does that establish the presence of group A streptococcus?\n\nThe answer is: No. Beta-haemolysis describes complete clearing around colonies. More than one organism can show it, including group B streptococci. A validated group-antigen or species-identification result is needed to distinguish them.\n\nCrucial insight: Haemolysis concerns erythrocyte effects; Lancefield grouping concerns antigen identity. Neither alone identifies every streptococcus."
   },
   {
-   "q": "Which organism is classically associated with group A antigen and beta haemolysis?",
-   "body": "Streptococcus pyogenes often shows beta haemolysis and group A carbohydrate antigen. A validated antigen or molecular result supports identification; haemolysis by itself cannot establish group A status.\n\nMy Socratic question: A simulated beta-haemolytic coccal isolate has a validated group A antigen result. Identify the likely organism.\n\nThe answer: Streptococcus pyogenes.\n\nCrucial insight: Group A antigen with compatible morphology strongly supports this identification."
+   "q": "Distinguishing group A, group B and enterococci.",
+   "body": "A throat report with a compatible group A antigen finding raises the possibility of S. pyogenes; interpretation depends on the testing method and clinical syndrome. S. pyogenes can cause pharyngitis, skin infection and invasive disease, and its immune-mediated complications include acute rheumatic fever and post-streptococcal glomerulonephritis. Evidence of prior exposure, such as some antibody titres, answers a different question from detecting the organism in the current specimen.\n\nS. agalactiae (group B) is relevant in neonatal infection and pregnancy screening under clinical programmes. Classic teaching associates group B with a positive CAMP reaction and group A with PYR positivity. Enterococci typically show PYR and bile-esculin positivity; some resistance patterns, including vancomycin resistance, matter clinically. These screening characteristics overlap or vary; validated antigen/species assays and AST where indicated establish final interpretation.\n\nMy Socratic question: Why does an elevated antibody to a streptococcal product not necessarily prove that viable S. pyogenes is presently in a throat specimen?\n\nThe answer is: Antibody reflects the host's immune response to prior or recent exposure and can persist after infection. Direct antigen, molecular or organism detection answers a different question. Interpret the antibody according to timing and clinical purpose.\n\nCrucial insight: Group-specific antigen, PYR/CAMP and other validated findings aid differentiation; serology reflects host exposure rather than direct organism recovery."
   },
   {
-   "q": "Which genus commonly shows catalase negativity with bile-esculin positivity and tolerance of high salt in conventional identification?",
-   "body": "Enterococci and other catalase-negative cocci overlap in appearance. Bile-esculin reactions, validated salt tolerance results and definitive identification may distinguish enterococci from other organisms. Never rely on one test alone.\n\nMy Socratic question: A teaching panel reports bile-esculin positive and salt tolerant catalase-negative cocci. Which group is suggested?\n\nThe answer: Enterococcus species.\n\nCrucial insight: The combination is compatible with enterococci and requires validated confirmation."
+   "q": "Pneumococcus versus viridans streptococci.",
+   "body": "A prepared smear shows lancet-shaped, purple diplococci, and the associated record describes alpha haemolysis. This supports consideration of pneumococcus, S. pneumoniae. The capsule is a major virulence factor and helps explain invasive infections including pneumonia and meningitis. Conventional identification differentiates pneumococcus from viridans streptococci using the typical optochin-susceptible and bile-soluble pneumococcal profile. Viridans streptococci usually differ in those reactions, but exceptions require confirmatory testing.\n\nViridans streptococci are diverse and often occur in the oral cavity; some are associated with endocarditis and other infections. A respiratory sample may contain mixed oropharyngeal flora, so significance cannot be determined purely from detection. In normally sterile fluid, compatible microscopy can be an urgent preliminary finding. Rapid validated antigen or molecular methods may assist the clinical team, but negative results do not necessarily exclude disease.\n\nMy Socratic question: Why is alpha haemolysis not enough to identify pneumococcus even if bacterial cells are paired?\n\nThe answer is: Many viridans streptococci are alpha-haemolytic and can appear in pairs. Differentiating findings such as validated bile solubility, optochin interpretation or modern species identification strengthen the conclusion.\n\nCrucial insight: Pneumococcus and viridans streptococci overlap in haemolysis. Confirm using independent identification evidence and the specimen context."
   },
   {
-   "q": "Which report distinguishes methicillin resistance phenotype from species identification?",
-   "body": "Resistance testing evaluates antimicrobial response separately from organism identity. Marker tests and susceptibility patterns can disagree or need confirmation under current standards; no treatment should be selected from an isolated teaching assay.\n\nMy Socratic question: An identified S. aureus example has a validated methicillin-resistance marker. What additional statement is justified?\n\nThe answer: Resistance marker detected; interpret under laboratory policy.\n\nCrucial insight: Species and resistance are distinct evidence streams and require appropriate reporting."
+   "q": "Reporting infection, contamination and urgent results.",
+   "body": "A microbiology practical ends when the laboratory communicates a trustworthy finding. Begin with specimen identity and acceptability, then record the preliminary Gram category, relevant discriminatory reactions and confirmed identification. Validated susceptibility findings accompany appropriate clinically significant organisms. Blood cultures require special care: CoNS may represent skin contamination but can cause true bacteraemia, particularly with intravascular devices. Repeated concordant results and clinical context aid interpretation; do not dismiss an organism purely because it is a commensal.\n\nInfection prevention includes hand hygiene, safe sample handling, environmental measures and appropriate communication of important resistant organisms to clinical or infection-control teams. A report should distinguish a preliminary finding from a confirmed result, avoid an unsupported drug recommendation and flag urgent observations as required. Prepared teaching samples and virtual result sets allow students to practise this reasoning without exposing them to infectious material.\n\nMy Socratic question: A report shows CoNS in an individual blood culture from a person with an implanted device. Why would the statement “contaminant automatically” be unsafe?\n\nThe answer is: CoNS can colonise skin and contaminate collection, but they can also cause device-associated bloodstream infection. Assess the collection, other specimens and clinical factors; communicate appropriately rather than assigning significance solely from organism name.\n\nCrucial insight: Report what the evidence supports, consider specimen and patient context, and communicate high-consequence results promptly."
   },
   {
-   "q": "Which diagnostic approach combines morphology, biochemical reactions, controls and confirmatory evidence?",
-   "body": "A coherent identification uses multiple compatible observations, checks for mixed specimens and validates test controls. An unexpected pattern triggers review rather than choosing a familiar species. Specimen relevance is a separate question.\n\nMy Socratic question: A worksheet reports S. aureus solely from purple cocci in clusters. What is missing?\n\nThe answer: Confirmatory identification evidence.\n\nCrucial insight: Microscopic arrangement narrows a differential but cannot establish species alone."
+   "q": "Consolidation and your final test.",
+   "body": "The core map is morphology → catalase category → relevant confirmatory tests → resistance assessment when indicated → context-aware reporting. Clusters with catalase positivity suggest staphylococci; chains/pairs with catalase negativity suggest streptococci or enterococci. Coagulase-associated tests help distinguish S. aureus; haemolysis, groups and other markers help differentiate streptococci. Optochin/bile-solubility clues support pneumococcus in the appropriate setting.\n\nMy Socratic question: A confirmed S. aureus and a confirmed S. epidermidis have different clinical relevance, but which finding would still need to be obtained separately to guide antimicrobial interpretation?\n\nThe answer is a valid susceptibility profile when indicated. Species identity is not a complete susceptibility result.\n\nCrucial insight: The practical is a chain of independent evidence, not a one-test guessing exercise.\n\nNow your final test. A result sheet contains sample A with purple clusters, catalase positivity and validated coagulase positivity; sample B with beta haemolysis, catalase negativity and group A antigen; sample C with alpha haemolysis, lancet diplococci and a typical bile-soluble profile.\nQuestion one: what are the likely organisms?\nQuestion two: what result distinguishes MRSA from susceptible S. aureus?\nQuestion three: why does sample B's haemolysis not alone identify its group?\n\nWork them through before reading on.\n\nMy answers. One: A supports S. aureus, B supports S. pyogenes, C supports S. pneumoniae, subject to validated confirmation. Two: organism-specific validated resistance classification from appropriate phenotypic or mec/PBP2a evidence. Three: beta haemolysis occurs in other groups as well.\n\nIf those came cleanly, you can reason through the most important Gram-positive coccal patterns without confusing a screening result with definitive identification."
   }
  ],
  "theory": [
   {
-   "q": "A valid image shows purple cocci in irregular clusters. Which initial category is suggested? Explain the scientific or quality-control reasoning behind your answer.",
-   "a": "Gram-positive cocci, staphylococcal-like arrangement. Cluster morphology is compatible with staphylococci but requires further testing.\n\nGram-positive cell walls retain the crystal violet-iodine complex under appropriate staining conditions. Cocci may occur in clusters, pairs or chains. Morphology guides the next tests but does not identify a species alone."
+   "q": "Describe Gram-positive coccal microscopy and explain its limitations.",
+   "a": "Gram-positive spherical cells typically appear purple. Clusters suggest staphylococci, chains/pairs suggest streptococci or enterococci; staining quality and overlapping appearances limit species identification. Integrate specimen and confirmation."
   },
   {
-   "q": "An approved result shows Gram-positive cocci with catalase positivity. Which branch is suggested? Explain the scientific or quality-control reasoning behind your answer.",
-   "a": "Staphylococcus-like branch. Catalase activity is characteristic of most staphylococci, not a species-level identification.\n\nCatalase distinguishes many staphylococci (usually positive) from streptococci and enterococci (usually negative). Method performance and source material can cause misleading observations; use validated controls and existing teaching results."
+   "q": "Explain the principle and interpretation of catalase for Gram-positive cocci.",
+   "a": "Catalase converts peroxide to water and oxygen. Staphylococci generally positive; streptococci and enterococci generally negative. Blood carryover and reagent problems can obscure interpretation."
   },
   {
-   "q": "A known teaching report says catalase positive and validated coagulase positive. Which species is strongly suggested? Explain the scientific or quality-control reasoning behind your answer.",
-   "a": "Staphylococcus aureus. The combination is characteristic of S. aureus, subject to confirmatory identification.\n\nCoagulase and validated clumping-factor/protein detection assays are useful in distinguishing S. aureus from many coagulase-negative staphylococci. Different test formats measure different reactions; atypical results need confirmation."
+   "q": "Distinguish common S. aureus and CoNS laboratory characteristics and clinical relevance.",
+   "a": "S. aureus is typically catalase-positive and coagulase-positive; CoNS are usually coagulase-negative. S. epidermidis may involve devices, S. saprophyticus urinary infection. Colony appearance and screening reactions require confirmation."
   },
   {
-   "q": "A report identifies coagulase-negative staphylococci from a simulated sample. What is the limitation? Explain the scientific or quality-control reasoning behind your answer.",
-   "a": "Clinical significance and species need further context. Multiple species share this phenotype; result significance depends on specimen and other evidence.\n\nCoagulase-negative staphylococci are diverse and may be normal skin flora or clinically significant in particular contexts. A single coagulase-negative result does not distinguish all species or prove contamination."
+   "q": "Explain how S. aureus virulence and specimen source influence clinical-laboratory interpretation.",
+   "a": "Adhesins, protein A, enzymes and toxins support colonisation, immune evasion and tissue effects. Nasal detection may be carriage; a blood isolate can signal invasive disease. Specific toxin-mediated disease requires appropriate clinical evidence."
   },
   {
-   "q": "A teaching photograph shows a clear zone around colonies. Which pattern is indicated? Explain the scientific or quality-control reasoning behind your answer.",
-   "a": "Beta haemolysis. Complete red-cell lysis produces a clearer region around colonies.\n\nAlpha haemolysis appears greenish, beta shows clearer zones and gamma indicates no haemolysis. These patterns support differentiation of streptococci but are not independently definitive. Interpret only approved images or reported observations."
+   "q": "Explain MRSA, the role of mecA/PBP2a and how it is recognised in laboratory records.",
+   "a": "Methicillin-resistant S. aureus commonly carries mec-associated low-affinity PBP2a. Validated cefoxitin/oxacillin phenotypes or relevant molecular/protein assays support classification. Apply current breakpoints and investigate discordance."
   },
   {
-   "q": "An approved alpha-haemolytic result is bile soluble. Which organism is suggested? Explain the scientific or quality-control reasoning behind your answer.",
-   "a": "Streptococcus pneumoniae. Bile solubility supports pneumococcal identification in the correct context.\n\nStreptococcus pneumoniae is usually alpha haemolytic and often optochin susceptible and bile soluble; viridans streptococci typically differ. Confirmatory assays are needed for atypical results."
+   "q": "Define alpha, beta and gamma haemolysis and distinguish them from Lancefield grouping.",
+   "a": "Alpha partial/green discoloration, beta complete clearing, gamma no visible haemolysis. Lancefield detects group-specific carbohydrate antigens; haemolysis is a different phenotype with overlapping species."
   },
   {
-   "q": "A simulated beta-haemolytic coccal isolate has a validated group A antigen result. Identify the likely organism. Explain the scientific or quality-control reasoning behind your answer.",
-   "a": "Streptococcus pyogenes. Group A antigen with compatible morphology strongly supports this identification.\n\nStreptococcus pyogenes often shows beta haemolysis and group A carbohydrate antigen. A validated antigen or molecular result supports identification; haemolysis by itself cannot establish group A status."
+   "q": "Compare group A, group B and enterococcal identification clues and clinical relevance.",
+   "a": "Group A is often beta-haemolytic and PYR-positive; group B often beta-haemolytic/CAMP-positive. Enterococci often PYR and bile-esculin positive. Confirm with validated identification. GAS pharyngitis/skin/invasive disease; GBS neonatal disease; enterococci device, urinary or bloodstream infection."
   },
   {
-   "q": "A teaching panel reports bile-esculin positive and salt tolerant catalase-negative cocci. Which group is suggested? Explain the scientific or quality-control reasoning behind your answer.",
-   "a": "Enterococcus species. The combination is compatible with enterococci and requires validated confirmation.\n\nEnterococci and other catalase-negative cocci overlap in appearance. Bile-esculin reactions, validated salt tolerance results and definitive identification may distinguish enterococci from other organisms. Never rely on one test alone."
+   "q": "State the classic pneumococcal profile and explain how it differs from viridans streptococci.",
+   "a": "S. pneumoniae often lancet-shaped Gram-positive diplococci, alpha-haemolytic, usually optochin susceptible and bile soluble. Viridans commonly alpha-haemolytic but typically differ in those tests. Validate exceptions."
   },
   {
-   "q": "An identified S. aureus example has a validated methicillin-resistance marker. What additional statement is justified? Explain the scientific or quality-control reasoning behind your answer.",
-   "a": "Resistance marker detected; interpret under laboratory policy. Species and resistance are distinct evidence streams and require appropriate reporting.\n\nResistance testing evaluates antimicrobial response separately from organism identity. Marker tests and susceptibility patterns can disagree or need confirmation under current standards; no treatment should be selected from an isolated teaching assay."
+   "q": "Outline a safe diagnostic reporting pathway for Gram-positive cocci.",
+   "a": "Verify specimen and identity, interpret Gram morphology and validated differential results, confirm species and AST as indicated, distinguish preliminary from final, consider clinical context and use urgent communication pathways."
   },
   {
-   "q": "A worksheet reports S. aureus solely from purple cocci in clusters. What is missing? Explain the scientific or quality-control reasoning behind your answer.",
-   "a": "Confirmatory identification evidence. Microscopic arrangement narrows a differential but cannot establish species alone.\n\nA coherent identification uses multiple compatible observations, checks for mixed specimens and validates test controls. An unexpected pattern triggers review rather than choosing a familiar species. Specimen relevance is a separate question."
+   "q": "Interpret a prepared profile of Gram-positive clusters, catalase positive, coagulase positive and validated methicillin resistance.",
+   "a": "It supports S. aureus with methicillin resistance (MRSA) after appropriate confirmation. Report validated susceptibility findings and clinical context; MRSA does not imply resistance to every drug."
   }
  ],
- "videos": [],
+ "videos": [
+  {
+   "channel": "YouTube search",
+   "title": "Gram positive cocci identification catalase coagulase and haemolysis",
+   "note": "Interpret prepared diagnostic results.",
+   "url": "https://www.youtube.com/results?search_query=Gram+positive+cocci+identification+catalase+coagulase+and+haemolysis"
+  },
+  {
+   "channel": "YouTube search",
+   "title": "Streptococcus groups pneumococcus enterococcus laboratory identification",
+   "note": "Compare key screening and confirmatory clues.",
+   "url": "https://www.youtube.com/results?search_query=Streptococcus+groups+pneumococcus+enterococcus+laboratory+identification"
+  },
+  {
+   "channel": "YouTube search",
+   "title": "MRSA laboratory diagnosis mecA PBP2a and susceptibility",
+   "note": "Understand resistance classification.",
+   "url": "https://www.youtube.com/results?search_query=MRSA+laboratory+diagnosis+mecA+PBP2a+and+susceptibility"
+  }
+ ],
  "mcqs": [
   {
-   "q": "Which initial microscopic category describes purple spherical bacteria in a valid Gram stain?",
+   "q": "Purple cocci commonly arranged in clusters suggest:",
    "o": [
-    "Streptococcus pyogenes",
-    "Gram-positive coccal morphology",
-    "Coagulase-negative staphylococci",
-    "Coagulase activity"
+    "Enterobacterales",
+    "Clostridial spores",
+    "Staphylococci",
+    "Mycobacteria"
    ],
-   "a": 1,
-   "w": "Gram-positive cell walls retain the crystal violet-iodine complex under appropriate staining conditions. Cocci may occur in clusters, pairs or chains. Morphology guides the next tests but does not identify a species alone."
+   "a": 2,
+   "w": "Arrangement narrows the preliminary category."
   },
   {
-   "q": "A valid image shows purple cocci in irregular clusters. Which initial category is suggested?",
+   "q": "Catalase produces oxygen from:",
    "o": [
-    "Staphylococcus-like branch",
-    "Gram-positive cocci, staphylococcal-like arrangement",
-    "Streptococcus pneumoniae",
-    "Staphylococcus aureus"
-   ],
-   "a": 1,
-   "w": "Cluster morphology is compatible with staphylococci but requires further testing."
-  },
-  {
-   "q": "Consider this practical scenario: A valid image shows purple cocci in irregular clusters. Which initial category is suggested? The proposed interpretation is “Gram-positive cocci, staphylococcal-like arrangement”. Which explanation best supports it?",
-   "o": [
-    "Catalase activity is characteristic of most staphylococci, not a species-level identification.",
-    "Cluster morphology is compatible with staphylococci but requires further testing.",
-    "The combination is compatible with enterococci and requires validated confirmation.",
-    "Group A antigen with compatible morphology strongly supports this identification."
-   ],
-   "a": 1,
-   "w": "Cluster morphology is compatible with staphylococci but requires further testing. Gram-positive cell walls retain the crystal violet-iodine complex under appropriate staining conditions. Cocci may occur in clusters, pairs or chains. Morphology guides the next tests but does not identify a species alone."
-  },
-  {
-   "q": "Which biochemical activity breaks down hydrogen peroxide into water and oxygen?",
-   "o": [
-    "Haemolysis patterns",
-    "Catalase",
-    "Coagulase activity",
-    "Coagulase-negative staphylococci"
-   ],
-   "a": 1,
-   "w": "Catalase distinguishes many staphylococci (usually positive) from streptococci and enterococci (usually negative). Method performance and source material can cause misleading observations; use validated controls and existing teaching results."
-  },
-  {
-   "q": "An approved result shows Gram-positive cocci with catalase positivity. Which branch is suggested?",
-   "o": [
-    "Staphylococcus-like branch",
-    "Gram-positive cocci, staphylococcal-like arrangement",
-    "Staphylococcus aureus",
-    "Streptococcus pyogenes"
+    "Hydrogen peroxide",
+    "Bile salts",
+    "Lactose",
+    "Urea"
    ],
    "a": 0,
-   "w": "Catalase activity is characteristic of most staphylococci, not a species-level identification."
+   "w": "Catalase decomposes peroxide."
   },
   {
-   "q": "Consider this practical scenario: An approved result shows Gram-positive cocci with catalase positivity. Which branch is suggested? The proposed interpretation is “Staphylococcus-like branch”. Which explanation best supports it?",
+   "q": "An apparent positive catalase result may be confounded by:",
    "o": [
-    "Cluster morphology is compatible with staphylococci but requires further testing.",
-    "Catalase activity is characteristic of most staphylococci, not a species-level identification.",
-    "The combination is characteristic of S. aureus, subject to confirmatory identification.",
-    "Microscopic arrangement narrows a differential but cannot establish species alone."
+    "Correct organism identity",
+    "Clear specimen labelling",
+    "Valid negative control",
+    "Blood carryover"
+   ],
+   "a": 3,
+   "w": "Blood-associated catalase can mislead."
+  },
+  {
+   "q": "A confirmed catalase-positive coagulase-positive coccus commonly is:",
+   "o": [
+    "S. pneumoniae",
+    "S. aureus",
+    "E. faecalis",
+    "S. pyogenes"
    ],
    "a": 1,
-   "w": "Catalase activity is characteristic of most staphylococci, not a species-level identification. Catalase distinguishes many staphylococci (usually positive) from streptococci and enterococci (usually negative). Method performance and source material can cause misleading observations; use validated controls and existing teaching results."
+   "w": "This typical pattern supports S. aureus."
   },
   {
-   "q": "Which activity is commonly associated with Staphylococcus aureus identification?",
+   "q": "Coagulase is related to:",
    "o": [
-    "Coagulase-negative staphylococci",
-    "Gram-positive coccal morphology",
-    "Coagulase activity",
-    "Catalase"
-   ],
-   "a": 2,
-   "w": "Coagulase and validated clumping-factor/protein detection assays are useful in distinguishing S. aureus from many coagulase-negative staphylococci. Different test formats measure different reactions; atypical results need confirmation."
-  },
-  {
-   "q": "A known teaching report says catalase positive and validated coagulase positive. Which species is strongly suggested?",
-   "o": [
-    "Staphylococcus aureus",
-    "Streptococcus pneumoniae",
-    "Streptococcus pyogenes",
-    "Staphylococcus-like branch"
-   ],
-   "a": 0,
-   "w": "The combination is characteristic of S. aureus, subject to confirmatory identification."
-  },
-  {
-   "q": "Consider this practical scenario: A known teaching report says catalase positive and validated coagulase positive. Which species is strongly suggested? The proposed interpretation is “Staphylococcus aureus”. Which explanation best supports it?",
-   "o": [
-    "The combination is compatible with enterococci and requires validated confirmation.",
-    "Catalase activity is characteristic of most staphylococci, not a species-level identification.",
-    "Bile solubility supports pneumococcal identification in the correct context.",
-    "The combination is characteristic of S. aureus, subject to confirmatory identification."
-   ],
-   "a": 3,
-   "w": "The combination is characteristic of S. aureus, subject to confirmatory identification. Coagulase and validated clumping-factor/protein detection assays are useful in distinguishing S. aureus from many coagulase-negative staphylococci. Different test formats measure different reactions; atypical results need confirmation."
-  },
-  {
-   "q": "Which category includes species that typically lack the coagulase reaction of S. aureus?",
-   "o": [
-    "Coagulase-negative staphylococci",
-    "Gram-positive coccal morphology",
-    "Coagulase activity",
-    "Enterococci"
-   ],
-   "a": 0,
-   "w": "Coagulase-negative staphylococci are diverse and may be normal skin flora or clinically significant in particular contexts. A single coagulase-negative result does not distinguish all species or prove contamination."
-  },
-  {
-   "q": "A report identifies coagulase-negative staphylococci from a simulated sample. What is the limitation?",
-   "o": [
-    "Resistance marker detected; interpret under laboratory policy",
-    "Clinical significance and species need further context",
-    "Enterococcus species",
-    "Confirmatory identification evidence"
+    "Acid-fastness",
+    "Fibrin formation",
+    "Glucose fermentation exclusively",
+    "Urease-mediated ammonia"
    ],
    "a": 1,
-   "w": "Multiple species share this phenotype; result significance depends on specimen and other evidence."
+   "w": "Coagulase contributes to fibrin clotting."
   },
   {
-   "q": "Consider this practical scenario: A report identifies coagulase-negative staphylococci from a simulated sample. What is the limitation? The proposed interpretation is “Clinical significance and species need further context”. Which explanation best supports it?",
+   "q": "A yellow colony alone is:",
    "o": [
-    "Group A antigen with compatible morphology strongly supports this identification.",
-    "Species and resistance are distinct evidence streams and require appropriate reporting.",
-    "Multiple species share this phenotype; result significance depends on specimen and other evidence.",
-    "The combination is compatible with enterococci and requires validated confirmation."
-   ],
-   "a": 2,
-   "w": "Multiple species share this phenotype; result significance depends on specimen and other evidence. Coagulase-negative staphylococci are diverse and may be normal skin flora or clinically significant in particular contexts. A single coagulase-negative result does not distinguish all species or prove contamination."
-  },
-  {
-   "q": "Which observation distinguishes partial, complete and absent erythrocyte alteration on a blood agar image?",
-   "o": [
-    "Gram-positive coccal morphology",
-    "Synthesis of results",
-    "Streptococcus pyogenes",
-    "Haemolysis patterns"
-   ],
-   "a": 3,
-   "w": "Alpha haemolysis appears greenish, beta shows clearer zones and gamma indicates no haemolysis. These patterns support differentiation of streptococci but are not independently definitive. Interpret only approved images or reported observations."
-  },
-  {
-   "q": "A teaching photograph shows a clear zone around colonies. Which pattern is indicated?",
-   "o": [
-    "Streptococcus pneumoniae",
-    "Enterococcus species",
-    "Staphylococcus aureus",
-    "Beta haemolysis"
-   ],
-   "a": 3,
-   "w": "Complete red-cell lysis produces a clearer region around colonies."
-  },
-  {
-   "q": "Consider this practical scenario: A teaching photograph shows a clear zone around colonies. Which pattern is indicated? The proposed interpretation is “Beta haemolysis”. Which explanation best supports it?",
-   "o": [
-    "Microscopic arrangement narrows a differential but cannot establish species alone.",
-    "Group A antigen with compatible morphology strongly supports this identification.",
-    "Catalase activity is characteristic of most staphylococci, not a species-level identification.",
-    "Complete red-cell lysis produces a clearer region around colonies."
-   ],
-   "a": 3,
-   "w": "Complete red-cell lysis produces a clearer region around colonies. Alpha haemolysis appears greenish, beta shows clearer zones and gamma indicates no haemolysis. These patterns support differentiation of streptococci but are not independently definitive. Interpret only approved images or reported observations."
-  },
-  {
-   "q": "Which paired features help differentiate typical pneumococci from viridans streptococci?",
-   "o": [
-    "Optochin susceptibility and bile solubility",
-    "Coagulase-negative staphylococci",
-    "Coagulase activity",
-    "Methicillin susceptibility testing"
+    "Insufficient for species identification",
+    "Proof of group A",
+    "Definitive MRSA",
+    "Proof of pneumococcus"
    ],
    "a": 0,
-   "w": "Streptococcus pneumoniae is usually alpha haemolytic and often optochin susceptible and bile soluble; viridans streptococci typically differ. Confirmatory assays are needed for atypical results."
+   "w": "Appearance is not fully specific."
   },
   {
-   "q": "An approved alpha-haemolytic result is bile soluble. Which organism is suggested?",
+   "q": "Which CoNS is classically associated with urinary infections?",
    "o": [
-    "Streptococcus pneumoniae",
-    "Streptococcus pyogenes",
-    "Enterococcus species",
-    "Staphylococcus aureus"
+    "S. pneumoniae",
+    "S. saprophyticus",
+    "S. agalactiae",
+    "S. pyogenes"
+   ],
+   "a": 1,
+   "w": "S. saprophyticus can cause UTIs."
+  },
+  {
+   "q": "Which is associated with device-related infection?",
+   "o": [
+    "M. tuberculosis exclusively",
+    "S. epidermidis",
+    "Always only S. pyogenes",
+    "N. gonorrhoeae exclusively"
+   ],
+   "a": 1,
+   "w": "CoNS can form device-associated infection."
+  },
+  {
+   "q": "S. aureus protein A interacts with:",
+   "o": [
+    "Immunoglobulin",
+    "H antigen",
+    "Urea",
+    "Hydrogen peroxide exclusively"
    ],
    "a": 0,
-   "w": "Bile solubility supports pneumococcal identification in the correct context."
+   "w": "Protein A interacts with Ig."
   },
   {
-   "q": "Consider this practical scenario: An approved alpha-haemolytic result is bile soluble. Which organism is suggested? The proposed interpretation is “Streptococcus pneumoniae”. Which explanation best supports it?",
+   "q": "Enterotoxin-associated S. aureus illness particularly involves:",
    "o": [
-    "Group A antigen with compatible morphology strongly supports this identification.",
-    "The combination is characteristic of S. aureus, subject to confirmatory identification.",
-    "Bile solubility supports pneumococcal identification in the correct context.",
-    "Catalase activity is characteristic of most staphylococci, not a species-level identification."
+    "Direct proof of MRSA",
+    "Tuberculosis",
+    "Foodborne toxin-mediated illness",
+    "All skin colonisation"
    ],
    "a": 2,
-   "w": "Bile solubility supports pneumococcal identification in the correct context. Streptococcus pneumoniae is usually alpha haemolytic and often optochin susceptible and bile soluble; viridans streptococci typically differ. Confirmatory assays are needed for atypical results."
+   "w": "Enterotoxins can cause food-associated illness."
   },
   {
-   "q": "Which organism is classically associated with group A antigen and beta haemolysis?",
+   "q": "MRSA commonly involves:",
    "o": [
-    "Gram-positive coccal morphology",
-    "Haemolysis patterns",
-    "Streptococcus pyogenes",
-    "Enterococci"
+    "Loss of bacterial DNA",
+    "A different Gram stain colour",
+    "Altered penicillin-binding protein",
+    "Lancefield antigen only"
    ],
    "a": 2,
-   "w": "Streptococcus pyogenes often shows beta haemolysis and group A carbohydrate antigen. A validated antigen or molecular result supports identification; haemolysis by itself cannot establish group A status."
+   "w": "mec-associated PBP2a lowers beta-lactam affinity."
   },
   {
-   "q": "A simulated beta-haemolytic coccal isolate has a validated group A antigen result. Identify the likely organism.",
+   "q": "A common validated phenotypic marker for MRSA is:",
    "o": [
-    "Streptococcus pneumoniae",
-    "Staphylococcus aureus",
-    "Enterococcus species",
-    "Streptococcus pyogenes"
+    "CAMP alone",
+    "Cefoxitin susceptibility interpretation",
+    "Bile solubility alone",
+    "Optochin alone"
+   ],
+   "a": 1,
+   "w": "Use current accepted criteria."
+  },
+  {
+   "q": "MRSA means:",
+   "o": [
+    "Resistance to every antimicrobial",
+    "A Gram-negative species",
+    "All staphylococci are resistant",
+    "Methicillin-resistant S. aureus"
    ],
    "a": 3,
-   "w": "Group A antigen with compatible morphology strongly supports this identification."
+   "w": "It is a specific species/resistance designation."
   },
   {
-   "q": "Consider this practical scenario: A simulated beta-haemolytic coccal isolate has a validated group A antigen result. Identify the likely organism. The proposed interpretation is “Streptococcus pyogenes”. Which explanation best supports it?",
+   "q": "Alpha haemolysis shows:",
    "o": [
-    "The combination is compatible with enterococci and requires validated confirmation.",
-    "Bile solubility supports pneumococcal identification in the correct context.",
-    "Group A antigen with compatible morphology strongly supports this identification.",
-    "Cluster morphology is compatible with staphylococci but requires further testing."
-   ],
-   "a": 2,
-   "w": "Group A antigen with compatible morphology strongly supports this identification. Streptococcus pyogenes often shows beta haemolysis and group A carbohydrate antigen. A validated antigen or molecular result supports identification; haemolysis by itself cannot establish group A status."
-  },
-  {
-   "q": "Which genus commonly shows catalase negativity with bile-esculin positivity and tolerance of high salt in conventional identification?",
-   "o": [
-    "Enterococci",
-    "Streptococcus pyogenes",
-    "Coagulase-negative staphylococci",
-    "Synthesis of results"
+    "Greenish partial change",
+    "Complete clear zone",
+    "Acid-fast staining",
+    "No visible change only"
    ],
    "a": 0,
-   "w": "Enterococci and other catalase-negative cocci overlap in appearance. Bile-esculin reactions, validated salt tolerance results and definitive identification may distinguish enterococci from other organisms. Never rely on one test alone."
+   "w": "Alpha haemolysis is partial."
   },
   {
-   "q": "A teaching panel reports bile-esculin positive and salt tolerant catalase-negative cocci. Which group is suggested?",
+   "q": "Beta haemolysis is:",
    "o": [
-    "Streptococcus pyogenes",
-    "Clinical significance and species need further context",
-    "Streptococcus pneumoniae",
-    "Enterococcus species"
+    "Complete clearing",
+    "No haemolysis",
+    "Green partial change",
+    "Catalase activity"
+   ],
+   "a": 0,
+   "w": "It describes erythrocyte clearing."
+  },
+  {
+   "q": "Gamma haemolysis means:",
+   "o": [
+    "A Lancefield D antigen necessarily",
+    "A Gram-negative cell",
+    "Total clearing",
+    "No visible haemolysis"
    ],
    "a": 3,
-   "w": "The combination is compatible with enterococci and requires validated confirmation."
+   "w": "Gamma refers to absence of visible haemolysis."
   },
   {
-   "q": "Consider this practical scenario: A teaching panel reports bile-esculin positive and salt tolerant catalase-negative cocci. Which group is suggested? The proposed interpretation is “Enterococcus species”. Which explanation best supports it?",
+   "q": "Lancefield classification is based on:",
    "o": [
-    "Cluster morphology is compatible with staphylococci but requires further testing.",
-    "The combination is characteristic of S. aureus, subject to confirmatory identification.",
-    "Group A antigen with compatible morphology strongly supports this identification.",
-    "The combination is compatible with enterococci and requires validated confirmation."
-   ],
-   "a": 3,
-   "w": "The combination is compatible with enterococci and requires validated confirmation. Enterococci and other catalase-negative cocci overlap in appearance. Bile-esculin reactions, validated salt tolerance results and definitive identification may distinguish enterococci from other organisms. Never rely on one test alone."
-  },
-  {
-   "q": "Which report distinguishes methicillin resistance phenotype from species identification?",
-   "o": [
-    "Coagulase activity",
-    "Haemolysis patterns",
-    "Optochin susceptibility and bile solubility",
-    "Methicillin susceptibility testing"
-   ],
-   "a": 3,
-   "w": "Resistance testing evaluates antimicrobial response separately from organism identity. Marker tests and susceptibility patterns can disagree or need confirmation under current standards; no treatment should be selected from an isolated teaching assay."
-  },
-  {
-   "q": "An identified S. aureus example has a validated methicillin-resistance marker. What additional statement is justified?",
-   "o": [
-    "Confirmatory identification evidence",
-    "Resistance marker detected; interpret under laboratory policy",
-    "Clinical significance and species need further context",
-    "Streptococcus pneumoniae"
-   ],
-   "a": 1,
-   "w": "Species and resistance are distinct evidence streams and require appropriate reporting."
-  },
-  {
-   "q": "Consider this practical scenario: An identified S. aureus example has a validated methicillin-resistance marker. What additional statement is justified? The proposed interpretation is “Resistance marker detected; interpret under laboratory policy”. Which explanation best supports it?",
-   "o": [
-    "Cluster morphology is compatible with staphylococci but requires further testing.",
-    "Species and resistance are distinct evidence streams and require appropriate reporting.",
-    "Multiple species share this phenotype; result significance depends on specimen and other evidence.",
-    "The combination is compatible with enterococci and requires validated confirmation."
-   ],
-   "a": 1,
-   "w": "Species and resistance are distinct evidence streams and require appropriate reporting. Resistance testing evaluates antimicrobial response separately from organism identity. Marker tests and susceptibility patterns can disagree or need confirmation under current standards; no treatment should be selected from an isolated teaching assay."
-  },
-  {
-   "q": "Which diagnostic approach combines morphology, biochemical reactions, controls and confirmatory evidence?",
-   "o": [
-    "Streptococcus pyogenes",
-    "Synthesis of results",
-    "Haemolysis patterns",
-    "Methicillin susceptibility testing"
-   ],
-   "a": 1,
-   "w": "A coherent identification uses multiple compatible observations, checks for mixed specimens and validates test controls. An unexpected pattern triggers review rather than choosing a familiar species. Specimen relevance is a separate question."
-  },
-  {
-   "q": "A worksheet reports S. aureus solely from purple cocci in clusters. What is missing?",
-   "o": [
-    "Resistance marker detected; interpret under laboratory policy",
-    "Streptococcus pyogenes",
-    "Confirmatory identification evidence",
-    "Streptococcus pneumoniae"
+    "Only colony pigmentation",
+    "Only optochin",
+    "Group-specific carbohydrate antigens",
+    "Only cell length"
    ],
    "a": 2,
-   "w": "Microscopic arrangement narrows a differential but cannot establish species alone."
+   "w": "It differs from haemolysis."
   },
   {
-   "q": "Consider this practical scenario: A worksheet reports S. aureus solely from purple cocci in clusters. What is missing? The proposed interpretation is “Confirmatory identification evidence”. Which explanation best supports it?",
+   "q": "Beta-haemolytic group A cocci typically support:",
    "o": [
-    "Group A antigen with compatible morphology strongly supports this identification.",
-    "Complete red-cell lysis produces a clearer region around colonies.",
-    "Microscopic arrangement narrows a differential but cannot establish species alone.",
-    "Catalase activity is characteristic of most staphylococci, not a species-level identification."
+    "S. pyogenes",
+    "Moraxella",
+    "S. epidermidis",
+    "S. pneumoniae"
+   ],
+   "a": 0,
+   "w": "Group A is characteristic of GAS."
+  },
+  {
+   "q": "The classic CAMP-positive streptococcus is:",
+   "o": [
+    "S. epidermidis",
+    "S. pneumoniae",
+    "S. aureus",
+    "S. agalactiae"
+   ],
+   "a": 3,
+   "w": "CAMP is a traditional group B clue."
+  },
+  {
+   "q": "Which can be associated with post-streptococcal rheumatic fever?",
+   "o": [
+    "Group A streptococcal infection",
+    "All group B carriage",
+    "All alpha-haemolytic bacteria",
+    "Ordinary CoNS skin carriage"
+   ],
+   "a": 0,
+   "w": "GAS may precede immune sequelae."
+  },
+  {
+   "q": "An antistreptococcal antibody result indicates:",
+   "o": [
+    "MRSA status",
+    "Always live organisms present",
+    "An exact Gram reaction",
+    "Host response, not necessarily current organism recovery"
+   ],
+   "a": 3,
+   "w": "Host serology is indirect evidence."
+  },
+  {
+   "q": "Enterococci often demonstrate:",
+   "o": [
+    "Gram negativity",
+    "Acid-fastness",
+    "Coagulase positivity always",
+    "PYR and bile-esculin positivity"
+   ],
+   "a": 3,
+   "w": "These are common identification clues."
+  },
+  {
+   "q": "Lancet-shaped alpha-haemolytic diplococci suggest:",
+   "o": [
+    "Group B necessarily",
+    "S. saprophyticus",
+    "S. aureus",
+    "Pneumococcus"
+   ],
+   "a": 3,
+   "w": "Pneumococcus has the typical morphology."
+  },
+  {
+   "q": "Pneumococcus is typically:",
+   "o": [
+    "Catalase positive",
+    "Bile soluble",
+    "Always bile insoluble",
+    "Always beta haemolytic"
+   ],
+   "a": 1,
+   "w": "Bile solubility is a classic clue."
+  },
+  {
+   "q": "Viridans streptococci are commonly:",
+   "o": [
+    "Obligate intracellular viruses",
+    "Gram-negative diplococci",
+    "Alpha-haemolytic oral flora",
+    "Acid-fast rods"
    ],
    "a": 2,
-   "w": "Microscopic arrangement narrows a differential but cannot establish species alone. A coherent identification uses multiple compatible observations, checks for mixed specimens and validates test controls. An unexpected pattern triggers review rather than choosing a familiar species. Specimen relevance is a separate question."
+   "w": "They can colonise oral sites and cause disease."
+  },
+  {
+   "q": "Detection of S. aureus in a nasal screen likely may represent:",
+   "o": [
+    "Carriage",
+    "Definite bloodstream infection",
+    "Definite toxin poisoning",
+    "Definite meningitis"
+   ],
+   "a": 0,
+   "w": "Specimen site matters."
+  },
+  {
+   "q": "CoNS in a blood culture should be:",
+   "o": [
+    "Always called S. aureus",
+    "Automatically labelled MRSA",
+    "Interpreted with clinical and specimen context",
+    "Automatically dismissed"
+   ],
+   "a": 2,
+   "w": "Contamination and genuine infection are possible."
+  },
+  {
+   "q": "Which result may need urgent communication?",
+   "o": [
+    "Unlabelled teaching photograph with no patient",
+    "A sample code alone",
+    "Confirmed clinically significant blood isolate",
+    "An ordinary slide title"
+   ],
+   "a": 2,
+   "w": "Critical microbiology results require timely reporting."
+  },
+  {
+   "q": "What is the correct use of a screening biochemical pattern?",
+   "o": [
+    "Predict every drug response",
+    "Guide confirmatory identification",
+    "Replace all species checks",
+    "Ignore quality controls"
+   ],
+   "a": 1,
+   "w": "Screening findings narrow the differential."
+  },
+  {
+   "q": "What distinguishes species identity from AST?",
+   "o": [
+    "Species always defines exact resistance",
+    "AST evaluates drug response under defined conditions",
+    "AST determines ABO phenotype",
+    "Species identity is a drug prescription"
+   ],
+   "a": 1,
+   "w": "These are separate diagnostic questions."
   }
  ]
 };
@@ -47510,422 +47548,441 @@ const T_L200_MICP_5 = {
  "courseId": "micp",
  "topicIndex": 5,
  "title": "Gram Negative Cocci — Practical Approach",
- "minutes": 35,
+ "minutes": 18,
  "note": [
   {
-   "q": "Which microscopic category describes pink spherical bacteria in an interpretable Gram stain?",
-   "body": "Gram-negative organisms lose the primary stain during controlled decolorization and take the counterstain. Paired cocci can suggest Neisseria or other genera, but cell shape, specimen quality and background matter.\n\nMy Socratic question: A validated image shows pink paired cocci with flattened adjacent surfaces. Which category is supported?\n\nThe answer: Gram-negative diplococci.\n\nCrucial insight: Paired cocci are a morphology description, not a definitive species result."
+   "q": "Pink cocci: the difference between outline and envelope.",
+   "body": "A prepared microscopic image shows two rounded pink cells with flattened adjacent sides, like two coffee beans facing one another. These are compatible with Gram-negative diplococci. Neisseria and Moraxella are important organisms within this teaching group. Their thin peptidoglycan and outer membrane influence loss of the primary crystal violet complex and uptake of the counterstain. Neisseria have an outer-membrane lipooligosaccharide (LOS), an inflammatory component distinct from the long O-antigen-bearing LPS typical of many other Gram-negative bacteria.\n\nShape, colour and arrangement provide a starting clue, not a name. A small coccobacillus may be mistaken for a coccus, and specimen quality or staining artefact may distort appearance. Intracellular diplococci within polymorphonuclear cells in an appropriate clinical specimen can strongly support a particular suspicion, but the interpretation depends on the anatomical site and patient context. Use validated prepared slides, images and reported results for student exercises; suspected infectious material is handled only by qualified personnel.\n\nMy Socratic question: Why can a Gram-negative diplococcus in a respiratory specimen not automatically be named N. meningitidis?\n\nThe answer is: Several Neisseria species and Moraxella may occur in the respiratory tract, including colonising organisms. The microscopic form is shared. The anatomical source and validated species identification are necessary, alongside clinical context.\n\nCrucial insight: Gram-negative diplococci are a morphological category; identification and clinical significance require more specific evidence."
   },
   {
-   "q": "Which observation describes diplococci situated inside leukocytes?",
-   "body": "Intracellular bacteria may be seen in certain clinical specimens. In appropriate contexts, intracellular gram-negative diplococci suggest gonococcal infection, but diagnostic performance depends on specimen type and population. Confirmatory testing is often needed.\n\nMy Socratic question: A teaching slide shows diplococci within neutrophils. What is the cautious conclusion?\n\nThe answer: Morphology is suggestive, not definitive.\n\nCrucial insight: The visual pattern needs context and validated confirmatory testing."
+   "q": "Oxidase is a metabolic clue, not the final name.",
+   "body": "A prepared bench report describes oxidase positivity in a Gram-negative diplococcal isolate. The oxidase test assesses cytochrome c oxidase-associated electron-transfer activity through a reagent colour reaction. Neisseria and Moraxella commonly show this reaction, but other organisms, including various Gram-negative rods, can also be oxidase-positive. Thus it helps classify a candidate organism when interpreted together with morphology and evidence from the specimen.\n\nClassical identification lessons compare carbohydrate utilization patterns. N. meningitidis typically utilizes glucose and maltose; N. gonorrhoeae typically glucose alone in conventional acid-production systems. M. catarrhalis is typically asaccharolytic in such tests. These are textbook profiles, not universal diagnostic guarantees: variants, method limitations and atypical organisms can lead to overlap. Laboratories may use validated molecular/protein-based identification instead of relying on older test panels.\n\nMy Socratic question: Two prepared profiles are both oxidase-positive Gram-negative diplococci, but one utilizes glucose and maltose, the other glucose only. What is the conventional distinction?\n\nThe answer is: The first pattern supports meningococcus, the second gonococcus in classical teaching. Neither profile alone justifies a final clinical identification; the specimen and validated confirmatory method provide the necessary specificity.\n\nCrucial insight: Oxidase and carbohydrate profiles help orient the differential; textbook reactions are presumptive and require method-appropriate confirmation."
   },
   {
-   "q": "Which enzyme-associated test detects cytochrome c oxidase activity?",
-   "body": "Oxidase testing helps differentiate certain bacteria using a color reaction. Neisseria and Moraxella are commonly oxidase positive; other organisms can share it. Interpret only valid recorded reactions; method timing affects results.\n\nMy Socratic question: A reported Gram-negative diplococcus is oxidase positive. What is justified?\n\nThe answer: Oxidase-positive diplococcus requiring further identification.\n\nCrucial insight: Several genera share the oxidase phenotype."
+   "q": "Meningococcus: why the specimen changes the urgency.",
+   "body": "N. meningitidis may colonise the nasopharynx without illness, yet it can cause invasive meningitis or bloodstream infection. Its polysaccharide capsule contributes to immune evasion, and LOS can drive severe inflammatory responses. Clinical findings such as fever, meningism or a rapidly deteriorating septic presentation may prompt urgent investigation. The diagnostic laboratory receives appropriately collected clinical specimens such as cerebrospinal fluid or blood through approved workflows.\n\nA report of Gram-negative diplococci in CSF is a preliminary high-consequence finding and should be escalated according to the institution's critical-result protocol. A validated molecular assay targeting meningococcus can provide more specific evidence, while specialist culture and characterization may support identification, susceptibility and public-health surveillance. A negative stain does not exclude invasive disease, especially after antimicrobial exposure or at low organism burden. Suspected invasive meningococcal disease is a medical emergency; care must not wait for a student's practical.\n\nMy Socratic question: Why does detecting meningococcus in a nasopharyngeal carriage screen not establish meningococcal meningitis?\n\nThe answer is: Asymptomatic nasopharyngeal carriage is possible. Meningitis concerns infection of the meninges and requires clinical evaluation and appropriate evidence from normally sterile sites or validated diagnostic methods. Carriage and invasive disease are distinct.\n\nCrucial insight: Sterile-site findings can be urgent; carriage results are interpreted differently. Communicate preliminary and confirmed findings through the appropriate channel."
   },
   {
-   "q": "Which species is classically glucose-utilizing but not maltose-utilizing in traditional differentiation?",
-   "body": "Traditional carbohydrate utilization patterns may distinguish gonococci from meningococci. Contemporary laboratories use validated molecular or identification systems; atypical biochemical patterns occur. Interpret provided datasets, not live pathogen handling.\n\nMy Socratic question: A teaching Neisseria panel shows glucose utilization without maltose utilization. Which species is suggested?\n\nThe answer: Neisseria gonorrhoeae.\n\nCrucial insight: This traditional pattern is characteristic but requires method-appropriate confirmation."
+   "q": "Gonococcus: direct evidence and the limits of a smear.",
+   "body": "N. gonorrhoeae is transmitted primarily through sexual contact or during birth, and infection may be symptomatic or asymptomatic. It uses surface attachment structures and antigenic variation to colonise mucosal surfaces. Local inflammation can produce purulent exudate; ascending infection may cause complications. Disseminated disease and neonatal infection require clinical attention.\n\nA classic teaching image of symptomatic male urethral material may show intracellular Gram-negative diplococci in neutrophils. This has strong diagnostic value in that specific context, but microscopy is less reliable for other sites and asymptomatic populations. Nucleic acid amplification tests (NAATs) are commonly preferred for urogenital and other validated specimen types. Site matters: testing the wrong anatomical site or using an unvalidated assay may miss infection. Suspected treatment failure or resistance surveillance may require specialist culture and susceptibility assessment. Protect privacy and use non-stigmatising reporting.\n\nMy Socratic question: Why can a negative Gram stain from an asymptomatic person not rule out gonorrhoea?\n\nThe answer is: Organism burden, specimen site and microscopic sensitivity vary; a smear may not show diagnostic organisms even when infection is present. Use validated site-appropriate diagnostic testing and clinical guidance.\n\nCrucial insight: Intracellular diplococci are a context-dependent clue. Validated NAATs help detect gonococcus, and specialist testing addresses resistance."
   },
   {
-   "q": "Which species classically utilizes both glucose and maltose?",
-   "body": "Meningococci can be distinguished from gonococci by compatible biochemical and validated identification results. Capsular polysaccharide groups relate to epidemiology, not the carbohydrate pattern itself. Suspected material requires appropriate clinical biosafety procedures.\n\nMy Socratic question: A simulated Neisseria report shows glucose and maltose utilization. Which organism is suggested?\n\nThe answer: Neisseria meningitidis.\n\nCrucial insight: The typical carbohydrate profile differs from gonococci."
+   "q": "Moraxella and the organisms that resemble Neisseria.",
+   "body": "Moraxella catarrhalis often appears as a Gram-negative diplococcus and is commonly oxidase-positive. It is associated with the upper respiratory tract and may contribute to otitis media, sinusitis and exacerbations of respiratory disease, especially in relevant clinical contexts. Conventional identification contrasts its typically asaccharolytic phenotype with Neisseria carbohydrate patterns. Historical biochemical descriptions include butyrate esterase and DNase reactions. Modern validated platforms may identify it without relying on individual traditional tests.\n\nAn organism in a sputum specimen may reflect oral or upper respiratory flora rather than the cause of lower respiratory illness. A poor-quality specimen can contain abundant squamous epithelial cells and mixed organisms. Conversely, a clinically significant finding should not be dismissed merely because the organism can colonise. Integrate symptoms, source, specimen suitability and identification information. Many M. catarrhalis isolates produce beta-lactamase, but the actual report and validated testing govern susceptibility interpretation.\n\nMy Socratic question: A respiratory report contains an oxidase-positive asaccharolytic diplococcus. Can you immediately establish pneumonia caused by Moraxella?\n\nThe answer is: The profile may support Moraxella identification, subject to confirmation. Pneumonia requires clinical and radiological assessment and a meaningful specimen. The organism may also colonise respiratory mucosa, so identification is not identical to diagnosis.\n\nCrucial insight: Moraxella overlaps Neisseria in shape and oxidase reaction but differs in typical metabolic profile; respiratory source and patient context matter."
   },
   {
-   "q": "Which oxidase-positive diplococcus characteristically lacks carbohydrate utilization in conventional teaching schemes?",
-   "body": "Moraxella catarrhalis may appear as Gram-negative diplococci and is commonly oxidase positive. Its traditional asaccharolytic pattern differs from many Neisseria; modern species identification uses validated systems.\n\nMy Socratic question: A teaching diplococcus is oxidase positive and asaccharolytic on the supplied panel. Which organism is suggested?\n\nThe answer: Moraxella catarrhalis.\n\nCrucial insight: This profile narrows the differential when morphology and controls agree."
+   "q": "Choosing an appropriate diagnostic approach.",
+   "body": "The original theory notes discuss fastidious organisms, which means that routine methods may not support reliable recovery or detection. A clinical laboratory selects the approved specimen, transport and validated detection pathway for the suspected infection. Enriched media and selective diagnostic systems have different purposes: enrichment supports demanding organisms, selective ingredients suppress competing flora, and molecular methods detect defined targets. These general principles explain why a routine negative report may not answer a specific clinical question.\n\nDetection of target nucleic acid can be rapid and sensitive, but it may not demonstrate viable organisms or provide a full susceptibility profile. Organism recovery, where indicated and performed by a suitably equipped laboratory, can support phenotypic testing and surveillance. Antigen detection may complement clinical evaluation for particular specimens and assays. Quality controls, prior antimicrobial exposure, specimen timing and validated site coverage all influence the diagnostic pathway. Students interpret prepared datasets, not personally manipulate suspected meningococci or other infectious clinical organisms.\n\nMy Socratic question: Why might a nucleic acid assay and a culture report give different results without either method necessarily being defective?\n\nThe answer is: One detects a genetic target, whereas the other depends on recovery of viable organisms. Prior therapy, specimen quality, burden and test coverage may influence them differently. Review control results and clinical context before judging discordance.\n\nCrucial insight: Select tests by the information required: morphology, target detection, organism identification or susceptibility. No single method answers every question."
   },
   {
-   "q": "Which approach detects a selected nucleic-acid sequence rather than microscopic shape?",
-   "body": "NAATs are useful for many gonococcal diagnostic indications and may help identify other agents according to method. Performance depends on specimen, target and controls; a positive target does not independently establish every resistance phenotype.\n\nMy Socratic question: A validated positive organism-specific NAAT is accompanied by no visible bacteria on a smear. How can this occur?\n\nThe answer: Molecular testing may detect targets below microscopy sensitivity.\n\nCrucial insight: Different methods measure different features and have different detection limits."
+   "q": "Antimicrobial resistance and the limits of an identification result.",
+   "body": "Neisseria gonorrhoeae has developed resistance to several antimicrobial classes over time. This makes surveillance and validated antimicrobial susceptibility assessment important in appropriate situations, especially suspected treatment failure. For meningococcus, susceptibility information may support clinical and public-health decisions, depending on the approved protocols. Moraxella's frequent beta-lactamase production illustrates that a species may have common mechanisms but individual results must still be interpreted appropriately.\n\nA patient report should not turn an oxidase or carbohydrate observation into a prescription. It should identify the organism with a validated method, communicate relevant molecular or phenotypic findings and apply current organism-specific interpretive standards. Treatment regimens and prophylaxis recommendations change over time and depend on the clinical circumstances. The student's role is to understand the basis of the report, and the clinician and public-health service manage treatment and follow-up.\n\nMy Socratic question: If a gonococcal NAAT detects a target associated with species identity, does that automatically establish susceptibility to the antibiotics currently used in the country?\n\nThe answer is: No. A species-identification target is not a full susceptibility assessment. A particular molecular resistance assay can detect covered determinants, but other mechanisms may exist. Follow accepted resistance surveillance and specialist testing pathways when indicated.\n\nCrucial insight: Identification, resistance detection and therapy are different steps. Use validated current standards and communicate limitations."
   },
   {
-   "q": "Which variable determines the predictive value of a diplococcal microscopic finding?",
-   "body": "Site, specimen quality, clinical information and prevalence affect interpretation. Similar morphology can appear in commensal species. Laboratory findings must be verified using authorized methods; do not extrapolate one specimen type's performance to another.\n\nMy Socratic question: A Gram stain from a nonsterile site contains mixed diplococci. What is needed?\n\nThe answer: Site-appropriate confirmatory testing.\n\nCrucial insight: Mixed flora and similar morphology limit specificity."
+   "q": "Epidemiology, prevention and confidential reporting.",
+   "body": "Meningococcal disease can spread through close respiratory contact; outbreaks and serogroup patterns have public-health importance, including regions in the African meningitis belt. Vaccination programmes and public-health-directed contact management reduce risk. Gonorrhoea prevention includes barrier protection, testing and partner services under confidential clinical/public-health guidance. Moraxella-associated respiratory disease is a different epidemiological problem and is not managed as a sexually transmitted infection.\n\nLaboratory findings can support surveillance, but the timing, specimen and confirmed organism must be documented correctly. Suspected invasive meningococcal results should reach the responsible clinical team promptly and the public-health pathway where required. Sexual-health information must be handled with confidentiality and respect. Results from surveillance screens and symptomatic diagnostic investigations should not be conflated. The laboratory informs decisions without unilaterally determining prophylaxis or treatment.\n\nMy Socratic question: Why is it wrong to use the same public-health response for a Moraxella respiratory finding and a suspected invasive meningococcal case?\n\nThe answer is: Their disease syndromes, transmission risks and public-health obligations differ. A Moraxella respiratory finding may be carriage or infection, while invasive meningococcal disease can require urgent clinical and public-health action. Follow organism- and syndrome-specific guidance.\n\nCrucial insight: Public-health action depends on confirmed or suspected disease context, organism and local protocols, not diplococcal morphology alone."
   },
   {
-   "q": "Which requirement makes an expected biochemical or molecular reaction interpretable?",
-   "body": "Positive and negative controls verify expected performance and help detect reagent or procedural errors. If controls fail, the specimen reaction cannot be accepted as reliable. Use supervised simulation and current SOP.\n\nMy Socratic question: A negative control shows an unexpected positive reaction. What is indicated?\n\nThe answer: Invalid run requiring investigation.\n\nCrucial insight: Unexpected control reactivity undermines specificity of specimen results."
+   "q": "Sorting a differential without overclaiming.",
+   "body": "A meningitis investigation may involve pneumococcus and other organisms as well as Neisseria. A purple lancet-shaped diplococcus points in a different direction from pink paired cocci, but the diagnosis still needs confirmation. Genital discharge can arise from gonococcus, Chlamydia trachomatis or other infectious and noninfectious causes. Identifying one target does not always exclude co-infection.\n\nRead the specimen source first, then examine the validity of the stain or test, form a limited preliminary category, choose the appropriate confirmatory information and communicate the final interpretation with enough detail to support clinical action. A preliminary report can be valuable before all confirmatory results arrive if it is clearly labelled. Do not suppress an urgent finding while waiting for a perfect textbook match, nor make a definitive claim from a weak screening observation.\n\nMy Socratic question: A CSF record shows pink diplococci, while an antigen result is pending. What is the responsible reporting distinction?\n\nThe answer is: Report the valid microscopy as a preliminary finding through urgent communication channels and indicate that species confirmation is pending. Avoid presenting the presumptive organism as a definitive confirmed identification.\n\nCrucial insight: Differential diagnosis incorporates other organisms and noninfectious possibilities. Preliminary findings can be urgent while remaining preliminary."
   },
   {
-   "q": "Which reasoning distinguishes a preliminary category from definitive organism identification?",
-   "body": "Combine Gram reaction, morphology, biochemical profiles and validated confirmation. Report uncertainty, relevant resistance findings and specimen limitations separately. No single oxidase or appearance reading is enough for species-level conclusions.\n\nMy Socratic question: A report labels all oxidase-positive diplococci meningococci. What is wrong?\n\nThe answer: Oxidase cannot distinguish all candidate species.\n\nCrucial insight: Gonococci and Moraxella can also be oxidase positive; further evidence is necessary."
+   "q": "Consolidation and your final test.",
+   "body": "The diagnostic map begins with Gram-negative coccal morphology, then metabolic clues such as oxidase, classical carbohydrate profiles and validated species-specific evidence. Meningococcus is typically glucose/maltose-utilizing, gonococcus typically glucose alone, and Moraxella often asaccharolytic. The three differ in clinical context: invasive meningococcal disease, sexually/perinatally transmitted gonococcal disease and respiratory Moraxella-associated illness or carriage.\n\nMy Socratic question: Why does a validated gonococcal NAAT answer a more specific question than oxidase positivity?\n\nThe answer is that oxidase detects a metabolic activity shared by multiple organisms; a validated NAAT detects defined gonococcal genetic targets within its intended use.\n\nCrucial insight: Match the specificity of your conclusion to the specificity of your evidence.\n\nNow your final test. Record A describes a CSF sample with pink diplococci and a positive validated meningococcal target. Record B describes a site-appropriate gonococcal NAAT positive in a sexual-health investigation. Record C shows an oxidase-positive, asaccharolytic diplococcal respiratory isolate.\nQuestion one: which organisms are supported?\nQuestion two: which record requires urgent sterile-site critical-result communication?\nQuestion three: why can you not derive a full susceptibility panel from B?\n\nWork them through before reading on.\n\nMy answers. One: A supports N. meningitidis, B N. gonorrhoeae and C suggests M. catarrhalis pending confirmation. Two: A. Three: the target assay answers a defined species-detection question, not comprehensive phenotypic resistance.\n\nIf those came cleanly, you can move from a Gram-negative coccal finding to a responsible diagnostic interpretation."
   }
  ],
  "theory": [
   {
-   "q": "A validated image shows pink paired cocci with flattened adjacent surfaces. Which category is supported? Explain the scientific or quality-control reasoning behind your answer.",
-   "a": "Gram-negative diplococci. Paired cocci are a morphology description, not a definitive species result.\n\nGram-negative organisms lose the primary stain during controlled decolorization and take the counterstain. Paired cocci can suggest Neisseria or other genera, but cell shape, specimen quality and background matter."
+   "q": "Describe the Gram-negative coccal envelope, common appearance and limitations of microscopy.",
+   "a": "Thin peptidoglycan and outer membrane yield pink counterstained cells; Neisseria often appear as paired flattened cocci. LOS contributes to inflammation. Morphology overlaps species and requires confirmation."
   },
   {
-   "q": "A teaching slide shows diplococci within neutrophils. What is the cautious conclusion? Explain the scientific or quality-control reasoning behind your answer.",
-   "a": "Morphology is suggestive, not definitive. The visual pattern needs context and validated confirmatory testing.\n\nIntracellular bacteria may be seen in certain clinical specimens. In appropriate contexts, intracellular gram-negative diplococci suggest gonococcal infection, but diagnostic performance depends on specimen type and population. Confirmatory testing is often needed."
+   "q": "Explain oxidase and compare classical carbohydrate patterns of meningococcus, gonococcus and Moraxella.",
+   "a": "Oxidase detects cytochrome c oxidase-related activity. Meningococcus typically glucose/maltose utilization, gonococcus glucose alone, Moraxella typically asaccharolytic. Confirm using validated methods."
   },
   {
-   "q": "A reported Gram-negative diplococcus is oxidase positive. What is justified? Explain the scientific or quality-control reasoning behind your answer.",
-   "a": "Oxidase-positive diplococcus requiring further identification. Several genera share the oxidase phenotype.\n\nOxidase testing helps differentiate certain bacteria using a color reaction. Neisseria and Moraxella are commonly oxidase positive; other organisms can share it. Interpret only valid recorded reactions; method timing affects results."
+   "q": "Explain meningococcal virulence and the interpretation of suspected sterile-site infection.",
+   "a": "Capsule supports immune evasion and LOS inflammation. CSF/blood findings in compatible disease warrant urgent communication; validated molecular/clinical evidence and specialist identification confirm. Carriage is not proof of invasive illness."
   },
   {
-   "q": "A teaching Neisseria panel shows glucose utilization without maltose utilization. Which species is suggested? Explain the scientific or quality-control reasoning behind your answer.",
-   "a": "Neisseria gonorrhoeae. This traditional pattern is characteristic but requires method-appropriate confirmation.\n\nTraditional carbohydrate utilization patterns may distinguish gonococci from meningococci. Contemporary laboratories use validated molecular or identification systems; atypical biochemical patterns occur. Interpret provided datasets, not live pathogen handling."
+   "q": "Discuss gonococcal microscopy, NAAT and culture-based susceptibility testing in context.",
+   "a": "Intracellular Gram-negative diplococci can support symptomatic male urethral infection; microscopy is limited at other sites. Validated NAATs detect target nucleic acid; specialist culture/AST may evaluate resistance or suspected treatment failure."
   },
   {
-   "q": "A simulated Neisseria report shows glucose and maltose utilization. Which organism is suggested? Explain the scientific or quality-control reasoning behind your answer.",
-   "a": "Neisseria meningitidis. The typical carbohydrate profile differs from gonococci.\n\nMeningococci can be distinguished from gonococci by compatible biochemical and validated identification results. Capsular polysaccharide groups relate to epidemiology, not the carbohydrate pattern itself. Suspected material requires appropriate clinical biosafety procedures."
+   "q": "Describe classical Moraxella characteristics, respiratory significance and limitations of detection.",
+   "a": "M. catarrhalis commonly Gram-negative diplococcus, oxidase-positive and asaccharolytic, with typical butyrate esterase/DNase activity. It can colonise or cause respiratory disease. Confirm identification and assess specimen quality and clinical context."
   },
   {
-   "q": "A teaching diplococcus is oxidase positive and asaccharolytic on the supplied panel. Which organism is suggested? Explain the scientific or quality-control reasoning behind your answer.",
-   "a": "Moraxella catarrhalis. This profile narrows the differential when morphology and controls agree.\n\nMoraxella catarrhalis may appear as Gram-negative diplococci and is commonly oxidase positive. Its traditional asaccharolytic pattern differs from many Neisseria; modern species identification uses validated systems."
+   "q": "Compare microscopy, molecular detection and specialist culture in Gram-negative coccal diagnosis.",
+   "a": "Microscopy rapidly suggests a category; NAAT detects defined targets and may remain positive without viable organisms; specialist culture permits isolate characterization and AST. Method and specimen validity matter."
   },
   {
-   "q": "A validated positive organism-specific NAAT is accompanied by no visible bacteria on a smear. How can this occur? Explain the scientific or quality-control reasoning behind your answer.",
-   "a": "Molecular testing may detect targets below microscopy sensitivity. Different methods measure different features and have different detection limits.\n\nNAATs are useful for many gonococcal diagnostic indications and may help identify other agents according to method. Performance depends on specimen, target and controls; a positive target does not independently establish every resistance phenotype."
+   "q": "Explain why gonococcal resistance surveillance requires information beyond species-specific NAAT.",
+   "a": "Species NAAT detects a defined diagnostic target, not comprehensive susceptibility. Resistance markers or viable-isolate AST may be required by specialist protocols, especially in suspected failure and surveillance."
   },
   {
-   "q": "A Gram stain from a nonsterile site contains mixed diplococci. What is needed? Explain the scientific or quality-control reasoning behind your answer.",
-   "a": "Site-appropriate confirmatory testing. Mixed flora and similar morphology limit specificity.\n\nSite, specimen quality, clinical information and prevalence affect interpretation. Similar morphology can appear in commensal species. Laboratory findings must be verified using authorized methods; do not extrapolate one specimen type's performance to another."
+   "q": "Compare the epidemiological relevance and control principles for meningococcus and gonococcus.",
+   "a": "Meningococcus spreads through close respiratory contact; vaccination, rapid notification and clinician/public-health-directed contact management matter. Gonococcus is sexually/perinatally transmitted; testing, barrier protection, confidential partner services and resistance surveillance matter."
   },
   {
-   "q": "A negative control shows an unexpected positive reaction. What is indicated? Explain the scientific or quality-control reasoning behind your answer.",
-   "a": "Invalid run requiring investigation. Unexpected control reactivity undermines specificity of specimen results.\n\nPositive and negative controls verify expected performance and help detect reagent or procedural errors. If controls fail, the specimen reaction cannot be accepted as reliable. Use supervised simulation and current SOP."
+   "q": "Outline a result-interpretation pathway for a suspected Gram-negative diplococcal finding.",
+   "a": "Verify specimen and quality, assess morphology, interpret oxidase/other validated results, use specific assays, consider differential and context, escalate urgent findings and report confirmation/limitations."
   },
   {
-   "q": "A report labels all oxidase-positive diplococci meningococci. What is wrong? Explain the scientific or quality-control reasoning behind your answer.",
-   "a": "Oxidase cannot distinguish all candidate species. Gonococci and Moraxella can also be oxidase positive; further evidence is necessary.\n\nCombine Gram reaction, morphology, biochemical profiles and validated confirmation. Report uncertainty, relevant resistance findings and specimen limitations separately. No single oxidase or appearance reading is enough for species-level conclusions."
+   "q": "Compare three classical Gram-negative coccal profiles and identify the additional information needed for clinical reports.",
+   "a": "Meningococcus glucose/maltose, gonococcus glucose only, Moraxella usually asaccharolytic, often oxidase-positive. Integrate source, validated identification, quality, susceptibility as indicated and urgent/confidential reporting."
   }
  ],
- "videos": [],
+ "videos": [
+  {
+   "channel": "YouTube search",
+   "title": "Gram negative diplococci Neisseria and Moraxella identification",
+   "note": "Compare morphology and conventional profiles.",
+   "url": "https://www.youtube.com/results?search_query=Gram+negative+diplococci+Neisseria+and+Moraxella+identification"
+  },
+  {
+   "channel": "YouTube search",
+   "title": "Meningococcal and gonococcal diagnostic laboratory interpretation",
+   "note": "Learn specimen context, NAAT and reporting.",
+   "url": "https://www.youtube.com/results?search_query=Meningococcal+and+gonococcal+diagnostic+laboratory+interpretation"
+  },
+  {
+   "channel": "YouTube search",
+   "title": "Gonococcal antimicrobial resistance and public health",
+   "note": "Understand surveillance and confidential follow-up.",
+   "url": "https://www.youtube.com/results?search_query=Gonococcal+antimicrobial+resistance+and+public+health"
+  }
+ ],
  "mcqs": [
   {
-   "q": "Which microscopic category describes pink spherical bacteria in an interpretable Gram stain?",
+   "q": "Coffee-bean-shaped pink paired cocci are a clue to:",
    "o": [
-    "Intracellular diplococci",
-    "Neisseria gonorrhoeae",
-    "Oxidase activity",
-    "Gram-negative coccal morphology"
-   ],
-   "a": 3,
-   "w": "Gram-negative organisms lose the primary stain during controlled decolorization and take the counterstain. Paired cocci can suggest Neisseria or other genera, but cell shape, specimen quality and background matter."
-  },
-  {
-   "q": "A validated image shows pink paired cocci with flattened adjacent surfaces. Which category is supported?",
-   "o": [
-    "Oxidase-positive diplococcus requiring further identification",
-    "Morphology is suggestive, not definitive",
-    "Neisseria gonorrhoeae",
-    "Gram-negative diplococci"
-   ],
-   "a": 3,
-   "w": "Paired cocci are a morphology description, not a definitive species result."
-  },
-  {
-   "q": "Consider this practical scenario: A validated image shows pink paired cocci with flattened adjacent surfaces. Which category is supported? The proposed interpretation is “Gram-negative diplococci”. Which explanation best supports it?",
-   "o": [
-    "Paired cocci are a morphology description, not a definitive species result.",
-    "This profile narrows the differential when morphology and controls agree.",
-    "Unexpected control reactivity undermines specificity of specimen results.",
-    "Mixed flora and similar morphology limit specificity."
-   ],
-   "a": 0,
-   "w": "Paired cocci are a morphology description, not a definitive species result. Gram-negative organisms lose the primary stain during controlled decolorization and take the counterstain. Paired cocci can suggest Neisseria or other genera, but cell shape, specimen quality and background matter."
-  },
-  {
-   "q": "Which observation describes diplococci situated inside leukocytes?",
-   "o": [
-    "Moraxella catarrhalis",
-    "Intracellular diplococci",
-    "Gram-negative coccal morphology",
-    "Integrated identification"
-   ],
-   "a": 1,
-   "w": "Intracellular bacteria may be seen in certain clinical specimens. In appropriate contexts, intracellular gram-negative diplococci suggest gonococcal infection, but diagnostic performance depends on specimen type and population. Confirmatory testing is often needed."
-  },
-  {
-   "q": "A teaching slide shows diplococci within neutrophils. What is the cautious conclusion?",
-   "o": [
+    "Gram-positive spores",
     "Gram-negative diplococci",
-    "Neisseria gonorrhoeae",
-    "Morphology is suggestive, not definitive",
-    "Neisseria meningitidis"
-   ],
-   "a": 2,
-   "w": "The visual pattern needs context and validated confirmatory testing."
-  },
-  {
-   "q": "Consider this practical scenario: A teaching slide shows diplococci within neutrophils. What is the cautious conclusion? The proposed interpretation is “Morphology is suggestive, not definitive”. Which explanation best supports it?",
-   "o": [
-    "This profile narrows the differential when morphology and controls agree.",
-    "The typical carbohydrate profile differs from gonococci.",
-    "This traditional pattern is characteristic but requires method-appropriate confirmation.",
-    "The visual pattern needs context and validated confirmatory testing."
-   ],
-   "a": 3,
-   "w": "The visual pattern needs context and validated confirmatory testing. Intracellular bacteria may be seen in certain clinical specimens. In appropriate contexts, intracellular gram-negative diplococci suggest gonococcal infection, but diagnostic performance depends on specimen type and population. Confirmatory testing is often needed."
-  },
-  {
-   "q": "Which enzyme-associated test detects cytochrome c oxidase activity?",
-   "o": [
-    "Neisseria meningitidis",
-    "Moraxella catarrhalis",
-    "Valid quality controls",
-    "Oxidase activity"
-   ],
-   "a": 3,
-   "w": "Oxidase testing helps differentiate certain bacteria using a color reaction. Neisseria and Moraxella are commonly oxidase positive; other organisms can share it. Interpret only valid recorded reactions; method timing affects results."
-  },
-  {
-   "q": "A reported Gram-negative diplococcus is oxidase positive. What is justified?",
-   "o": [
-    "Invalid run requiring investigation",
-    "Oxidase cannot distinguish all candidate species",
-    "Oxidase-positive diplococcus requiring further identification",
-    "Gram-negative diplococci"
-   ],
-   "a": 2,
-   "w": "Several genera share the oxidase phenotype."
-  },
-  {
-   "q": "Consider this practical scenario: A reported Gram-negative diplococcus is oxidase positive. What is justified? The proposed interpretation is “Oxidase-positive diplococcus requiring further identification”. Which explanation best supports it?",
-   "o": [
-    "Gonococci and Moraxella can also be oxidase positive; further evidence is necessary.",
-    "This profile narrows the differential when morphology and controls agree.",
-    "Several genera share the oxidase phenotype.",
-    "The visual pattern needs context and validated confirmatory testing."
-   ],
-   "a": 2,
-   "w": "Several genera share the oxidase phenotype. Oxidase testing helps differentiate certain bacteria using a color reaction. Neisseria and Moraxella are commonly oxidase positive; other organisms can share it. Interpret only valid recorded reactions; method timing affects results."
-  },
-  {
-   "q": "Which species is classically glucose-utilizing but not maltose-utilizing in traditional differentiation?",
-   "o": [
-    "Moraxella catarrhalis",
-    "Oxidase activity",
-    "Neisseria gonorrhoeae",
-    "Neisseria meningitidis"
-   ],
-   "a": 2,
-   "w": "Traditional carbohydrate utilization patterns may distinguish gonococci from meningococci. Contemporary laboratories use validated molecular or identification systems; atypical biochemical patterns occur. Interpret provided datasets, not live pathogen handling."
-  },
-  {
-   "q": "A teaching Neisseria panel shows glucose utilization without maltose utilization. Which species is suggested?",
-   "o": [
-    "Moraxella catarrhalis",
-    "Site-appropriate confirmatory testing",
-    "Neisseria meningitidis",
-    "Neisseria gonorrhoeae"
-   ],
-   "a": 3,
-   "w": "This traditional pattern is characteristic but requires method-appropriate confirmation."
-  },
-  {
-   "q": "Consider this practical scenario: A teaching Neisseria panel shows glucose utilization without maltose utilization. Which species is suggested? The proposed interpretation is “Neisseria gonorrhoeae”. Which explanation best supports it?",
-   "o": [
-    "The visual pattern needs context and validated confirmatory testing.",
-    "This traditional pattern is characteristic but requires method-appropriate confirmation.",
-    "Gonococci and Moraxella can also be oxidase positive; further evidence is necessary.",
-    "This profile narrows the differential when morphology and controls agree."
+    "Acid-fast bacilli",
+    "Fungal hyphae"
    ],
    "a": 1,
-   "w": "This traditional pattern is characteristic but requires method-appropriate confirmation. Traditional carbohydrate utilization patterns may distinguish gonococci from meningococci. Contemporary laboratories use validated molecular or identification systems; atypical biochemical patterns occur. Interpret provided datasets, not live pathogen handling."
+   "w": "Shape and Gram reaction indicate a preliminary group."
   },
   {
-   "q": "Which species classically utilizes both glucose and maltose?",
+   "q": "Neisseria inflammatory outer-membrane component is commonly:",
    "o": [
-    "Nucleic-acid amplification testing",
-    "Specimen source and clinical context",
-    "Neisseria meningitidis",
-    "Neisseria gonorrhoeae"
-   ],
-   "a": 2,
-   "w": "Meningococci can be distinguished from gonococci by compatible biochemical and validated identification results. Capsular polysaccharide groups relate to epidemiology, not the carbohydrate pattern itself. Suspected material requires appropriate clinical biosafety procedures."
-  },
-  {
-   "q": "A simulated Neisseria report shows glucose and maltose utilization. Which organism is suggested?",
-   "o": [
-    "Neisseria gonorrhoeae",
-    "Neisseria meningitidis",
-    "Morphology is suggestive, not definitive",
-    "Site-appropriate confirmatory testing"
+    "Peptidoglycan only",
+    "LOS",
+    "Beta-glucan",
+    "Chitin"
    ],
    "a": 1,
-   "w": "The typical carbohydrate profile differs from gonococci."
+   "w": "Lipooligosaccharide contributes to inflammation."
   },
   {
-   "q": "Consider this practical scenario: A simulated Neisseria report shows glucose and maltose utilization. Which organism is suggested? The proposed interpretation is “Neisseria meningitidis”. Which explanation best supports it?",
+   "q": "Oxidase assesses activity associated with:",
    "o": [
-    "This profile narrows the differential when morphology and controls agree.",
-    "The typical carbohydrate profile differs from gonococci.",
-    "Several genera share the oxidase phenotype.",
-    "The visual pattern needs context and validated confirmatory testing."
+    "Coagulase",
+    "Haemoglobin synthesis",
+    "Urease only",
+    "Cytochrome c oxidase"
+   ],
+   "a": 3,
+   "w": "It is an electron-transfer-related reaction."
+  },
+  {
+   "q": "Oxidase positivity alone identifies:",
+   "o": [
+    "Neither a unique species nor clinical disease",
+    "A normally sterile specimen",
+    "Gonococcal resistance",
+    "N. meningitidis always"
+   ],
+   "a": 0,
+   "w": "Many organisms share the reaction."
+  },
+  {
+   "q": "Typical meningococcal carbohydrate profile is:",
+   "o": [
+    "No sugars in every method",
+    "Maltose only",
+    "Glucose and maltose utilization",
+    "Lactose only"
+   ],
+   "a": 2,
+   "w": "This is a traditional presumptive profile."
+  },
+  {
+   "q": "Typical gonococcal carbohydrate profile is:",
+   "o": [
+    "Glucose and maltose",
+    "Maltose only",
+    "All carbohydrates",
+    "Glucose alone"
+   ],
+   "a": 3,
+   "w": "Classical profiles guide but do not confirm species."
+  },
+  {
+   "q": "Moraxella catarrhalis is usually:",
+   "o": [
+    "A Gram-positive rod",
+    "Asaccharolytic and oxidase-positive",
+    "Coagulase-positive",
+    "Acid-fast"
    ],
    "a": 1,
-   "w": "The typical carbohydrate profile differs from gonococci. Meningococci can be distinguished from gonococci by compatible biochemical and validated identification results. Capsular polysaccharide groups relate to epidemiology, not the carbohydrate pattern itself. Suspected material requires appropriate clinical biosafety procedures."
+   "w": "Its metabolism differs from classical Neisseria patterns."
   },
   {
-   "q": "Which oxidase-positive diplococcus characteristically lacks carbohydrate utilization in conventional teaching schemes?",
+   "q": "Meningococcal capsule contributes to:",
    "o": [
-    "Integrated identification",
-    "Moraxella catarrhalis",
-    "Intracellular diplococci",
-    "Neisseria gonorrhoeae"
+    "Coagulase positivity",
+    "Spirometry results",
+    "Urea splitting exclusively",
+    "Immune evasion"
+   ],
+   "a": 3,
+   "w": "Capsule is a virulence determinant."
+  },
+  {
+   "q": "A valid CSF stain with pink diplococci should be:",
+   "o": [
+    "Ignored pending student assessment",
+    "Reported as confirmed MRSA",
+    "Used to infer exact AST",
+    "Escalated as an urgent preliminary finding"
+   ],
+   "a": 3,
+   "w": "Sterile-site presumptive evidence may be critical."
+  },
+  {
+   "q": "Nasopharyngeal detection of meningococcus alone may indicate:",
+   "o": [
+    "Definite septicaemia",
+    "Carriage",
+    "Definite gonorrhoea",
+    "Definite meningitis"
    ],
    "a": 1,
-   "w": "Moraxella catarrhalis may appear as Gram-negative diplococci and is commonly oxidase positive. Its traditional asaccharolytic pattern differs from many Neisseria; modern species identification uses validated systems."
+   "w": "Carriage does not prove invasion."
   },
   {
-   "q": "A teaching diplococcus is oxidase positive and asaccharolytic on the supplied panel. Which organism is suggested?",
+   "q": "A negative meningococcal smear:",
    "o": [
-    "Neisseria gonorrhoeae",
-    "Molecular testing may detect targets below microscopy sensitivity",
-    "Moraxella catarrhalis",
-    "Gram-negative diplococci"
+    "Cannot alone exclude invasive disease",
+    "Proves another organism",
+    "Always rules out disease",
+    "Establishes resistance"
+   ],
+   "a": 0,
+   "w": "Microscopy has sensitivity limits."
+  },
+  {
+   "q": "Gonococcus commonly spreads through:",
+   "o": [
+    "Airborne dust as principal route",
+    "Sexual contact and possible perinatal transmission",
+    "Mosquitoes as main route",
+    "Contaminated water exclusively"
+   ],
+   "a": 1,
+   "w": "Transmission is primarily sexual/perinatal."
+  },
+  {
+   "q": "Classic symptomatic male urethral microscopy may show:",
+   "o": [
+    "Acid-fast rods in every cell",
+    "Purple spores",
+    "Intracellular Gram-negative diplococci",
+    "Large budding yeasts exclusively"
    ],
    "a": 2,
-   "w": "This profile narrows the differential when morphology and controls agree."
+   "w": "Neutrophils may contain gonococci."
   },
   {
-   "q": "Consider this practical scenario: A teaching diplococcus is oxidase positive and asaccharolytic on the supplied panel. Which organism is suggested? The proposed interpretation is “Moraxella catarrhalis”. Which explanation best supports it?",
+   "q": "Microscopy at other genital sites may be:",
    "o": [
-    "The typical carbohydrate profile differs from gonococci.",
-    "Mixed flora and similar morphology limit specificity.",
-    "The visual pattern needs context and validated confirmatory testing.",
-    "This profile narrows the differential when morphology and controls agree."
+    "A full resistance test",
+    "Less diagnostically reliable",
+    "A direct measure of patient antibodies",
+    "Invariably sufficient"
+   ],
+   "a": 1,
+   "w": "Site and symptoms affect performance."
+  },
+  {
+   "q": "A common modern gonococcal detection method is:",
+   "o": [
+    "Validated NAAT",
+    "Catalase only",
+    "Haematocrit reader",
+    "Blood grouping"
+   ],
+   "a": 0,
+   "w": "NAAT detects species-associated genetic targets."
+  },
+  {
+   "q": "A species NAAT positive result cannot alone establish:",
+   "o": [
+    "A reason for appropriate clinical follow-up",
+    "A laboratory observation",
+    "Complete antimicrobial susceptibility",
+    "Target detection"
+   ],
+   "a": 2,
+   "w": "Species detection is not full AST."
+  },
+  {
+   "q": "Moraxella may be associated with:",
+   "o": [
+    "Tetanus",
+    "Botulism",
+    "Otitis media and respiratory illness",
+    "Diphtheria exclusively"
+   ],
+   "a": 2,
+   "w": "M. catarrhalis may contribute to respiratory syndromes."
+  },
+  {
+   "q": "A respiratory sample with many squamous epithelial cells may be:",
+   "o": [
+    "Contaminated with oral material",
+    "A definitive bloodstream infection",
+    "A proven sterile sample",
+    "A pure species automatically"
+   ],
+   "a": 0,
+   "w": "Specimen quality affects interpretation."
+  },
+  {
+   "q": "Moraxella commonly produces:",
+   "o": [
+    "Beta-lactamase in many isolates",
+    "Coagulase in every isolate",
+    "Mycolic acid as the main identifying trait",
+    "Exfoliative toxin exclusively"
+   ],
+   "a": 0,
+   "w": "Beta-lactamase can affect beta-lactam susceptibility."
+  },
+  {
+   "q": "Fastidious organisms are diagnostically challenging because:",
+   "o": [
+    "They cannot have DNA",
+    "All are viruses",
+    "Routine conditions/tests may not recover or detect them reliably",
+    "All Gram-negative cocci are identical"
+   ],
+   "a": 2,
+   "w": "Specific validated methods may be required."
+  },
+  {
+   "q": "A molecular positive, specialist culture negative result can reflect:",
+   "o": [
+    "Proof of pan-resistance",
+    "Guaranteed contamination",
+    "Different targets and viability requirements",
+    "Both tests are always invalid"
+   ],
+   "a": 2,
+   "w": "Method differences can explain discordance."
+  },
+  {
+   "q": "Enriched media conceptually provide:",
+   "o": [
+    "Additional nutritional factors",
+    "A blood pressure gradient",
+    "Only an antibody response",
+    "Radiation"
+   ],
+   "a": 0,
+   "w": "Enrichment supplies extra nutrients."
+  },
+  {
+   "q": "Which finding best distinguishes an identified species from a preliminary category?",
+   "o": [
+    "Colour alone",
+    "Validated specific identification",
+    "Specimen container colour",
+    "Oxidase alone"
+   ],
+   "a": 1,
+   "w": "Specific methods provide greater discrimination."
+  },
+  {
+   "q": "Why use site-appropriate NAAT validation?",
+   "o": [
+    "All sites are identical",
+    "Age does not matter for any clinical test",
+    "It guarantees a full AST result",
+    "Performance and target interpretation depend on specimen type"
    ],
    "a": 3,
-   "w": "This profile narrows the differential when morphology and controls agree. Moraxella catarrhalis may appear as Gram-negative diplococci and is commonly oxidase positive. Its traditional asaccharolytic pattern differs from many Neisseria; modern species identification uses validated systems."
+   "w": "Assays must be validated for specimen type."
   },
   {
-   "q": "Which approach detects a selected nucleic-acid sequence rather than microscopic shape?",
+   "q": "Which action matters in suspected gonococcal treatment failure?",
    "o": [
-    "Integrated identification",
-    "Valid quality controls",
-    "Nucleic-acid amplification testing",
-    "Specimen source and clinical context"
-   ],
-   "a": 2,
-   "w": "NAATs are useful for many gonococcal diagnostic indications and may help identify other agents according to method. Performance depends on specimen, target and controls; a positive target does not independently establish every resistance phenotype."
-  },
-  {
-   "q": "A validated positive organism-specific NAAT is accompanied by no visible bacteria on a smear. How can this occur?",
-   "o": [
-    "Site-appropriate confirmatory testing",
-    "Morphology is suggestive, not definitive",
-    "Molecular testing may detect targets below microscopy sensitivity",
-    "Oxidase cannot distinguish all candidate species"
-   ],
-   "a": 2,
-   "w": "Different methods measure different features and have different detection limits."
-  },
-  {
-   "q": "Consider this practical scenario: A validated positive organism-specific NAAT is accompanied by no visible bacteria on a smear. How can this occur? The proposed interpretation is “Molecular testing may detect targets below microscopy sensitivity”. Which explanation best supports it?",
-   "o": [
-    "Different methods measure different features and have different detection limits.",
-    "The visual pattern needs context and validated confirmatory testing.",
-    "Mixed flora and similar morphology limit specificity.",
-    "This profile narrows the differential when morphology and controls agree."
+    "Specialist resistance evaluation according to protocol",
+    "Assume susceptibility from species name",
+    "Ignore possible resistance",
+    "Self-select medication based on stain"
    ],
    "a": 0,
-   "w": "Different methods measure different features and have different detection limits. NAATs are useful for many gonococcal diagnostic indications and may help identify other agents according to method. Performance depends on specimen, target and controls; a positive target does not independently establish every resistance phenotype."
+   "w": "Current clinical protocols guide testing."
   },
   {
-   "q": "Which variable determines the predictive value of a diplococcal microscopic finding?",
+   "q": "Meningococcal prevention includes:",
    "o": [
-    "Neisseria gonorrhoeae",
-    "Nucleic-acid amplification testing",
-    "Specimen source and clinical context",
-    "Neisseria meningitidis"
+    "No notification in any setting",
+    "Vaccination and public-health-directed contact management",
+    "Identical care to every respiratory coloniser",
+    "ABO matching"
    ],
-   "a": 2,
-   "w": "Site, specimen quality, clinical information and prevalence affect interpretation. Similar morphology can appear in commensal species. Laboratory findings must be verified using authorized methods; do not extrapolate one specimen type's performance to another."
+   "a": 1,
+   "w": "Specific disease control matters."
   },
   {
-   "q": "A Gram stain from a nonsterile site contains mixed diplococci. What is needed?",
+   "q": "Gonococcal reporting should protect:",
    "o": [
-    "Oxidase cannot distinguish all candidate species",
-    "Molecular testing may detect targets below microscopy sensitivity",
-    "Neisseria meningitidis",
-    "Site-appropriate confirmatory testing"
+    "Confidentiality",
+    "Unverified diagnoses posted publicly",
+    "A public list of patient names",
+    "Personal speculation"
+   ],
+   "a": 0,
+   "w": "Sexual-health information is sensitive."
+  },
+  {
+   "q": "Which alternative can cause meningitis and appear as purple lancet diplococci?",
+   "o": [
+    "Gonococcus exclusively",
+    "Moraxella exclusively",
+    "Clostridium tetani",
+    "S. pneumoniae"
    ],
    "a": 3,
-   "w": "Mixed flora and similar morphology limit specificity."
+   "w": "Pneumococcus has a different Gram category."
   },
   {
-   "q": "Consider this practical scenario: A Gram stain from a nonsterile site contains mixed diplococci. What is needed? The proposed interpretation is “Site-appropriate confirmatory testing”. Which explanation best supports it?",
+   "q": "A positive gonococcal result excludes all co-infection:",
    "o": [
-    "Mixed flora and similar morphology limit specificity.",
-    "This profile narrows the differential when morphology and controls agree.",
-    "Paired cocci are a morphology description, not a definitive species result.",
-    "Unexpected control reactivity undermines specificity of specimen results."
-   ],
-   "a": 0,
-   "w": "Mixed flora and similar morphology limit specificity. Site, specimen quality, clinical information and prevalence affect interpretation. Similar morphology can appear in commensal species. Laboratory findings must be verified using authorized methods; do not extrapolate one specimen type's performance to another."
-  },
-  {
-   "q": "Which requirement makes an expected biochemical or molecular reaction interpretable?",
-   "o": [
-    "Valid quality controls",
-    "Specimen source and clinical context",
-    "Nucleic-acid amplification testing",
-    "Gram-negative coccal morphology"
-   ],
-   "a": 0,
-   "w": "Positive and negative controls verify expected performance and help detect reagent or procedural errors. If controls fail, the specimen reaction cannot be accepted as reliable. Use supervised simulation and current SOP."
-  },
-  {
-   "q": "A negative control shows an unexpected positive reaction. What is indicated?",
-   "o": [
-    "Oxidase-positive diplococcus requiring further identification",
-    "Neisseria meningitidis",
-    "Invalid run requiring investigation",
-    "Site-appropriate confirmatory testing"
-   ],
-   "a": 2,
-   "w": "Unexpected control reactivity undermines specificity of specimen results."
-  },
-  {
-   "q": "Consider this practical scenario: A negative control shows an unexpected positive reaction. What is indicated? The proposed interpretation is “Invalid run requiring investigation”. Which explanation best supports it?",
-   "o": [
-    "Paired cocci are a morphology description, not a definitive species result.",
-    "Gonococci and Moraxella can also be oxidase positive; further evidence is necessary.",
-    "Unexpected control reactivity undermines specificity of specimen results.",
-    "Mixed flora and similar morphology limit specificity."
-   ],
-   "a": 2,
-   "w": "Unexpected control reactivity undermines specificity of specimen results. Positive and negative controls verify expected performance and help detect reagent or procedural errors. If controls fail, the specimen reaction cannot be accepted as reliable. Use supervised simulation and current SOP."
-  },
-  {
-   "q": "Which reasoning distinguishes a preliminary category from definitive organism identification?",
-   "o": [
-    "Specimen source and clinical context",
-    "Nucleic-acid amplification testing",
-    "Intracellular diplococci",
-    "Integrated identification"
+    "Only if oxidase positive",
+    "Yes invariably",
+    "Only if cells are paired",
+    "No"
    ],
    "a": 3,
-   "w": "Combine Gram reaction, morphology, biochemical profiles and validated confirmation. Report uncertainty, relevant resistance findings and specimen limitations separately. No single oxidase or appearance reading is enough for species-level conclusions."
+   "w": "Co-infections may occur."
   },
   {
-   "q": "A report labels all oxidase-positive diplococci meningococci. What is wrong?",
+   "q": "The best preliminary report identifies:",
    "o": [
-    "Oxidase cannot distinguish all candidate species",
-    "Oxidase-positive diplococcus requiring further identification",
-    "Invalid run requiring investigation",
-    "Molecular testing may detect targets below microscopy sensitivity"
-   ],
-   "a": 0,
-   "w": "Gonococci and Moraxella can also be oxidase positive; further evidence is necessary."
-  },
-  {
-   "q": "Consider this practical scenario: A report labels all oxidase-positive diplococci meningococci. What is wrong? The proposed interpretation is “Oxidase cannot distinguish all candidate species”. Which explanation best supports it?",
-   "o": [
-    "Several genera share the oxidase phenotype.",
-    "The visual pattern needs context and validated confirmatory testing.",
-    "Gonococci and Moraxella can also be oxidase positive; further evidence is necessary.",
-    "Mixed flora and similar morphology limit specificity."
+    "An unsupported treatment dose",
+    "A guessed resistance profile",
+    "Observed morphology, specimen and pending confirmation",
+    "A definitive species from colour alone"
    ],
    "a": 2,
-   "w": "Gonococci and Moraxella can also be oxidase positive; further evidence is necessary. Combine Gram reaction, morphology, biochemical profiles and validated confirmation. Report uncertainty, relevant resistance findings and specimen limitations separately. No single oxidase or appearance reading is enough for species-level conclusions."
+   "w": "Match conclusions to evidence."
   }
  ]
 };
@@ -47934,422 +47991,441 @@ const T_L200_MICP_6 = {
  "courseId": "micp",
  "topicIndex": 6,
  "title": "Gram Positive Rods: Bacillus, Corynebacterium and Listeria — Practical Approach",
- "minutes": 35,
+ "minutes": 18,
  "note": [
   {
-   "q": "Which microscopic category describes purple elongated cells in a valid Gram stain?",
-   "body": "Gram-positive rods display diverse lengths, arrangements and staining appearances. Spores, clubbed ends and short coccobacilli can guide differential identification. Morphology alone does not determine species or pathogenicity.\n\nMy Socratic question: A teaching slide shows purple elongated organisms. Which initial report is appropriate?\n\nThe answer: Gram-positive rods.\n\nCrucial insight: The broad class accurately describes observed staining and shape."
+   "q": "Three rods, three different diagnostic stories.",
+   "body": "A Gram-stained teaching image shows long purple rods, another shows irregular club-shaped purple rods in angled groups, and a third shows much shorter rods. All fall under the broad Gram-positive rod category of the theory course, yet Bacillus, Corynebacterium and Listeria have different biology and disease associations. Thick peptidoglycan explains their typical Gram-positive reaction. Age, staining quality and cell-envelope variation can produce less typical appearances; short rods may even resemble cocci.\n\nThe first task is not to name the organism from shape but to decide what the finding supports and what risk or clinical context accompanies it. Bacillus includes spore-forming organisms; Corynebacterium typically has pleomorphic club-shaped cells; Listeria is a small non-spore-forming rod. Some members may be environmental or skin-associated, while others cause serious disease. Use prepared images and fictional reports; suspected high-risk isolates are handled and referred by authorized laboratories.\n\nMy Socratic question: Why can a purple rod in a blood culture not automatically be dismissed as contamination?\n\nThe answer is: Some Gram-positive rods are frequent contaminants, but other species or repeated compatible isolates may indicate invasive infection, especially with devices or vulnerable patients. Assess specimen source, repeated findings and validated identification rather than the Gram category alone.\n\nCrucial insight: The Gram stain gives a broad category; morphology, clinical context and safe confirmatory pathways narrow the differential."
   },
   {
-   "q": "Which structures allow certain rod-shaped bacteria to survive unfavorable conditions?",
-   "body": "Bacillus species and related spore-forming rods may produce endospores. They are dormant survival structures, not reproductive offspring. Conventional microscopy and specialized stains can illustrate their position; use supplied images only.\n\nMy Socratic question: A prepared teaching image shows refractile intracellular oval structures. What is suggested?\n\nThe answer: Endospore formation.\n\nCrucial insight: The structures support a spore-forming organism when confirmed by appropriate staining."
+   "q": "Bacillus and why a spore matters.",
+   "body": "An endospore is a resistant, dormant structure that can protect a bacterial cell's genetic material through adverse conditions. It is not a reproductive spore: formation does not increase the number of individual bacteria. The resistant state can persist environmentally and explains why ordinary cleaning or simple visual inspection cannot establish that materials are free of spores. Use facility-approved disinfection and sterilisation methods validated for the relevant contamination risk.\n\nIn prepared teaching micrographs, a spore may appear as a refractile or selectively stained structure within a rod or free outside it. A specific endospore stain can illustrate resistant structures, but their appearance alone cannot establish species. Bacillus species and other spore-forming organisms share this property. Different organisms may require different biosafety responses, so the educational goal is recognising a feature, not manipulating a suspected clinical isolate.\n\nMy Socratic question: A diagram shows one bacterium forming an endospore and later returning to vegetative form. Why is this not equivalent to binary fission?\n\nThe answer is: Formation preserves a single cell lineage in a resistant form. Returning to vegetative form does not itself produce two individuals. Binary fission divides a cell into daughters and increases cell number.\n\nCrucial insight: Endospores represent survival, not reproduction. Recognise them using prepared images and apply validated safety procedures."
   },
   {
-   "q": "Which genus contains many aerobic or facultatively anaerobic spore-forming Gram-positive rods?",
-   "body": "Bacillus-like organisms share spore-forming morphology but display different traits. Some are harmless environmental organisms; others may be important pathogens. Uncertain or concerning clinical isolates require established professional referral and biosafety procedures.\n\nMy Socratic question: A simulated report identifies an aerobic Gram-positive spore-forming rod. What is the broad branch?\n\nThe answer: Bacillus-like organism.\n\nCrucial insight: The combined morphology and provided oxygen relationship support the branch without proving species."
+   "q": "Bacillus clinical significance and the anthrax safety checkpoint.",
+   "body": "The theory lesson discusses B. anthracis and its association with anthrax. Clinical suspicion may arise from compatible illness and exposure history, and a laboratory finding may trigger an urgent high-risk referral. This is not a routine teaching organism for students to manipulate. An appropriate student practical uses a simulated laboratory alert and asks what to do when the history and preliminary report suggest a serious hazard: avoid unnecessary handling, promptly inform the supervisor, and follow the approved referral and exposure-management pathway.\n\nOther Bacillus-associated findings are not necessarily anthrax. Bacillus cereus is associated with foodborne illness and can cause invasive disease in particular circumstances, while environmental Bacillus species may be contaminants. A named pathogen or toxin-mediated diagnosis requires validated evidence and clinical context. Prepared case records can distinguish foodborne toxin-related symptoms from invasive infection without requiring students to recover or characterise dangerous strains.\n\nMy Socratic question: If an unidentified Gram-positive rod is flagged by an authorized laboratory as possibly high-risk and the patient has a compatible exposure history, why is extensive student bench testing wrong?\n\nThe answer is: Additional manipulation can create avoidable exposure and is not needed for a student-level conclusion. Standard referral and specialist confirmation protect staff and patients. The appropriate educational response is to recognise the concern and escalate promptly.\n\nCrucial insight: Bacillus is a broad genus. Suspected anthrax warrants safe recognition, urgent referral and specialist confirmation rather than routine student testing."
   },
   {
-   "q": "Which typical appearance consists of irregular clubbed rods in angular arrangements?",
-   "body": "Corynebacteria may show unequal staining and palisades or angular forms because of division patterns. Metachromatic granules can be seen in appropriate preparations but do not alone establish toxigenic diphtheria.\n\nMy Socratic question: A prepared image shows clubbed rods arranged at angles. Which morphology is suggested?\n\nThe answer: Coryneform rods.\n\nCrucial insight: Angular and clubbed appearance supports a coryneform differential."
+   "q": "Corynebacterium: the arrangement tells a morphological story.",
+   "body": "A prepared smear displays irregular club-shaped purple rods arranged at angles or in palisades. This appearance is sometimes described as Chinese-letter arrangement and reflects the division pattern of corynebacteria. Metachromatic granules are intracellular phosphate-rich inclusions that can show contrasting colour in appropriate special stains. Their presence is a useful descriptive clue but not proof of a particular species or toxin profile.\n\nMany corynebacteria occur on skin and mucous membranes. Corynebacterium diphtheriae is associated with diphtheria, but the finding of a coryneform rod alone cannot establish that disease. A laboratory should interpret the result according to the specimen source, clinical syndrome and appropriate species identification. A suspicious respiratory presentation may require urgent clinician/public-health communication while confirmatory testing proceeds; handling and referral follow institutional protocols.\n\nMy Socratic question: Why is a club-shaped rod with prominent granules not sufficient to establish toxigenic C. diphtheriae?\n\nThe answer is: Morphological characteristics and granules can be shared by other corynebacteria. Toxin production is a specific biological characteristic that must be established through appropriate specialist testing. A microscopy report can only describe the observed pattern.\n\nCrucial insight: Club-shaped rods and metachromatic granules are morphological clues. Species and toxigenicity are separate diagnostic questions."
   },
   {
-   "q": "Which property must be distinguished from the identity of Corynebacterium diphtheriae?",
-   "body": "Not every C. diphtheriae isolate produces diphtheria toxin. Species identification and toxin gene or expression evidence are distinct; toxin production assessment belongs to validated specialist workflows. Do not infer pathogenic potential from morphology.\n\nMy Socratic question: A simulated result identifies C. diphtheriae but gives no toxin assessment. What is missing?\n\nThe answer: Evidence of toxigenicity.\n\nCrucial insight: Species identity alone does not establish toxin production."
+   "q": "Diphtheria: identification is not the same as toxin confirmation.",
+   "body": "Diphtheria toxin impairs protein synthesis by targeting elongation factor 2 in susceptible host cells. Local tissue injury and inflammation can produce an adherent pseudomembrane in respiratory disease, while systemic effects can involve the heart and nervous system. Toxin production is linked to particular toxigenic strains; not every C. diphtheriae isolate produces active diphtheria toxin. The clinical emergency and public-health implications mean suspected disease is escalated without waiting for a student's assessment.\n\nA specialist report may identify the species, detect a toxin-associated genetic target and evaluate actual toxin production using validated methods. These results are complementary: target detection is not identical to demonstrated expression. The Elek test is a classical immunoprecipitation test used by specialist laboratories to evaluate toxin production; this practical teaches interpretation of a supplied result, not how to perform toxin-related procedures. Vaccination using diphtheria toxoid helps prevent toxin-mediated disease, but does not replace clinical investigation.\n\nMy Socratic question: A specialist identifies C. diphtheriae but a toxin-associated target result is pending. Why should the final toxigenicity status remain unresolved?\n\nThe answer is: Species identity does not establish toxin production. Some isolates may not be toxigenic. Report the identification and pending status accurately and follow urgent clinical/public-health notification for suspected disease.\n\nCrucial insight: In diphtheria distinguish organism identification, toxin-associated genetic evidence and actual toxin production. Clinical suspicion may be urgent before confirmation."
   },
   {
-   "q": "Which genus classically comprises short nonspore-forming Gram-positive rods that may be mistaken for cocci?",
-   "body": "Listeria are small rods and may show characteristic motility in approved diagnostic results. Their morphology can overlap with other organisms. Use combined validated identification rather than a single appearance.\n\nMy Socratic question: A teaching panel reports short catalase-positive rods with compatible Listeria identification. Which genus is suggested?\n\nThe answer: Listeria.\n\nCrucial insight: The combined reported phenotype and identification support the genus."
+   "q": "Listeria: a small rod that can be overlooked.",
+   "body": "Listeria monocytogenes is a short Gram-positive non-spore-forming rod, sometimes mistaken for a coryneform organism or coccus. Its intracellular lifestyle is important to disease: internalins contribute to entry, listeriolysin assists escape from the phagosome, and actin-based movement contributes to spread between host cells. The result is a pathogen capable of serious illness in susceptible populations, including pregnant people, neonates, older adults and immunocompromised individuals.\n\nClassical laboratory descriptions include catalase positivity, narrow beta haemolysis and a characteristic motility pattern. These features are presumptive and can overlap with other Gram-positive rods; species identity must be established through validated methods. A prepared blood or CSF report identifying Listeria is clinically important in a compatible illness. Food-associated exposures may help guide epidemiological investigation, but detection of an organism in a food specimen and clinical illness require evidence of a connection.\n\nMy Socratic question: Why would an unidentified short Gram-positive rod in CSF from a susceptible patient deserve more attention than a similar-looking rod on an ordinary skin swab?\n\nThe answer is: CSF is normally sterile, and Listeria can cause invasive disease in susceptible people. Skin may contain coryneform colonisers. The source and host risk influence significance, so the laboratory must escalate concerning sterile-site findings.\n\nCrucial insight: Listeria's short-rod morphology can be overlooked; intracellular pathogenesis and host risk make specimen context and validated identification essential."
   },
   {
-   "q": "Which observations provide additional differentiation among Gram-positive rods?",
-   "body": "Recorded motility and haemolysis observations may help differentiate common organisms, but both traits vary across species and methods. The practical skill is interpreting supplied panels and quality data, not culturing unknown organisms.\n\nMy Socratic question: Two Gram-positive rod reports share cell shape but differ on a validated motility panel. What does this mean?\n\nThe answer: Further phenotypic differentiation is possible.\n\nCrucial insight: Motility contributes additional evidence independent of basic morphology."
+   "q": "Comparing diagnostic findings in a prepared result set.",
+   "body": "Examine three fictional records. Record A describes a spore-bearing Gram-positive rod with a high-risk referral flag. Record B describes pleomorphic angled rods and a validated corynebacterial species result with toxigenicity pending. Record C describes small Gram-positive rods and a validated Listeria identification from a sterile specimen. The first record requires risk-based referral rather than additional teaching manipulations. The second needs separate toxin evaluation if the clinical indication demands it. The third needs appropriate clinical communication and susceptibility interpretation.\n\nCatalase activity can occur in all three categories and therefore cannot classify them on its own. The presence or absence of spores, rod morphology and species-confirming evidence are more informative, but a risk flag changes the order in which testing is undertaken. A high-consequence clinical alert may take priority over completing every textbook differentiation exercise. Do not assume that one common biochemical feature proves that organisms are biologically equivalent.\n\nMy Socratic question: Why would catalase positivity alone be a particularly weak classifier in this group?\n\nThe answer is: Bacillus, many corynebacteria and Listeria can all show catalase activity. An observation shared by multiple categories provides little discrimination by itself. Combine context, morphology and validated species evidence.\n\nCrucial insight: Use independent discriminating evidence and recognise safety triggers. Do not assume that a shared enzyme reaction establishes a genus."
   },
   {
-   "q": "Which enzyme test can support but not independently establish identification of these genera?",
-   "body": "Many Bacillus, Corynebacterium and Listeria species yield catalase activity. Because results overlap, catalase alone has limited discriminatory power. Always combine with other findings and controls.\n\nMy Socratic question: Three candidate organisms are all catalase positive. Can the result identify one genus?\n\nThe answer: No; overlapping phenotype.\n\nCrucial insight: Shared catalase activity is not a species-specific marker."
+   "q": "Exposure history, prevention and public-health relevance.",
+   "body": "The theory lesson distinguishes environmental and animal-associated Bacillus exposures, respiratory transmission of diphtheria, and food-associated Listeria infection. Clinical history is relevant to test selection but not itself a laboratory confirmation. Diphtheria vaccination protects against toxin-mediated illness and public-health services address suspect cases and contacts. Food safety, particularly advice appropriate for vulnerable groups, reduces exposure to Listeria. Anthrax prevention and response require specialized public-health and occupational protocols.\n\nA student should distinguish a clinical diagnostic test from an epidemiological investigation. The former asks whether an organism or relevant target is present in a particular patient specimen; the latter may investigate linked exposures, outbreaks or source material. Do not create a source attribution from an organism name alone. Public-health action and patient treatment follow current national guidance and specialists, not a generic practical worksheet.\n\nMy Socratic question: Why can a report of Listeria in a patient's specimen and a report from a food sample not automatically establish the same source?\n\nThe answer is: Similar organism names can occur in multiple unrelated settings. Appropriate typing, exposure history, timing and epidemiological investigation are required to support a link. A report alone does not prove the route of transmission.\n\nCrucial insight: Exposure information supports diagnostic and public-health reasoning; validated laboratory evidence plus epidemiology establishes stronger causal conclusions."
   },
   {
-   "q": "Which variable helps distinguish an environmental isolate from clinically meaningful recovery?",
-   "body": "Specimen type, repeat recovery, host factors, burden and validated identification influence significance. Environmental and skin-associated rods are not automatically contaminants, especially in normally sterile specimens.\n\nMy Socratic question: An isolate appears in a simulated sterile-site sample and is initially called a contaminant. What is required?\n\nThe answer: Review clinical/specimen context and confirm identity.\n\nCrucial insight: Contamination cannot be assumed solely because a genus is often environmental."
+   "q": "Reporting, contamination and safety.",
+   "body": "Gram-positive rods in blood or other clinical specimens can be hard to interpret because some members of these groups are common contaminants and others cause significant invasive disease. Record the exact specimen, identification confidence and any pending confirmation. Repeated concordant findings, host factors and validated test results may help distinguish true infection. A high-risk flag, uncertain identity or unexpected finding should be escalated rather than dismissed.\n\nThe practical is designed around prepared slides, simulated reports and identification logic. Actual handling of suspected high-consequence pathogens, toxin characterization or reference testing belongs to authorized facilities with appropriate controls. If a potential exposure occurs, stop further activity and promptly use the institutional incident pathway. The report should communicate what is known, what remains pending, and the significance of a validated result in context.\n\nMy Socratic question: If a reference laboratory is investigating toxigenicity or high-risk identification, how should the initial report describe the uncertainty?\n\nThe answer is: Clearly label the organism or preliminary observation and state that specialist confirmation is pending. Follow critical-result and notification policies; do not give a definitive negative or positive claim about an uncompleted assay.\n\nCrucial insight: Responsible reporting protects patients and staff by separating preliminary observations, confirmed identity, toxigenicity and pending specialist evidence."
   },
   {
-   "q": "Which approach avoids unsafe over-identification of Gram-positive rods?",
-   "body": "Start with observed Gram reaction and morphology; incorporate reported spore, motility and biochemical evidence; use appropriate confirmatory and referral pathways. Explicitly record uncertain results and avoid unapproved handling.\n\nMy Socratic question: A report equates a spore-forming rod with a particular high-risk species. What is the flaw?\n\nThe answer: Species identification needs verified evidence and referral if indicated.\n\nCrucial insight: Several organisms have overlapping morphology; unsafe assumptions are not diagnostic."
+   "q": "Consolidation and your final test.",
+   "body": "Your cognitive map: Gram-positive rods share a broad staining reaction but differ in morphology, spore formation, virulence and clinical relevance. Bacillus includes spore-formers and high-risk species that require referral; Corynebacterium has pleomorphic club-shaped rods, and diphtheria diagnosis separates identity from toxin production. Listeria is a short non-sporing rod with intracellular pathogenesis and significance in susceptible hosts.\n\nMy Socratic question: Why can even a confirmed C. diphtheriae identification leave a clinically important question unanswered?\n\nThe answer is that identity alone does not demonstrate expression of diphtheria toxin. Specialist toxigenicity testing and clinical context are required.\n\nCrucial insight: Match conclusions to the specific target of the test, and escalate high-risk suspicions without unnecessary handling.\n\nNow your final test. Three simulated records show a spore-forming rod with a high-risk alert, a coryneform organism with toxin status pending, and confirmed Listeria from CSF.\nQuestion one: which record is referred without further routine student manipulation?\nQuestion two: which needs toxin-status interpretation?\nQuestion three: why is the third clinically concerning?\n\nWork them through before reading on.\n\nMy answers. One: the first high-risk alert. Two: the coryneform record requires appropriate specialist investigation. Three: confirmed Listeria in normally sterile CSF is consistent with invasive disease in an appropriate clinical setting and merits urgent communication.\n\nIf those came cleanly, you can distinguish these Gram-positive rod groups and understand when the safest and most useful laboratory action is referral."
   }
  ],
  "theory": [
   {
-   "q": "A teaching slide shows purple elongated organisms. Which initial report is appropriate? Explain the scientific or quality-control reasoning behind your answer.",
-   "a": "Gram-positive rods. The broad class accurately describes observed staining and shape.\n\nGram-positive rods display diverse lengths, arrangements and staining appearances. Spores, clubbed ends and short coccobacilli can guide differential identification. Morphology alone does not determine species or pathogenicity."
+   "q": "Compare typical morphology of Bacillus, Corynebacterium and Listeria.",
+   "a": "Bacillus commonly larger spore-forming rods, Corynebacterium pleomorphic club-shaped rods, Listeria short non-spore-forming rods. Gram stain is preliminary and clinical significance depends on context."
   },
   {
-   "q": "A prepared teaching image shows refractile intracellular oval structures. What is suggested? Explain the scientific or quality-control reasoning behind your answer.",
-   "a": "Endospore formation. The structures support a spore-forming organism when confirmed by appropriate staining.\n\nBacillus species and related spore-forming rods may produce endospores. They are dormant survival structures, not reproductive offspring. Conventional microscopy and specialized stains can illustrate their position; use supplied images only."
+   "q": "Define bacterial endospore and explain its significance for diagnosis and infection control.",
+   "a": "A dormant resistant structure formed by certain bacteria, not a reproductive mechanism. It may appear as a refractile/selectively stained structure. Persistence requires validated risk-appropriate decontamination; morphology is not species-specific."
   },
   {
-   "q": "A simulated report identifies an aerobic Gram-positive spore-forming rod. What is the broad branch? Explain the scientific or quality-control reasoning behind your answer.",
-   "a": "Bacillus-like organism. The combined morphology and provided oxygen relationship support the branch without proving species.\n\nBacillus-like organisms share spore-forming morphology but display different traits. Some are harmless environmental organisms; others may be important pathogens. Uncertain or concerning clinical isolates require established professional referral and biosafety procedures."
+   "q": "Compare clinical significance of environmental Bacillus, B. cereus and suspected B. anthracis.",
+   "a": "Environmental species may contaminate but can be significant in some settings. B. cereus may cause foodborne or invasive illness. Suspected anthrax is a serious referral/public-health issue requiring specialist diagnosis and safe handling."
   },
   {
-   "q": "A prepared image shows clubbed rods arranged at angles. Which morphology is suggested? Explain the scientific or quality-control reasoning behind your answer.",
-   "a": "Coryneform rods. Angular and clubbed appearance supports a coryneform differential.\n\nCorynebacteria may show unequal staining and palisades or angular forms because of division patterns. Metachromatic granules can be seen in appropriate preparations but do not alone establish toxigenic diphtheria."
+   "q": "Explain the typical morphology of Corynebacterium and the importance of metachromatic granules.",
+   "a": "Pleomorphic club-shaped rods may form angled/palisade arrangements. Granules contain phosphate-rich material and may stain metachromatically; neither feature proves toxigenic C. diphtheriae."
   },
   {
-   "q": "A simulated result identifies C. diphtheriae but gives no toxin assessment. What is missing? Explain the scientific or quality-control reasoning behind your answer.",
-   "a": "Evidence of toxigenicity. Species identity alone does not establish toxin production.\n\nNot every C. diphtheriae isolate produces diphtheria toxin. Species identification and toxin gene or expression evidence are distinct; toxin production assessment belongs to validated specialist workflows. Do not infer pathogenic potential from morphology."
+   "q": "Explain diphtheria pathogenesis and the distinction between identifying C. diphtheriae and demonstrating toxigenicity.",
+   "a": "Toxin inhibits host protein synthesis via EF-2 and can produce local and systemic injury. Species detection does not show active toxin; specialist genetic and validated expression tests address toxigenicity. Escalate suspicion through approved pathways."
   },
   {
-   "q": "A teaching panel reports short catalase-positive rods with compatible Listeria identification. Which genus is suggested? Explain the scientific or quality-control reasoning behind your answer.",
-   "a": "Listeria. The combined reported phenotype and identification support the genus.\n\nListeria are small rods and may show characteristic motility in approved diagnostic results. Their morphology can overlap with other organisms. Use combined validated identification rather than a single appearance."
+   "q": "State typical Listeria features and explain its intracellular disease association.",
+   "a": "L. monocytogenes is a short non-sporing Gram-positive rod, typically catalase-positive, with classic haemolysis/motility clues. Internalins, listeriolysin and actin-based spread support intracellular infection; susceptible groups are at greater risk."
   },
   {
-   "q": "Two Gram-positive rod reports share cell shape but differ on a validated motility panel. What does this mean? Explain the scientific or quality-control reasoning behind your answer.",
-   "a": "Further phenotypic differentiation is possible. Motility contributes additional evidence independent of basic morphology.\n\nRecorded motility and haemolysis observations may help differentiate common organisms, but both traits vary across species and methods. The practical skill is interpreting supplied panels and quality data, not culturing unknown organisms."
+   "q": "Compare the diagnostic reasoning for a spore-bearing rod, a coryneform rod and a small non-sporing rod.",
+   "a": "Spore-bearing suggests a spore-former; club-shaped/angled rods suggest corynebacteria; short non-sporing rods may suggest Listeria. Validated confirmation is necessary, and high-risk suspicion changes handling/referral."
   },
   {
-   "q": "Three candidate organisms are all catalase positive. Can the result identify one genus? Explain the scientific or quality-control reasoning behind your answer.",
-   "a": "No; overlapping phenotype. Shared catalase activity is not a species-specific marker.\n\nMany Bacillus, Corynebacterium and Listeria species yield catalase activity. Because results overlap, catalase alone has limited discriminatory power. Always combine with other findings and controls."
+   "q": "Compare prevention principles for diphtheria, listeriosis and suspected anthrax.",
+   "a": "Diphtheria toxoid vaccination and public-health contact response; safe food practices, especially for vulnerable people, for Listeria; specialized occupational/public-health response and referral for suspected anthrax."
   },
   {
-   "q": "An isolate appears in a simulated sterile-site sample and is initially called a contaminant. What is required? Explain the scientific or quality-control reasoning behind your answer.",
-   "a": "Review clinical/specimen context and confirm identity. Contamination cannot be assumed solely because a genus is often environmental.\n\nSpecimen type, repeat recovery, host factors, burden and validated identification influence significance. Environmental and skin-associated rods are not automatically contaminants, especially in normally sterile specimens."
+   "q": "Describe quality and safety principles for a Gram-positive rod diagnostic practical.",
+   "a": "Confirm identity and specimen, use prepared teaching materials, report validated observations and uncertainty, avoid unnecessary manipulation of suspect high-risk material, refer through approved pathways and follow exposure protocols."
   },
   {
-   "q": "A report equates a spore-forming rod with a particular high-risk species. What is the flaw? Explain the scientific or quality-control reasoning behind your answer.",
-   "a": "Species identification needs verified evidence and referral if indicated. Several organisms have overlapping morphology; unsafe assumptions are not diagnostic.\n\nStart with observed Gram reaction and morphology; incorporate reported spore, motility and biochemical evidence; use appropriate confirmatory and referral pathways. Explicitly record uncertain results and avoid unapproved handling."
+   "q": "Interpret three prepared profiles and explain why the reporting route differs for each.",
+   "a": "Spore-bearing or high-risk alert requires risk-based referral; coryneform identity plus toxin assessment as indicated; confirmed Listeria in sterile specimen warrants clinical communication. Use validated evidence and context."
   }
  ],
- "videos": [],
+ "videos": [
+  {
+   "channel": "YouTube search",
+   "title": "Gram positive rods Bacillus Corynebacterium Listeria microscopy",
+   "note": "Compare prepared image features.",
+   "url": "https://www.youtube.com/results?search_query=Gram+positive+rods+Bacillus+Corynebacterium+Listeria+microscopy"
+  },
+  {
+   "channel": "YouTube search",
+   "title": "Diphtheria toxin mechanism and clinical diagnosis",
+   "note": "Understand toxigenicity versus identification.",
+   "url": "https://www.youtube.com/results?search_query=Diphtheria+toxin+mechanism+and+clinical+diagnosis"
+  },
+  {
+   "channel": "YouTube search",
+   "title": "Listeria pathogenesis and laboratory diagnostic interpretation",
+   "note": "Connect intracellular disease and specimen significance.",
+   "url": "https://www.youtube.com/results?search_query=Listeria+pathogenesis+and+laboratory+diagnostic+interpretation"
+  }
+ ],
  "mcqs": [
   {
-   "q": "Which microscopic category describes purple elongated cells in a valid Gram stain?",
+   "q": "A Gram-positive rod category is based initially on:",
    "o": [
-    "Rod morphology",
-    "Contaminant versus pathogen",
-    "Integrated report",
-    "Motility and haemolysis"
+    "Stain reaction and shape",
+    "Species-specific toxin production",
+    "AST alone",
+    "Patient age alone"
    ],
    "a": 0,
-   "w": "Gram-positive rods display diverse lengths, arrangements and staining appearances. Spores, clubbed ends and short coccobacilli can guide differential identification. Morphology alone does not determine species or pathogenicity."
+   "w": "Morphology is preliminary."
   },
   {
-   "q": "A teaching slide shows purple elongated organisms. Which initial report is appropriate?",
+   "q": "A bacterial endospore primarily supports:",
    "o": [
-    "Endospore formation",
-    "Bacillus-like organism",
-    "Gram-positive rods",
-    "Coryneform rods"
+    "Survival",
+    "Antibody secretion",
+    "Increased cell number by division",
+    "Immediate reproduction"
    ],
-   "a": 2,
-   "w": "The broad class accurately describes observed staining and shape."
+   "a": 0,
+   "w": "Spores are dormant survival structures."
   },
   {
-   "q": "Consider this practical scenario: A teaching slide shows purple elongated organisms. Which initial report is appropriate? The proposed interpretation is “Gram-positive rods”. Which explanation best supports it?",
+   "q": "Which genus commonly includes spore-forming rods?",
    "o": [
-    "The combined morphology and provided oxygen relationship support the branch without proving species.",
-    "The structures support a spore-forming organism when confirmed by appropriate staining.",
-    "The combined reported phenotype and identification support the genus.",
-    "The broad class accurately describes observed staining and shape."
-   ],
-   "a": 3,
-   "w": "The broad class accurately describes observed staining and shape. Gram-positive rods display diverse lengths, arrangements and staining appearances. Spores, clubbed ends and short coccobacilli can guide differential identification. Morphology alone does not determine species or pathogenicity."
-  },
-  {
-   "q": "Which structures allow certain rod-shaped bacteria to survive unfavorable conditions?",
-   "o": [
-    "Integrated report",
-    "Rod morphology",
-    "Toxin production",
-    "Endospores"
-   ],
-   "a": 3,
-   "w": "Bacillus species and related spore-forming rods may produce endospores. They are dormant survival structures, not reproductive offspring. Conventional microscopy and specialized stains can illustrate their position; use supplied images only."
-  },
-  {
-   "q": "A prepared teaching image shows refractile intracellular oval structures. What is suggested?",
-   "o": [
-    "Coryneform rods",
-    "Evidence of toxigenicity",
-    "Bacillus-like organism",
-    "Endospore formation"
-   ],
-   "a": 3,
-   "w": "The structures support a spore-forming organism when confirmed by appropriate staining."
-  },
-  {
-   "q": "Consider this practical scenario: A prepared teaching image shows refractile intracellular oval structures. What is suggested? The proposed interpretation is “Endospore formation”. Which explanation best supports it?",
-   "o": [
-    "The broad class accurately describes observed staining and shape.",
-    "The combined reported phenotype and identification support the genus.",
-    "The structures support a spore-forming organism when confirmed by appropriate staining.",
-    "The combined morphology and provided oxygen relationship support the branch without proving species."
-   ],
-   "a": 2,
-   "w": "The structures support a spore-forming organism when confirmed by appropriate staining. Bacillus species and related spore-forming rods may produce endospores. They are dormant survival structures, not reproductive offspring. Conventional microscopy and specialized stains can illustrate their position; use supplied images only."
-  },
-  {
-   "q": "Which genus contains many aerobic or facultatively anaerobic spore-forming Gram-positive rods?",
-   "o": [
-    "Listeria",
-    "Catalase",
+    "Corynebacterium",
     "Bacillus",
-    "Motility and haemolysis"
-   ],
-   "a": 2,
-   "w": "Bacillus-like organisms share spore-forming morphology but display different traits. Some are harmless environmental organisms; others may be important pathogens. Uncertain or concerning clinical isolates require established professional referral and biosafety procedures."
-  },
-  {
-   "q": "A simulated report identifies an aerobic Gram-positive spore-forming rod. What is the broad branch?",
-   "o": [
-    "Evidence of toxigenicity",
-    "Coryneform rods",
-    "Gram-positive rods",
-    "Bacillus-like organism"
-   ],
-   "a": 3,
-   "w": "The combined morphology and provided oxygen relationship support the branch without proving species."
-  },
-  {
-   "q": "Consider this practical scenario: A simulated report identifies an aerobic Gram-positive spore-forming rod. What is the broad branch? The proposed interpretation is “Bacillus-like organism”. Which explanation best supports it?",
-   "o": [
-    "The combined morphology and provided oxygen relationship support the branch without proving species.",
-    "The broad class accurately describes observed staining and shape.",
-    "The combined reported phenotype and identification support the genus.",
-    "The structures support a spore-forming organism when confirmed by appropriate staining."
-   ],
-   "a": 0,
-   "w": "The combined morphology and provided oxygen relationship support the branch without proving species. Bacillus-like organisms share spore-forming morphology but display different traits. Some are harmless environmental organisms; others may be important pathogens. Uncertain or concerning clinical isolates require established professional referral and biosafety procedures."
-  },
-  {
-   "q": "Which typical appearance consists of irregular clubbed rods in angular arrangements?",
-   "o": [
-    "Motility and haemolysis",
-    "Catalase",
-    "Coryneform arrangement",
-    "Rod morphology"
-   ],
-   "a": 2,
-   "w": "Corynebacteria may show unequal staining and palisades or angular forms because of division patterns. Metachromatic granules can be seen in appropriate preparations but do not alone establish toxigenic diphtheria."
-  },
-  {
-   "q": "A prepared image shows clubbed rods arranged at angles. Which morphology is suggested?",
-   "o": [
-    "Gram-positive rods",
-    "Coryneform rods",
-    "Endospore formation",
-    "Bacillus-like organism"
-   ],
-   "a": 1,
-   "w": "Angular and clubbed appearance supports a coryneform differential."
-  },
-  {
-   "q": "Consider this practical scenario: A prepared image shows clubbed rods arranged at angles. Which morphology is suggested? The proposed interpretation is “Coryneform rods”. Which explanation best supports it?",
-   "o": [
-    "The combined reported phenotype and identification support the genus.",
-    "Contamination cannot be assumed solely because a genus is often environmental.",
-    "The structures support a spore-forming organism when confirmed by appropriate staining.",
-    "Angular and clubbed appearance supports a coryneform differential."
-   ],
-   "a": 3,
-   "w": "Angular and clubbed appearance supports a coryneform differential. Corynebacteria may show unequal staining and palisades or angular forms because of division patterns. Metachromatic granules can be seen in appropriate preparations but do not alone establish toxigenic diphtheria."
-  },
-  {
-   "q": "Which property must be distinguished from the identity of Corynebacterium diphtheriae?",
-   "o": [
-    "Rod morphology",
-    "Endospores",
-    "Listeria",
-    "Toxin production"
-   ],
-   "a": 3,
-   "w": "Not every C. diphtheriae isolate produces diphtheria toxin. Species identification and toxin gene or expression evidence are distinct; toxin production assessment belongs to validated specialist workflows. Do not infer pathogenic potential from morphology."
-  },
-  {
-   "q": "A simulated result identifies C. diphtheriae but gives no toxin assessment. What is missing?",
-   "o": [
-    "No; overlapping phenotype",
-    "Endospore formation",
-    "Evidence of toxigenicity",
-    "Species identification needs verified evidence and referral if indicated"
-   ],
-   "a": 2,
-   "w": "Species identity alone does not establish toxin production."
-  },
-  {
-   "q": "Consider this practical scenario: A simulated result identifies C. diphtheriae but gives no toxin assessment. What is missing? The proposed interpretation is “Evidence of toxigenicity”. Which explanation best supports it?",
-   "o": [
-    "Several organisms have overlapping morphology; unsafe assumptions are not diagnostic.",
-    "Shared catalase activity is not a species-specific marker.",
-    "The combined morphology and provided oxygen relationship support the branch without proving species.",
-    "Species identity alone does not establish toxin production."
-   ],
-   "a": 3,
-   "w": "Species identity alone does not establish toxin production. Not every C. diphtheriae isolate produces diphtheria toxin. Species identification and toxin gene or expression evidence are distinct; toxin production assessment belongs to validated specialist workflows. Do not infer pathogenic potential from morphology."
-  },
-  {
-   "q": "Which genus classically comprises short nonspore-forming Gram-positive rods that may be mistaken for cocci?",
-   "o": [
-    "Motility and haemolysis",
-    "Listeria",
-    "Contaminant versus pathogen",
-    "Integrated report"
-   ],
-   "a": 1,
-   "w": "Listeria are small rods and may show characteristic motility in approved diagnostic results. Their morphology can overlap with other organisms. Use combined validated identification rather than a single appearance."
-  },
-  {
-   "q": "A teaching panel reports short catalase-positive rods with compatible Listeria identification. Which genus is suggested?",
-   "o": [
-    "Endospore formation",
-    "Further phenotypic differentiation is possible",
-    "Bacillus-like organism",
+    "Moraxella",
     "Listeria"
    ],
-   "a": 3,
-   "w": "The combined reported phenotype and identification support the genus."
+   "a": 1,
+   "w": "Bacillus includes endospore-formers."
   },
   {
-   "q": "Consider this practical scenario: A teaching panel reports short catalase-positive rods with compatible Listeria identification. Which genus is suggested? The proposed interpretation is “Listeria”. Which explanation best supports it?",
+   "q": "Which organism is a short non-spore-forming Gram-positive rod?",
    "o": [
-    "The broad class accurately describes observed staining and shape.",
-    "The combined morphology and provided oxygen relationship support the branch without proving species.",
-    "The combined reported phenotype and identification support the genus.",
-    "The structures support a spore-forming organism when confirmed by appropriate staining."
+    "Bacillus anthracis",
+    "Neisseria gonorrhoeae",
+    "Listeria monocytogenes",
+    "Clostridium tetani"
    ],
    "a": 2,
-   "w": "The combined reported phenotype and identification support the genus. Listeria are small rods and may show characteristic motility in approved diagnostic results. Their morphology can overlap with other organisms. Use combined validated identification rather than a single appearance."
+   "w": "Listeria has a short non-sporing morphology."
   },
   {
-   "q": "Which observations provide additional differentiation among Gram-positive rods?",
+   "q": "A high-risk anthrax suspicion on a bench report should trigger:",
    "o": [
-    "Rod morphology",
-    "Coryneform arrangement",
-    "Contaminant versus pathogen",
-    "Motility and haemolysis"
-   ],
-   "a": 3,
-   "w": "Recorded motility and haemolysis observations may help differentiate common organisms, but both traits vary across species and methods. The practical skill is interpreting supplied panels and quality data, not culturing unknown organisms."
-  },
-  {
-   "q": "Two Gram-positive rod reports share cell shape but differ on a validated motility panel. What does this mean?",
-   "o": [
-    "Species identification needs verified evidence and referral if indicated",
-    "Endospore formation",
-    "Further phenotypic differentiation is possible",
-    "No; overlapping phenotype"
-   ],
-   "a": 2,
-   "w": "Motility contributes additional evidence independent of basic morphology."
-  },
-  {
-   "q": "Consider this practical scenario: Two Gram-positive rod reports share cell shape but differ on a validated motility panel. What does this mean? The proposed interpretation is “Further phenotypic differentiation is possible”. Which explanation best supports it?",
-   "o": [
-    "Motility contributes additional evidence independent of basic morphology.",
-    "The combined reported phenotype and identification support the genus.",
-    "Several organisms have overlapping morphology; unsafe assumptions are not diagnostic.",
-    "The combined morphology and provided oxygen relationship support the branch without proving species."
+    "Supervisor notification and approved specialist referral",
+    "Routine additional student manipulation",
+    "Ignoring the alert",
+    "A definitive negative report"
    ],
    "a": 0,
-   "w": "Motility contributes additional evidence independent of basic morphology. Recorded motility and haemolysis observations may help differentiate common organisms, but both traits vary across species and methods. The practical skill is interpreting supplied panels and quality data, not culturing unknown organisms."
+   "w": "Recognition and referral protect staff and patients."
   },
   {
-   "q": "Which enzyme test can support but not independently establish identification of these genera?",
+   "q": "Environmental Bacillus in a specimen is:",
    "o": [
-    "Contaminant versus pathogen",
-    "Catalase",
-    "Listeria",
-    "Bacillus"
-   ],
-   "a": 1,
-   "w": "Many Bacillus, Corynebacterium and Listeria species yield catalase activity. Because results overlap, catalase alone has limited discriminatory power. Always combine with other findings and controls."
-  },
-  {
-   "q": "Three candidate organisms are all catalase positive. Can the result identify one genus?",
-   "o": [
-    "Evidence of toxigenicity",
-    "Species identification needs verified evidence and referral if indicated",
-    "Further phenotypic differentiation is possible",
-    "No; overlapping phenotype"
+    "Always a virus",
+    "Always anthrax",
+    "Always harmless",
+    "Potential contaminant or pathogen depending on context"
    ],
    "a": 3,
-   "w": "Shared catalase activity is not a species-specific marker."
+   "w": "Clinical relevance varies."
   },
   {
-   "q": "Consider this practical scenario: Three candidate organisms are all catalase positive. Can the result identify one genus? The proposed interpretation is “No; overlapping phenotype”. Which explanation best supports it?",
+   "q": "B. cereus is associated with:",
    "o": [
-    "Species identity alone does not establish toxin production.",
-    "Contamination cannot be assumed solely because a genus is often environmental.",
-    "Shared catalase activity is not a species-specific marker.",
-    "Angular and clubbed appearance supports a coryneform differential."
-   ],
-   "a": 2,
-   "w": "Shared catalase activity is not a species-specific marker. Many Bacillus, Corynebacterium and Listeria species yield catalase activity. Because results overlap, catalase alone has limited discriminatory power. Always combine with other findings and controls."
-  },
-  {
-   "q": "Which variable helps distinguish an environmental isolate from clinically meaningful recovery?",
-   "o": [
-    "Toxin production",
-    "Integrated report",
-    "Coryneform arrangement",
-    "Contaminant versus pathogen"
-   ],
-   "a": 3,
-   "w": "Specimen type, repeat recovery, host factors, burden and validated identification influence significance. Environmental and skin-associated rods are not automatically contaminants, especially in normally sterile specimens."
-  },
-  {
-   "q": "An isolate appears in a simulated sterile-site sample and is initially called a contaminant. What is required?",
-   "o": [
-    "No; overlapping phenotype",
-    "Review clinical/specimen context and confirm identity",
-    "Species identification needs verified evidence and referral if indicated",
-    "Further phenotypic differentiation is possible"
+    "Tuberculosis",
+    "Foodborne illness and possible invasive disease",
+    "Whooping cough",
+    "Gonorrhoea"
    ],
    "a": 1,
-   "w": "Contamination cannot be assumed solely because a genus is often environmental."
+   "w": "B. cereus can produce food-associated illness."
   },
   {
-   "q": "Consider this practical scenario: An isolate appears in a simulated sterile-site sample and is initially called a contaminant. What is required? The proposed interpretation is “Review clinical/specimen context and confirm identity”. Which explanation best supports it?",
+   "q": "Club-shaped angled rods suggest:",
    "o": [
-    "Shared catalase activity is not a species-specific marker.",
-    "Contamination cannot be assumed solely because a genus is often environmental.",
-    "Angular and clubbed appearance supports a coryneform differential.",
-    "The combined reported phenotype and identification support the genus."
+    "Pseudomonas",
+    "Corynebacterium",
+    "Neisseria",
+    "Moraxella"
    ],
    "a": 1,
-   "w": "Contamination cannot be assumed solely because a genus is often environmental. Specimen type, repeat recovery, host factors, burden and validated identification influence significance. Environmental and skin-associated rods are not automatically contaminants, especially in normally sterile specimens."
+   "w": "Corynebacteria are often pleomorphic."
   },
   {
-   "q": "Which approach avoids unsafe over-identification of Gram-positive rods?",
+   "q": "Metachromatic granules are typically:",
    "o": [
-    "Integrated report",
-    "Listeria",
-    "Contaminant versus pathogen",
-    "Toxin production"
+    "Phosphate-rich inclusions",
+    "Viral capsids",
+    "Human platelets",
+    "A blood-group antigen"
    ],
    "a": 0,
-   "w": "Start with observed Gram reaction and morphology; incorporate reported spore, motility and biochemical evidence; use appropriate confirmatory and referral pathways. Explicitly record uncertain results and avoid unapproved handling."
+   "w": "They are cellular inclusions."
   },
   {
-   "q": "A report equates a spore-forming rod with a particular high-risk species. What is the flaw?",
+   "q": "Metachromatic granules alone establish:",
    "o": [
-    "Review clinical/specimen context and confirm identity",
-    "Further phenotypic differentiation is possible",
-    "Evidence of toxigenicity",
-    "Species identification needs verified evidence and referral if indicated"
+    "Definite invasive meningitis",
+    "Antimicrobial susceptibility",
+    "Diphtheria toxin production",
+    "Neither species nor toxigenicity"
    ],
    "a": 3,
-   "w": "Several organisms have overlapping morphology; unsafe assumptions are not diagnostic."
+   "w": "They are morphological clues."
   },
   {
-   "q": "Consider this practical scenario: A report equates a spore-forming rod with a particular high-risk species. What is the flaw? The proposed interpretation is “Species identification needs verified evidence and referral if indicated”. Which explanation best supports it?",
+   "q": "Diphtheria toxin interferes with:",
    "o": [
-    "Species identity alone does not establish toxin production.",
-    "Motility contributes additional evidence independent of basic morphology.",
-    "Several organisms have overlapping morphology; unsafe assumptions are not diagnostic.",
-    "The combined morphology and provided oxygen relationship support the branch without proving species."
+    "Pulmonary compliance directly in all cases",
+    "Blood centrifugation",
+    "Host protein synthesis via EF-2",
+    "Human ABO synthesis exclusively"
    ],
    "a": 2,
-   "w": "Several organisms have overlapping morphology; unsafe assumptions are not diagnostic. Start with observed Gram reaction and morphology; incorporate reported spore, motility and biochemical evidence; use appropriate confirmatory and referral pathways. Explicitly record uncertain results and avoid unapproved handling."
+   "w": "The toxin disrupts translation."
+  },
+  {
+   "q": "A confirmed C. diphtheriae isolate is necessarily toxigenic:",
+   "o": [
+    "Only if catalase positive",
+    "No",
+    "Only if purple on Gram stain",
+    "Yes always"
+   ],
+   "a": 1,
+   "w": "Identity does not prove toxin production."
+  },
+  {
+   "q": "The Elek test in specialist settings addresses:",
+   "o": [
+    "Glucose concentration",
+    "Auscultatory blood pressure",
+    "RBC count",
+    "Diphtheria toxin production"
+   ],
+   "a": 3,
+   "w": "It is a toxin-related immunoprecipitation assay."
+  },
+  {
+   "q": "Diphtheria toxoid immunization primarily protects against:",
+   "o": [
+    "All infections without exception",
+    "Toxin-mediated disease",
+    "All anthrax exposure",
+    "Every bacterial respiratory organism"
+   ],
+   "a": 1,
+   "w": "Toxoid immunity targets toxin effects."
+  },
+  {
+   "q": "Which factor supports intracellular Listeria movement?",
+   "o": [
+    "Bile pigments",
+    "Actin-based spread",
+    "ABO transferases",
+    "Lancefield grouping"
+   ],
+   "a": 1,
+   "w": "Listeria can use host actin."
+  },
+  {
+   "q": "Listeriolysin contributes to:",
+   "o": [
+    "Maltose fermentation exclusively",
+    "Escape from a phagosomal compartment",
+    "Haemoglobin synthesis",
+    "Formation of diphtheria toxoid"
+   ],
+   "a": 1,
+   "w": "It aids intracellular survival/spread."
+  },
+  {
+   "q": "Which group is particularly vulnerable to invasive listeriosis?",
+   "o": [
+    "Only healthy adult athletes",
+    "Only people with group O blood",
+    "Only people with high pulse pressure",
+    "Pregnant people and neonates"
+   ],
+   "a": 3,
+   "w": "Vulnerable hosts have higher risk."
+  },
+  {
+   "q": "Which Listeria finding is conventionally described?",
+   "o": [
+    "Narrow beta haemolysis",
+    "Acid-fastness",
+    "Obligate viral replication",
+    "Coagulase-positive clusters"
+   ],
+   "a": 0,
+   "w": "It is a classic presumptive clue."
+  },
+  {
+   "q": "A short Gram-positive rod in CSF should be:",
+   "o": [
+    "Reported as Gram-negative",
+    "Automatically dismissed as skin contamination",
+    "Evaluated promptly in clinical context",
+    "Always called Bacillus"
+   ],
+   "a": 2,
+   "w": "CSF is normally sterile."
+  },
+  {
+   "q": "Catalase positivity in this group is:",
+   "o": [
+    "Definitive for anthrax only",
+    "Definitive for Listeria only",
+    "Proof of toxin production",
+    "Not sufficient to identify a genus"
+   ],
+   "a": 3,
+   "w": "Multiple members can be catalase-positive."
+  },
+  {
+   "q": "Spore detection in a teaching image establishes:",
+   "o": [
+    "Full AST",
+    "An invasive diagnosis",
+    "Exact species always",
+    "A resistant structure consistent with a spore-former"
+   ],
+   "a": 3,
+   "w": "Morphology does not establish species."
+  },
+  {
+   "q": "A patient with compatible respiratory diphtheria suspicion requires:",
+   "o": [
+    "A self-chosen medicine",
+    "Urgent clinical/public-health pathway",
+    "No follow-up if morphology is unclear",
+    "Waiting for a student to finish an experiment"
+   ],
+   "a": 1,
+   "w": "Suspected diphtheria may need urgent response."
+  },
+  {
+   "q": "Which test question differs from species identity?",
+   "o": [
+    "Whether a particular toxin is expressed",
+    "Whether the species name contains letters",
+    "Whether the specimen is labelled",
+    "Whether a Gram stain was viewed"
+   ],
+   "a": 0,
+   "w": "Toxigenicity is a separate biological property."
+  },
+  {
+   "q": "What best supports a patient-food source link?",
+   "o": [
+    "Species identity alone",
+    "Food colour alone",
+    "Validated typing and epidemiological evidence",
+    "Patient height"
+   ],
+   "a": 2,
+   "w": "Source attribution needs multiple lines of evidence."
+  },
+  {
+   "q": "When an exposure incident is suspected, the student should:",
+   "o": [
+    "Stop further activity and report under institutional protocol",
+    "Hide the incident",
+    "Report an invented confirmation",
+    "Continue unnecessary manipulation"
+   ],
+   "a": 0,
+   "w": "Exposure management requires prompt reporting."
+  },
+  {
+   "q": "A Corynebacterium finding from skin and blood may differ because:",
+   "o": [
+    "Gram-positive rods are always pathogenic",
+    "Blood always contains corynebacteria",
+    "Site and clinical factors affect significance",
+    "Skin has no flora"
+   ],
+   "a": 2,
+   "w": "Source informs interpretation."
+  },
+  {
+   "q": "Which finding is a high-consequence preliminary alert?",
+   "o": [
+    "A verified noninfectious teaching slide alone",
+    "An unrelated lecture title",
+    "A reported possible anthrax isolate requiring referral",
+    "A label without sample"
+   ],
+   "a": 2,
+   "w": "Follow high-risk alert policy."
+  },
+  {
+   "q": "A proper report of pending toxigenicity should:",
+   "o": [
+    "Claim negative without testing",
+    "Omit species result entirely",
+    "State that confirmation is pending",
+    "Claim positive from shape alone"
+   ],
+   "a": 2,
+   "w": "Accurate uncertainty matters."
+  },
+  {
+   "q": "What is the best way to teach hazardous-organism recognition?",
+   "o": [
+    "Prepared images and simulated referral records",
+    "Unsupervised recovery of clinical isolates",
+    "Home culture of samples",
+    "Unapproved toxin work"
+   ],
+   "a": 0,
+   "w": "Educational interpretation avoids unnecessary exposure."
+  },
+  {
+   "q": "Which is the correct overall diagnostic principle?",
+   "o": [
+    "All environmental organisms are harmless",
+    "One rod shape proves all species",
+    "All suspected high-risk samples belong in student exercises",
+    "Integrate morphology, validated identification, safety and clinical context"
+   ],
+   "a": 3,
+   "w": "The diagnostic chain includes safety and clinical relevance."
   }
  ]
 };
@@ -48358,422 +48434,441 @@ const T_L200_MICP_7 = {
  "courseId": "micp",
  "topicIndex": 7,
  "title": "Gram Positive Rods: Clostridium — Practical Approach",
- "minutes": 35,
+ "minutes": 18,
  "note": [
   {
-   "q": "Which broad category describes many clinically important clostridia?",
-   "body": "Clostridia include endospore-forming rods with anaerobic growth characteristics. Gram appearance may vary with specimen and cell age. Morphology and reported oxygen relationships provide a broad category, not proof of species.\n\nMy Socratic question: A prepared microscopy report describes spore-forming Gram-positive rods with a validated anaerobic identification profile. Which group is suggested?\n\nThe answer: Clostridial-like rods.\n\nCrucial insight: Spore formation and anaerobic phenotype support a group-level differential."
+   "q": "An anaerobic rod is a clue to physiology, not a diagnosis.",
+   "body": "The theory notes introduce clostridia as Gram-positive, commonly endospore-forming rods associated with reduced-oxygen environments. The group includes organisms historically named Clostridium tetani, C. botulinum, C. perfringens and C. difficile, now commonly called Clostridioides difficile. Their disease mechanisms are strikingly different. Endospores are dormant resistant structures rather than reproductive cells, and vegetative oxygen sensitivity varies among organisms. A prepared stain may reveal rods, spores or Gram-variable cells, depending on organism and specimen conditions.\n\nThe laboratory reasoning begins with the patient's syndrome and specimen context. An anaerobic process is not identified from purple rods alone; other organisms can resemble them and mixed infections occur. A toxin-mediated syndrome may be clinically serious without reliable organism recovery from the sampled site. In this course, use prepared slides and simulated diagnostic records. Hazardous anaerobic isolates, toxin detection and specialized recovery are handled in appropriate authorized facilities.\n\nMy Socratic question: Why can the absence of visible Gram-positive rods in a smear fail to exclude a clostridial toxin-mediated disease?\n\nThe answer is: The specimen may have few or no detectable organisms, the toxin may act at a distant site, and stain sensitivity is limited. Diagnosis depends on the syndrome and suitable specialist testing, not one negative microscopy observation.\n\nCrucial insight: Spore formation and anaerobic physiology are broad biological characteristics; disease and diagnosis depend on specific mechanisms and appropriate evidence."
   },
   {
-   "q": "Which morphological feature describes where an endospore sits in a vegetative rod?",
-   "body": "Spores can appear central, subterminal or terminal and may distort the rod shape. Position is helpful in teaching but not sufficient to identify pathogens. Spores support survival rather than ordinary multiplication.\n\nMy Socratic question: A supplied image shows a spore at one end of a rod. How is its location described?\n\nThe answer: Terminal spore.\n\nCrucial insight: Terminal refers to the end position in the cell."
+   "q": "Tetanus: the disease is caused by a neurotoxin.",
+   "body": "Tetanus illustrates a disease whose clinical manifestation is remote from bacterial multiplication. C. tetani produces tetanospasmin, which disrupts inhibitory neurotransmitter release in the central nervous system. Loss of inhibitory control produces rigidity and spasms, including trismus; the clinical syndrome rather than the appearance of a wound is the key danger. Prior vaccination and injury history are relevant to clinical assessment.\n\nA classical microbiology image may show terminal spore-bearing rods, sometimes described as drumstick-like. This morphology is educational, not a definitive clinical test. Tetanus diagnosis is primarily clinical, and a negative wound investigation does not rule it out. A compatible syndrome requires immediate assessment by clinicians. The laboratory does not independently decide vaccination, wound management or immunoglobulin treatment; those are governed by current care guidelines. Student activities should focus on cases and prepared visual material, not attempts to recover or produce the organism or toxin.\n\nMy Socratic question: Why might wound microscopy fail to establish the cause even in someone with convincing spasms?\n\nThe answer is: The injury may contain very few organisms, or the sample may not represent the relevant site. Tetanospasmin affects distant neural pathways, so a negative wound test is not a reliable exclusion of clinical tetanus.\n\nCrucial insight: Tetanus reflects loss of inhibitory neural control; clinical suspicion and urgent assessment take priority over routine laboratory exclusion."
   },
   {
-   "q": "Which distinction separates organisms that are inhibited by oxygen from organisms capable of aerobic growth?",
-   "body": "Many clostridia favor anaerobic conditions, while Bacillus-like organisms commonly grow aerobically or facultatively. The practical interpretation uses pre-recorded results; unknown specimens must be handled under validated biosafety practices.\n\nMy Socratic question: Two teaching profiles differ in their reported oxygen tolerance. Which finding supports a clostridial branch?\n\nThe answer: Anaerobic profile in a spore-forming rod.\n\nCrucial insight: Oxygen relation plus morphology narrows, but does not definitively identify, the organism."
+   "q": "Botulism: a different paralysis from a different synapse.",
+   "body": "Botulism involves botulinum neurotoxin interfering with acetylcholine release at peripheral cholinergic nerve endings, including neuromuscular junctions. Instead of removing inhibitory input in the central nervous system as tetanus does, it blocks excitatory transmission to skeletal muscle. This explains descending flaccid weakness, cranial nerve findings and possible respiratory compromise. A compatible syndrome is a medical and public-health emergency.\n\nFoodborne botulism, wound botulism and infant botulism differ in how toxin exposure or production occurs in the body. Laboratory confirmation may involve specialist detection of toxin or relevant organism-associated findings in appropriate submitted specimens. The student must not attempt toxin preparation, recovery or characterization; such work requires designated facilities. The clinical team should promptly seek specialist/public-health guidance without waiting for a routine classroom test.\n\nMy Socratic question: Why do tetanus and botulism lead to opposite patterns of muscle dysfunction despite both involving neurotoxins?\n\nThe answer is: Tetanospasmin blocks inhibitory neurotransmitter pathways, permitting uncontrolled motor activation and spasms. Botulinum toxin blocks acetylcholine release at peripheral motor nerve endings, reducing muscle activation and producing flaccid weakness.\n\nCrucial insight: Tetanus disinhibits muscle activity; botulism inhibits peripheral neuromuscular signaling. Recognise the clinical distinction and urgent referral requirement."
   },
   {
-   "q": "Which mechanism results from bacterial toxin action rather than merely bacterial cell presence?",
-   "body": "Some clostridial species cause disease through potent toxins. Organism identity, toxin genes, expressed toxin and symptomatic disease are separate questions. Use authorized diagnostic summaries rather than experimental toxin procedures.\n\nMy Socratic question: A hypothetical organism-specific result detects a clostridial species without toxin information. What is not established?\n\nThe answer: Toxin expression or toxin-mediated illness.\n\nCrucial insight: Presence or identity alone is not proof of active toxin production or symptoms."
+   "q": "Clostridium perfringens: tissue injury and food-associated illness.",
+   "body": "C. perfringens is associated with several syndromes, including myonecrosis and foodborne gastroenteritis. The former can progress rapidly through muscle damage, with toxin-mediated injury and sometimes gas formation in tissue. Alpha toxin has phospholipase activity and can damage cell membranes. Enterotoxin-associated intestinal illness is a separate clinical pattern; the presence of the organism in an unrelated specimen does not prove a particular toxin-mediated syndrome.\n\nIn a prepared diagnostic record, tissue involvement, clinical deterioration and imaging findings may support concern for a deep infection. A smear can provide preliminary morphological evidence, but identifying Gram-positive rods or gas cannot establish a unique causative organism. Mixed infections are possible, and urgent clinical assessment matters more than completing a set of classroom reactions. Appropriate specimens and identification are handled by trained clinical laboratories, with rapid communication of critical findings.\n\nMy Socratic question: If imaging shows gas in soft tissue, why is calling the organism C. perfringens without further evidence unsafe?\n\nThe answer is: Gas may occur with multiple organisms and mixed infections, and the clinical syndrome itself requires urgent intervention. Imaging identifies a concerning physical finding rather than a specific species. Validated microbiology and clinical/surgical assessment determine the cause.\n\nCrucial insight: C. perfringens can cause severe tissue injury or enterotoxin-associated gastrointestinal disease. Gas and Gram morphology alone are not species-specific."
   },
   {
-   "q": "Which organism is commonly associated with antibiotic-associated diarrheal disease and toxin-mediated colitis?",
-   "body": "Clostridioides difficile can colonize asymptomatic persons. Laboratory algorithms evaluate clinically appropriate samples and may combine toxin-related and nucleic acid tests. A positive molecular target must be interpreted with symptoms and the local algorithm.\n\nMy Socratic question: A simulated positive toxigenic-target test occurs in an asymptomatic context. What is a limitation?\n\nThe answer: Detection may reflect colonization.\n\nCrucial insight: A gene signal does not alone establish symptomatic disease."
+   "q": "Clostridioides difficile: positive target does not always mean illness.",
+   "body": "The gut normally contains a complex microbiota that resists colonisation by potential pathogens. Antibiotic exposure and other factors can disrupt this ecological balance. Toxigenic C. difficile may proliferate and toxin-mediated mucosal injury can cause diarrhoea and colitis. Its major toxins A and B disrupt cell signaling and cytoskeletal integrity, contributing to inflammation. Colonisation with toxigenic organisms can occur without symptomatic disease.\n\nA laboratory test must therefore be requested for an appropriate clinical indication, often unexplained new diarrhoea under the institution's criteria. Detection of a toxin-associated gene by NAAT suggests the presence of a potentially toxigenic organism, not necessarily active toxin-mediated colitis. A direct toxin immunoassay and a broadly reactive GDH antigen test answer different questions. Validated multistep algorithms can help distinguish detection from clinically significant infection. The result must be interpreted with symptoms and alternative causes of diarrhoea.\n\nMy Socratic question: A person without diarrhoea has a positive toxin-gene target. Why is C. difficile infection not automatically established?\n\nThe answer is: Some people carry toxigenic organisms without illness. NAAT detects genetic material, not the severity or presence of active toxin-mediated disease. Testing appropriateness and clinical correlation are essential.\n\nCrucial insight: A C. difficile target may represent colonisation or disease. Interpret symptoms, specimen eligibility and the validated toxin/target algorithm."
   },
   {
-   "q": "Which species is associated with certain toxin-mediated foodborne and tissue-invasive syndromes?",
-   "body": "C. perfringens is an anaerobic rod often discussed in food-associated disease and tissue infection. Laboratory species, toxin profile and clinical setting matter; broad morphology cannot distinguish disease mechanism or toxin type.\n\nMy Socratic question: A teaching report identifies C. perfringens without toxin characterization. What remains unknown?\n\nThe answer: Specific toxin-associated mechanism.\n\nCrucial insight: Different toxin types and disease contexts cannot be inferred from genus alone."
+   "q": "Interpreting a C. difficile test algorithm.",
+   "body": "A fictional result sheet contains three observations: GDH antigen detected, toxin immunoassay not detected, and a reflex validated NAAT detected. GDH (glutamate dehydrogenase) is produced by C. difficile strains, including nontoxigenic ones, so it is a useful organism-associated screening signal but not proof of pathogenic toxin. Direct toxin testing assesses detected toxin in the specimen; sensitivity is limited and sample quality matters. A NAAT can establish that a covered toxin-associated genetic target is present.\n\nIn this discordant pattern, a potentially toxigenic organism is detected but free toxin is not demonstrated by the immunoassay. Follow the exact validated laboratory reporting algorithm and relate to patient symptoms. A negative toxin assay alone does not always exclude disease; a positive NAAT alone does not prove it. Repeating tests to document cure is generally discouraged because target detection may persist after symptoms resolve. Report according to local clinical and infection-control policy.\n\nMy Socratic question: Why could GDH be detected while a toxin assay is negative even if the laboratory controls are valid?\n\nThe answer is: The organism-associated antigen may be present without detectable free toxin, for example with a nontoxigenic strain, colonisation or toxin levels below detection. An approved reflex assay and clinical correlation help interpret the finding; GDH alone cannot establish disease.\n\nCrucial insight: GDH, toxin immunoassay and NAAT detect different targets. Discordant patterns are resolved by the approved algorithm, not by guessing."
   },
   {
-   "q": "Which toxin-associated clinical mechanism involves disruption of inhibitory neurotransmission?",
-   "body": "Tetanus is associated with a neurotoxin that disrupts release of inhibitory transmitters, leading to disinhibition of motor pathways. Clinical assessment and specialist laboratory evidence are distinct from a slide's spore morphology.\n\nMy Socratic question: A case describes stimulus-triggered spasms from loss of inhibitory signaling. Which conceptual mechanism is relevant?\n\nThe answer: Disinhibition of motor neurons.\n\nCrucial insight: Reduced inhibitory neurotransmission produces excessive motor activity."
+   "q": "Specimen and clinical syndrome guide the test.",
+   "body": "It is tempting to assume that all anaerobic infections need the same laboratory test. Instead, choose a diagnostic pathway according to syndrome. Tetanus is diagnosed primarily clinically. Suspected botulism requires urgent specialist/public-health communication and approved specimen assessment. Suspected myonecrosis requires urgent clinical/surgical evaluation and specialist microbiology input. C. difficile diagnosis relies on compatible symptoms and selected stool testing pathways.\n\nThe laboratory should know the source, indication and limitations of the specimen, and follow designated transport and biosafety protocols. A sample inappropriate for the requested assay may generate misleading results. Detection of organisms may not answer a question about toxin-mediated disease, while the absence of detectable toxin can be limited by assay performance. Use already-prepared data to compare methods in this practical rather than performing organism recovery or toxin testing of hazardous material.\n\nMy Socratic question: Why would a stool toxin-associated result not automatically explain a patient's muscle spasms?\n\nThe answer is: The result concerns an intestinal organism/target rather than the neurological mechanism of the spasms. Different toxin-mediated syndromes require different clinical and diagnostic pathways. The specimen and tested target must be relevant to the actual question.\n\nCrucial insight: Identify the syndrome before judging the correct specimen and assay. Different clostridial diseases require different diagnostic strategies."
   },
   {
-   "q": "Which toxin-associated mechanism interferes with acetylcholine release at peripheral nerve terminals?",
-   "body": "Botulism involves neurotoxin-mediated impairment of cholinergic transmission, producing flaccid weakness. Do not confuse its mechanism with the loss of spinal inhibition in tetanus. Identification and toxin assessment require specialist procedures.\n\nMy Socratic question: A conceptual exam case describes impaired motor endplate excitation due to blocked transmitter release. Which effect is expected?\n\nThe answer: Reduced acetylcholine-mediated neuromuscular activation.\n\nCrucial insight: Impaired presynaptic release reduces stimulation of skeletal muscle."
+   "q": "Spores, transmission and prevention.",
+   "body": "Endospores can persist in the environment and resist certain routine cleaning approaches. Their presence explains why prevention cannot depend on visible cleanliness alone. Facilities use approved cleaning and disinfection or sterilisation methods appropriate to the organism, setting and material. C. difficile transmission in healthcare is addressed with contact precautions, hand hygiene, appropriate environmental measures and stewardship according to local infection-control guidance. Spores and vegetative cells differ in environmental resistance.\n\nTetanus prevention is based on vaccination and clinician-directed wound assessment. Botulism prevention relies on public-health food safety and other syndrome-specific measures. These prevention strategies differ because the organisms and disease routes differ. No laboratory practical result should be used independently to select a treatment or prophylactic intervention. The student can explain why a preventive measure fits the biological mechanism, then refer to current clinical guidance for actual care.\n\nMy Socratic question: Why does routine apparent cleaning of a surface fail to prove that resistant bacterial forms have been removed?\n\nThe answer is: Endospores are microscopic and may survive some routine processes. Visible cleanliness does not validate microbiological efficacy. Use approved validated methods appropriate for the organism and setting.\n\nCrucial insight: Spores explain persistence and some control measures, but vaccination, food safety and healthcare infection prevention address different disease routes."
   },
   {
-   "q": "Which action is needed when an unknown specimen suggests a high-consequence pathogen or toxin concern?",
-   "body": "Do not conduct independent manipulations. Follow risk assessment, appropriate containment, supervised approved SOP and referral pathways. Interpret inert teaching images or validated results. A faulty control or uncertain specimen requires escalation.\n\nMy Socratic question: A practical dataset contains an unusual high-risk clostridial pattern. What is appropriate?\n\nThe answer: Escalate to authorized supervisor or specialist pathway.\n\nCrucial insight: Risk control and confirmed identification take priority over improvised testing."
+   "q": "Toxin effects are mechanisms, not instructions.",
+   "body": "Recall the mechanistic distinction: tetanospasmin affects inhibitory neuronal signaling, botulinum toxin affects peripheral acetylcholine release, C. perfringens toxins can injure cell membranes or intestinal cells, and C. difficile toxins alter cellular signaling/cytoskeleton. Learning the target helps explain the observed syndrome. It does not require handling the toxin. Prepared clinical records are sufficient to practise matching symptoms, target tissue and relevant diagnostic evidence.\n\nIf a simulated report describes a high-risk toxin-associated syndrome, the correct action includes prompt clinical notification and referral through designated channels. In a real facility, specimen safety and staff protection take priority; suspected exposures require the institutional incident procedure. Do not confuse the biological mechanism with an actionable laboratory production or isolation procedure. Scientific understanding is compatible with restricting hazardous manipulations to authorized specialists.\n\nMy Socratic question: A student identifies a neurotoxin mechanism from a case. Does that establish a confirmed diagnosis or give permission to handle the suspected organism independently?\n\nThe answer is: No. Mechanistic reasoning supports a differential diagnosis. Clinical assessment and validated specialist confirmation are separate, and authorisation and containment requirements still apply.\n\nCrucial insight: Learn the molecular target and clinical consequence, then report or refer appropriately. Mechanism does not equal diagnosis or permission to manipulate an infectious sample."
   },
   {
-   "q": "Which report separates a morphological finding, species confirmation and toxin evidence?",
-   "body": "Describe the level of evidence explicitly: Gram reaction/spores, validated identification result, toxin-related result if applicable, and limitations. Clinical disease requires appropriate context. Avoid treating all clostridia as the same pathogen.\n\nMy Socratic question: A worksheet uses 'toxin positive' simply because spores are visible. What is the error?\n\nThe answer: Spore morphology does not establish toxin production.\n\nCrucial insight: Survival structures and toxin expression are different biological characteristics."
+   "q": "Consolidation and your final test.",
+   "body": "Your cognitive map: clostridia commonly form resistant endospores and have anaerobic physiology, but they do not cause one uniform disease. Tetanus causes spastic features through impaired inhibition; botulism produces flaccid weakness via impaired acetylcholine release. C. perfringens can cause myonecrosis or food-associated intestinal illness, while C. difficile causes toxin-mediated colitis in susceptible patients.\n\nMy Socratic question: Why can C. difficile toxin-gene detection not be used by itself as a proof of active colitis?\n\nThe answer is that the target may be present in colonisation. Compatible symptoms, specimen eligibility and validated testing determine the clinical interpretation.\n\nCrucial insight: Interpret the particular toxin-related evidence, syndrome and control requirements together.\n\nNow your final test. Case A has rigidity and spasms following an injury; case B has descending flaccid weakness; case C is a symptomatic hospitalized patient with GDH positive, toxin negative and NAAT positive under the local algorithm.\nQuestion one: which neurological mechanisms differ in A and B?\nQuestion two: why should both be escalated urgently?\nQuestion three: what can C's laboratory pattern establish, and what does it not prove alone?\n\nWork them through before reading on.\n\nMy answers. One: A suggests disrupted inhibitory signaling as in tetanus; B suggests acetylcholine release impairment as in botulism. Two: both can involve life-threatening respiratory or other complications and require urgent clinical assessment. Three: organism-associated antigen and toxin-related target are detected, but free toxin is not detected by that assay; correlate with symptoms and the lab algorithm.\n\nIf those came cleanly, you can reason through clostridial disease mechanisms and safe diagnostic interpretation."
   }
  ],
  "theory": [
   {
-   "q": "A prepared microscopy report describes spore-forming Gram-positive rods with a validated anaerobic identification profile. Which group is suggested? Explain the scientific or quality-control reasoning behind your answer.",
-   "a": "Clostridial-like rods. Spore formation and anaerobic phenotype support a group-level differential.\n\nClostridia include endospore-forming rods with anaerobic growth characteristics. Gram appearance may vary with specimen and cell age. Morphology and reported oxygen relationships provide a broad category, not proof of species."
+   "q": "Describe clostridial morphology, endospores and oxygen-related physiology, stating the limitation of microscopy.",
+   "a": "Many are anaerobic spore-forming rods, typically Gram-positive but sometimes variable. Endospores support persistence. Morphology is nonspecific and toxin-mediated illness may occur without organism detection in a smear."
   },
   {
-   "q": "A supplied image shows a spore at one end of a rod. How is its location described? Explain the scientific or quality-control reasoning behind your answer.",
-   "a": "Terminal spore. Terminal refers to the end position in the cell.\n\nSpores can appear central, subterminal or terminal and may distort the rod shape. Position is helpful in teaching but not sufficient to identify pathogens. Spores support survival rather than ordinary multiplication."
+   "q": "Explain tetanus toxin action, typical clinical features and why clinical diagnosis is important.",
+   "a": "Tetanospasmin interferes with inhibitory neurotransmitter release, causing rigidity/spasms. Wound recovery may be absent or irrelevant to current toxin effects; diagnosis is predominantly clinical and requires urgent assessment."
   },
   {
-   "q": "Two teaching profiles differ in their reported oxygen tolerance. Which finding supports a clostridial branch? Explain the scientific or quality-control reasoning behind your answer.",
-   "a": "Anaerobic profile in a spore-forming rod. Oxygen relation plus morphology narrows, but does not definitively identify, the organism.\n\nMany clostridia favor anaerobic conditions, while Bacillus-like organisms commonly grow aerobically or facultatively. The practical interpretation uses pre-recorded results; unknown specimens must be handled under validated biosafety practices."
+   "q": "Contrast botulism and tetanus mechanisms, weakness patterns and diagnostic approach.",
+   "a": "Botulinum toxin blocks peripheral acetylcholine release, causing flaccid weakness; tetanospasmin disrupts central inhibitory release, causing rigidity/spasm. Both require urgent clinical assessment; botulism confirmation uses specialist testing."
   },
   {
-   "q": "A hypothetical organism-specific result detects a clostridial species without toxin information. What is not established? Explain the scientific or quality-control reasoning behind your answer.",
-   "a": "Toxin expression or toxin-mediated illness. Presence or identity alone is not proof of active toxin production or symptoms.\n\nSome clostridial species cause disease through potent toxins. Organism identity, toxin genes, expressed toxin and symptomatic disease are separate questions. Use authorized diagnostic summaries rather than experimental toxin procedures."
+   "q": "Compare the two major C. perfringens disease patterns and the diagnostic significance of tissue gas.",
+   "a": "Myonecrosis involves rapid tissue injury; alpha toxin can damage membranes and gas may occur. Foodborne illness can involve enterotoxin-mediated intestinal symptoms. Gas is nonspecific; obtain urgent clinical assessment and validated evidence."
   },
   {
-   "q": "A simulated positive toxigenic-target test occurs in an asymptomatic context. What is a limitation? Explain the scientific or quality-control reasoning behind your answer.",
-   "a": "Detection may reflect colonization. A gene signal does not alone establish symptomatic disease.\n\nClostridioides difficile can colonize asymptomatic persons. Laboratory algorithms evaluate clinically appropriate samples and may combine toxin-related and nucleic acid tests. A positive molecular target must be interpreted with symptoms and the local algorithm."
+   "q": "Explain C. difficile pathogenesis and distinguish colonisation from symptomatic infection.",
+   "a": "Microbiota disruption can favour toxigenic C. difficile; toxins A/B damage intestinal cells. Colonisation may be asymptomatic; compatible symptoms and validated testing are needed for clinical interpretation."
   },
   {
-   "q": "A teaching report identifies C. perfringens without toxin characterization. What remains unknown? Explain the scientific or quality-control reasoning behind your answer.",
-   "a": "Specific toxin-associated mechanism. Different toxin types and disease contexts cannot be inferred from genus alone.\n\nC. perfringens is an anaerobic rod often discussed in food-associated disease and tissue infection. Laboratory species, toxin profile and clinical setting matter; broad morphology cannot distinguish disease mechanism or toxin type."
+   "q": "Contrast the targets of GDH, toxin immunoassay and NAAT in C. difficile testing.",
+   "a": "GDH detects organism-associated antigen; toxin assay detects free toxin within assay performance; NAAT detects covered toxin-associated nucleic acid. Discordant patterns require local algorithm and symptom correlation."
   },
   {
-   "q": "A case describes stimulus-triggered spasms from loss of inhibitory signaling. Which conceptual mechanism is relevant? Explain the scientific or quality-control reasoning behind your answer.",
-   "a": "Disinhibition of motor neurons. Reduced inhibitory neurotransmission produces excessive motor activity.\n\nTetanus is associated with a neurotoxin that disrupts release of inhibitory transmitters, leading to disinhibition of motor pathways. Clinical assessment and specialist laboratory evidence are distinct from a slide's spore morphology."
+   "q": "Outline syndrome-specific diagnostic reasoning for tetanus, botulism, myonecrosis and C. difficile colitis.",
+   "a": "Tetanus clinical diagnosis; botulism urgent specialist/public-health pathway; suspected myonecrosis rapid clinical/surgical and authorized lab assessment; C. difficile appropriate symptomatic stool testing and validated algorithm."
   },
   {
-   "q": "A conceptual exam case describes impaired motor endplate excitation due to blocked transmitter release. Which effect is expected? Explain the scientific or quality-control reasoning behind your answer.",
-   "a": "Reduced acetylcholine-mediated neuromuscular activation. Impaired presynaptic release reduces stimulation of skeletal muscle.\n\nBotulism involves neurotoxin-mediated impairment of cholinergic transmission, producing flaccid weakness. Do not confuse its mechanism with the loss of spinal inhibition in tetanus. Identification and toxin assessment require specialist procedures."
+   "q": "Explain why spores matter for infection prevention and compare control principles for tetanus, botulism and C. difficile.",
+   "a": "Spores can persist and require validated risk-appropriate environmental measures. Tetanus vaccination/wound assessment; botulism public-health food safety; C. difficile contact precautions, hand hygiene, cleaning and antimicrobial stewardship."
   },
   {
-   "q": "A practical dataset contains an unusual high-risk clostridial pattern. What is appropriate? Explain the scientific or quality-control reasoning behind your answer.",
-   "a": "Escalate to authorized supervisor or specialist pathway. Risk control and confirmed identification take priority over improvised testing.\n\nDo not conduct independent manipulations. Follow risk assessment, appropriate containment, supervised approved SOP and referral pathways. Interpret inert teaching images or validated results. A faulty control or uncertain specimen requires escalation."
+   "q": "Compare the four major toxin-mediated mechanisms discussed and the appropriate student practical approach.",
+   "a": "Tetanus: inhibitory neurotransmission disrupted; botulism: peripheral acetylcholine blocked; perfringens: membrane/intestinal injury; C. difficile: mucosal inflammation via toxins. Use prepared results and safe referral, not hazardous toxin work."
   },
   {
-   "q": "A worksheet uses 'toxin positive' simply because spores are visible. What is the error? Explain the scientific or quality-control reasoning behind your answer.",
-   "a": "Spore morphology does not establish toxin production. Survival structures and toxin expression are different biological characteristics.\n\nDescribe the level of evidence explicitly: Gram reaction/spores, validated identification result, toxin-related result if applicable, and limitations. Clinical disease requires appropriate context. Avoid treating all clostridia as the same pathogen."
+   "q": "Compare appropriate diagnostic conclusions for suspected tetanus, botulism, gas-forming myonecrosis and C. difficile NAAT positivity.",
+   "a": "Tetanus primarily clinical; botulism urgent specialist assessment; gas is concerning but nonspecific and needs urgent clinical/surgical and lab evaluation; C. difficile NAAT detects a potentially toxigenic target, requiring symptoms/algorithm."
   }
  ],
- "videos": [],
+ "videos": [
+  {
+   "channel": "YouTube search",
+   "title": "Clostridial diseases and toxin mechanisms",
+   "note": "Compare tetanus botulism and perfringens effects.",
+   "url": "https://www.youtube.com/results?search_query=Clostridial+diseases+and+toxin+mechanisms"
+  },
+  {
+   "channel": "YouTube search",
+   "title": "Clostridioides difficile GDH toxin and NAAT interpretation",
+   "note": "Distinguish colonisation and compatible infection.",
+   "url": "https://www.youtube.com/results?search_query=Clostridioides+difficile+GDH+toxin+and+NAAT+interpretation"
+  },
+  {
+   "channel": "YouTube search",
+   "title": "Bacterial endospores infection prevention and safe laboratory reporting",
+   "note": "Understand environmental persistence and referral.",
+   "url": "https://www.youtube.com/results?search_query=Bacterial+endospores+infection+prevention+and+safe+laboratory+reporting"
+  }
+ ],
  "mcqs": [
   {
-   "q": "Which broad category describes many clinically important clostridia?",
+   "q": "The current common name for C. difficile is:",
    "o": [
-    "Final reporting",
-    "Anaerobic spore-forming rods",
-    "Spore position",
-    "Clostridium perfringens"
-   ],
-   "a": 1,
-   "w": "Clostridia include endospore-forming rods with anaerobic growth characteristics. Gram appearance may vary with specimen and cell age. Morphology and reported oxygen relationships provide a broad category, not proof of species."
-  },
-  {
-   "q": "A prepared microscopy report describes spore-forming Gram-positive rods with a validated anaerobic identification profile. Which group is suggested?",
-   "o": [
-    "Disinhibition of motor neurons",
-    "Clostridial-like rods",
-    "Terminal spore",
-    "Toxin expression or toxin-mediated illness"
-   ],
-   "a": 1,
-   "w": "Spore formation and anaerobic phenotype support a group-level differential."
-  },
-  {
-   "q": "Consider this practical scenario: A prepared microscopy report describes spore-forming Gram-positive rods with a validated anaerobic identification profile. Which group is suggested? The proposed interpretation is “Clostridial-like rods”. Which explanation best supports it?",
-   "o": [
-    "A gene signal does not alone establish symptomatic disease.",
-    "Spore formation and anaerobic phenotype support a group-level differential.",
-    "Risk control and confirmed identification take priority over improvised testing.",
-    "Survival structures and toxin expression are different biological characteristics."
-   ],
-   "a": 1,
-   "w": "Spore formation and anaerobic phenotype support a group-level differential. Clostridia include endospore-forming rods with anaerobic growth characteristics. Gram appearance may vary with specimen and cell age. Morphology and reported oxygen relationships provide a broad category, not proof of species."
-  },
-  {
-   "q": "Which morphological feature describes where an endospore sits in a vegetative rod?",
-   "o": [
-    "Final reporting",
-    "Spore position",
-    "Anaerobic spore-forming rods",
-    "Oxygen relationship"
-   ],
-   "a": 1,
-   "w": "Spores can appear central, subterminal or terminal and may distort the rod shape. Position is helpful in teaching but not sufficient to identify pathogens. Spores support survival rather than ordinary multiplication."
-  },
-  {
-   "q": "A supplied image shows a spore at one end of a rod. How is its location described?",
-   "o": [
-    "Clostridial-like rods",
-    "Terminal spore",
-    "Spore morphology does not establish toxin production",
-    "Anaerobic profile in a spore-forming rod"
-   ],
-   "a": 1,
-   "w": "Terminal refers to the end position in the cell."
-  },
-  {
-   "q": "Consider this practical scenario: A supplied image shows a spore at one end of a rod. How is its location described? The proposed interpretation is “Terminal spore”. Which explanation best supports it?",
-   "o": [
-    "Oxygen relation plus morphology narrows, but does not definitively identify, the organism.",
-    "Survival structures and toxin expression are different biological characteristics.",
-    "A gene signal does not alone establish symptomatic disease.",
-    "Terminal refers to the end position in the cell."
-   ],
-   "a": 3,
-   "w": "Terminal refers to the end position in the cell. Spores can appear central, subterminal or terminal and may distort the rod shape. Position is helpful in teaching but not sufficient to identify pathogens. Spores support survival rather than ordinary multiplication."
-  },
-  {
-   "q": "Which distinction separates organisms that are inhibited by oxygen from organisms capable of aerobic growth?",
-   "o": [
-    "Final reporting",
-    "Spore position",
-    "Oxygen relationship",
-    "Toxin-mediated disease"
-   ],
-   "a": 2,
-   "w": "Many clostridia favor anaerobic conditions, while Bacillus-like organisms commonly grow aerobically or facultatively. The practical interpretation uses pre-recorded results; unknown specimens must be handled under validated biosafety practices."
-  },
-  {
-   "q": "Two teaching profiles differ in their reported oxygen tolerance. Which finding supports a clostridial branch?",
-   "o": [
-    "Anaerobic profile in a spore-forming rod",
-    "Toxin expression or toxin-mediated illness",
-    "Terminal spore",
-    "Spore morphology does not establish toxin production"
-   ],
-   "a": 0,
-   "w": "Oxygen relation plus morphology narrows, but does not definitively identify, the organism."
-  },
-  {
-   "q": "Consider this practical scenario: Two teaching profiles differ in their reported oxygen tolerance. Which finding supports a clostridial branch? The proposed interpretation is “Anaerobic profile in a spore-forming rod”. Which explanation best supports it?",
-   "o": [
-    "Oxygen relation plus morphology narrows, but does not definitively identify, the organism.",
-    "Terminal refers to the end position in the cell.",
-    "Presence or identity alone is not proof of active toxin production or symptoms.",
-    "A gene signal does not alone establish symptomatic disease."
-   ],
-   "a": 0,
-   "w": "Oxygen relation plus morphology narrows, but does not definitively identify, the organism. Many clostridia favor anaerobic conditions, while Bacillus-like organisms commonly grow aerobically or facultatively. The practical interpretation uses pre-recorded results; unknown specimens must be handled under validated biosafety practices."
-  },
-  {
-   "q": "Which mechanism results from bacterial toxin action rather than merely bacterial cell presence?",
-   "o": [
-    "Toxin-mediated disease",
-    "Botulinum toxin-mediated inhibition of acetylcholine release",
+    "Listeria difficile",
     "Clostridioides difficile",
-    "Tetanus toxin-mediated loss of inhibition"
-   ],
-   "a": 0,
-   "w": "Some clostridial species cause disease through potent toxins. Organism identity, toxin genes, expressed toxin and symptomatic disease are separate questions. Use authorized diagnostic summaries rather than experimental toxin procedures."
-  },
-  {
-   "q": "A hypothetical organism-specific result detects a clostridial species without toxin information. What is not established?",
-   "o": [
-    "Specific toxin-associated mechanism",
-    "Reduced acetylcholine-mediated neuromuscular activation",
-    "Toxin expression or toxin-mediated illness",
-    "Spore morphology does not establish toxin production"
-   ],
-   "a": 2,
-   "w": "Presence or identity alone is not proof of active toxin production or symptoms."
-  },
-  {
-   "q": "Consider this practical scenario: A hypothetical organism-specific result detects a clostridial species without toxin information. What is not established? The proposed interpretation is “Toxin expression or toxin-mediated illness”. Which explanation best supports it?",
-   "o": [
-    "A gene signal does not alone establish symptomatic disease.",
-    "Different toxin types and disease contexts cannot be inferred from genus alone.",
-    "Presence or identity alone is not proof of active toxin production or symptoms.",
-    "Impaired presynaptic release reduces stimulation of skeletal muscle."
-   ],
-   "a": 2,
-   "w": "Presence or identity alone is not proof of active toxin production or symptoms. Some clostridial species cause disease through potent toxins. Organism identity, toxin genes, expressed toxin and symptomatic disease are separate questions. Use authorized diagnostic summaries rather than experimental toxin procedures."
-  },
-  {
-   "q": "Which organism is commonly associated with antibiotic-associated diarrheal disease and toxin-mediated colitis?",
-   "o": [
-    "Clostridioides difficile",
-    "Toxin-mediated disease",
-    "Oxygen relationship",
-    "Clostridium perfringens"
-   ],
-   "a": 0,
-   "w": "Clostridioides difficile can colonize asymptomatic persons. Laboratory algorithms evaluate clinically appropriate samples and may combine toxin-related and nucleic acid tests. A positive molecular target must be interpreted with symptoms and the local algorithm."
-  },
-  {
-   "q": "A simulated positive toxigenic-target test occurs in an asymptomatic context. What is a limitation?",
-   "o": [
-    "Disinhibition of motor neurons",
-    "Terminal spore",
-    "Detection may reflect colonization",
-    "Toxin expression or toxin-mediated illness"
-   ],
-   "a": 2,
-   "w": "A gene signal does not alone establish symptomatic disease."
-  },
-  {
-   "q": "Consider this practical scenario: A simulated positive toxigenic-target test occurs in an asymptomatic context. What is a limitation? The proposed interpretation is “Detection may reflect colonization”. Which explanation best supports it?",
-   "o": [
-    "Oxygen relation plus morphology narrows, but does not definitively identify, the organism.",
-    "Different toxin types and disease contexts cannot be inferred from genus alone.",
-    "Presence or identity alone is not proof of active toxin production or symptoms.",
-    "A gene signal does not alone establish symptomatic disease."
-   ],
-   "a": 3,
-   "w": "A gene signal does not alone establish symptomatic disease. Clostridioides difficile can colonize asymptomatic persons. Laboratory algorithms evaluate clinically appropriate samples and may combine toxin-related and nucleic acid tests. A positive molecular target must be interpreted with symptoms and the local algorithm."
-  },
-  {
-   "q": "Which species is associated with certain toxin-mediated foodborne and tissue-invasive syndromes?",
-   "o": [
-    "Tetanus toxin-mediated loss of inhibition",
-    "Clostridioides difficile",
-    "Clostridium perfringens",
-    "Botulinum toxin-mediated inhibition of acetylcholine release"
-   ],
-   "a": 2,
-   "w": "C. perfringens is an anaerobic rod often discussed in food-associated disease and tissue infection. Laboratory species, toxin profile and clinical setting matter; broad morphology cannot distinguish disease mechanism or toxin type."
-  },
-  {
-   "q": "A teaching report identifies C. perfringens without toxin characterization. What remains unknown?",
-   "o": [
-    "Reduced acetylcholine-mediated neuromuscular activation",
-    "Specific toxin-associated mechanism",
-    "Spore morphology does not establish toxin production",
-    "Toxin expression or toxin-mediated illness"
+    "Corynebacterium difficile",
+    "Moraxella difficile"
    ],
    "a": 1,
-   "w": "Different toxin types and disease contexts cannot be inferred from genus alone."
+   "w": "Taxonomy was revised."
   },
   {
-   "q": "Consider this practical scenario: A teaching report identifies C. perfringens without toxin characterization. What remains unknown? The proposed interpretation is “Specific toxin-associated mechanism”. Which explanation best supports it?",
+   "q": "An endospore is mainly a structure for:",
    "o": [
-    "Presence or identity alone is not proof of active toxin production or symptoms.",
-    "Survival structures and toxin expression are different biological characteristics.",
-    "Different toxin types and disease contexts cannot be inferred from genus alone.",
-    "A gene signal does not alone establish symptomatic disease."
-   ],
-   "a": 2,
-   "w": "Different toxin types and disease contexts cannot be inferred from genus alone. C. perfringens is an anaerobic rod often discussed in food-associated disease and tissue infection. Laboratory species, toxin profile and clinical setting matter; broad morphology cannot distinguish disease mechanism or toxin type."
-  },
-  {
-   "q": "Which toxin-associated clinical mechanism involves disruption of inhibitory neurotransmission?",
-   "o": [
-    "Tetanus toxin-mediated loss of inhibition",
-    "Toxin-mediated disease",
-    "Botulinum toxin-mediated inhibition of acetylcholine release",
-    "Spore position"
+    "Survival",
+    "Gas exchange",
+    "Reproductive multiplication",
+    "Antibody release"
    ],
    "a": 0,
-   "w": "Tetanus is associated with a neurotoxin that disrupts release of inhibitory transmitters, leading to disinhibition of motor pathways. Clinical assessment and specialist laboratory evidence are distinct from a slide's spore morphology."
+   "w": "It represents a dormant resistant form."
   },
   {
-   "q": "A case describes stimulus-triggered spasms from loss of inhibitory signaling. Which conceptual mechanism is relevant?",
+   "q": "Clostridial Gram stain morphology alone:",
    "o": [
-    "Toxin expression or toxin-mediated illness",
-    "Reduced acetylcholine-mediated neuromuscular activation",
-    "Detection may reflect colonization",
-    "Disinhibition of motor neurons"
-   ],
-   "a": 3,
-   "w": "Reduced inhibitory neurotransmission produces excessive motor activity."
-  },
-  {
-   "q": "Consider this practical scenario: A case describes stimulus-triggered spasms from loss of inhibitory signaling. Which conceptual mechanism is relevant? The proposed interpretation is “Disinhibition of motor neurons”. Which explanation best supports it?",
-   "o": [
-    "Presence or identity alone is not proof of active toxin production or symptoms.",
-    "Reduced inhibitory neurotransmission produces excessive motor activity.",
-    "Different toxin types and disease contexts cannot be inferred from genus alone.",
-    "Impaired presynaptic release reduces stimulation of skeletal muscle."
-   ],
-   "a": 1,
-   "w": "Reduced inhibitory neurotransmission produces excessive motor activity. Tetanus is associated with a neurotoxin that disrupts release of inhibitory transmitters, leading to disinhibition of motor pathways. Clinical assessment and specialist laboratory evidence are distinct from a slide's spore morphology."
-  },
-  {
-   "q": "Which toxin-associated mechanism interferes with acetylcholine release at peripheral nerve terminals?",
-   "o": [
-    "Toxin-mediated disease",
-    "Stop routine work and refer under biosafety policy",
-    "Tetanus toxin-mediated loss of inhibition",
-    "Botulinum toxin-mediated inhibition of acetylcholine release"
-   ],
-   "a": 3,
-   "w": "Botulism involves neurotoxin-mediated impairment of cholinergic transmission, producing flaccid weakness. Do not confuse its mechanism with the loss of spinal inhibition in tetanus. Identification and toxin assessment require specialist procedures."
-  },
-  {
-   "q": "A conceptual exam case describes impaired motor endplate excitation due to blocked transmitter release. Which effect is expected?",
-   "o": [
-    "Spore morphology does not establish toxin production",
-    "Toxin expression or toxin-mediated illness",
-    "Reduced acetylcholine-mediated neuromuscular activation",
-    "Specific toxin-associated mechanism"
+    "Rules out all mixed infections",
+    "Proves tissue gas source",
+    "Cannot define the toxin-mediated syndrome",
+    "Identifies every species exactly"
    ],
    "a": 2,
-   "w": "Impaired presynaptic release reduces stimulation of skeletal muscle."
+   "w": "Morphology is limited evidence."
   },
   {
-   "q": "Consider this practical scenario: A conceptual exam case describes impaired motor endplate excitation due to blocked transmitter release. Which effect is expected? The proposed interpretation is “Reduced acetylcholine-mediated neuromuscular activation”. Which explanation best supports it?",
+   "q": "Tetanospasmin primarily disrupts:",
    "o": [
-    "Terminal refers to the end position in the cell.",
-    "Impaired presynaptic release reduces stimulation of skeletal muscle.",
-    "Presence or identity alone is not proof of active toxin production or symptoms.",
-    "Different toxin types and disease contexts cannot be inferred from genus alone."
+    "All haemoglobin production",
+    "Inhibitory neurotransmitter release",
+    "Acetylcholine binding only at the RBC membrane",
+    "ABO typing"
    ],
    "a": 1,
-   "w": "Impaired presynaptic release reduces stimulation of skeletal muscle. Botulism involves neurotoxin-mediated impairment of cholinergic transmission, producing flaccid weakness. Do not confuse its mechanism with the loss of spinal inhibition in tetanus. Identification and toxin assessment require specialist procedures."
+   "w": "Loss of inhibition leads to spasms."
   },
   {
-   "q": "Which action is needed when an unknown specimen suggests a high-consequence pathogen or toxin concern?",
+   "q": "Tetanus often features:",
    "o": [
-    "Final reporting",
-    "Toxin-mediated disease",
-    "Oxygen relationship",
-    "Stop routine work and refer under biosafety policy"
+    "Purely asymptomatic carriage always",
+    "Rigidity and spasms",
+    "Urinary glucose alone",
+    "Descending flaccid paralysis exclusively"
    ],
-   "a": 3,
-   "w": "Do not conduct independent manipulations. Follow risk assessment, appropriate containment, supervised approved SOP and referral pathways. Interpret inert teaching images or validated results. A faulty control or uncertain specimen requires escalation."
+   "a": 1,
+   "w": "Inhibitory signaling is impaired."
   },
   {
-   "q": "A practical dataset contains an unusual high-risk clostridial pattern. What is appropriate?",
+   "q": "A negative wound microbiology test in suspected tetanus:",
    "o": [
-    "Toxin expression or toxin-mediated illness",
-    "Clostridial-like rods",
-    "Anaerobic profile in a spore-forming rod",
-    "Escalate to authorized supervisor or specialist pathway"
-   ],
-   "a": 3,
-   "w": "Risk control and confirmed identification take priority over improvised testing."
-  },
-  {
-   "q": "Consider this practical scenario: A practical dataset contains an unusual high-risk clostridial pattern. What is appropriate? The proposed interpretation is “Escalate to authorized supervisor or specialist pathway”. Which explanation best supports it?",
-   "o": [
-    "Different toxin types and disease contexts cannot be inferred from genus alone.",
-    "Spore formation and anaerobic phenotype support a group-level differential.",
-    "Risk control and confirmed identification take priority over improvised testing.",
-    "Survival structures and toxin expression are different biological characteristics."
-   ],
-   "a": 2,
-   "w": "Risk control and confirmed identification take priority over improvised testing. Do not conduct independent manipulations. Follow risk assessment, appropriate containment, supervised approved SOP and referral pathways. Interpret inert teaching images or validated results. A faulty control or uncertain specimen requires escalation."
-  },
-  {
-   "q": "Which report separates a morphological finding, species confirmation and toxin evidence?",
-   "o": [
-    "Final reporting",
-    "Oxygen relationship",
-    "Spore position",
-    "Anaerobic spore-forming rods"
+    "Does not exclude clinical tetanus",
+    "Establishes vaccine status",
+    "Proves botulism",
+    "Always excludes disease"
    ],
    "a": 0,
-   "w": "Describe the level of evidence explicitly: Gram reaction/spores, validated identification result, toxin-related result if applicable, and limitations. Clinical disease requires appropriate context. Avoid treating all clostridia as the same pathogen."
+   "w": "Tetanus diagnosis is mainly clinical."
   },
   {
-   "q": "A worksheet uses 'toxin positive' simply because spores are visible. What is the error?",
+   "q": "Botulinum neurotoxin impairs:",
    "o": [
-    "Specific toxin-associated mechanism",
-    "Toxin expression or toxin-mediated illness",
-    "Terminal spore",
-    "Spore morphology does not establish toxin production"
+    "Platelet aggregation alone",
+    "The Gram stain reaction",
+    "All DNA replication in human cells",
+    "Peripheral acetylcholine release"
    ],
    "a": 3,
-   "w": "Survival structures and toxin expression are different biological characteristics."
+   "w": "Neuromuscular transmission is blocked."
   },
   {
-   "q": "Consider this practical scenario: A worksheet uses 'toxin positive' simply because spores are visible. What is the error? The proposed interpretation is “Spore morphology does not establish toxin production”. Which explanation best supports it?",
+   "q": "A typical botulism pattern is:",
    "o": [
-    "Different toxin types and disease contexts cannot be inferred from genus alone.",
-    "Survival structures and toxin expression are different biological characteristics.",
-    "Risk control and confirmed identification take priority over improvised testing.",
-    "Spore formation and anaerobic phenotype support a group-level differential."
+    "Spastic rigidity exclusively",
+    "Isolated urine turbidity",
+    "Purely skin-colonising illness",
+    "Descending flaccid weakness"
+   ],
+   "a": 3,
+   "w": "Peripheral cholinergic impairment causes weakness."
+  },
+  {
+   "q": "Suspected botulism warrants:",
+   "o": [
+    "Independent student toxin testing",
+    "Urgent clinical and specialist/public-health assessment",
+    "Assuming benign disease",
+    "Routine delay until a culture grows"
    ],
    "a": 1,
-   "w": "Survival structures and toxin expression are different biological characteristics. Describe the level of evidence explicitly: Gram reaction/spores, validated identification result, toxin-related result if applicable, and limitations. Clinical disease requires appropriate context. Avoid treating all clostridia as the same pathogen."
+   "w": "It can be life-threatening."
+  },
+  {
+   "q": "C. perfringens alpha toxin is associated with:",
+   "o": [
+    "Inhibition of acetylcholine release",
+    "Glucose transport only",
+    "Phospholipase activity and membrane injury",
+    "EF-2 inhibition"
+   ],
+   "a": 2,
+   "w": "Alpha toxin can damage membranes."
+  },
+  {
+   "q": "Gas in soft tissue is:",
+   "o": [
+    "Proof of C. perfringens without other evidence",
+    "A sign of tetanus specifically",
+    "A serious but nonspecific clue",
+    "Always harmless"
+   ],
+   "a": 2,
+   "w": "Multiple organisms can produce gas."
+  },
+  {
+   "q": "C. perfringens can also cause:",
+   "o": [
+    "Gonorrhoea",
+    "Food-associated intestinal illness",
+    "Tuberculosis",
+    "Whooping cough exclusively"
+   ],
+   "a": 1,
+   "w": "Enterotoxin-associated illness is distinct from myonecrosis."
+  },
+  {
+   "q": "Antibiotic-associated disruption of gut flora can predispose to:",
+   "o": [
+    "All botulism cases",
+    "All diphtheria cases",
+    "C. difficile infection",
+    "Haemoglobinopathy"
+   ],
+   "a": 2,
+   "w": "Loss of colonisation resistance is relevant."
+  },
+  {
+   "q": "C. difficile toxins A and B affect:",
+   "o": [
+    "Cellular signaling and cytoskeletal function",
+    "Cardiac preload exclusively",
+    "Pulmonary recoil alone",
+    "RhD antigen synthesis"
+   ],
+   "a": 0,
+   "w": "Toxins injure mucosal cells."
+  },
+  {
+   "q": "A positive GDH test indicates:",
+   "o": [
+    "Confirmed active colitis",
+    "Full susceptibility profile",
+    "Organism-associated antigen",
+    "Free toxin A/B necessarily"
+   ],
+   "a": 2,
+   "w": "GDH occurs in toxigenic and nontoxigenic strains."
+  },
+  {
+   "q": "A toxin immunoassay detects:",
+   "o": [
+    "Patient ABO group",
+    "All bacteria in a specimen",
+    "Only chromosome count",
+    "Toxin within assay limits"
+   ],
+   "a": 3,
+   "w": "It targets toxin rather than all organisms."
+  },
+  {
+   "q": "C. difficile NAAT detects:",
+   "o": [
+    "Covered genetic targets",
+    "All free toxin molecules",
+    "The patient's antibody titre necessarily",
+    "The clinical severity score directly"
+   ],
+   "a": 0,
+   "w": "NAAT is molecular detection."
+  },
+  {
+   "q": "NAAT positive in an asymptomatic person may represent:",
+   "o": [
+    "Colonisation",
+    "Definite severe colitis",
+    "A confirmed need for a particular prescription",
+    "Tetanus"
+   ],
+   "a": 0,
+   "w": "Presence of target does not prove disease."
+  },
+  {
+   "q": "GDH positive, toxin negative, NAAT positive should be:",
+   "o": [
+    "Interpreted through the approved algorithm and symptoms",
+    "Reported as botulism",
+    "Always dismissed",
+    "Always reported as active colitis alone"
+   ],
+   "a": 0,
+   "w": "The tests detect different targets."
+  },
+  {
+   "q": "Why is routine repeat testing for C. difficile cure discouraged?",
+   "o": [
+    "All diarrhoea is infectious",
+    "Target detection can persist after clinical recovery",
+    "All repeat tests are technically impossible",
+    "NAAT never detects its target"
+   ],
+   "a": 1,
+   "w": "Testing may remain positive after symptoms resolve."
+  },
+  {
+   "q": "Which specimen eligibility principle is important in routine CDI testing?",
+   "o": [
+    "Every asymptomatic specimen automatically",
+    "Only blood type determines eligibility",
+    "Appropriate symptomatic stool per protocol",
+    "No clinical information needed"
+   ],
+   "a": 2,
+   "w": "Appropriate indication guides testing."
+  },
+  {
+   "q": "Which disease is primarily a clinical diagnosis in this set?",
+   "o": [
+    "Tetanus",
+    "Every C. difficile test result",
+    "All species identification",
+    "All possible bacterial infections"
+   ],
+   "a": 0,
+   "w": "Tetanus cannot be excluded by routine wound tests."
+  },
+  {
+   "q": "A high-risk toxin investigation belongs in:",
+   "o": [
+    "Unlabelled routine manipulation",
+    "A home laboratory",
+    "An unsupervised student exercise",
+    "Authorized specialist pathways"
+   ],
+   "a": 3,
+   "w": "Specialist facilities protect staff and patients."
+  },
+  {
+   "q": "Suspected clostridial myonecrosis requires:",
+   "o": [
+    "No clinical notification",
+    "Urgent clinical/surgical assessment",
+    "A diagnosis from gas alone",
+    "Waiting for teaching micrograph analysis"
+   ],
+   "a": 1,
+   "w": "Rapid disease progression can be dangerous."
+  },
+  {
+   "q": "Endospore persistence requires:",
+   "o": [
+    "Validated risk-appropriate environmental control",
+    "Ordinary colour inspection only",
+    "Visual cleanliness alone",
+    "No infection control"
+   ],
+   "a": 0,
+   "w": "Resistant forms are microscopic."
+  },
+  {
+   "q": "Tetanus prevention involves:",
+   "o": [
+    "NAAT testing of all healthy people",
+    "Blood transfusion typing",
+    "Vaccination and clinician-directed wound assessment",
+    "Pulmonary spirometry"
+   ],
+   "a": 2,
+   "w": "Tetanus protection is immunisation-based."
+  },
+  {
+   "q": "Healthcare C. difficile prevention includes:",
+   "o": [
+    "No environmental control",
+    "Ignoring diarrhoea cases",
+    "Only respiratory vaccination",
+    "Infection control and antimicrobial stewardship"
+   ],
+   "a": 3,
+   "w": "Transmission and microbiota disruption matter."
+  },
+  {
+   "q": "Which pair correctly contrasts neurotoxin effects?",
+   "o": [
+    "Botulism EF-2 inhibition; tetanus ABO reaction",
+    "Both only intestinal toxins",
+    "Both identical paralysis patterns",
+    "Tetanus disinhibition; botulism acetylcholine release block"
+   ],
+   "a": 3,
+   "w": "Different targets produce different outcomes."
+  },
+  {
+   "q": "A suspected occupational exposure should lead to:",
+   "o": [
+    "A guessed lab result",
+    "Prompt institutional incident reporting",
+    "Silence",
+    "More unnecessary handling"
+   ],
+   "a": 1,
+   "w": "Follow exposure protocols."
+  },
+  {
+   "q": "A prepared teaching case is used primarily to:",
+   "o": [
+    "Produce toxins",
+    "Determine individual medication doses",
+    "Replace authorized clinical testing",
+    "Interpret evidence and decide appropriate escalation"
+   ],
+   "a": 3,
+   "w": "Safe educational practice teaches reasoning."
   }
  ]
 };
@@ -48782,422 +48877,441 @@ const T_L200_MICP_8 = {
  "courseId": "micp",
  "topicIndex": 8,
  "title": "Enterobacteriaceae — Practical Approach",
- "minutes": 35,
+ "minutes": 18,
  "note": [
   {
-   "q": "Which initial microscopy category describes pink bacilli in a valid Gram stain?",
-   "body": "Many Enterobacterales are Gram-negative rods. Their cell envelope includes an outer membrane, and morphology is nonspecific. The practical task proceeds from broad grouping to compatible biochemical and validated identification data.\n\nMy Socratic question: An approved image shows pink rods. What can be reported directly?\n\nThe answer: Gram-negative bacilli.\n\nCrucial insight: Staining and shape provide a preliminary category, not species identity."
+   "q": "Gram-negative rods in a specimen: enteric bacteria or something else?",
+   "body": "A prepared urine microscopy record shows pink rods. The original theory notes introduce Enterobacteriaceae as a group of medically important enteric Gram-negative bacteria, including organisms associated with urinary, bloodstream and intestinal infections. Modern taxonomy places several related families within the order Enterobacterales; familiar teaching organisms such as Proteus are not all in the narrower modern family Enterobacteriaceae. The course title remains unchanged, but the distinction helps avoid confusion in modern laboratory reports.\n\nCommon enteric organisms are facultative anaerobes and ferment glucose, with many possessing catalase activity and a negative oxidase reaction. Their outer membrane contains lipopolysaccharide (LPS), which can contribute to inflammation. However, pink rods in urine could also be non-fermenters or other organisms. The specimen, Gram morphology and validated biochemical or species-specific information establish the diagnostic direction. A student practical is a reasoning exercise using prepared records, images and approved teaching organisms, not independent culture of clinical pathogens.\n\nMy Socratic question: Why is “Gram-negative rod” not equivalent to “Enterobacteriaceae” in a patient report?\n\nThe answer is: Gram-negative rods encompass several different bacterial groups, including Pseudomonas and other non-fermenters. The Gram reaction identifies an envelope/morphological category, not taxonomic identity. A validated profile must establish the group and species.\n\nCrucial insight: Use Enterobacteriaceae as the curriculum heading while recognising the broader modern Enterobacterales grouping. Gram morphology alone is not sufficient."
   },
   {
-   "q": "Which test is commonly negative among conventional Enterobacteriaceae identification profiles?",
-   "body": "Enterobacteriaceae are typically oxidase negative; oxidase-positive Gram-negative rods may direct attention elsewhere. Exceptions, sampling artifacts and quality failures require consideration. Use provided records rather than independently testing unknown pathogens.\n\nMy Socratic question: A teaching Gram-negative rod is oxidase negative and has an enteric profile. What broad branch is suggested?\n\nThe answer: Enterobacterales-like enteric branch.\n\nCrucial insight: Compatible biochemical grouping is narrower than morphology but still not species-level."
+   "q": "Lactose fermentation: what a colony colour represents.",
+   "body": "Differential media contain indicator systems that help demonstrate biochemical properties. MacConkey agar is classically selective for many Gram-negative enteric organisms and differentiates lactose-fermenting colonies, which typically turn pink through acid production, from non-lactose-fermenting colonies, which tend to appear pale. The colour is an indirect observation of acidification, not the colour of the bacterium itself. Other lactose-positive species and delayed fermenters exist.\n\nA fictional plate-reading record shows two distinct colony appearances, pink and pale. That record does not establish a single organism or its relative clinical significance. Each relevant isolate must be evaluated through validated identification pathways. E. coli and Klebsiella often appear lactose positive; Salmonella and Shigella usually do not rapidly ferment lactose. Non-fermenters also may appear pale. A selective/differential medium is therefore an early decision point rather than the end of the investigation.\n\nMy Socratic question: A student's prepared MacConkey image shows pink colonies. Why should they not call every pink colony E. coli?\n\nThe answer is: Pink colour indicates lactose-associated acid production in the medium. Klebsiella and various other organisms can produce similar appearances. The result narrows the possibilities but requires independent identification evidence.\n\nCrucial insight: MacConkey colour helps distinguish lactose-related phenotypes; colony colour does not definitively establish species."
   },
   {
-   "q": "Which differential characteristic separates typical lactose-fermenting from non-lactose-fermenting enteric profiles?",
-   "body": "Lactose metabolism on appropriate differential media yields acid-associated color changes. E. coli and Klebsiella commonly ferment lactose; Salmonella, Shigella and Proteus typically do not, with exceptions. Use recorded images and validated interpretation.\n\nMy Socratic question: A simulated enteric result shows a strong lactose-positive reaction. Which conclusion is justified?\n\nThe answer: Lactose-fermenting enteric profile.\n\nCrucial insight: The response is shared by multiple genera, so additional tests are necessary."
+   "q": "E. coli: linking a biochemical profile with clinical context.",
+   "body": "Escherichia coli is a normal intestinal inhabitant but can cause urinary tract infection, bloodstream infection and several diarrhoeal syndromes. Classical identification often includes lactose fermentation, indole positivity, oxidase negativity and an IMViC pattern indole positive, methyl red positive, Voges–Proskauer negative, citrate negative (++−−). A prepared case may show these typical findings; variants exist and modern validated identification may use broader methods.\n\nDetection of E. coli in urine from a patient with compatible symptoms is interpreted differently from detection in stool, where ordinary E. coli is expected. Diarrhoeagenic pathotypes involve distinct virulence characteristics and cannot be inferred from generic species identification. For example, toxin-associated disease requires appropriate clinical and validated specific testing. Significant urinary findings depend on specimen quality, symptoms, quantity/interpretation protocol and organism profile, not a universal colony count applied without context.\n\nMy Socratic question: A stool report identifies ordinary E. coli. Why is this not sufficient to diagnose a diarrhoeagenic E. coli infection?\n\nThe answer is: E. coli commonly inhabits the intestine. Specific pathogenic traits, clinical syndrome and appropriate validated assays can be needed to identify a diarrhoeal pathotype. Species presence alone may reflect normal flora.\n\nCrucial insight: E. coli's conventional biochemical profile supports identity, not infection or pathotype in every specimen. Source and validated targeted findings matter."
   },
   {
-   "q": "Which test detects a product of tryptophan metabolism?",
-   "body": "Indole production reflects tryptophanase-associated breakdown in certain organisms. E. coli is commonly indole positive, but other enteric organisms may share this trait. Combine with other reactions and approved identification.\n\nMy Socratic question: A lactose-fermenting isolate in a teaching panel is indole positive. Which species is suggested but not proven?\n\nThe answer: Escherichia coli.\n\nCrucial insight: The combined classic pattern is compatible with E. coli but not uniquely definitive."
+   "q": "Salmonella and Shigella: overlapping pale-colony profiles.",
+   "body": "The theory notes cover Salmonella in typhoid fever and gastroenteritis, and Shigella in bacillary dysentery. Both usually show a non-lactose-fermenting pattern early in classic medium-based descriptions. Salmonella commonly produces hydrogen sulfide in relevant differential test systems and is often motile, whereas Shigella usually lacks H2S production and is nonmotile. There are exceptions: certain Salmonella strains differ in motility or H2S expression, and some Shigella may show delayed lactose-related phenotypes.\n\nThe distinction is especially important because the clinical and public-health questions differ. Typhoidal Salmonella may cause systemic illness; nontyphoidal Salmonella can cause enteric or invasive infection. Shigella can be associated with inflammatory diarrhoea. Definitive identification, characterization and resistance surveillance require validated methods, and urgent/public-health reporting follows local requirements. Do not use a single dark or pale colony to diagnose typhoid or dysentery, and do not conduct unsupervised work with suspect enteric pathogens.\n\nMy Socratic question: Why does a pale colony with no H2S reaction not establish Shigella by itself?\n\nThe answer is: Non-lactose fermentation and H2S negativity are shared by several organisms, and exceptions occur in Salmonella and other groups. A broader confirmed identification profile and clinical context are necessary.\n\nCrucial insight: Compare classical motility and H2S findings, but recognise overlap and exceptions. Specific identification and clinical history determine interpretation."
   },
   {
-   "q": "Which reactions assess an organism's ability to use citrate or hydrolyze urea respectively?",
-   "body": "Citrate utilization and urease activity differentiate enteric species when interpreted under the proper method. Proteus often exhibits strong urease activity; Klebsiella species can also show urease positivity. No single reaction identifies all strains.\n\nMy Socratic question: A panel shows marked urease positivity in a non-lactose-fermenting enteric rod. Which genus becomes plausible?\n\nThe answer: Proteus.\n\nCrucial insight: Urease is a useful component of the classical Proteus profile, not standalone proof."
+   "q": "Klebsiella, Enterobacter, Citrobacter and Proteus: reading patterns.",
+   "body": "Klebsiella pneumoniae typically has a prominent capsule and may appear mucoid, lactose-positive and nonmotile. Many Enterobacter species are motile lactose fermenters and often show VP and citrate positivity. Citrobacter species have variable lactose and H2S reactions, so a single classical profile can be misleading. Proteus species are usually non-lactose fermenters with marked urease activity, and conventional descriptions include characteristic spreading motility. P. mirabilis is generally indole negative, while P. vulgaris is often indole positive.\n\nThese organisms can be associated with urinary and other opportunistic infections. A mucoid colony is not proof of hypervirulence, and a urease-positive isolate is not necessarily Proteus; other genera share this enzyme activity. Laboratory records should combine independent biochemical or modern validated identification findings. Important resistance phenotypes, including beta-lactamase-associated resistance, are assessed separately and not inferred from the genus alone.\n\nMy Socratic question: Why could two lactose-fermenting isolates have different motility and indole profiles?\n\nThe answer is: Lactose fermentation is a shared metabolic capability, whereas motility and indole production reflect other structures and enzymes. Different genera or strains can share one property but differ in others. The pattern is more informative than any single reaction.\n\nCrucial insight: Multiple independent characteristics distinguish related enteric genera. Mucoid appearance, urease or citrate activity are clues rather than unique identifiers."
   },
   {
-   "q": "Which test pattern describes glucose-only fermentation with an alkaline slant and acid butt?",
-   "body": "Triple sugar iron differential interpretation reflects fermentation of the sugars and other reactions involving gas or hydrogen sulfide. A K/A result conventionally means glucose-only fermentation; A/A suggests fermentation of glucose plus lactose and/or sucrose. Interpret pre-recorded validated panels.\n\nMy Socratic question: A supplied TSI pattern is alkaline slant, acid butt, no gas. How is it written?\n\nThe answer: K/A, gas negative.\n\nCrucial insight: The notation records the slant and butt responses separately."
+   "q": "Interpreting IMViC and other biochemical evidence.",
+   "body": "IMViC is a teaching mnemonic for four reactions: indole (tryptophan breakdown), methyl red (stable mixed-acid end products), Voges–Proskauer (acetoin-related products) and citrate utilisation (capacity to use citrate under a specified assay system). The common E. coli pattern is ++−−, whereas many Klebsiella/Enterobacter profiles differ, often −−++. These patterns show metabolic alternatives rather than direct taxonomic labels.\n\nUrease hydrolyses urea to ammonia and carbon dioxide and may raise pH; indole reflects tryptophan metabolism; oxidase assesses a respiratory enzyme system; decarboxylation tests identify other specific metabolic activities. Read a supplied biochemical matrix in the method's validated interpretation framework. Invalid controls, atypical biochemistry, mixtures or recording errors can create conflicting findings. A commercial identification system may assign a probability or confidence score; do not ignore a low-confidence or contradictory result.\n\nMy Socratic question: Why does a positive citrate result not mean that the organism necessarily ferments lactose?\n\nThe answer is: The tests examine different metabolic pathways. Citrate utilisation and lactose acidification can vary independently among organisms. A biochemical identification relies on combinations rather than equating one reaction with another.\n\nCrucial insight: Know what each test measures before memorising patterns. IMViC and other reactions are clues interpreted through validated systems."
   },
   {
-   "q": "Which observation in a suitable differential system indicates a sulfur-containing precipitate?",
-   "body": "Some enteric organisms produce hydrogen sulfide, producing dark precipitate in suitable indicators. Salmonella and Proteus commonly show positive reactions in certain systems, with exceptions. Blackening can obscure an underlying acid butt.\n\nMy Socratic question: A supplied TSI photo has a blackened butt. What should be considered?\n\nThe answer: H2S production with acid butt.\n\nCrucial insight: The precipitate forms in the reaction environment; blackening may obscure yellow color."
+   "q": "TSI, KIA and hydrogen sulfide: the two-compartment report.",
+   "body": "Triple sugar iron (TSI) and Kligler iron agar (KIA) illustrate metabolism through slant and butt reactions. In classical teaching, K/A means alkaline slant and acid butt, supporting glucose utilisation without sustained acidification of the slant from the other included sugars. A/A means acid slant and acid butt, supporting additional sugar fermentation in the relevant medium. TSI includes sucrose whereas KIA does not, so method context changes the interpretation. Blackening can reflect H2S reacting with iron salts; where the butt is blackened in these systems, treat it as acid for conventional interpretation. Cracks or lifting may indicate gas, depending on the validated criteria.\n\nThe result is an evidence pattern, not a species name. A K/A H2S-positive record might suggest certain enteric organisms but does not prove Salmonella. A/A may be associated with several fermenters. A nonfermenting pattern raises other possibilities; performance and interpretation should follow the accepted method. The student reads prepared tube images and records, avoiding manipulation of suspect clinical isolates.\n\nMy Socratic question: A worksheet reports K/A with blackened butt. Why is “H2S positive, glucose fermentation pattern” a better observation than “definite Salmonella”?\n\nThe answer is: The tube demonstrates acidification and sulfide-associated blackening, which occur in more than one organism. Salmonella is one possibility, but confirmatory biochemical, antigen or validated identification is needed.\n\nCrucial insight: Interpret the slant/butt, gas and H2S separately, and distinguish TSI from KIA. Do not turn a biochemical profile into an unsupported species conclusion."
   },
   {
-   "q": "Which phenotypic attribute distinguishes many motile enteric rods from typically nonmotile Shigella or Klebsiella?",
-   "body": "Motility reflects functional movement and depends on the trait and testing conditions. Most E. coli and Salmonella are motile, while Shigella and Klebsiella are generally nonmotile. Exceptions mean confirmatory testing is necessary.\n\nMy Socratic question: A teaching enteric profile is nonmotile and non-lactose fermenting. Which genus could fit?\n\nThe answer: Shigella.\n\nCrucial insight: This pattern supports but does not establish Shigella identification."
+   "q": "Modern identification, AST and resistance mechanisms.",
+   "body": "Clinical laboratories may use commercial biochemical panels, automated identification and mass-spectrometry-based protein fingerprints, as well as targeted nucleic acid assays. The choice depends on availability, validation and intended purpose. An instrument confidence score is not unlimited: atypical profiles, closely related species and specimen mixtures may require additional confirmation. A molecular target may support a particular virulence or resistance finding without proving every phenotypic characteristic.\n\nEnterobacterales may acquire resistance through extended-spectrum beta-lactamases (ESBLs), AmpC enzymes, carbapenemases and other mechanisms involving permeability, efflux or target changes. The genetic mechanism and the clinical susceptibility category are not interchangeable. Use current organism/drug-specific standards, valid quality controls and the approved confirmatory pathway when indicated. Report significant results communicated through clinical and infection-control channels. Do not prescribe treatment solely from an organism name or one resistance marker.\n\nMy Socratic question: Why does resistance to one expanded-spectrum cephalosporin not automatically identify a specific beta-lactamase gene?\n\nThe answer is: Several mechanisms can produce overlapping phenotypes, and multiple mechanisms can coexist. Validated phenotypic interpretation and appropriate specific testing are required to establish which determinant is present. A single drug result is not a gene sequence.\n\nCrucial insight: Automated identification and resistance testing provide structured evidence, but confidence, assay coverage, controls and clinical relevance govern reporting."
   },
   {
-   "q": "Which approach combines several biochemical results into a coherent differential?",
-   "body": "Compare multiple validated reactions against reliable identification systems. For example lactose-positive, indole-positive, oxidase-negative rods support one branch; urease or H2S data alter the differential. Do not guess species from one reaction.\n\nMy Socratic question: A worksheet gives only H2S positivity and labels Salmonella. What is missing?\n\nThe answer: Additional differentiating and confirmatory evidence.\n\nCrucial insight: Other organisms, including Proteus, may share H2S production."
+   "q": "The specimen report is the completed experiment.",
+   "body": "A practical report starts with correct specimen identification and clinical question. For a urinary specimen, record collection method, quality and the laboratory's validated quantitative and interpretive criteria; mixed flora can indicate contamination but may require context. For stool specimens, detection of a potential enteric pathogen can trigger confirmatory testing and public-health requirements depending on organism. For blood, prompt communication of clinically significant results is important. A large collection of test names is not useful unless the student knows what they establish.\n\nPractice by separating three layers in a fictional result: preliminary observations (stain, colony appearance), validated identification (biochemical or modern method), and susceptibility/clinical significance assessment. Retain the original observations, state limitations and do not report a final species on morphology alone. The student should be able to explain why a selected profile is consistent with a candidate organism and which findings challenge it.\n\nMy Socratic question: A urine record contains several unrelated organism profiles and evidence of collection contamination. Why should the laboratory not report the most colourful colony as the sole pathogen?\n\nThe answer is: Colony colour does not establish clinical importance, and mixed findings may reflect collection quality. Follow validated quantitative and specimen-quality rules, communicate ambiguity and request appropriately renewed investigation if indicated.\n\nCrucial insight: Specimen quality and purpose determine significance. Validated identification and AST are distinct from a clinical diagnosis and must be reported transparently."
   },
   {
-   "q": "Which separate testing domain assesses antimicrobial response after appropriate identification?",
-   "body": "Susceptibility testing requires validated methods, controls and current breakpoints. The presence of resistance markers or phenotypes does not itself identify an organism, and no therapy should be chosen from a classroom table.\n\nMy Socratic question: A QC strain falls outside the accepted range on a teaching susceptibility report. What is appropriate?\n\nThe answer: Investigate run validity before reporting.\n\nCrucial insight: Results cannot be trusted if the test's performance controls fail."
+   "q": "Consolidation and your final test.",
+   "body": "The map is Gram-negative rod → appropriate enteric profile → differential reactions such as lactose and glucose metabolism → independent biochemical or modern confirmation → susceptibility and specimen interpretation. E. coli commonly lactose positive with IMViC ++−−; Klebsiella often mucoid lactose-positive and nonmotile; Proteus commonly urease-positive and non-lactose fermenting; Salmonella and Shigella often initially pale with contrasting usual H2S/motility profiles.\n\nMy Socratic question: How can two isolates have a similar K/A and H2S-positive record but represent different organisms?\nThe answer is that multiple organisms can share metabolic pathways. A biochemical tube reports reaction outcomes, not a unique species identity.\n\nCrucial insight: Build the differential from the mechanism of each reaction rather than memorising one-result shortcuts.\n\nNow your final test. Prepared records show A: lactose positive, IMViC ++−−; B: mucoid lactose-positive, nonmotile and indole negative; C: pale, urease positive and classical Proteus-like profile.\nQuestion one: suggest likely genera/species.\nQuestion two: why is each inference presumptive?\nQuestion three: what separate results are needed to assess antimicrobial response?\n\nWork them through before reading on.\n\nMy answers. One: A suggests E. coli, B suggests Klebsiella and C suggests Proteus, subject to validated confirmation. Two: the profiles overlap across organisms and atypical variants occur. Three: validated organism-specific AST and resistance testing where indicated.\n\nIf those came cleanly, you can read a biochemical worksheet as linked evidence and understand the role of clinical context."
   }
  ],
  "theory": [
   {
-   "q": "An approved image shows pink rods. What can be reported directly? Explain the scientific or quality-control reasoning behind your answer.",
-   "a": "Gram-negative bacilli. Staining and shape provide a preliminary category, not species identity.\n\nMany Enterobacterales are Gram-negative rods. Their cell envelope includes an outer membrane, and morphology is nonspecific. The practical task proceeds from broad grouping to compatible biochemical and validated identification data."
+   "q": "Describe common Enterobacterales characteristics and explain the taxonomy distinction.",
+   "a": "Many are facultative anaerobic, glucose-fermenting, oxidase-negative Gram-negative rods. Enterobacterales is the broader modern order; Enterobacteriaceae is one family within it. Verify identification."
   },
   {
-   "q": "A teaching Gram-negative rod is oxidase negative and has an enteric profile. What broad branch is suggested? Explain the scientific or quality-control reasoning behind your answer.",
-   "a": "Enterobacterales-like enteric branch. Compatible biochemical grouping is narrower than morphology but still not species-level.\n\nEnterobacteriaceae are typically oxidase negative; oxidase-positive Gram-negative rods may direct attention elsewhere. Exceptions, sampling artifacts and quality failures require consideration. Use provided records rather than independently testing unknown pathogens."
+   "q": "Explain the selective and differential principles of MacConkey agar and interpret pink versus pale colonies.",
+   "a": "Selective components inhibit many Gram-positive organisms; a lactose/pH indicator differentiates acid-producing pink colonies from typically pale non-lactose fermenters. Confirm the organism because multiple species share each pattern."
   },
   {
-   "q": "A simulated enteric result shows a strong lactose-positive reaction. Which conclusion is justified? Explain the scientific or quality-control reasoning behind your answer.",
-   "a": "Lactose-fermenting enteric profile. The response is shared by multiple genera, so additional tests are necessary.\n\nLactose metabolism on appropriate differential media yields acid-associated color changes. E. coli and Klebsiella commonly ferment lactose; Salmonella, Shigella and Proteus typically do not, with exceptions. Use recorded images and validated interpretation."
+   "q": "Describe the conventional E. coli profile and its relevance in urinary versus stool specimens.",
+   "a": "Usually lactose positive, oxidase negative, IMViC ++−−. Compatible urinary findings may support UTI; routine stool E. coli may be normal flora. Pathotypes require additional validated evidence."
   },
   {
-   "q": "A lactose-fermenting isolate in a teaching panel is indole positive. Which species is suggested but not proven? Explain the scientific or quality-control reasoning behind your answer.",
-   "a": "Escherichia coli. The combined classic pattern is compatible with E. coli but not uniquely definitive.\n\nIndole production reflects tryptophanase-associated breakdown in certain organisms. E. coli is commonly indole positive, but other enteric organisms may share this trait. Combine with other reactions and approved identification."
+   "q": "Compare the usual lactose, H2S and motility profiles of Salmonella and Shigella.",
+   "a": "Both usually initially non-lactose-fermenting; Salmonella commonly motile and H2S positive, Shigella typically nonmotile and H2S negative. Exceptions occur, requiring validated confirmation."
   },
   {
-   "q": "A panel shows marked urease positivity in a non-lactose-fermenting enteric rod. Which genus becomes plausible? Explain the scientific or quality-control reasoning behind your answer.",
-   "a": "Proteus. Urease is a useful component of the classical Proteus profile, not standalone proof.\n\nCitrate utilization and urease activity differentiate enteric species when interpreted under the proper method. Proteus often exhibits strong urease activity; Klebsiella species can also show urease positivity. No single reaction identifies all strains."
+   "q": "Compare typical Klebsiella, Enterobacter, Citrobacter and Proteus findings.",
+   "a": "Klebsiella often mucoid, lactose positive and nonmotile; Enterobacter often motile, lactose and VP/citrate positive; Citrobacter variable; Proteus often non-lactose fermenting, urease positive and motile. Confirm."
   },
   {
-   "q": "A supplied TSI pattern is alkaline slant, acid butt, no gas. How is it written? Explain the scientific or quality-control reasoning behind your answer.",
-   "a": "K/A, gas negative. The notation records the slant and butt responses separately.\n\nTriple sugar iron differential interpretation reflects fermentation of the sugars and other reactions involving gas or hydrogen sulfide. A K/A result conventionally means glucose-only fermentation; A/A suggests fermentation of glucose plus lactose and/or sucrose. Interpret pre-recorded validated panels."
+   "q": "Explain the biochemical basis of IMViC, urease and oxidase.",
+   "a": "Indole reflects tryptophan breakdown; MR stable acid production; VP acetoin-related metabolism; citrate utilisation. Urease hydrolyses urea; oxidase tests respiratory oxidase activity. Integrate patterns and controls."
   },
   {
-   "q": "A supplied TSI photo has a blackened butt. What should be considered? Explain the scientific or quality-control reasoning behind your answer.",
-   "a": "H2S production with acid butt. The precipitate forms in the reaction environment; blackening may obscure yellow color.\n\nSome enteric organisms produce hydrogen sulfide, producing dark precipitate in suitable indicators. Salmonella and Proteus commonly show positive reactions in certain systems, with exceptions. Blackening can obscure an underlying acid butt."
+   "q": "Interpret K/A, A/A and blackening on prepared TSI/KIA results.",
+   "a": "K/A alkaline slant/acid butt, compatible with glucose-only acidification among included carbohydrates; A/A acid slant/butt suggests other sugar fermentation. Blackening indicates H2S and typically masks an acid butt. Patterns are presumptive."
   },
   {
-   "q": "A teaching enteric profile is nonmotile and non-lactose fermenting. Which genus could fit? Explain the scientific or quality-control reasoning behind your answer.",
-   "a": "Shigella. This pattern supports but does not establish Shigella identification.\n\nMotility reflects functional movement and depends on the trait and testing conditions. Most E. coli and Salmonella are motile, while Shigella and Klebsiella are generally nonmotile. Exceptions mean confirmatory testing is necessary."
+   "q": "Compare automated identification, targeted molecular tests and phenotypic AST in enteric bacteriology.",
+   "a": "Automated systems infer species from biochemical/protein profiles; molecular assays detect defined targets; AST measures susceptibility phenotype using validated breakpoints. ESBL/AmpC/carbapenemase mechanisms may require separate confirmation."
   },
   {
-   "q": "A worksheet gives only H2S positivity and labels Salmonella. What is missing? Explain the scientific or quality-control reasoning behind your answer.",
-   "a": "Additional differentiating and confirmatory evidence. Other organisms, including Proteus, may share H2S production.\n\nCompare multiple validated reactions against reliable identification systems. For example lactose-positive, indole-positive, oxidase-negative rods support one branch; urease or H2S data alter the differential. Do not guess species from one reaction."
+   "q": "Outline a practical reporting sequence for enteric Gram-negative rods.",
+   "a": "Verify specimen, record preliminary microscopy and differential phenotype, use validated identification, evaluate AST and significant resistance as appropriate, interpret in context, report confirmed/preliminary findings and alert clinical/public-health pathways."
   },
   {
-   "q": "A QC strain falls outside the accepted range on a teaching susceptibility report. What is appropriate? Explain the scientific or quality-control reasoning behind your answer.",
-   "a": "Investigate run validity before reporting. Results cannot be trusted if the test's performance controls fail.\n\nSusceptibility testing requires validated methods, controls and current breakpoints. The presence of resistance markers or phenotypes does not itself identify an organism, and no therapy should be chosen from a classroom table."
+   "q": "Compare three conventional enteric profiles and explain how the laboratory should report an uncertain identification.",
+   "a": "E. coli typically lactose-positive/IMViC ++−−, Klebsiella often mucoid lactose-positive/nonmotile, Proteus often urease-positive/non-lactose fermenting. Use validated confirmatory methods and report uncertain identity as pending, not definite."
   }
  ],
- "videos": [],
+ "videos": [
+  {
+   "channel": "YouTube search",
+   "title": "Enterobacterales biochemical identification IMViC and urease",
+   "note": "Compare conventional metabolic profiles.",
+   "url": "https://www.youtube.com/results?search_query=Enterobacterales+biochemical+identification+IMViC+and+urease"
+  },
+  {
+   "channel": "YouTube search",
+   "title": "MacConkey differential media TSI KIA interpretation",
+   "note": "Read prepared plate and tube patterns.",
+   "url": "https://www.youtube.com/results?search_query=MacConkey+differential+media+TSI+KIA+interpretation"
+  },
+  {
+   "channel": "YouTube search",
+   "title": "Enterobacterales susceptibility and clinical specimen interpretation",
+   "note": "Understand resistance and reporting.",
+   "url": "https://www.youtube.com/results?search_query=Enterobacterales+susceptibility+and+clinical+specimen+interpretation"
+  }
+ ],
  "mcqs": [
   {
-   "q": "Which initial microscopy category describes pink bacilli in a valid Gram stain?",
+   "q": "Enterobacterales refers to:",
    "o": [
-    "Gram-negative rods",
-    "Citrate and urease",
-    "Lactose reaction",
-    "Oxidase differentiation"
-   ],
-   "a": 0,
-   "w": "Many Enterobacterales are Gram-negative rods. Their cell envelope includes an outer membrane, and morphology is nonspecific. The practical task proceeds from broad grouping to compatible biochemical and validated identification data."
-  },
-  {
-   "q": "An approved image shows pink rods. What can be reported directly?",
-   "o": [
-    "Investigate run validity before reporting",
-    "K/A, gas negative",
-    "Gram-negative bacilli",
-    "Enterobacterales-like enteric branch"
-   ],
-   "a": 2,
-   "w": "Staining and shape provide a preliminary category, not species identity."
-  },
-  {
-   "q": "Consider this practical scenario: An approved image shows pink rods. What can be reported directly? The proposed interpretation is “Gram-negative bacilli”. Which explanation best supports it?",
-   "o": [
-    "This pattern supports but does not establish Shigella identification.",
-    "Staining and shape provide a preliminary category, not species identity.",
-    "Urease is a useful component of the classical Proteus profile, not standalone proof.",
-    "Compatible biochemical grouping is narrower than morphology but still not species-level."
-   ],
-   "a": 1,
-   "w": "Staining and shape provide a preliminary category, not species identity. Many Enterobacterales are Gram-negative rods. Their cell envelope includes an outer membrane, and morphology is nonspecific. The practical task proceeds from broad grouping to compatible biochemical and validated identification data."
-  },
-  {
-   "q": "Which test is commonly negative among conventional Enterobacteriaceae identification profiles?",
-   "o": [
-    "Oxidase differentiation",
-    "Species pattern integration",
-    "Lactose reaction",
-    "Indole test"
-   ],
-   "a": 0,
-   "w": "Enterobacteriaceae are typically oxidase negative; oxidase-positive Gram-negative rods may direct attention elsewhere. Exceptions, sampling artifacts and quality failures require consideration. Use provided records rather than independently testing unknown pathogens."
-  },
-  {
-   "q": "A teaching Gram-negative rod is oxidase negative and has an enteric profile. What broad branch is suggested?",
-   "o": [
-    "Enterobacterales-like enteric branch",
-    "Investigate run validity before reporting",
-    "H2S production with acid butt",
-    "Lactose-fermenting enteric profile"
-   ],
-   "a": 0,
-   "w": "Compatible biochemical grouping is narrower than morphology but still not species-level."
-  },
-  {
-   "q": "Consider this practical scenario: A teaching Gram-negative rod is oxidase negative and has an enteric profile. What broad branch is suggested? The proposed interpretation is “Enterobacterales-like enteric branch”. Which explanation best supports it?",
-   "o": [
-    "This pattern supports but does not establish Shigella identification.",
-    "Staining and shape provide a preliminary category, not species identity.",
-    "The combined classic pattern is compatible with E. coli but not uniquely definitive.",
-    "Compatible biochemical grouping is narrower than morphology but still not species-level."
+    "One single species",
+    "A Gram-positive family",
+    "A stain reagent",
+    "A bacterial order"
    ],
    "a": 3,
-   "w": "Compatible biochemical grouping is narrower than morphology but still not species-level. Enterobacteriaceae are typically oxidase negative; oxidase-positive Gram-negative rods may direct attention elsewhere. Exceptions, sampling artifacts and quality failures require consideration. Use provided records rather than independently testing unknown pathogens."
+   "w": "Enterobacteriaceae is one family within the broader order."
   },
   {
-   "q": "Which differential characteristic separates typical lactose-fermenting from non-lactose-fermenting enteric profiles?",
+   "q": "Many enteric Gram-negative rods commonly are:",
    "o": [
-    "Gram-negative rods",
-    "Citrate and urease",
-    "Lactose reaction",
-    "Oxidase differentiation"
+    "Glucose fermenters and oxidase negative",
+    "Obligate viruses",
+    "Gram-positive spores",
+    "Acid-fast and coagulase positive"
    ],
-   "a": 2,
-   "w": "Lactose metabolism on appropriate differential media yields acid-associated color changes. E. coli and Klebsiella commonly ferment lactose; Salmonella, Shigella and Proteus typically do not, with exceptions. Use recorded images and validated interpretation."
+   "a": 0,
+   "w": "This broad pattern helps orient identification."
   },
   {
-   "q": "A simulated enteric result shows a strong lactose-positive reaction. Which conclusion is justified?",
+   "q": "LPS in enteric outer membranes contributes to:",
    "o": [
-    "Additional differentiating and confirmatory evidence",
-    "Lactose-fermenting enteric profile",
-    "Gram-negative bacilli",
-    "Enterobacterales-like enteric branch"
+    "Inflammatory responses",
+    "ABO matching",
+    "Blood clot measurement",
+    "Skeletal muscle actin synthesis"
+   ],
+   "a": 0,
+   "w": "LPS includes endotoxin-associated activity."
+  },
+  {
+   "q": "Pink MacConkey colonies typically indicate:",
+   "o": [
+    "Acid-fastness",
+    "Lactose-associated acidification",
+    "Coagulase activity",
+    "A unique species"
    ],
    "a": 1,
-   "w": "The response is shared by multiple genera, so additional tests are necessary."
+   "w": "The pH indicator detects acid production."
   },
   {
-   "q": "Consider this practical scenario: A simulated enteric result shows a strong lactose-positive reaction. Which conclusion is justified? The proposed interpretation is “Lactose-fermenting enteric profile”. Which explanation best supports it?",
+   "q": "MacConkey pale colonies can include:",
    "o": [
-    "The response is shared by multiple genera, so additional tests are necessary.",
-    "Urease is a useful component of the classical Proteus profile, not standalone proof.",
-    "The combined classic pattern is compatible with E. coli but not uniquely definitive.",
-    "The notation records the slant and butt responses separately."
+    "Several non-lactose fermenters and some non-fermenters",
+    "Only Shigella",
+    "Only Salmonella",
+    "Only E. coli"
    ],
    "a": 0,
-   "w": "The response is shared by multiple genera, so additional tests are necessary. Lactose metabolism on appropriate differential media yields acid-associated color changes. E. coli and Klebsiella commonly ferment lactose; Salmonella, Shigella and Proteus typically do not, with exceptions. Use recorded images and validated interpretation."
+   "w": "Colour is not species-specific."
   },
   {
-   "q": "Which test detects a product of tryptophan metabolism?",
+   "q": "Typical E. coli IMViC pattern is:",
    "o": [
-    "Indole test",
-    "Lactose reaction",
-    "Antimicrobial susceptibility testing",
-    "Motility pattern"
-   ],
-   "a": 0,
-   "w": "Indole production reflects tryptophanase-associated breakdown in certain organisms. E. coli is commonly indole positive, but other enteric organisms may share this trait. Combine with other reactions and approved identification."
-  },
-  {
-   "q": "A lactose-fermenting isolate in a teaching panel is indole positive. Which species is suggested but not proven?",
-   "o": [
-    "Escherichia coli",
-    "Lactose-fermenting enteric profile",
-    "Gram-negative bacilli",
-    "Shigella"
-   ],
-   "a": 0,
-   "w": "The combined classic pattern is compatible with E. coli but not uniquely definitive."
-  },
-  {
-   "q": "Consider this practical scenario: A lactose-fermenting isolate in a teaching panel is indole positive. Which species is suggested but not proven? The proposed interpretation is “Escherichia coli”. Which explanation best supports it?",
-   "o": [
-    "The combined classic pattern is compatible with E. coli but not uniquely definitive.",
-    "This pattern supports but does not establish Shigella identification.",
-    "Urease is a useful component of the classical Proteus profile, not standalone proof.",
-    "Compatible biochemical grouping is narrower than morphology but still not species-level."
-   ],
-   "a": 0,
-   "w": "The combined classic pattern is compatible with E. coli but not uniquely definitive. Indole production reflects tryptophanase-associated breakdown in certain organisms. E. coli is commonly indole positive, but other enteric organisms may share this trait. Combine with other reactions and approved identification."
-  },
-  {
-   "q": "Which reactions assess an organism's ability to use citrate or hydrolyze urea respectively?",
-   "o": [
-    "Indole test",
-    "Lactose reaction",
-    "Citrate and urease",
-    "Gram-negative rods"
+    "−−++",
+    "++++",
+    "++−−",
+    "−+−+"
    ],
    "a": 2,
-   "w": "Citrate utilization and urease activity differentiate enteric species when interpreted under the proper method. Proteus often exhibits strong urease activity; Klebsiella species can also show urease positivity. No single reaction identifies all strains."
+   "w": "E. coli conventionally is indole/MR positive, VP/citrate negative."
   },
   {
-   "q": "A panel shows marked urease positivity in a non-lactose-fermenting enteric rod. Which genus becomes plausible?",
+   "q": "E. coli in ordinary stool may represent:",
    "o": [
-    "Lactose-fermenting enteric profile",
-    "Escherichia coli",
-    "H2S production with acid butt",
-    "Proteus"
+    "Definite beta-lactamase",
+    "Definite bloodstream infection",
+    "Definite diarrhoeagenic pathotype",
+    "Normal intestinal flora"
    ],
    "a": 3,
-   "w": "Urease is a useful component of the classical Proteus profile, not standalone proof."
+   "w": "Species presence is insufficient for pathotype."
   },
   {
-   "q": "Consider this practical scenario: A panel shows marked urease positivity in a non-lactose-fermenting enteric rod. Which genus becomes plausible? The proposed interpretation is “Proteus”. Which explanation best supports it?",
+   "q": "A urinary E. coli finding should be assessed with:",
    "o": [
-    "The combined classic pattern is compatible with E. coli but not uniquely definitive.",
-    "Staining and shape provide a preliminary category, not species identity.",
-    "Urease is a useful component of the classical Proteus profile, not standalone proof.",
-    "The response is shared by multiple genera, so additional tests are necessary."
-   ],
-   "a": 2,
-   "w": "Urease is a useful component of the classical Proteus profile, not standalone proof. Citrate utilization and urease activity differentiate enteric species when interpreted under the proper method. Proteus often exhibits strong urease activity; Klebsiella species can also show urease positivity. No single reaction identifies all strains."
-  },
-  {
-   "q": "Which test pattern describes glucose-only fermentation with an alkaline slant and acid butt?",
-   "o": [
-    "K/A (alkaline slant, acid butt)",
-    "Lactose reaction",
-    "Motility pattern",
-    "Indole test"
+    "Symptoms, specimen quality and valid reporting criteria",
+    "Automatic medication",
+    "Only patient's ABO group",
+    "Only pigment intensity"
    ],
    "a": 0,
-   "w": "Triple sugar iron differential interpretation reflects fermentation of the sugars and other reactions involving gas or hydrogen sulfide. A K/A result conventionally means glucose-only fermentation; A/A suggests fermentation of glucose plus lactose and/or sucrose. Interpret pre-recorded validated panels."
+   "w": "Context determines significance."
   },
   {
-   "q": "A supplied TSI pattern is alkaline slant, acid butt, no gas. How is it written?",
+   "q": "Typical Salmonella and Shigella initially show:",
    "o": [
+    "Uniform rapid lactose fermentation",
+    "Non-lactose fermentation",
+    "Coagulase positivity",
+    "Acid-fastness"
+   ],
+   "a": 1,
+   "w": "Classical patterns overlap."
+  },
+  {
+   "q": "Salmonella is often distinguished from Shigella by:",
+   "o": [
+    "Purple Gram reaction",
+    "Usual motility and H2S production",
+    "A unique urine colour",
+    "Catalase-negative coccal chains"
+   ],
+   "a": 1,
+   "w": "Typical profiles differ but exceptions exist."
+  },
+  {
+   "q": "Which is commonly nonmotile and H2S negative?",
+   "o": [
+    "All Enterobacter",
+    "Proteus mirabilis",
     "Shigella",
-    "K/A, gas negative",
-    "Gram-negative bacilli",
-    "Lactose-fermenting enteric profile"
-   ],
-   "a": 1,
-   "w": "The notation records the slant and butt responses separately."
-  },
-  {
-   "q": "Consider this practical scenario: A supplied TSI pattern is alkaline slant, acid butt, no gas. How is it written? The proposed interpretation is “K/A, gas negative”. Which explanation best supports it?",
-   "o": [
-    "The precipitate forms in the reaction environment; blackening may obscure yellow color.",
-    "The combined classic pattern is compatible with E. coli but not uniquely definitive.",
-    "Urease is a useful component of the classical Proteus profile, not standalone proof.",
-    "The notation records the slant and butt responses separately."
-   ],
-   "a": 3,
-   "w": "The notation records the slant and butt responses separately. Triple sugar iron differential interpretation reflects fermentation of the sugars and other reactions involving gas or hydrogen sulfide. A K/A result conventionally means glucose-only fermentation; A/A suggests fermentation of glucose plus lactose and/or sucrose. Interpret pre-recorded validated panels."
-  },
-  {
-   "q": "Which observation in a suitable differential system indicates a sulfur-containing precipitate?",
-   "o": [
-    "Species pattern integration",
-    "Citrate and urease",
-    "K/A (alkaline slant, acid butt)",
-    "Black precipitate in an appropriate H₂S indicator system"
-   ],
-   "a": 3,
-   "w": "Some enteric organisms produce hydrogen sulfide, producing dark precipitate in suitable indicators. Salmonella and Proteus commonly show positive reactions in certain systems, with exceptions. Blackening can obscure an underlying acid butt."
-  },
-  {
-   "q": "A supplied TSI photo has a blackened butt. What should be considered?",
-   "o": [
-    "Proteus",
-    "Investigate run validity before reporting",
-    "Additional differentiating and confirmatory evidence",
-    "H2S production with acid butt"
-   ],
-   "a": 3,
-   "w": "The precipitate forms in the reaction environment; blackening may obscure yellow color."
-  },
-  {
-   "q": "Consider this practical scenario: A supplied TSI photo has a blackened butt. What should be considered? The proposed interpretation is “H2S production with acid butt”. Which explanation best supports it?",
-   "o": [
-    "The precipitate forms in the reaction environment; blackening may obscure yellow color.",
-    "Other organisms, including Proteus, may share H2S production.",
-    "The notation records the slant and butt responses separately.",
-    "Results cannot be trusted if the test's performance controls fail."
-   ],
-   "a": 0,
-   "w": "The precipitate forms in the reaction environment; blackening may obscure yellow color. Some enteric organisms produce hydrogen sulfide, producing dark precipitate in suitable indicators. Salmonella and Proteus commonly show positive reactions in certain systems, with exceptions. Blackening can obscure an underlying acid butt."
-  },
-  {
-   "q": "Which phenotypic attribute distinguishes many motile enteric rods from typically nonmotile Shigella or Klebsiella?",
-   "o": [
-    "Antimicrobial susceptibility testing",
-    "Species pattern integration",
-    "Indole test",
-    "Motility pattern"
-   ],
-   "a": 3,
-   "w": "Motility reflects functional movement and depends on the trait and testing conditions. Most E. coli and Salmonella are motile, while Shigella and Klebsiella are generally nonmotile. Exceptions mean confirmatory testing is necessary."
-  },
-  {
-   "q": "A teaching enteric profile is nonmotile and non-lactose fermenting. Which genus could fit?",
-   "o": [
-    "Shigella",
-    "Escherichia coli",
-    "Gram-negative bacilli",
-    "H2S production with acid butt"
-   ],
-   "a": 0,
-   "w": "This pattern supports but does not establish Shigella identification."
-  },
-  {
-   "q": "Consider this practical scenario: A teaching enteric profile is nonmotile and non-lactose fermenting. Which genus could fit? The proposed interpretation is “Shigella”. Which explanation best supports it?",
-   "o": [
-    "Staining and shape provide a preliminary category, not species identity.",
-    "The combined classic pattern is compatible with E. coli but not uniquely definitive.",
-    "This pattern supports but does not establish Shigella identification.",
-    "Compatible biochemical grouping is narrower than morphology but still not species-level."
+    "Most Salmonella"
    ],
    "a": 2,
-   "w": "This pattern supports but does not establish Shigella identification. Motility reflects functional movement and depends on the trait and testing conditions. Most E. coli and Salmonella are motile, while Shigella and Klebsiella are generally nonmotile. Exceptions mean confirmatory testing is necessary."
+   "w": "It is a classical Shigella profile."
   },
   {
-   "q": "Which approach combines several biochemical results into a coherent differential?",
+   "q": "A mucoid lactose-positive nonmotile rod suggests:",
    "o": [
-    "Motility pattern",
-    "Oxidase differentiation",
-    "Lactose reaction",
-    "Species pattern integration"
-   ],
-   "a": 3,
-   "w": "Compare multiple validated reactions against reliable identification systems. For example lactose-positive, indole-positive, oxidase-negative rods support one branch; urease or H2S data alter the differential. Do not guess species from one reaction."
-  },
-  {
-   "q": "A worksheet gives only H2S positivity and labels Salmonella. What is missing?",
-   "o": [
-    "H2S production with acid butt",
-    "Additional differentiating and confirmatory evidence",
-    "Lactose-fermenting enteric profile",
-    "Investigate run validity before reporting"
-   ],
-   "a": 1,
-   "w": "Other organisms, including Proteus, may share H2S production."
-  },
-  {
-   "q": "Consider this practical scenario: A worksheet gives only H2S positivity and labels Salmonella. What is missing? The proposed interpretation is “Additional differentiating and confirmatory evidence”. Which explanation best supports it?",
-   "o": [
-    "Urease is a useful component of the classical Proteus profile, not standalone proof.",
-    "The precipitate forms in the reaction environment; blackening may obscure yellow color.",
-    "Other organisms, including Proteus, may share H2S production.",
-    "The response is shared by multiple genera, so additional tests are necessary."
+    "M. tuberculosis",
+    "Clostridium tetani",
+    "Klebsiella",
+    "Moraxella"
    ],
    "a": 2,
-   "w": "Other organisms, including Proteus, may share H2S production. Compare multiple validated reactions against reliable identification systems. For example lactose-positive, indole-positive, oxidase-negative rods support one branch; urease or H2S data alter the differential. Do not guess species from one reaction."
+   "w": "Klebsiella can have a prominent capsule."
   },
   {
-   "q": "Which separate testing domain assesses antimicrobial response after appropriate identification?",
+   "q": "Proteus commonly demonstrates:",
    "o": [
-    "Antimicrobial susceptibility testing",
-    "Motility pattern",
-    "Indole test",
-    "Species pattern integration"
+    "Marked urease activity",
+    "Acid-fastness",
+    "Lancefield antigen",
+    "Coagulase positivity"
    ],
    "a": 0,
-   "w": "Susceptibility testing requires validated methods, controls and current breakpoints. The presence of resistance markers or phenotypes does not itself identify an organism, and no therapy should be chosen from a classroom table."
+   "w": "Urease is a classic clue."
   },
   {
-   "q": "A QC strain falls outside the accepted range on a teaching susceptibility report. What is appropriate?",
+   "q": "P. mirabilis versus P. vulgaris may differ in:",
    "o": [
-    "Gram-negative bacilli",
-    "Additional differentiating and confirmatory evidence",
-    "Investigate run validity before reporting",
-    "H2S production with acid butt"
+    "Indole result",
+    "Presence of a nucleus",
+    "Gram reaction always",
+    "Whether they have DNA"
    ],
-   "a": 2,
-   "w": "Results cannot be trusted if the test's performance controls fail."
+   "a": 0,
+   "w": "P. mirabilis usually negative and P. vulgaris often positive."
   },
   {
-   "q": "Consider this practical scenario: A QC strain falls outside the accepted range on a teaching susceptibility report. What is appropriate? The proposed interpretation is “Investigate run validity before reporting”. Which explanation best supports it?",
+   "q": "Citrobacter findings are best described as:",
    "o": [
-    "The precipitate forms in the reaction environment; blackening may obscure yellow color.",
-    "Results cannot be trusted if the test's performance controls fail.",
-    "The notation records the slant and butt responses separately.",
-    "Urease is a useful component of the classical Proteus profile, not standalone proof."
+    "Variable and requiring a profile",
+    "Always Gram-positive",
+    "Always identical to Salmonella",
+    "Never capable of H2S reactions"
+   ],
+   "a": 0,
+   "w": "Species variation exists."
+  },
+  {
+   "q": "Indole detects products related to:",
+   "o": [
+    "Urea hydrolysis",
+    "Tryptophan metabolism",
+    "Haemoglobin synthesis",
+    "Oxidized haem"
    ],
    "a": 1,
-   "w": "Results cannot be trusted if the test's performance controls fail. Susceptibility testing requires validated methods, controls and current breakpoints. The presence of resistance markers or phenotypes does not itself identify an organism, and no therapy should be chosen from a classroom table."
+   "w": "It reflects tryptophan breakdown."
+  },
+  {
+   "q": "Methyl red assesses:",
+   "o": [
+    "Coagulase",
+    "Capsule antibody binding",
+    "Citrate directly",
+    "Stable mixed-acid products"
+   ],
+   "a": 3,
+   "w": "MR reflects acid metabolism."
+  },
+  {
+   "q": "VP assesses:",
+   "o": [
+    "Motility directly",
+    "Acetoin-related metabolic products",
+    "Endospore morphology",
+    "Acid-fastness"
+   ],
+   "a": 1,
+   "w": "VP detects acetoin-related products."
+  },
+  {
+   "q": "Citrate assay evaluates:",
+   "o": [
+    "Citrate utilisation under specified conditions",
+    "Only lactose fermentation",
+    "Patient citrate level",
+    "Human liver enzymes"
+   ],
+   "a": 0,
+   "w": "It tests a metabolic capability."
+  },
+  {
+   "q": "Urease produces ammonia and:",
+   "o": [
+    "Peptidoglycan",
+    "IgG",
+    "Acetylcholine",
+    "Carbon dioxide"
+   ],
+   "a": 3,
+   "w": "Urea hydrolysis produces ammonia and CO2."
+  },
+  {
+   "q": "TSI K/A describes:",
+   "o": [
+    "Two negative controls",
+    "Alkaline slant and acidic butt",
+    "Acid slant alkaline butt",
+    "Gram-positive rods"
+   ],
+   "a": 1,
+   "w": "K signifies alkaline and A acid."
+  },
+  {
+   "q": "TSI A/A describes:",
+   "o": [
+    "Alkaline slant and butt",
+    "Species identification alone",
+    "Acid slant and acid butt",
+    "H2S automatically absent"
+   ],
+   "a": 2,
+   "w": "Both compartments are acidic."
+  },
+  {
+   "q": "Blackening in a classical TSI butt indicates:",
+   "o": [
+    "Direct blood typing",
+    "Always a specific genus",
+    "Capsular antibody",
+    "H2S-associated precipitate"
+   ],
+   "a": 3,
+   "w": "Sulfide reacts with iron salts."
+  },
+  {
+   "q": "TSI contains a sugar not included in KIA:",
+   "o": [
+    "Lactose",
+    "Glucose",
+    "Both lack all carbohydrates",
+    "Sucrose"
+   ],
+   "a": 3,
+   "w": "TSI includes sucrose, glucose and lactose."
+  },
+  {
+   "q": "A K/A H2S-positive result proves Salmonella:",
+   "o": [
+    "Only if Gram-positive",
+    "Only if the tube is black",
+    "No",
+    "Yes universally"
+   ],
+   "a": 2,
+   "w": "Several organisms can share the profile."
+  },
+  {
+   "q": "A modern MALDI-TOF approach identifies organisms using:",
+   "o": [
+    "Patient pulse",
+    "Protein-spectrum information",
+    "ABO group",
+    "Citrate in serum alone"
+   ],
+   "a": 1,
+   "w": "Protein fingerprints support identification."
+  },
+  {
+   "q": "ESBLs are a type of:",
+   "o": [
+    "Blood culture container",
+    "Beta-lactamase resistance mechanism",
+    "Lactose indicator",
+    "Gram stain dye"
+   ],
+   "a": 1,
+   "w": "They hydrolyze certain beta-lactams."
+  },
+  {
+   "q": "A single resistance phenotype proves a particular gene:",
+   "o": [
+    "Only in E. coli always",
+    "Yes in every case",
+    "No, several mechanisms can overlap",
+    "Only if mucoid"
+   ],
+   "a": 2,
+   "w": "Specific testing is required for gene attribution."
+  },
+  {
+   "q": "Mixed flora in a urine record should prompt:",
+   "o": [
+    "Assuming one exact pathogen",
+    "Choosing the pinkest colony automatically",
+    "Ignoring all symptoms",
+    "Assessment of specimen quality and clinical relevance"
+   ],
+   "a": 3,
+   "w": "Interpret mixed findings according to protocol."
+  },
+  {
+   "q": "The best final report separates:",
+   "o": [
+    "Only colour and smell",
+    "Diagnosis from one test",
+    "Preliminary observations, identification and AST",
+    "All possible genes without testing"
+   ],
+   "a": 2,
+   "w": "Distinct evidence layers improve reporting."
   }
  ]
 };
@@ -49206,422 +49320,441 @@ const T_L200_MICP_9 = {
  "courseId": "micp",
  "topicIndex": 9,
  "title": "Pseudomonas Species — Practical Approach",
- "minutes": 35,
+ "minutes": 17,
  "note": [
   {
-   "q": "Which broad category describes many Pseudomonas identification profiles?",
-   "body": "Pseudomonas species are Gram-negative rods with oxidative respiratory metabolism rather than typical enteric carbohydrate fermentation. A nonfermenting profile includes other genera, so an initial result is not definitive. Use supplied teaching records.\n\nMy Socratic question: A simulated Gram-negative rod has a nonfermenting profile. What is supported?\n\nThe answer: Nonfermenting Gram-negative rod differential.\n\nCrucial insight: Several organisms share this broad metabolic category."
+   "q": "A pale Gram-negative rod: why think beyond the enteric group?",
+   "body": "The previous practical introduced lactose differentiation and glucose fermentation among many Enterobacterales. Now examine a prepared microscopy image with pink rods and a differential-medium record showing pale colonies. The organism has a validated oxidase-positive profile and does not fit the conventional glucose-fermenting enteric pattern. This suggests that other Gram-negative groups must be considered. Pseudomonas aeruginosa is a medically important non-fermenting organism, often associated with moist environments and opportunistic infection.\n\nNon-fermenting means the organism does not use the fermentative pathway assessed in that particular test. It does not mean it cannot use glucose: P. aeruginosa can oxidatively metabolise substrates. Different genera have different metabolic patterns. A pale colony can reflect failure to ferment lactose, not necessarily failure to ferment glucose. Therefore the laboratory needs more than MacConkey appearance. Use prepared clinical result sets for student exercises and follow approved workflows for clinical isolates.\n\nMy Socratic question: Why is a pale colony on MacConkey not sufficient to distinguish Pseudomonas from Salmonella?\n\nThe answer is: Both may lack the lactose-associated acidification that produces pink colonies. Salmonella generally ferments glucose and is oxidase-negative, while P. aeruginosa is commonly non-fermentative and oxidase-positive. Additional validated metabolic and identification results are necessary.\n\nCrucial insight: Lactose-negative does not mean non-fermenter. Separate the tests of lactose, glucose metabolism and oxidase before identifying an isolate."
   },
   {
-   "q": "Which test is typically positive in Pseudomonas aeruginosa?",
-   "body": "P. aeruginosa commonly has cytochrome c oxidase activity. Oxidase positivity helps distinguish it from many enteric rods, while other nonfermenters may also be positive. Validate timing and controls in supplied test records.\n\nMy Socratic question: An approved profile is oxidase positive and nonfermenting. Which genus becomes plausible?\n\nThe answer: Pseudomonas.\n\nCrucial insight: The combination fits the genus but does not independently prove it."
+   "q": "Oxidative versus fermentative metabolism.",
+   "body": "In theory, fermentation is a pathway for generating energy without an external terminal electron acceptor; oxidative respiratory metabolism uses electron-transfer pathways and suitable acceptors. A conventional oxidative–fermentative teaching pattern contrasts acid formation under different oxygen-access conditions. A fermenter can generate acid through fermentation, whereas an oxidative organism may show acid only where oxidative metabolism is supported. An asaccharolytic organism may show little or no acid response in the test.\n\nThe oxidase reaction is a separate observation of a respiratory enzyme-related system; it does not itself prove oxidative glucose metabolism. P. aeruginosa typically has an oxidative profile and is oxidase-positive, but other oxidase-positive rods exist. Use a validated prepared report and interpret the described reactions according to the method. A negative carbohydrate reaction may result from an unsuitable assay or invalid observation, so quality controls and confirmed identification matter.\n\nMy Socratic question: If an isolate is oxidase-positive, why do you still need other information to establish that it is a non-fermenter?\n\nThe answer is: Oxidase checks a respiratory enzyme-related activity, whereas a fermentation test assesses carbohydrate metabolism. Some oxidase-positive organisms can ferment sugars. The reactions examine different pathways, so one cannot substitute for the other.\n\nCrucial insight: Oxidase and oxidative/fermentative metabolism are independent pieces of information. Neither alone is a species identification."
   },
   {
-   "q": "Which interpretation distinguishes glucose oxidation from glucose fermentation?",
-   "body": "An oxidative organism uses a substrate through respiratory pathways and may show acidity primarily under oxygenated conditions; fermentative metabolism can produce acid without oxygen. Interpret existing comparative reports rather than manipulating live organisms.\n\nMy Socratic question: A pre-recorded comparative result shows acid only in the aerobic condition. What pattern is suggested?\n\nThe answer: Oxidative utilization.\n\nCrucial insight: The given difference supports oxidation rather than anaerobic fermentation."
+   "q": "P. aeruginosa pigments and identification clues.",
+   "body": "The theory notes describe pigments characteristic of some P. aeruginosa isolates. Pyocyanin is a blue-green phenazine pigment, and pyoverdine is a fluorescent siderophore associated with iron acquisition. In a prepared record, these characteristic pigment findings may strengthen presumptive identification. Pigment expression varies, however, and other organisms may produce coloured or fluorescent products; absence of a characteristic pigment does not reliably exclude P. aeruginosa.\n\nOther classic clues include Gram-negative rod morphology, oxidase positivity, non-fermentative metabolism and typical motility. Modern validated identification may utilise biochemical panels, protein spectrum methods or molecular targets. Colony odour is sometimes historically described in textbooks, but students should never deliberately smell clinical cultures. Assess the reported visual/analytical evidence through approved procedures, with confirmation where confidence is low. Avoid equating one pigmentation finding with a full species or resistance classification.\n\nMy Socratic question: A prepared record confirms P. aeruginosa by a validated system but notes no obvious blue-green pigment. Is that impossible?\n\nThe answer is: No. Pigment production can vary by strain and conditions, and visible colour is a supporting clue rather than a required definitive criterion. The validated identification result provides stronger evidence than the absence of a textbook appearance.\n\nCrucial insight: Pyocyanin and pyoverdine are useful descriptive features; pigmentation, oxidase and non-fermentation require confirmation and do not establish AST."
   },
   {
-   "q": "Which pigment is characteristically blue-green in P. aeruginosa?",
-   "body": "Pyocyanin is a blue phenazine pigment often associated with P. aeruginosa; pyoverdine contributes fluorescent yellow-green appearance in some settings. Pigment production varies, and pigments alone are not definitive.\n\nMy Socratic question: A supplied colony image is described as blue-green due to pyocyanin. Which species is suggested?\n\nThe answer: Pseudomonas aeruginosa.\n\nCrucial insight: Pyocyanin is characteristic of this species in a compatible identification profile."
+   "q": "Virulence connects a result to the patient's risk.",
+   "body": "P. aeruginosa is an opportunistic pathogen, with surface structures supporting motility and attachment, secretion systems and enzymes that can damage host tissues, exotoxin A that interferes with protein synthesis, and biofilm-associated protection. Alginate-rich biofilm is important in chronic respiratory infection, particularly in cystic fibrosis contexts. Biofilm can be associated with persistent infection and reduced treatment effectiveness; it is not synonymous with a particular antimicrobial resistance gene.\n\nThe organism may colonise moist sites and devices without immediately producing disease, or it may contribute to serious infection. A superficial wound swab does not always represent deeper infection. Respiratory detection in a chronically colonised patient may require different interpretation than recovery from blood. Laboratory reports provide organism and susceptibility evidence, while clinicians assess whether colonisation, localized infection or invasive disease is present.\n\nMy Socratic question: Why is detecting P. aeruginosa in a chronic respiratory sample not automatically proof of acute pneumonia?\n\nThe answer is: Chronic colonisation or infection can produce recurring detection. Acute pneumonia requires compatible symptoms, clinical and imaging findings and appropriate specimen assessment. A microorganism's presence alone does not measure the severity or timing of disease.\n\nCrucial insight: Virulence and biofilm help explain persistence and host risk; specimen context and clinical evidence determine disease significance."
   },
   {
-   "q": "Which principle explains why a nonpigmented isolate is not automatically excluded from a species?",
-   "body": "Phenotypic expression varies with strain, physiological state and conditions. A typical characteristic may be absent; identification systems integrate other features. Do not rely only on odor or color.\n\nMy Socratic question: A validated organism identification indicates P. aeruginosa but pigment is absent. What is the conclusion?\n\nThe answer: Pigment absence alone does not exclude the species.\n\nCrucial insight: A variable phenotype can differ while the organism identity is supported by other evidence."
+   "q": "Comparing non-fermenters.",
+   "body": "Pseudomonas is not the only clinically relevant non-fermenting Gram-negative rod. Acinetobacter species may appear coccobacillary and are typically oxidase-negative and nonmotile. Stenotrophomonas maltophilia is usually oxidase-negative and may exhibit intrinsic resistance patterns distinct from Pseudomonas. Burkholderia cepacia complex includes clinically relevant organisms particularly in selected vulnerable patients; profiles may overlap other non-fermenters. Species and complex-level identification may require robust specialized methods.\n\nA teaching result sheet lists one oxidase-positive non-fermenting rod and one oxidase-negative non-fermenting coccobacillus. This distinction guides the differential but is not sufficient to confirm Pseudomonas or Acinetobacter. Some related organisms vary in their biochemical profile. Avoid applying Pseudomonas susceptibility assumptions to every non-fermenter because intrinsic resistance and interpretive criteria differ. Where identification is uncertain, communicate the confidence and obtain appropriate confirmation.\n\nMy Socratic question: Why might an oxidase-negative non-fermenter not be treated as though it were P. aeruginosa?\n\nThe answer is: The group includes other genera with distinct biochemical characteristics and antimicrobial profiles. Species-level or appropriate complex-level identification and accepted susceptibility interpretation are required; assuming a Pseudomonas pattern can mislead.\n\nCrucial insight: Non-fermentation is a metabolic grouping, not a species. Oxidase, morphology and validated identification distinguish candidates."
   },
   {
-   "q": "Which organized microbial state associates cells with a protective extracellular matrix?",
-   "body": "Biofilms are communities associated with surfaces and matrix components. They change nutrient gradients and physiological activity, contributing to persistence and altered tolerance. Biofilm persistence is not identical to a heritable resistance mechanism.\n\nMy Socratic question: A teaching image shows surface-associated cells embedded in extracellular material. Identify the organization.\n\nThe answer: Biofilm.\n\nCrucial insight: Matrix-associated organization differs from isolated free-swimming cells."
+   "q": "Curved rods: Vibrio, Campylobacter and Helicobacter.",
+   "body": "The theory course includes gastrointestinal Gram-negative rods that are not Pseudomonas. Vibrio species can appear curved or comma-shaped and are typically oxidase-positive; V. cholerae causes cholera primarily through toxin-mediated fluid secretion. Campylobacter often appears curved or gull-wing shaped and has distinct physiological and diagnostic requirements. Helicobacter pylori is associated with the gastric mucosa and is characteristically urease-positive; urease activity helps it tolerate the acidic environment. These organisms are not simply variants of Pseudomonas.\n\nIn a prepared case, diarrhoea after a food or water exposure may prompt consideration of these and other enteric organisms, depending on the syndrome. Gastric symptoms may prompt validated H. pylori tests such as urea breath, stool antigen or biopsy-associated methods according to clinical protocol. A single curved-rod image or oxidase result does not distinguish them reliably. For public-health-significant suspected infections, follow approved referral and clinical notification.\n\nMy Socratic question: Why can oxidase positivity not distinguish Pseudomonas from Vibrio in isolation?\n\nThe answer is: Both can show oxidase activity, although their morphology, metabolic classification, disease associations and validated identification differ. Oxidase is a shared biochemical property and cannot independently determine genus.\n\nCrucial insight: Curved gastrointestinal rods belong to separate diagnostic pathways. Match specimen and syndrome, not only oxidase or shape."
   },
   {
-   "q": "Which distinction separates baseline species characteristics from newly obtained or evolved resistance?",
-   "body": "Pseudomonas may display reduced permeability, efflux and other intrinsic mechanisms; acquired changes can further modify susceptibility. A valid susceptibility report is required, with contemporary interpretation standards. Do not select treatment from classroom profiles.\n\nMy Socratic question: Two confirmed isolates show different susceptibility patterns. Why is species identity insufficient?\n\nThe answer: Resistance varies among strains.\n\nCrucial insight: Intrinsic and acquired mechanisms differ and must be evaluated individually."
+   "q": "Antimicrobial susceptibility: understand the mechanism, read the result.",
+   "body": "P. aeruginosa has multiple mechanisms that can limit antimicrobial activity, including its outer membrane permeability, efflux systems, chromosomal beta-lactamase activity and acquired resistance determinants. The relative contribution varies by isolate and agent. A report of one resistant agent does not demonstrate resistance to every class or one exact underlying gene. Many non-fermenters have distinct intrinsic resistance patterns.\n\nThe practical uses a supplied AST report with species identity, method, measured MIC or zone and interpreted categories under current applicable standards. Check that the method is validated for that species/drug and that quality controls are valid. An unexpected resistance result may need confirmation according to the SOP. Therapy is clinician-directed and depends on infection site, patient factors and exposure; students should not derive a treatment prescription from a species name or a single observation.\n\nMy Socratic question: A P. aeruginosa report shows resistance to an agent. Why is it inappropriate to infer that all other agents in the same or different classes will have identical interpretations?\n\nThe answer is: Mechanisms and agent-specific activity vary. Standards may define particular cross-resistance rules, but without those and valid results one cannot extrapolate a full profile. Interpret each appropriate category using accepted criteria.\n\nCrucial insight: Pseudomonas resistance is multifactorial; validated species-specific AST and interpretive standards are necessary."
   },
   {
-   "q": "Which comparison distinguishes an oxidase-negative nonfermenting rod from typical oxidase-positive Pseudomonas?",
-   "body": "Acinetobacter and other nonfermenters can overlap in Gram morphology but differ in selected biochemical features. Reliable identification integrates morphology and validated phenotypic or molecular methods.\n\nMy Socratic question: A nonfermenting result is repeatedly oxidase negative with valid controls. How does this affect the differential?\n\nThe answer: Consider other nonfermenting genera.\n\nCrucial insight: The finding is less typical of P. aeruginosa and warrants additional confirmation."
+   "q": "Environment, food and water: match the prevention pathway.",
+   "body": "P. aeruginosa is often associated with moist environments, healthcare devices and vulnerable hosts; infection prevention includes appropriate device practices, hand hygiene, environmental management and validated cleaning. The presence of similar environmental and patient organisms is not enough to establish transmission. Epidemiological links and validated microbial relatedness are needed when investigating a cluster.\n\nVibrio-associated disease may involve food or water exposures, and cholera control depends on safe water, sanitation and public-health response. Campylobacter illness is commonly associated with contaminated food, including inadequately handled poultry, and other exposures. H. pylori is associated with chronic gastric colonisation and requires clinician-directed diagnosis and management. These epidemiological concepts inform specimen choice and notification but do not substitute for validated results.\n\nMy Socratic question: Why should an environmental Pseudomonas isolate and a patient isolate not automatically be described as the same transmitted strain?\n\nThe answer is: The organism may be widely distributed, and unrelated isolates can share basic phenotypic features. Relevant exposure history, validated typing and epidemiological investigation are needed to support linkage.\n\nCrucial insight: Epidemiology identifies plausible routes; it does not prove a source from organism name alone. Prevention and notification are organism- and setting-specific."
   },
   {
-   "q": "Which contextual variable helps distinguish colonization from clinically important isolation?",
-   "body": "Pseudomonas may colonize or cause disease depending on site, host and specimen quality. Recovery from a sample does not alone establish invasive disease. Interpretation requires appropriate clinical and laboratory context.\n\nMy Socratic question: A simulated nonsterile-site isolate is detected without other evidence of infection. What is the limitation?\n\nThe answer: Isolation does not prove disease.\n\nCrucial insight: Colonization and contamination are possible; context and confirmation matter."
+   "q": "A laboratory record combines separate layers of evidence.",
+   "body": "A prepared result set includes image morphology, an oxidase reaction, a metabolic category, confirmed identification and a susceptibility profile. Read the record in that order. A broad Gram-negative rod morphology is not a species; a reported oxidase reaction supports one biochemical clue; a non-fermentative profile narrows the group; confirmed species identity makes the AST interpretation meaningful. A pigment clue can strengthen suspicion but cannot replace the other layers.\n\nFor a blood isolate, timely reporting may be important; for a superficial or nonsterile sample, consider colonisation and specimen quality. An unusual pattern should be flagged for review rather than forced into a textbook identity. Quality also includes clear sample labelling, method suitability, control validity, and accurate recording of the result. The appropriate student exercise is to reconstruct the reasoning from prepared information and explain what remains unconfirmed.\n\nMy Socratic question: A valid report identifies Acinetobacter but a worksheet labelled the organism Pseudomonas because it was a pale non-fermenting rod. Which result should govern final interpretation?\n\nThe answer is: The validated identification has greater specificity than colony appearance or a broad metabolic group. Investigate any contradiction and report the validated identification and its applicable AST rather than keeping an unsupported presumptive label.\n\nCrucial insight: Distinguish screening observations, confirmed identity and clinical susceptibility. The specimen and technical quality determine whether the report is useful."
   },
   {
-   "q": "Which type of evidence is required beyond pigment and oxidase findings for a confident species report?",
-   "body": "A validated species identification system, coherent phenotype, sample traceability and appropriate controls support the report. Resistance interpretation is a distinct task. Atypical patterns must be escalated rather than guessed.\n\nMy Socratic question: A worksheet identifies Pseudomonas from green pigment alone. What improvement is necessary?\n\nThe answer: Use combined validated identification evidence.\n\nCrucial insight: Visible pigment is suggestive but neither universally present nor independently definitive."
+   "q": "Consolidation and your final test.",
+   "body": "Your cognitive map: pink rods and a pale differential medium do not alone distinguish enteric fermenters from non-fermenters. Oxidase, oxidative/fermentative metabolism, pigmentation and confirmed identification help narrow a candidate Pseudomonas. Other non-fermenters differ in morphology, metabolic and resistance profiles. Curved gastrointestinal organisms have separate clinical and diagnostic pathways.\n\nMy Socratic question: Why should a blue-green pigment clue and an oxidase-positive finding not be reported as proof of an exact resistance pattern?\n\nThe answer is that neither observation measures susceptibility. Identification and AST are separate, validated procedures.\n\nCrucial insight: Metabolic evidence tells you what a bacterium does; confirmed identification tells you which organism it is; validated AST tells you how it responds to tested agents.\n\nNow your final test. Record A describes a validated oxidase-positive non-fermenting rod with characteristic pigment evidence; B a nonmotile oxidase-negative non-fermenting coccobacillus; C a gastric case with a validated H. pylori test.\nQuestion one: suggest likely identity for A and B.\nQuestion two: which record is a different diagnostic pathway?\nQuestion three: why do A and B need separate applicable susceptibility interpretation?\n\nWork them through before reading on.\n\nMy answers. One: A suggests P. aeruginosa and B suggests Acinetobacter, subject to confirmation. Two: C is a gastric diagnostic pathway involving H. pylori. Three: non-fermenters have distinct intrinsic resistance patterns and standards.\n\nIf those came cleanly, you can distinguish Pseudomonas from related laboratory categories without reducing the entire investigation to a single colour or reaction."
   }
  ],
  "theory": [
   {
-   "q": "A simulated Gram-negative rod has a nonfermenting profile. What is supported? Explain the scientific or quality-control reasoning behind your answer.",
-   "a": "Nonfermenting Gram-negative rod differential. Several organisms share this broad metabolic category.\n\nPseudomonas species are Gram-negative rods with oxidative respiratory metabolism rather than typical enteric carbohydrate fermentation. A nonfermenting profile includes other genera, so an initial result is not definitive. Use supplied teaching records."
+   "q": "Explain non-fermentation and contrast the typical Pseudomonas profile with Enterobacterales.",
+   "a": "Non-fermenters do not ferment glucose in the assessed system but may oxidatively use substrates. P. aeruginosa is generally oxidase-positive/non-fermentative; many Enterobacterales oxidase-negative/glucose fermenting. Confirm identity."
   },
   {
-   "q": "An approved profile is oxidase positive and nonfermenting. Which genus becomes plausible? Explain the scientific or quality-control reasoning behind your answer.",
-   "a": "Pseudomonas. The combination fits the genus but does not independently prove it.\n\nP. aeruginosa commonly has cytochrome c oxidase activity. Oxidase positivity helps distinguish it from many enteric rods, while other nonfermenters may also be positive. Validate timing and controls in supplied test records."
+   "q": "Distinguish oxidative, fermentative and asaccharolytic biochemical profiles.",
+   "a": "Oxidative organisms produce acid under appropriate respiratory conditions; fermenters can produce acid through fermentative metabolism; asaccharolytic profiles may not generate acid from tested carbohydrates. Oxidase is respiratory enzyme detection, not a fermentation result."
   },
   {
-   "q": "A pre-recorded comparative result shows acid only in the aerobic condition. What pattern is suggested? Explain the scientific or quality-control reasoning behind your answer.",
-   "a": "Oxidative utilization. The given difference supports oxidation rather than anaerobic fermentation.\n\nAn oxidative organism uses a substrate through respiratory pathways and may show acidity primarily under oxygenated conditions; fermentative metabolism can produce acid without oxygen. Interpret existing comparative reports rather than manipulating live organisms."
+   "q": "Describe P. aeruginosa conventional identification clues and explain the limitations of pigment observations.",
+   "a": "Typically a Gram-negative, oxidase-positive non-fermenting rod; pyocyanin is blue-green and pyoverdine fluorescent/iron-associated. Pigment patterns vary; use validated identification and never intentionally smell specimens."
   },
   {
-   "q": "A supplied colony image is described as blue-green due to pyocyanin. Which species is suggested? Explain the scientific or quality-control reasoning behind your answer.",
-   "a": "Pseudomonas aeruginosa. Pyocyanin is characteristic of this species in a compatible identification profile.\n\nPyocyanin is a blue phenazine pigment often associated with P. aeruginosa; pyoverdine contributes fluorescent yellow-green appearance in some settings. Pigment production varies, and pigments alone are not definitive."
+   "q": "Relate P. aeruginosa virulence to opportunistic infection and biofilm-associated persistence.",
+   "a": "Adhesins/motility, exotoxin A, enzymes and secretion systems contribute to attachment and injury. Biofilm/alginate supports persistence; vulnerable hosts and devices increase risk. Species detection alone does not distinguish carriage and acute infection."
   },
   {
-   "q": "A validated organism identification indicates P. aeruginosa but pigment is absent. What is the conclusion? Explain the scientific or quality-control reasoning behind your answer.",
-   "a": "Pigment absence alone does not exclude the species. A variable phenotype can differ while the organism identity is supported by other evidence.\n\nPhenotypic expression varies with strain, physiological state and conditions. A typical characteristic may be absent; identification systems integrate other features. Do not rely only on odor or color."
+   "q": "Compare Pseudomonas, Acinetobacter, Stenotrophomonas and Burkholderia in practical identification.",
+   "a": "P. aeruginosa usually oxidase-positive/motile; Acinetobacter commonly oxidase-negative/nonmotile coccobacilli; Stenotrophomonas often oxidase-negative; Burkholderia profiles can overlap. Use validated species/complex identification and appropriate AST."
   },
   {
-   "q": "A teaching image shows surface-associated cells embedded in extracellular material. Identify the organization. Explain the scientific or quality-control reasoning behind your answer.",
-   "a": "Biofilm. Matrix-associated organization differs from isolated free-swimming cells.\n\nBiofilms are communities associated with surfaces and matrix components. They change nutrient gradients and physiological activity, contributing to persistence and altered tolerance. Biofilm persistence is not identical to a heritable resistance mechanism."
+   "q": "Contrast classic Vibrio, Campylobacter and Helicobacter findings and associated diagnostic context.",
+   "a": "Vibrio curved oxidase-positive rods, Campylobacter curved/gull-wing rods, H. pylori gastric urease-positive organism. Use validated syndrome-specific detection; morphology and oxidase alone are insufficient."
   },
   {
-   "q": "Two confirmed isolates show different susceptibility patterns. Why is species identity insufficient? Explain the scientific or quality-control reasoning behind your answer.",
-   "a": "Resistance varies among strains. Intrinsic and acquired mechanisms differ and must be evaluated individually.\n\nPseudomonas may display reduced permeability, efflux and other intrinsic mechanisms; acquired changes can further modify susceptibility. A valid susceptibility report is required, with contemporary interpretation standards. Do not select treatment from classroom profiles."
+   "q": "Describe mechanisms contributing to P. aeruginosa resistance and the role of AST.",
+   "a": "Low permeability, efflux, beta-lactamases and acquired mechanisms can reduce drug activity. AST measures response under controlled standards, with MIC/zone and organism-specific categories. Do not infer all drugs from one result."
   },
   {
-   "q": "A nonfermenting result is repeatedly oxidase negative with valid controls. How does this affect the differential? Explain the scientific or quality-control reasoning behind your answer.",
-   "a": "Consider other nonfermenting genera. The finding is less typical of P. aeruginosa and warrants additional confirmation.\n\nAcinetobacter and other nonfermenters can overlap in Gram morphology but differ in selected biochemical features. Reliable identification integrates morphology and validated phenotypic or molecular methods."
+   "q": "Compare infection prevention priorities for Pseudomonas-associated healthcare disease and gastrointestinal rods.",
+   "a": "Pseudomonas prevention emphasizes devices, hand hygiene/environment and stewardship. Vibrio prevention emphasizes safe water/food and public health; Campylobacter safe food handling; H. pylori separate gastric diagnostic and clinical pathways."
   },
   {
-   "q": "A simulated nonsterile-site isolate is detected without other evidence of infection. What is the limitation? Explain the scientific or quality-control reasoning behind your answer.",
-   "a": "Isolation does not prove disease. Colonization and contamination are possible; context and confirmation matter.\n\nPseudomonas may colonize or cause disease depending on site, host and specimen quality. Recovery from a sample does not alone establish invasive disease. Interpretation requires appropriate clinical and laboratory context."
+   "q": "Outline a diagnostic report interpretation for non-fermenting Gram-negative rods.",
+   "a": "Verify specimen, record Gram morphology and metabolic clues, confirm identity by validated method, interpret relevant AST with current standards, assess specimen context and communicate limitations/critical results."
   },
   {
-   "q": "A worksheet identifies Pseudomonas from green pigment alone. What improvement is necessary? Explain the scientific or quality-control reasoning behind your answer.",
-   "a": "Use combined validated identification evidence. Visible pigment is suggestive but neither universally present nor independently definitive.\n\nA validated species identification system, coherent phenotype, sample traceability and appropriate controls support the report. Resistance interpretation is a distinct task. Atypical patterns must be escalated rather than guessed."
+   "q": "Compare prepared Pseudomonas, Acinetobacter and Vibrio profiles and explain why separate AST and clinical pathways are needed.",
+   "a": "Pseudomonas commonly oxidase-positive/non-fermenting; Acinetobacter oxidase-negative/nonmotile coccobacilli; Vibrio commonly curved oxidase-positive rods with distinct fermentative/clinical characteristics. Confirm identity, apply relevant testing and clinical context."
   }
  ],
- "videos": [],
+ "videos": [
+  {
+   "channel": "YouTube search",
+   "title": "Pseudomonas aeruginosa identification oxidative metabolism and pigments",
+   "note": "Interpret conventional clues in prepared records.",
+   "url": "https://www.youtube.com/results?search_query=Pseudomonas+aeruginosa+identification+oxidative+metabolism+and+pigments"
+  },
+  {
+   "channel": "YouTube search",
+   "title": "Nonfermenting Gram negative rods Acinetobacter Stenotrophomonas Burkholderia",
+   "note": "Compare overlapping profiles.",
+   "url": "https://www.youtube.com/results?search_query=Nonfermenting+Gram+negative+rods+Acinetobacter+Stenotrophomonas+Burkholderia"
+  },
+  {
+   "channel": "YouTube search",
+   "title": "Vibrio Campylobacter Helicobacter diagnostic differences",
+   "note": "Connect curved rods to distinct clinical pathways.",
+   "url": "https://www.youtube.com/results?search_query=Vibrio+Campylobacter+Helicobacter+diagnostic+differences"
+  }
+ ],
  "mcqs": [
   {
-   "q": "Which broad category describes many Pseudomonas identification profiles?",
+   "q": "A pale MacConkey colony establishes:",
    "o": [
-    "Phenotypic variation",
-    "Oxidative metabolism",
-    "Nonfermenting Gram-negative rods",
-    "Oxidase-negative Acinetobacter vs typical oxidase-positive Pseudomonas"
-   ],
-   "a": 2,
-   "w": "Pseudomonas species are Gram-negative rods with oxidative respiratory metabolism rather than typical enteric carbohydrate fermentation. A nonfermenting profile includes other genera, so an initial result is not definitive. Use supplied teaching records."
-  },
-  {
-   "q": "A simulated Gram-negative rod has a nonfermenting profile. What is supported?",
-   "o": [
-    "Oxidative utilization",
-    "Use combined validated identification evidence",
-    "Consider other nonfermenting genera",
-    "Nonfermenting Gram-negative rod differential"
-   ],
-   "a": 3,
-   "w": "Several organisms share this broad metabolic category."
-  },
-  {
-   "q": "Consider this practical scenario: A simulated Gram-negative rod has a nonfermenting profile. What is supported? The proposed interpretation is “Nonfermenting Gram-negative rod differential”. Which explanation best supports it?",
-   "o": [
-    "The given difference supports oxidation rather than anaerobic fermentation.",
-    "Intrinsic and acquired mechanisms differ and must be evaluated individually.",
-    "Several organisms share this broad metabolic category.",
-    "Pyocyanin is characteristic of this species in a compatible identification profile."
-   ],
-   "a": 2,
-   "w": "Several organisms share this broad metabolic category. Pseudomonas species are Gram-negative rods with oxidative respiratory metabolism rather than typical enteric carbohydrate fermentation. A nonfermenting profile includes other genera, so an initial result is not definitive. Use supplied teaching records."
-  },
-  {
-   "q": "Which test is typically positive in Pseudomonas aeruginosa?",
-   "o": [
-    "Oxidative metabolism",
-    "Oxidase reaction",
-    "Oxidase-negative Acinetobacter vs typical oxidase-positive Pseudomonas",
-    "Phenotypic variation"
+    "Pseudomonas always",
+    "Lack of typical rapid lactose acidification, not exact species",
+    "Salmonella always",
+    "Complete AST"
    ],
    "a": 1,
-   "w": "P. aeruginosa commonly has cytochrome c oxidase activity. Oxidase positivity helps distinguish it from many enteric rods, while other nonfermenters may also be positive. Validate timing and controls in supplied test records."
+   "w": "Many groups are non-lactose fermenters."
   },
   {
-   "q": "An approved profile is oxidase positive and nonfermenting. Which genus becomes plausible?",
+   "q": "P. aeruginosa is usually:",
    "o": [
-    "Pseudomonas aeruginosa",
-    "Resistance varies among strains",
-    "Isolation does not prove disease",
-    "Pseudomonas"
+    "Coagulase-positive cocci",
+    "A glucose-fermenting Gram-positive rod",
+    "Oxidase-positive and non-fermentative",
+    "Acid-fast bacilli"
+   ],
+   "a": 2,
+   "w": "This is its classic metabolic profile."
+  },
+  {
+   "q": "Non-fermentative means:",
+   "o": [
+    "No DNA",
+    "Unable to metabolise any substrate",
+    "Not fermenting the assessed carbohydrate pathway",
+    "No oxidative respiration"
+   ],
+   "a": 2,
+   "w": "Oxidative utilisation may still occur."
+  },
+  {
+   "q": "Oxidase and glucose fermentation are:",
+   "o": [
+    "Identical tests",
+    "Both blood typing",
+    "Both protein stains only",
+    "Different biochemical questions"
    ],
    "a": 3,
-   "w": "The combination fits the genus but does not independently prove it."
+   "w": "One tests respiratory enzyme activity, the other metabolism."
   },
   {
-   "q": "Consider this practical scenario: An approved profile is oxidase positive and nonfermenting. Which genus becomes plausible? The proposed interpretation is “Pseudomonas”. Which explanation best supports it?",
+   "q": "An oxidative glucose profile suggests:",
    "o": [
-    "The combination fits the genus but does not independently prove it.",
-    "Visible pigment is suggestive but neither universally present nor independently definitive.",
-    "The given difference supports oxidation rather than anaerobic fermentation.",
-    "A variable phenotype can differ while the organism identity is supported by other evidence."
+    "A definite resistance gene",
+    "Oxidative rather than fermentative carbohydrate use",
+    "All glucose metabolism absent",
+    "A confirmed species by itself"
+   ],
+   "a": 1,
+   "w": "The metabolic pattern is preliminary."
+  },
+  {
+   "q": "Pyocyanin is commonly described as:",
+   "o": [
+    "Red blood-cell pigment",
+    "Acid-fast stain only",
+    "Gram-positive capsule",
+    "Blue-green pigment"
+   ],
+   "a": 3,
+   "w": "It is a characteristic Pseudomonas phenazine."
+  },
+  {
+   "q": "Pyoverdine is associated with:",
+   "o": [
+    "Coagulase",
+    "Urea in urine alone",
+    "ABO antibodies",
+    "Fluorescence and iron acquisition"
+   ],
+   "a": 3,
+   "w": "Pyoverdine is a siderophore."
+  },
+  {
+   "q": "Absence of visible pigment in confirmed P. aeruginosa:",
+   "o": [
+    "Confirms Acinetobacter",
+    "Can occur",
+    "Always disproves the species",
+    "Means resistant to all antibiotics"
+   ],
+   "a": 1,
+   "w": "Pigment profiles vary."
+  },
+  {
+   "q": "Students should intentionally smell a culture to confirm Pseudomonas:",
+   "o": [
+    "Always",
+    "Only for respiratory specimens",
+    "No",
+    "Only if tinted green"
+   ],
+   "a": 2,
+   "w": "Do not deliberately smell clinical cultures."
+  },
+  {
+   "q": "Exotoxin A affects host:",
+   "o": [
+    "ABO typing",
+    "Endospore division",
+    "Alveolar pressure only",
+    "Protein synthesis"
+   ],
+   "a": 3,
+   "w": "It impairs translation."
+  },
+  {
+   "q": "Alginate-rich biofilm is associated with:",
+   "o": [
+    "Persistence in some chronic infections",
+    "Guaranteed acute pneumonia",
+    "Species identity alone",
+    "Universal resistance to every drug"
    ],
    "a": 0,
-   "w": "The combination fits the genus but does not independently prove it. P. aeruginosa commonly has cytochrome c oxidase activity. Oxidase positivity helps distinguish it from many enteric rods, while other nonfermenters may also be positive. Validate timing and controls in supplied test records."
+   "w": "Biofilm can support persistence."
   },
   {
-   "q": "Which interpretation distinguishes glucose oxidation from glucose fermentation?",
+   "q": "Pseudomonas in a chronic respiratory specimen may represent:",
    "o": [
-    "Oxidase-negative Acinetobacter vs typical oxidase-positive Pseudomonas",
-    "Nonfermenting Gram-negative rods",
-    "Oxidative metabolism",
-    "Oxidase reaction"
-   ],
-   "a": 2,
-   "w": "An oxidative organism uses a substrate through respiratory pathways and may show acidity primarily under oxygenated conditions; fermentative metabolism can produce acid without oxygen. Interpret existing comparative reports rather than manipulating live organisms."
-  },
-  {
-   "q": "A pre-recorded comparative result shows acid only in the aerobic condition. What pattern is suggested?",
-   "o": [
-    "Nonfermenting Gram-negative rod differential",
-    "Oxidative utilization",
-    "Resistance varies among strains",
-    "Use combined validated identification evidence"
-   ],
-   "a": 1,
-   "w": "The given difference supports oxidation rather than anaerobic fermentation."
-  },
-  {
-   "q": "Consider this practical scenario: A pre-recorded comparative result shows acid only in the aerobic condition. What pattern is suggested? The proposed interpretation is “Oxidative utilization”. Which explanation best supports it?",
-   "o": [
-    "A variable phenotype can differ while the organism identity is supported by other evidence.",
-    "The given difference supports oxidation rather than anaerobic fermentation.",
-    "The finding is less typical of P. aeruginosa and warrants additional confirmation.",
-    "The combination fits the genus but does not independently prove it."
-   ],
-   "a": 1,
-   "w": "The given difference supports oxidation rather than anaerobic fermentation. An oxidative organism uses a substrate through respiratory pathways and may show acidity primarily under oxygenated conditions; fermentative metabolism can produce acid without oxygen. Interpret existing comparative reports rather than manipulating live organisms."
-  },
-  {
-   "q": "Which pigment is characteristically blue-green in P. aeruginosa?",
-   "o": [
-    "Phenotypic variation",
-    "Pyocyanin",
-    "Oxidase reaction",
-    "Specimen significance"
-   ],
-   "a": 1,
-   "w": "Pyocyanin is a blue phenazine pigment often associated with P. aeruginosa; pyoverdine contributes fluorescent yellow-green appearance in some settings. Pigment production varies, and pigments alone are not definitive."
-  },
-  {
-   "q": "A supplied colony image is described as blue-green due to pyocyanin. Which species is suggested?",
-   "o": [
-    "Pseudomonas",
-    "Pseudomonas aeruginosa",
-    "Resistance varies among strains",
-    "Isolation does not prove disease"
-   ],
-   "a": 1,
-   "w": "Pyocyanin is characteristic of this species in a compatible identification profile."
-  },
-  {
-   "q": "Consider this practical scenario: A supplied colony image is described as blue-green due to pyocyanin. Which species is suggested? The proposed interpretation is “Pseudomonas aeruginosa”. Which explanation best supports it?",
-   "o": [
-    "Several organisms share this broad metabolic category.",
-    "Pyocyanin is characteristic of this species in a compatible identification profile.",
-    "The finding is less typical of P. aeruginosa and warrants additional confirmation.",
-    "A variable phenotype can differ while the organism identity is supported by other evidence."
-   ],
-   "a": 1,
-   "w": "Pyocyanin is characteristic of this species in a compatible identification profile. Pyocyanin is a blue phenazine pigment often associated with P. aeruginosa; pyoverdine contributes fluorescent yellow-green appearance in some settings. Pigment production varies, and pigments alone are not definitive."
-  },
-  {
-   "q": "Which principle explains why a nonpigmented isolate is not automatically excluded from a species?",
-   "o": [
-    "Phenotypic variation",
-    "Specimen significance",
-    "Biofilm phenotype",
-    "Oxidase reaction"
+    "Colonisation or infection depending on context",
+    "Always acute invasive disease",
+    "A definite outbreak",
+    "Always no clinical significance"
    ],
    "a": 0,
-   "w": "Phenotypic expression varies with strain, physiological state and conditions. A typical characteristic may be absent; identification systems integrate other features. Do not rely only on odor or color."
+   "w": "Context determines relevance."
   },
   {
-   "q": "A validated organism identification indicates P. aeruginosa but pigment is absent. What is the conclusion?",
+   "q": "Acinetobacter typically is:",
    "o": [
-    "Nonfermenting Gram-negative rod differential",
-    "Isolation does not prove disease",
-    "Pigment absence alone does not exclude the species",
-    "Pseudomonas aeruginosa"
-   ],
-   "a": 2,
-   "w": "A variable phenotype can differ while the organism identity is supported by other evidence."
-  },
-  {
-   "q": "Consider this practical scenario: A validated organism identification indicates P. aeruginosa but pigment is absent. What is the conclusion? The proposed interpretation is “Pigment absence alone does not exclude the species”. Which explanation best supports it?",
-   "o": [
-    "The given difference supports oxidation rather than anaerobic fermentation.",
-    "Pyocyanin is characteristic of this species in a compatible identification profile.",
-    "The finding is less typical of P. aeruginosa and warrants additional confirmation.",
-    "A variable phenotype can differ while the organism identity is supported by other evidence."
-   ],
-   "a": 3,
-   "w": "A variable phenotype can differ while the organism identity is supported by other evidence. Phenotypic expression varies with strain, physiological state and conditions. A typical characteristic may be absent; identification systems integrate other features. Do not rely only on odor or color."
-  },
-  {
-   "q": "Which organized microbial state associates cells with a protective extracellular matrix?",
-   "o": [
-    "Phenotypic variation",
-    "Biofilm phenotype",
-    "Oxidative metabolism",
-    "Oxidase-negative Acinetobacter vs typical oxidase-positive Pseudomonas"
-   ],
-   "a": 1,
-   "w": "Biofilms are communities associated with surfaces and matrix components. They change nutrient gradients and physiological activity, contributing to persistence and altered tolerance. Biofilm persistence is not identical to a heritable resistance mechanism."
-  },
-  {
-   "q": "A teaching image shows surface-associated cells embedded in extracellular material. Identify the organization.",
-   "o": [
-    "Biofilm",
-    "Resistance varies among strains",
-    "Pseudomonas",
-    "Oxidative utilization"
+    "Oxidase-negative and nonmotile",
+    "Catalase-negative purple chains",
+    "A Vibrio species",
+    "Acid-fast"
    ],
    "a": 0,
-   "w": "Matrix-associated organization differs from isolated free-swimming cells."
+   "w": "It is a related non-fermenter with distinct morphology."
   },
   {
-   "q": "Consider this practical scenario: A teaching image shows surface-associated cells embedded in extracellular material. Identify the organization. The proposed interpretation is “Biofilm”. Which explanation best supports it?",
+   "q": "Stenotrophomonas typically is:",
    "o": [
-    "Several organisms share this broad metabolic category.",
-    "A variable phenotype can differ while the organism identity is supported by other evidence.",
-    "Matrix-associated organization differs from isolated free-swimming cells.",
-    "Intrinsic and acquired mechanisms differ and must be evaluated individually."
-   ],
-   "a": 2,
-   "w": "Matrix-associated organization differs from isolated free-swimming cells. Biofilms are communities associated with surfaces and matrix components. They change nutrient gradients and physiological activity, contributing to persistence and altered tolerance. Biofilm persistence is not identical to a heritable resistance mechanism."
-  },
-  {
-   "q": "Which distinction separates baseline species characteristics from newly obtained or evolved resistance?",
-   "o": [
-    "Specimen significance",
-    "Quality and integrated reporting",
-    "Phenotypic variation",
-    "Intrinsic and acquired resistance"
+    "A spore-forming Gram-positive rod",
+    "A pneumococcus",
+    "An obligate virus",
+    "Oxidase-negative non-fermenter"
    ],
    "a": 3,
-   "w": "Pseudomonas may display reduced permeability, efflux and other intrinsic mechanisms; acquired changes can further modify susceptibility. A valid susceptibility report is required, with contemporary interpretation standards. Do not select treatment from classroom profiles."
+   "w": "It has distinctive identification/resistance features."
   },
   {
-   "q": "Two confirmed isolates show different susceptibility patterns. Why is species identity insufficient?",
+   "q": "Burkholderia cepacia complex demonstrates why:",
    "o": [
-    "Consider other nonfermenting genera",
-    "Pigment absence alone does not exclude the species",
-    "Resistance varies among strains",
-    "Isolation does not prove disease"
-   ],
-   "a": 2,
-   "w": "Intrinsic and acquired mechanisms differ and must be evaluated individually."
-  },
-  {
-   "q": "Consider this practical scenario: Two confirmed isolates show different susceptibility patterns. Why is species identity insufficient? The proposed interpretation is “Resistance varies among strains”. Which explanation best supports it?",
-   "o": [
-    "The finding is less typical of P. aeruginosa and warrants additional confirmation.",
-    "A variable phenotype can differ while the organism identity is supported by other evidence.",
-    "Intrinsic and acquired mechanisms differ and must be evaluated individually.",
-    "Colonization and contamination are possible; context and confirmation matter."
-   ],
-   "a": 2,
-   "w": "Intrinsic and acquired mechanisms differ and must be evaluated individually. Pseudomonas may display reduced permeability, efflux and other intrinsic mechanisms; acquired changes can further modify susceptibility. A valid susceptibility report is required, with contemporary interpretation standards. Do not select treatment from classroom profiles."
-  },
-  {
-   "q": "Which comparison distinguishes an oxidase-negative nonfermenting rod from typical oxidase-positive Pseudomonas?",
-   "o": [
-    "Oxidase-negative Acinetobacter vs typical oxidase-positive Pseudomonas",
-    "Nonfermenting Gram-negative rods",
-    "Oxidase reaction",
-    "Oxidative metabolism"
-   ],
-   "a": 0,
-   "w": "Acinetobacter and other nonfermenters can overlap in Gram morphology but differ in selected biochemical features. Reliable identification integrates morphology and validated phenotypic or molecular methods."
-  },
-  {
-   "q": "A nonfermenting result is repeatedly oxidase negative with valid controls. How does this affect the differential?",
-   "o": [
-    "Consider other nonfermenting genera",
-    "Use combined validated identification evidence",
-    "Nonfermenting Gram-negative rod differential",
-    "Resistance varies among strains"
-   ],
-   "a": 0,
-   "w": "The finding is less typical of P. aeruginosa and warrants additional confirmation."
-  },
-  {
-   "q": "Consider this practical scenario: A nonfermenting result is repeatedly oxidase negative with valid controls. How does this affect the differential? The proposed interpretation is “Consider other nonfermenting genera”. Which explanation best supports it?",
-   "o": [
-    "The given difference supports oxidation rather than anaerobic fermentation.",
-    "Colonization and contamination are possible; context and confirmation matter.",
-    "Pyocyanin is characteristic of this species in a compatible identification profile.",
-    "The finding is less typical of P. aeruginosa and warrants additional confirmation."
-   ],
-   "a": 3,
-   "w": "The finding is less typical of P. aeruginosa and warrants additional confirmation. Acinetobacter and other nonfermenters can overlap in Gram morphology but differ in selected biochemical features. Reliable identification integrates morphology and validated phenotypic or molecular methods."
-  },
-  {
-   "q": "Which contextual variable helps distinguish colonization from clinically important isolation?",
-   "o": [
-    "Phenotypic variation",
-    "Specimen significance",
-    "Intrinsic and acquired resistance",
-    "Nonfermenting Gram-negative rods"
+    "All non-fermenters are Pseudomonas",
+    "Validated complex-level identification can be important",
+    "AST is never needed",
+    "Pigment always identifies species"
    ],
    "a": 1,
-   "w": "Pseudomonas may colonize or cause disease depending on site, host and specimen quality. Recovery from a sample does not alone establish invasive disease. Interpretation requires appropriate clinical and laboratory context."
+   "w": "Closely related groups may need confirmation."
   },
   {
-   "q": "A simulated nonsterile-site isolate is detected without other evidence of infection. What is the limitation?",
+   "q": "Vibrio commonly appears as:",
    "o": [
-    "Resistance varies among strains",
-    "Isolation does not prove disease",
-    "Use combined validated identification evidence",
-    "Pigment absence alone does not exclude the species"
+    "Acid-fast spores",
+    "Curved Gram-negative rods",
+    "Large fungal hyphae",
+    "Purple coccal clusters"
    ],
    "a": 1,
-   "w": "Colonization and contamination are possible; context and confirmation matter."
+   "w": "Curved or comma shape is a classic clue."
   },
   {
-   "q": "Consider this practical scenario: A simulated nonsterile-site isolate is detected without other evidence of infection. What is the limitation? The proposed interpretation is “Isolation does not prove disease”. Which explanation best supports it?",
+   "q": "Campylobacter may show:",
    "o": [
-    "Several organisms share this broad metabolic category.",
-    "The finding is less typical of P. aeruginosa and warrants additional confirmation.",
-    "Intrinsic and acquired mechanisms differ and must be evaluated individually.",
-    "Colonization and contamination are possible; context and confirmation matter."
-   ],
-   "a": 3,
-   "w": "Colonization and contamination are possible; context and confirmation matter. Pseudomonas may colonize or cause disease depending on site, host and specimen quality. Recovery from a sample does not alone establish invasive disease. Interpretation requires appropriate clinical and laboratory context."
-  },
-  {
-   "q": "Which type of evidence is required beyond pigment and oxidase findings for a confident species report?",
-   "o": [
-    "Quality and integrated reporting",
-    "Oxidase reaction",
-    "Phenotypic variation",
-    "Intrinsic and acquired resistance"
+    "Curved or gull-wing rods",
+    "Metachromatic diphtheria toxin",
+    "Typical grape-like cocci",
+    "Biconcave erythrocytes"
    ],
    "a": 0,
-   "w": "A validated species identification system, coherent phenotype, sample traceability and appropriate controls support the report. Resistance interpretation is a distinct task. Atypical patterns must be escalated rather than guessed."
+   "w": "Morphology helps guide differential."
   },
   {
-   "q": "A worksheet identifies Pseudomonas from green pigment alone. What improvement is necessary?",
+   "q": "H. pylori commonly demonstrates:",
    "o": [
-    "Oxidative utilization",
-    "Use combined validated identification evidence",
-    "Isolation does not prove disease",
-    "Consider other nonfermenting genera"
-   ],
-   "a": 1,
-   "w": "Visible pigment is suggestive but neither universally present nor independently definitive."
-  },
-  {
-   "q": "Consider this practical scenario: A worksheet identifies Pseudomonas from green pigment alone. What improvement is necessary? The proposed interpretation is “Use combined validated identification evidence”. Which explanation best supports it?",
-   "o": [
-    "The finding is less typical of P. aeruginosa and warrants additional confirmation.",
-    "The combination fits the genus but does not independently prove it.",
-    "A variable phenotype can differ while the organism identity is supported by other evidence.",
-    "Visible pigment is suggestive but neither universally present nor independently definitive."
+    "Lancefield grouping",
+    "Coagulase positivity",
+    "Acid-fastness",
+    "Urease activity"
    ],
    "a": 3,
-   "w": "Visible pigment is suggestive but neither universally present nor independently definitive. A validated species identification system, coherent phenotype, sample traceability and appropriate controls support the report. Resistance interpretation is a distinct task. Atypical patterns must be escalated rather than guessed."
+   "w": "Urease contributes to survival in gastric context."
+  },
+  {
+   "q": "Which test may be used for H. pylori under clinical protocols?",
+   "o": [
+    "Sphygmomanometer",
+    "Gram stain of any unrelated specimen",
+    "Validated urea breath test",
+    "Haematocrit reader"
+   ],
+   "a": 2,
+   "w": "It detects urease-associated infection in a validated pathway."
+  },
+  {
+   "q": "Oxidase-positive Vibrio and Pseudomonas must be distinguished by:",
+   "o": [
+    "Other validated morphology/metabolic and clinical findings",
+    "Oxidase alone",
+    "Blood group",
+    "Patient name"
+   ],
+   "a": 0,
+   "w": "Oxidase overlaps."
+  },
+  {
+   "q": "Pseudomonas resistance mechanisms can include:",
+   "o": [
+    "Red cell sedimentation",
+    "Efflux and reduced permeability",
+    "RhD antigen formation",
+    "Lancefield grouping"
+   ],
+   "a": 1,
+   "w": "Drug access and export affect activity."
+  },
+  {
+   "q": "An MIC is a measure of:",
+   "o": [
+    "Sputum colour",
+    "Growth inhibition in a validated susceptibility method",
+    "Blue pigment intensity",
+    "Species name length"
+   ],
+   "a": 1,
+   "w": "MIC relates to tested growth inhibition."
+  },
+  {
+   "q": "A resistance result for one drug is:",
+   "o": [
+    "Proof of pan-resistance",
+    "Proof of susceptibility to all other agents",
+    "Not a full resistance profile",
+    "An exact prescription"
+   ],
+   "a": 2,
+   "w": "Interpret each validated result appropriately."
+  },
+  {
+   "q": "A common Pseudomonas healthcare association is:",
+   "o": [
+    "Moist environments and devices",
+    "Exclusive gastric infection",
+    "Exclusive foodborne botulism",
+    "Exclusive waterborne cholera"
+   ],
+   "a": 0,
+   "w": "Opportunistic infection may involve healthcare exposures."
+  },
+  {
+   "q": "Cholera prevention particularly emphasizes:",
+   "o": [
+    "ABO matching",
+    "Safe water and sanitation",
+    "A standard blood pressure cuff",
+    "Coagulase testing"
+   ],
+   "a": 1,
+   "w": "Water and food safety are central."
+  },
+  {
+   "q": "Campylobacter exposure commonly relates to:",
+   "o": [
+    "Only endospores",
+    "Only respiratory droplets",
+    "Contaminated food or other enteric routes",
+    "Only transfusion"
+   ],
+   "a": 2,
+   "w": "Food hygiene is important."
+  },
+  {
+   "q": "Matching environmental and patient species names proves transmission:",
+   "o": [
+    "Only if oxidase positive",
+    "Only when colonies are pale",
+    "No",
+    "Always"
+   ],
+   "a": 2,
+   "w": "Typing and epidemiological evidence are needed."
+  },
+  {
+   "q": "A validated low-confidence identification requires:",
+   "o": [
+    "Review and appropriate confirmation",
+    "Invented certainty",
+    "A drug prescription from pigment",
+    "A final name regardless of controls"
+   ],
+   "a": 0,
+   "w": "Resolve uncertainty through the accepted pathway."
+  },
+  {
+   "q": "A significant blood isolate may require:",
+   "o": [
+    "Only repeating the Gram stain at home",
+    "Ignoring while all teaching questions are answered",
+    "A diagnosis from odour",
+    "Timely clinical communication"
+   ],
+   "a": 3,
+   "w": "Critical results require appropriate notification."
+  },
+  {
+   "q": "Which report best supports patient care?",
+   "o": [
+    "Validated identity, relevant AST and specimen context",
+    "Shape alone",
+    "Unverified presumed susceptibility",
+    "Pigment alone"
+   ],
+   "a": 0,
+   "w": "Combine independent evidence and communicate limits."
   }
  ]
 };
@@ -49630,422 +49763,441 @@ const T_L200_MICP_10 = {
  "courseId": "micp",
  "topicIndex": 10,
  "title": "Gram Negative Rods: Parvobacteria — Practical Approach",
- "minutes": 35,
+ "minutes": 18,
  "note": [
   {
-   "q": "Which broad teaching concept describes microbes needing additional nutrients or special laboratory conditions for reliable detection?",
-   "body": "The course's parvobacteria grouping is a historical teaching umbrella for small or fastidious Gram-negative organisms. Modern classifications differ. Specimen selection, timing and specialized validated methods are often important; use simulated profiles, not live culture.\n\nMy Socratic question: A teaching report describes a small Gram-negative coccobacillus requiring specialized identification. Which broad description fits?\n\nThe answer: Fastidious Gram-negative organism.\n\nCrucial insight: Nutritional requirements and shape narrow the teaching category but not species identity."
+   "q": "From a small coccobacillus to a meaningful identification.",
+   "body": "The preceding practical dealt with larger Gram-negative rods and their biochemical profiles. The organisms grouped historically as parvobacteria present a different challenge: several are small, fastidious Gram-negative coccobacilli whose clinical and diagnostic behaviour differs considerably. In this lesson we will compare Haemophilus influenzae, Bordetella pertussis and Brucella species. Parvobacteria is a useful historical teaching grouping, not a modern taxonomic family containing all three organisms. Size helps orient the observer but cannot establish their identity.\n\nImagine being given three prepared microscopic images showing small pink cells. One comes from a patient with a respiratory infection, another from a child with prolonged coughing and another from a person with persistent fever and animal exposure. Although the shapes overlap, the questions directed to the laboratory are very different. Begin with the specimen history, age, vaccination and exposure information and only then evaluate the available validated diagnostic results. Small cells may stain faintly and vary in shape; absence of obvious organisms in a smear does not exclude infection. Student practicals should use prepared microscopy and simulated reports rather than unidentified clinical material.\n\nMy Socratic question: If the three images contain similarly shaped cells, why would reporting all three as Haemophilus be incorrect?\n\nThe answer is: Morphology is shared by multiple genera; specimen source, disease pattern and specific validated testing are needed to discriminate them.\n\nCrucial insight: A microscopy observation starts the identification process; it never replaces identification."
   },
   {
-   "q": "Which genus includes small pleomorphic Gram-negative coccobacilli with defined growth-factor needs?",
-   "body": "Haemophilus species may show tiny, variably shaped cells and dependence on growth factors. The name reflects their nutrient association. Morphology alone overlaps with other small rods.\n\nMy Socratic question: A prepared image shows tiny pleomorphic Gram-negative coccobacilli and a compatible factor-dependence report. Which genus is suggested?\n\nThe answer: Haemophilus.\n\nCrucial insight: Combining morphology with factor requirements supports the genus."
+   "q": "Understanding the X and V factor concept.",
+   "body": "Haemophilus was named for its association with blood-related growth factors. The X factor refers to hemin, a component related to haem-containing molecules; the V factor refers to NAD or related usable pyridine nucleotide cofactors. Think back to the theory of microbial metabolism. Enzyme systems cannot operate unless their necessary cofactors are available. Some fastidious organisms cannot independently meet all of those nutritional needs.\n\nIn a prepared teaching record, H. influenzae has a requirement for both X and V factors, whereas H. parainfluenzae is classically described as requiring V but not X. These are conventional distinguishing characteristics and must be interpreted with the method documentation. A reference image of an enriched medium or satellitism demonstrates the principle that available factors influence the observed growth pattern, but the image is not a complete species identification. Other microorganisms may share the nutritional requirement or produce a misleading pattern. A validated laboratory may combine appropriate identification technologies, clinical findings and testing results. No live fastidious-pathogen culture is needed to learn the relationship between an organism and its nutritional requirements.\n\nMy Socratic question: Why is the V factor a nutritional requirement rather than a bacterial shape?\n\nThe answer is: NAD-related molecules participate in cellular metabolic reactions; deficiency of a usable cofactor affects metabolism, not simply morphological classification.\n\nCrucial insight: X and V are biochemical requirements. Their patterns are identification clues, not independent confirmation."
   },
   {
-   "q": "Which pair represents hemin and NAD-related growth requirements in classical Haemophilus differentiation?",
-   "body": "Factor X refers to hemin; factor V refers to NAD or related compounds. Traditional recorded dependence patterns can discriminate species: H. influenzae generally requires both X and V. Modern validated identification is preferred.\n\nMy Socratic question: A supplied H. influenzae-like profile requires both factors. What are they?\n\nThe answer: X and V factors.\n\nCrucial insight: Hemin and NAD-associated requirements characterize the conventional profile."
+   "q": "Haemophilus disease and specimen interpretation.",
+   "body": "H. influenzae can colonise the respiratory tract and can also cause disease. Capsulated strains have a polysaccharide capsule, and type b (Hib) is particularly important as a historical cause of severe invasive childhood disease. Non-typeable strains lack a typable polysaccharide capsule and are important causes of respiratory and mucosal infections. A capsule can help evade host clearance. That explains why identifying an organism and characterising its invasive disease potential are two related but distinct questions.\n\nCompare a respiratory specimen report with a report identifying H. influenzae in blood or cerebrospinal fluid. The latter findings have quite different clinical significance because these sites are normally sterile. A respiratory finding must be interpreted alongside specimen quality and clinical symptoms. Identification from sterile-site specimens may trigger further characterisation and appropriate public-health communication. Hib vaccination targets the type b capsule; it does not protect against every H. influenzae strain. A laboratory report should avoid describing every isolate as Hib unless supported by appropriate typing. A simulated case makes this distinction without requiring live isolates.\n\nMy Socratic question: Does a positive respiratory result automatically establish invasive Hib disease?\n\nThe answer is: No. Respiratory detection can reflect colonisation or mucosal infection, and identification as H. influenzae is not proof of capsular type b or invasive infection.\n\nCrucial insight: Interpret organism, anatomical site and capsular typing separately."
   },
   {
-   "q": "Which Haemophilus species classically needs V factor but not X?",
-   "body": "H. parainfluenzae often requires V without X, contrasting with H. influenzae. Atypical strains and method-specific limitations mean the result should be integrated with confirmed species identification.\n\nMy Socratic question: A teaching panel shows V dependence without X dependence. Which species is suggested?\n\nThe answer: Haemophilus parainfluenzae.\n\nCrucial insight: This conventional factor pattern differs from H. influenzae."
+   "q": "Bordetella pertussis: relate the cough to the diagnosis.",
+   "body": "The respiratory tract normally moves mucus and trapped particles outward by the coordinated action of cilia. B. pertussis attaches to the respiratory epithelium and disrupts local defences through various virulence mechanisms, including pertussis toxin and other factors. This helps explain why the patient can progress from relatively nonspecific early catarrhal symptoms to repeated paroxysms of coughing. An infant may present with apnoea rather than a classic whoop. The convalescent stage can involve a persistent cough even after viable bacteria have declined.\n\nThe laboratory must interpret the test in relation to the timing of symptoms and any antimicrobial exposure. A validated nucleic acid amplification test detects a molecular target, whereas an authorised culture result shows organism recovery. Serological evidence depends on the assay, timing and immunisation history. A late negative result cannot by itself exclude previous infection. Conversely, detection of a molecular target is not direct proof that the patient is still infectious. Good specimen selection should be performed by trained personnel in the approved clinical workflow, not by improvising a sampling method in class.\n\nMy Socratic question: Why may a patient continue coughing after the bacterial burden has declined?\n\nThe answer is: Epithelial injury and disturbed airway defences can persist during recovery, so symptoms may outlast the period when organisms are readily detectable.\n\nCrucial insight: The clinical stage and the biological target of the test explain apparently conflicting findings."
   },
   {
-   "q": "Which structural feature differentiates encapsulated strains from unencapsulated variants within some Haemophilus species?",
-   "body": "Capsular polysaccharide can influence virulence and typing. H. influenzae includes encapsulated types and nontypeable strains. Species identification and capsular typing are separate laboratory outputs.\n\nMy Socratic question: A validated species report identifies H. influenzae but omits type. Can type b be assumed?\n\nThe answer: No; capsular typing is separate.\n\nCrucial insight: Not all strains possess the type b capsule."
+   "q": "Interpreting a pertussis investigation.",
+   "body": "Consider a teaching case involving a vaccinated school-aged child with paroxysmal cough and known household exposure. The clinician requests a pertussis test. Vaccination lowers disease risk and severity but does not make disease impossible. In the simulated molecular report, an appropriate control passes and the assay detects the reported target. The result supports the diagnosis in its clinical context. The laboratory must respect the assay's specificity: some targets can be shared by related Bordetella species, and interpretation depends on the validated testing framework.\n\nNow compare an invalid report in which the internal control fails. That finding is not the same as a negative result. A failed control means the result cannot be confidently interpreted. The correct action is to follow the local authorised repeat or recollection pathway. If the clinical concern remains high despite a valid negative, the clinical team should reassess timing, sample suitability and alternative diagnoses. This exercise reinforces the distinction between detectable nucleic acid, validated organism identification and clinical diagnosis.\n\nMy Socratic question: If an internal control is invalid, is the absence of a target signal evidence against pertussis?\n\nThe answer is: No. The failed control makes the negative signal uninterpretable.\n\nCrucial insight: Validate the result before applying clinical reasoning to it."
   },
   {
-   "q": "Which genus is classically associated with pertussis and often requires specialized molecular diagnosis?",
-   "body": "Bordetella pertussis is a small Gram-negative coccobacillus. Timing and specimen type affect molecular and other diagnostic methods; documentation and validated controls are essential. Avoid extrapolating generic enteric testing schemes.\n\nMy Socratic question: A simulated pertussis investigation uses a validated organism-specific nucleic-acid assay. What does a detected target establish?\n\nThe answer: Detection of the selected organism-associated target.\n\nCrucial insight: The assay detects nucleic acid, with clinical meaning dependent on validity and context."
+   "q": "Brucella: connect animal exposure, macrophages and systemic illness.",
+   "body": "Brucella organisms are associated with zoonotic transmission, including contact with infected animals or consumption of unpasteurised animal products. They can persist within host cells, helping explain the prolonged or recurrent systemic illness associated with brucellosis. Fever, sweats, fatigue and musculoskeletal symptoms may be present, but none is diagnostic by itself. The connection with animal or occupational exposure can be an important reason to consider the disease.\n\nCompare this with a largely respiratory presentation of pertussis. The clinical question in suspected brucellosis concerns systemic infection. Specialised laboratory testing may include validated serological methods, molecular evidence or confirmed recovery through reference-laboratory pathways. A detectable antibody can reflect an immune response and does not by itself distinguish all past, current or cross-reactive responses. Assay-specific interpretation, exposure assessment and clinical findings are crucial. The practical student should read simulated serology and referral reports; never deliberately manipulate a suspected isolate. Brucella presents a serious laboratory-acquired infection risk. Suspicion should prompt immediate notification of the responsible supervisor and use of the established specialist referral pathway.\n\nMy Socratic question: Why does animal exposure matter even when the patient's fever is nonspecific?\n\nThe answer is: The exposure changes the clinical likelihood of brucellosis and can guide appropriate testing and laboratory risk awareness.\n\nCrucial insight: Exposure history is part of diagnostic interpretation and protects the people who handle the investigation."
   },
   {
-   "q": "Which category requires heightened awareness of laboratory exposure risk and authorized referral?",
-   "body": "Brucella species are small Gram-negative coccobacilli of significant occupational laboratory risk. Suspected material should be managed by trained professionals using appropriate risk-assessed pathways; diagnostic reasoning can use inert educational data.\n\nMy Socratic question: A supplied pattern raises suspicion of Brucella. What is the appropriate student action?\n\nThe answer: Notify supervisor and follow specialist referral policy.\n\nCrucial insight: Unapproved manipulations can create exposure risks; classification is not authorization to work with an isolate."
+   "q": "Safety, controls and the difference between test targets.",
+   "body": "The three organisms make an excellent comparison of diagnostic evidence. An antigen test detects a microbial component, molecular testing detects a targeted sequence, serology detects the host's immune response, and culture is evidence of viable organism recovery. These results are not interchangeable. The clinical phase, vaccination, antimicrobial treatment and sample suitability can influence them differently. In particular, an antibody response may persist after the infection or reflect a cross-reaction.\n\nA good practical result contains the patient or simulation identifier, specimen type, assay name, result, quality status and any interpretation or referral limitation. Suppose the report reads \"antibody detected\" without identifying the assay or reference interpretation. You cannot responsibly convert that statement into a diagnosis. Likewise, a prepared microscopy slide labelled small Gram-negative coccobacilli should not be reported as confirmed Brucella. Because of the potential hazard, a suspected unexpected clinical finding should be escalated immediately rather than investigated through unsupervised student testing. The safe educational goal is to understand diagnostic decisions, not to recreate hazardous workflows.\n\nMy Socratic question: Why does an antibody-positive result not necessarily mean viable organisms are currently present?\n\nThe answer is: Antibodies are host products and can remain after infection, follow immunisation or react with related antigens.\n\nCrucial insight: Every result must be interpreted according to what the test actually measures."
   },
   {
-   "q": "Which genus is commonly associated with animal exposure and small Gram-negative coccobacilli?",
-   "body": "Pasteurella species may be associated with animal bites or scratches. Morphology and exposure context suggest a differential, not confirmation; reliable identification and specimen relevance are required.\n\nMy Socratic question: A simulated animal-associated wound report describes compatible coccobacilli. Which genus is a possibility?\n\nThe answer: Pasteurella.\n\nCrucial insight: Exposure and morphology support a differential that requires confirmation."
+   "q": "Compare three prepared diagnostic cases.",
+   "body": "Case A contains a simulated cerebrospinal fluid report identifying H. influenzae by a validated laboratory method, with capsular typing pending. The finding warrants serious attention, but the report should not already declare type b. Case B involves a child with paroxysmal cough and a validated B. pertussis molecular result. The clinical picture and result reinforce each other. Case C describes prolonged systemic fever after animal exposure with a specialist serology report that requires interpretation according to its reference criteria.\n\nFor each case, make a table in your notebook with columns for syndrome, specimen context, available result, biological target, conclusion and remaining question. Notice that the practical objective is not to memorise one biochemical pattern for every Gram-negative organism. It is to choose the right interpretation for a distinct diagnostic question. When findings disagree, investigate the limitations of the evidence instead of inventing certainty. Ask whether the relevant result is valid, whether the test answers the clinical question and whether specialist confirmation is required.\n\nMy Socratic question: In Case A, what additional evidence would justify reporting Hib rather than H. influenzae alone?\n\nThe answer is: Validated typing evidence establishing capsular type b.\n\nCrucial insight: A strong identification result may still leave a clinically important subtype question unresolved."
   },
   {
-   "q": "Which measurement detects a host antibody response rather than direct bacterial genetic material?",
-   "body": "Serology assesses antibodies or antigens depending on assay design; NAAT detects nucleic acid. Their usefulness varies with organism, timing and validation. A single result is not interchangeable across diseases.\n\nMy Socratic question: A recorded antibody result is positive but an organism-specific NAAT result is unavailable. What can be inferred?\n\nThe answer: Evidence of an antibody reaction, not direct sequence detection.\n\nCrucial insight: The assays measure different targets and have different interpretive limitations."
+   "q": "Prevention and responsible clinical communication.",
+   "body": "Hib conjugate vaccines protect against the type b capsular antigen through vaccine-induced immunity. Pertussis vaccination aims to reduce pertussis disease and severe outcomes, even though protection is not absolute. Brucellosis prevention focuses on controlling infection in animal populations, safe food practices and appropriate occupational protections. These preventive principles differ because the transmission and pathogenesis differ.\n\nThe laboratory supports prevention by producing accurate reports and communicating findings requiring urgent action through established clinical and public-health pathways. Avoid statements such as \"vaccinated, therefore no pertussis\" or \"small coccobacillus, therefore Hib\". These shortcuts bypass the evidence. If a culture or other record raises a possible hazardous-organism concern, immediate specialist escalation is safer than attempting further routine identification. Prepared images, mock reports and case discussions are sufficient for learning these principles. The aim of this practical is to understand how biology predicts disease and how the disease guides appropriate testing.\n\nMy Socratic question: Why should vaccination status guide interpretation but never replace diagnostic assessment?\n\nThe answer is: Vaccination changes disease probability and presentation but does not exclude infection; the appropriate diagnosis still depends on evidence.\n\nCrucial insight: Prevention, identification and clinical significance are connected but distinct."
   },
   {
-   "q": "Which workflow is appropriate for uncertain fastidious bacterial identification?",
-   "body": "Verify specimen identity, clinical context and existing report; interpret morphology and validated factor or molecular results; check controls and seek specialist guidance where needed. The historical teaching category is not a fixed modern taxonomic family.\n\nMy Socratic question: A worksheet identifies all small Gram-negative rods as Haemophilus. What is missing?\n\nThe answer: Group-specific and confirmatory evidence.\n\nCrucial insight: Multiple fastidious and nonfastidious organisms share small-rod morphology."
+   "q": "Consolidation and your final test.",
+   "body": "We have moved from a small Gram-negative cell to three distinct clinical and diagnostic pathways. Return to the first images: what once seemed almost identical now invokes different questions about location, metabolic needs, host response and public-health implications. Write down the evidence you would need before making a definitive report. The best laboratory scientist is not the one who guesses quickly; it is the one who understands the evidence and recognises its limitations.\n\nMy Socratic question: Why is parvobacteria a useful starting label but an inadequate final laboratory report?\n\nThe answer is that it describes a shared historical appearance and fastidiousness, not a species or clinical diagnosis. Appropriate test targets and clinical context are needed.\n\nCrucial insight: Learn the organism through its mechanism; interpret the test through its target; communicate uncertainty when confirmation is pending.\n\nNow your final test. (1) A validated report identifies non-typeable H. influenzae. Does Hib vaccination necessarily exclude this finding? (2) A pertussis assay has no target signal but its control fails. Classify the result. (3) A simulated report suggests possible Brucella in an unexpected clinical specimen. What is the priority? Work them through. My answers: (1) No, the Hib vaccine targets capsular type b. (2) Invalid, not negative. (3) Immediately notify the responsible supervisor and follow the specialist referral pathway; do not attempt unsupervised manipulation."
   }
  ],
  "theory": [
   {
-   "q": "A teaching report describes a small Gram-negative coccobacillus requiring specialized identification. Which broad description fits? Explain the scientific or quality-control reasoning behind your answer.",
-   "a": "Fastidious Gram-negative organism. Nutritional requirements and shape narrow the teaching category but not species identity.\n\nThe course's parvobacteria grouping is a historical teaching umbrella for small or fastidious Gram-negative organisms. Modern classifications differ. Specimen selection, timing and specialized validated methods are often important; use simulated profiles, not live culture."
+   "q": "Define the historical parvobacteria grouping and explain its limitations.",
+   "a": "It describes small, often fastidious Gram-negative organisms in older teaching schemes. The genera are taxonomically and biologically distinct; small coccobacillary morphology alone is not species-specific."
   },
   {
-   "q": "A prepared image shows tiny pleomorphic Gram-negative coccobacilli and a compatible factor-dependence report. Which genus is suggested? Explain the scientific or quality-control reasoning behind your answer.",
-   "a": "Haemophilus. Combining morphology with factor requirements supports the genus.\n\nHaemophilus species may show tiny, variably shaped cells and dependence on growth factors. The name reflects their nutrient association. Morphology alone overlaps with other small rods."
+   "q": "Explain the significance of X and V requirements in Haemophilus differentiation.",
+   "a": "X represents hemin and V represents NAD-related factors. H. influenzae classically requires both; H. parainfluenzae typically requires V alone. Interpret conventional tests alongside validated identification."
   },
   {
-   "q": "A supplied H. influenzae-like profile requires both factors. What are they? Explain the scientific or quality-control reasoning behind your answer.",
-   "a": "X and V factors. Hemin and NAD-associated requirements characterize the conventional profile.\n\nFactor X refers to hemin; factor V refers to NAD or related compounds. Traditional recorded dependence patterns can discriminate species: H. influenzae generally requires both X and V. Modern validated identification is preferred."
+   "q": "Contrast invasive Hib disease with non-typeable H. influenzae infection.",
+   "a": "Hib expresses a type b capsule and can cause invasive disease such as meningitis. Non-typeable strains lack a typable capsule and commonly cause mucosal respiratory infection; some can cause invasive disease. Vaccination targets Hib specifically."
   },
   {
-   "q": "A teaching panel shows V dependence without X dependence. Which species is suggested? Explain the scientific or quality-control reasoning behind your answer.",
-   "a": "Haemophilus parainfluenzae. This conventional factor pattern differs from H. influenzae.\n\nH. parainfluenzae often requires V without X, contrasting with H. influenzae. Atypical strains and method-specific limitations mean the result should be integrated with confirmed species identification."
+   "q": "Describe the relationship between pertussis pathogenesis, clinical stages and diagnostic evidence.",
+   "a": "Attachment and microbial virulence factors impair respiratory defences. Early catarrhal symptoms may progress to paroxysms and then gradual recovery. Culture, molecular testing and appropriate serology detect different targets and depend on timing and context."
   },
   {
-   "q": "A validated species report identifies H. influenzae but omits type. Can type b be assumed? Explain the scientific or quality-control reasoning behind your answer.",
-   "a": "No; capsular typing is separate. Not all strains possess the type b capsule.\n\nCapsular polysaccharide can influence virulence and typing. H. influenzae includes encapsulated types and nontypeable strains. Species identification and capsular typing are separate laboratory outputs."
+   "q": "Give three factors that influence the interpretation of a pertussis molecular test.",
+   "a": "Symptom timing, prior antimicrobial exposure, sample suitability, assay specificity and controls all matter. Clinical and exposure information helps establish relevance."
   },
   {
-   "q": "A simulated pertussis investigation uses a validated organism-specific nucleic-acid assay. What does a detected target establish? Explain the scientific or quality-control reasoning behind your answer.",
-   "a": "Detection of the selected organism-associated target. The assay detects nucleic acid, with clinical meaning dependent on validity and context.\n\nBordetella pertussis is a small Gram-negative coccobacillus. Timing and specimen type affect molecular and other diagnostic methods; documentation and validated controls are essential. Avoid extrapolating generic enteric testing schemes."
+   "q": "Explain intracellular persistence and the diagnostic significance of suspected brucellosis.",
+   "a": "Brucella can survive within host cells and cause systemic or prolonged illness. Animal exposure and compatible symptoms guide validated serology and other specialist testing; suspected isolates must be referred according to authorised policy."
   },
   {
-   "q": "A supplied pattern raises suspicion of Brucella. What is the appropriate student action? Explain the scientific or quality-control reasoning behind your answer.",
-   "a": "Notify supervisor and follow specialist referral policy. Unapproved manipulations can create exposure risks; classification is not authorization to work with an isolate.\n\nBrucella species are small Gram-negative coccobacilli of significant occupational laboratory risk. Suspected material should be managed by trained professionals using appropriate risk-assessed pathways; diagnostic reasoning can use inert educational data."
+   "q": "Compare the evidence furnished by microscopy, culture, NAAT and serology.",
+   "a": "Microscopy shows visible morphology; culture demonstrates viable recovery when appropriately confirmed; NAAT detects a molecular target; serology detects a host response. Each has distinct limitations."
   },
   {
-   "q": "A simulated animal-associated wound report describes compatible coccobacilli. Which genus is a possibility? Explain the scientific or quality-control reasoning behind your answer.",
-   "a": "Pasteurella. Exposure and morphology support a differential that requires confirmation.\n\nPasteurella species may be associated with animal bites or scratches. Morphology and exposure context suggest a differential, not confirmation; reliable identification and specimen relevance are required."
+   "q": "Compare the most relevant clinical clues for Haemophilus, Bordetella and Brucella.",
+   "a": "H. influenzae relates to respiratory or invasive disease; pertussis to prolonged paroxysmal cough and respiratory exposure; brucellosis to systemic fever with animal or food exposure. Confirm through validated organism-specific evidence."
   },
   {
-   "q": "A recorded antibody result is positive but an organism-specific NAAT result is unavailable. What can be inferred? Explain the scientific or quality-control reasoning behind your answer.",
-   "a": "Evidence of an antibody reaction, not direct sequence detection. The assays measure different targets and have different interpretive limitations.\n\nSerology assesses antibodies or antigens depending on assay design; NAAT detects nucleic acid. Their usefulness varies with organism, timing and validation. A single result is not interchangeable across diseases."
+   "q": "Summarise prevention approaches for the three genera.",
+   "a": "Hib and pertussis vaccination reduce their respective diseases; brucellosis prevention emphasises animal health, safe food and occupational protection. Timely valid reporting and public-health communication support all three."
   },
   {
-   "q": "A worksheet identifies all small Gram-negative rods as Haemophilus. What is missing? Explain the scientific or quality-control reasoning behind your answer.",
-   "a": "Group-specific and confirmatory evidence. Multiple fastidious and nonfastidious organisms share small-rod morphology.\n\nVerify specimen identity, clinical context and existing report; interpret morphology and validated factor or molecular results; check controls and seek specialist guidance where needed. The historical teaching category is not a fixed modern taxonomic family."
+   "q": "Outline a safe reasoning pathway for interpreting small Gram-negative coccobacilli.",
+   "a": "Examine prepared morphology, consider clinical syndrome and specimen site, evaluate validated test targets and controls, distinguish presumptive from definitive evidence, and communicate or refer appropriately."
   }
  ],
- "videos": [],
+ "videos": [
+  {
+   "channel": "YouTube search",
+   "title": "Haemophilus influenzae X and V factors and capsule",
+   "note": "Understand nutritional factors and capsular typing.",
+   "url": "https://www.youtube.com/results?search_query=Haemophilus+influenzae+X+and+V+factors+and+capsule"
+  },
+  {
+   "channel": "YouTube search",
+   "title": "Bordetella pertussis pathogenesis and diagnostic interpretation",
+   "note": "Relate clinical stage to testing.",
+   "url": "https://www.youtube.com/results?search_query=Bordetella+pertussis+pathogenesis+and+diagnostic+interpretation"
+  },
+  {
+   "channel": "YouTube search",
+   "title": "Brucellosis clinical recognition and laboratory risk awareness",
+   "note": "Learn exposure history and specialist referral decisions.",
+   "url": "https://www.youtube.com/results?search_query=Brucellosis+clinical+recognition+and+laboratory+risk+awareness"
+  }
+ ],
  "mcqs": [
   {
-   "q": "Which broad teaching concept describes microbes needing additional nutrients or special laboratory conditions for reliable detection?",
+   "q": "What does the historical label parvobacteria establish?",
    "o": [
-    "Haemophilus parainfluenzae",
-    "Pasteurella",
-    "Fastidious organisms",
-    "Encapsulation"
+    "One modern genus",
+    "A confirmed diagnosis",
+    "Identical virulence",
+    "A broad teaching grouping"
+   ],
+   "a": 3,
+   "w": "The category is historical and contains distinct genera."
+  },
+  {
+   "q": "Which factor refers to hemin?",
+   "o": [
+    "M",
+    "V",
+    "X",
+    "R"
    ],
    "a": 2,
-   "w": "The course's parvobacteria grouping is a historical teaching umbrella for small or fastidious Gram-negative organisms. Modern classifications differ. Specimen selection, timing and specialized validated methods are often important; use simulated profiles, not live culture."
+   "w": "X is the conventional hemin-associated requirement."
   },
   {
-   "q": "A teaching report describes a small Gram-negative coccobacillus requiring specialized identification. Which broad description fits?",
+   "q": "Which factor traditionally represents NAD-related cofactors?",
    "o": [
-    "Fastidious Gram-negative organism",
-    "Detection of the selected organism-associated target",
-    "Haemophilus parainfluenzae",
-    "Pasteurella"
+    "Z",
+    "K",
+    "V",
+    "X"
    ],
-   "a": 0,
-   "w": "Nutritional requirements and shape narrow the teaching category but not species identity."
+   "a": 2,
+   "w": "V relates to NAD-dependent metabolic needs."
   },
   {
-   "q": "Consider this practical scenario: A teaching report describes a small Gram-negative coccobacillus requiring specialized identification. Which broad description fits? The proposed interpretation is “Fastidious Gram-negative organism”. Which explanation best supports it?",
+   "q": "Which classic nutritional profile fits H. influenzae?",
    "o": [
-    "Hemin and NAD-associated requirements characterize the conventional profile.",
-    "Nutritional requirements and shape narrow the teaching category but not species identity.",
-    "Combining morphology with factor requirements supports the genus.",
-    "Not all strains possess the type b capsule."
+    "X only",
+    "V only",
+    "Neither in all strains",
+    "X and V"
+   ],
+   "a": 3,
+   "w": "Both factors are classically required."
+  },
+  {
+   "q": "What is the conventional requirement of H. parainfluenzae?",
+   "o": [
+    "Both as the defining distinction",
+    "V alone",
+    "X alone",
+    "Both universally absent"
    ],
    "a": 1,
-   "w": "Nutritional requirements and shape narrow the teaching category but not species identity. The course's parvobacteria grouping is a historical teaching umbrella for small or fastidious Gram-negative organisms. Modern classifications differ. Specimen selection, timing and specialized validated methods are often important; use simulated profiles, not live culture."
+   "w": "V requirement is the classic differentiating clue."
   },
   {
-   "q": "Which genus includes small pleomorphic Gram-negative coccobacilli with defined growth-factor needs?",
+   "q": "What does a nutritional pattern alone establish?",
    "o": [
-    "Fastidious organisms",
-    "Haemophilus parainfluenzae",
-    "X and V factors",
-    "Haemophilus"
-   ],
-   "a": 3,
-   "w": "Haemophilus species may show tiny, variably shaped cells and dependence on growth factors. The name reflects their nutrient association. Morphology alone overlaps with other small rods."
-  },
-  {
-   "q": "A prepared image shows tiny pleomorphic Gram-negative coccobacilli and a compatible factor-dependence report. Which genus is suggested?",
-   "o": [
-    "X and V factors",
-    "Haemophilus parainfluenzae",
-    "Fastidious Gram-negative organism",
-    "Haemophilus"
-   ],
-   "a": 3,
-   "w": "Combining morphology with factor requirements supports the genus."
-  },
-  {
-   "q": "Consider this practical scenario: A prepared image shows tiny pleomorphic Gram-negative coccobacilli and a compatible factor-dependence report. Which genus is suggested? The proposed interpretation is “Haemophilus”. Which explanation best supports it?",
-   "o": [
-    "Combining morphology with factor requirements supports the genus.",
-    "Nutritional requirements and shape narrow the teaching category but not species identity.",
-    "Hemin and NAD-associated requirements characterize the conventional profile.",
-    "Exposure and morphology support a differential that requires confirmation."
+    "Presumptive differentiation",
+    "Current infectivity",
+    "Capsular type",
+    "Definitive invasive disease"
    ],
    "a": 0,
-   "w": "Combining morphology with factor requirements supports the genus. Haemophilus species may show tiny, variably shaped cells and dependence on growth factors. The name reflects their nutrient association. Morphology alone overlaps with other small rods."
+   "w": "Validated confirmation is necessary."
   },
   {
-   "q": "Which pair represents hemin and NAD-related growth requirements in classical Haemophilus differentiation?",
+   "q": "Which structure defines Hib?",
    "o": [
-    "Integrated practical approach",
-    "Fastidious organisms",
-    "Haemophilus",
-    "X and V factors"
+    "Endospore coat",
+    "Acid-fast wall",
+    "Flagellar filament",
+    "Type b polysaccharide capsule"
    ],
    "a": 3,
-   "w": "Factor X refers to hemin; factor V refers to NAD or related compounds. Traditional recorded dependence patterns can discriminate species: H. influenzae generally requires both X and V. Modern validated identification is preferred."
+   "w": "Hib refers to the capsular type."
   },
   {
-   "q": "A supplied H. influenzae-like profile requires both factors. What are they?",
+   "q": "What does non-typeable H. influenzae indicate?",
    "o": [
-    "Group-specific and confirmatory evidence",
-    "Haemophilus",
-    "Notify supervisor and follow specialist referral policy",
-    "X and V factors"
+    "Always type b",
+    "Always harmless",
+    "Always a virus",
+    "No typable capsule"
    ],
    "a": 3,
-   "w": "Hemin and NAD-associated requirements characterize the conventional profile."
+   "w": "Non-typeable strains can cause disease."
   },
   {
-   "q": "Consider this practical scenario: A supplied H. influenzae-like profile requires both factors. What are they? The proposed interpretation is “X and V factors”. Which explanation best supports it?",
+   "q": "Which finding strongly raises concern for invasive disease?",
    "o": [
-    "Nutritional requirements and shape narrow the teaching category but not species identity.",
-    "The assays measure different targets and have different interpretive limitations.",
-    "Hemin and NAD-associated requirements characterize the conventional profile.",
-    "Combining morphology with factor requirements supports the genus."
+    "A nonspecific throat stain",
+    "Confirmed H. influenzae in CSF",
+    "Vaccination record alone",
+    "Small rods in a diagram"
+   ],
+   "a": 1,
+   "w": "CSF normally lacks such organisms."
+  },
+  {
+   "q": "What cannot be concluded from H. influenzae identification alone?",
+   "o": [
+    "Genus and species reported",
+    "Test target detected",
+    "Need for clinical interpretation",
+    "Capsular type b"
+   ],
+   "a": 3,
+   "w": "Typing is a separate determination."
+  },
+  {
+   "q": "Which pathogen is associated with paroxysmal cough?",
+   "o": [
+    "Brucella species",
+    "Haemophilus parainfluenzae",
+    "Bordetella pertussis",
+    "Mycobacterium leprae"
    ],
    "a": 2,
-   "w": "Hemin and NAD-associated requirements characterize the conventional profile. Factor X refers to hemin; factor V refers to NAD or related compounds. Traditional recorded dependence patterns can discriminate species: H. influenzae generally requires both X and V. Modern validated identification is preferred."
+   "w": "Pertussis causes the characteristic respiratory syndrome."
   },
   {
-   "q": "Which Haemophilus species classically needs V factor but not X?",
+   "q": "Why may pertussis cough outlast bacterial detection?",
    "o": [
-    "Haemophilus parainfluenzae",
-    "Fastidious organisms",
-    "X and V factors",
-    "Haemophilus"
+    "A necessary new infection",
+    "Persistent epithelial dysfunction",
+    "The test measures coughing",
+    "Antibody is a bacterium"
+   ],
+   "a": 1,
+   "w": "Airway recovery can lag behind declining bacterial load."
+  },
+  {
+   "q": "What can occur in a young infant with pertussis?",
+   "o": [
+    "Universal classic whoop",
+    "Apnoea",
+    "Mandatory skin ulcer",
+    "Mandatory jaundice"
+   ],
+   "a": 1,
+   "w": "Infants may have atypical severe presentations."
+  },
+  {
+   "q": "Which phase commonly follows early catarrhal symptoms in pertussis?",
+   "o": [
+    "Paroxysmal phase",
+    "Granulomatous phase",
+    "Haemolytic phase",
+    "Sporulation phase"
    ],
    "a": 0,
-   "w": "H. parainfluenzae often requires V without X, contrasting with H. influenzae. Atypical strains and method-specific limitations mean the result should be integrated with confirmed species identification."
+   "w": "Repeated coughing bouts characterise the paroxysmal stage."
   },
   {
-   "q": "A teaching panel shows V dependence without X dependence. Which species is suggested?",
+   "q": "Which variable is important for pertussis testing?",
    "o": [
-    "Fastidious Gram-negative organism",
-    "Haemophilus",
-    "No; capsular typing is separate",
-    "Haemophilus parainfluenzae"
+    "Patient initials only",
+    "Time since symptom onset",
+    "Colour of the report",
+    "Font size"
+   ],
+   "a": 1,
+   "w": "Diagnostic performance varies with timing."
+  },
+  {
+   "q": "What does a valid NAAT detect directly?",
+   "o": [
+    "Target nucleic acid",
+    "Airway injury itself",
+    "Antibody titre universally",
+    "Exact infectivity"
+   ],
+   "a": 0,
+   "w": "Target detection is not synonymous with infectiousness."
+  },
+  {
+   "q": "What should a failed internal control indicate?",
+   "o": [
+    "Guaranteed organism recovery",
+    "Invalid result",
+    "Always true positive",
+    "Confirmed absence"
+   ],
+   "a": 1,
+   "w": "Validity must be established before interpretation."
+  },
+  {
+   "q": "Why is vaccination not an absolute pertussis exclusion?",
+   "o": [
+    "Protection is not complete",
+    "Vaccination proves infection",
+    "Vaccines cause every cough",
+    "Vaccines identify specimens"
+   ],
+   "a": 0,
+   "w": "Compatible illness still warrants appropriate assessment."
+  },
+  {
+   "q": "Which exposure supports suspected brucellosis?",
+   "o": [
+    "Hib vaccination alone",
+    "Unpasteurised animal products",
+    "Typing a report",
+    "Reading a stained slide"
+   ],
+   "a": 1,
+   "w": "Brucella is associated with zoonotic exposure."
+  },
+  {
+   "q": "Which host-cell relationship helps explain Brucella persistence?",
+   "o": [
+    "Intracellular survival",
+    "Obligate survival in hair only",
+    "Universal extracellular sporulation",
+    "No interaction with host cells"
+   ],
+   "a": 0,
+   "w": "Intracellular persistence contributes to systemic illness."
+  },
+  {
+   "q": "Which symptom pattern is compatible with brucellosis?",
+   "o": [
+    "Prolonged fever with animal exposure",
+    "Universal whooping cough",
+    "Identical Hib syndrome",
+    "Mandatory diarrhoea only"
+   ],
+   "a": 0,
+   "w": "Symptoms and exposure together guide suspicion."
+  },
+  {
+   "q": "What should a student do about a suspected hazardous Brucella finding?",
+   "o": [
+    "Ignore the finding",
+    "Continue independent testing",
+    "Declare species from shape",
+    "Notify the responsible supervisor and follow referral policy"
    ],
    "a": 3,
-   "w": "This conventional factor pattern differs from H. influenzae."
+   "w": "Suspected Brucella poses laboratory exposure risk."
   },
   {
-   "q": "Consider this practical scenario: A teaching panel shows V dependence without X dependence. Which species is suggested? The proposed interpretation is “Haemophilus parainfluenzae”. Which explanation best supports it?",
+   "q": "What does serology directly assess in this context?",
    "o": [
-    "This conventional factor pattern differs from H. influenzae.",
-    "The assays measure different targets and have different interpretive limitations.",
-    "Combining morphology with factor requirements supports the genus.",
-    "Hemin and NAD-associated requirements characterize the conventional profile."
+    "Exact viable bacterial count",
+    "Capsular type in all assays",
+    "Host antibody response",
+    "Cell morphology"
+   ],
+   "a": 2,
+   "w": "Serology must be interpreted with assay and clinical context."
+  },
+  {
+   "q": "Why can an antibody-positive finding persist after illness?",
+   "o": [
+    "Microscopy always detects disease",
+    "Antibodies are living bacteria",
+    "Host antibodies can persist",
+    "Every titre proves current infectivity"
+   ],
+   "a": 2,
+   "w": "Immune responses can outlast active infection."
+  },
+  {
+   "q": "Which result reflects viable organism recovery when appropriately confirmed?",
+   "o": [
+    "Culture",
+    "Antibody alone",
+    "Exposure history",
+    "Morphology alone"
    ],
    "a": 0,
-   "w": "This conventional factor pattern differs from H. influenzae. H. parainfluenzae often requires V without X, contrasting with H. influenzae. Atypical strains and method-specific limitations mean the result should be integrated with confirmed species identification."
+   "w": "Culture and molecular detection answer different questions."
   },
   {
-   "q": "Which structural feature differentiates encapsulated strains from unencapsulated variants within some Haemophilus species?",
+   "q": "Which case needs typing to label type b?",
    "o": [
-    "Encapsulation",
-    "Bordetella",
-    "Fastidious organisms",
-    "Pasteurella"
-   ],
-   "a": 0,
-   "w": "Capsular polysaccharide can influence virulence and typing. H. influenzae includes encapsulated types and nontypeable strains. Species identification and capsular typing are separate laboratory outputs."
-  },
-  {
-   "q": "A validated species report identifies H. influenzae but omits type. Can type b be assumed?",
-   "o": [
-    "No; capsular typing is separate",
-    "Fastidious Gram-negative organism",
-    "X and V factors",
-    "Haemophilus parainfluenzae"
-   ],
-   "a": 0,
-   "w": "Not all strains possess the type b capsule."
-  },
-  {
-   "q": "Consider this practical scenario: A validated species report identifies H. influenzae but omits type. Can type b be assumed? The proposed interpretation is “No; capsular typing is separate”. Which explanation best supports it?",
-   "o": [
-    "Nutritional requirements and shape narrow the teaching category but not species identity.",
-    "Combining morphology with factor requirements supports the genus.",
-    "Hemin and NAD-associated requirements characterize the conventional profile.",
-    "Not all strains possess the type b capsule."
-   ],
-   "a": 3,
-   "w": "Not all strains possess the type b capsule. Capsular polysaccharide can influence virulence and typing. H. influenzae includes encapsulated types and nontypeable strains. Species identification and capsular typing are separate laboratory outputs."
-  },
-  {
-   "q": "Which genus is classically associated with pertussis and often requires specialized molecular diagnosis?",
-   "o": [
+    "Confirmed H. influenzae from CSF",
+    "Confirmed B. pertussis",
     "Suspected Brucella",
-    "Pasteurella",
-    "Bordetella",
-    "Encapsulation"
-   ],
-   "a": 2,
-   "w": "Bordetella pertussis is a small Gram-negative coccobacillus. Timing and specimen type affect molecular and other diagnostic methods; documentation and validated controls are essential. Avoid extrapolating generic enteric testing schemes."
-  },
-  {
-   "q": "A simulated pertussis investigation uses a validated organism-specific nucleic-acid assay. What does a detected target establish?",
-   "o": [
-    "Notify supervisor and follow specialist referral policy",
-    "Detection of the selected organism-associated target",
-    "Fastidious Gram-negative organism",
-    "Evidence of an antibody reaction, not direct sequence detection"
-   ],
-   "a": 1,
-   "w": "The assay detects nucleic acid, with clinical meaning dependent on validity and context."
-  },
-  {
-   "q": "Consider this practical scenario: A simulated pertussis investigation uses a validated organism-specific nucleic-acid assay. What does a detected target establish? The proposed interpretation is “Detection of the selected organism-associated target”. Which explanation best supports it?",
-   "o": [
-    "Combining morphology with factor requirements supports the genus.",
-    "The assays measure different targets and have different interpretive limitations.",
-    "Nutritional requirements and shape narrow the teaching category but not species identity.",
-    "The assay detects nucleic acid, with clinical meaning dependent on validity and context."
-   ],
-   "a": 3,
-   "w": "The assay detects nucleic acid, with clinical meaning dependent on validity and context. Bordetella pertussis is a small Gram-negative coccobacillus. Timing and specimen type affect molecular and other diagnostic methods; documentation and validated controls are essential. Avoid extrapolating generic enteric testing schemes."
-  },
-  {
-   "q": "Which category requires heightened awareness of laboratory exposure risk and authorized referral?",
-   "o": [
-    "Serology",
-    "Suspected Brucella",
-    "Bordetella",
-    "Pasteurella"
-   ],
-   "a": 1,
-   "w": "Brucella species are small Gram-negative coccobacilli of significant occupational laboratory risk. Suspected material should be managed by trained professionals using appropriate risk-assessed pathways; diagnostic reasoning can use inert educational data."
-  },
-  {
-   "q": "A supplied pattern raises suspicion of Brucella. What is the appropriate student action?",
-   "o": [
-    "Group-specific and confirmatory evidence",
-    "X and V factors",
-    "Notify supervisor and follow specialist referral policy",
-    "No; capsular typing is separate"
-   ],
-   "a": 2,
-   "w": "Unapproved manipulations can create exposure risks; classification is not authorization to work with an isolate."
-  },
-  {
-   "q": "Consider this practical scenario: A supplied pattern raises suspicion of Brucella. What is the appropriate student action? The proposed interpretation is “Notify supervisor and follow specialist referral policy”. Which explanation best supports it?",
-   "o": [
-    "Exposure and morphology support a differential that requires confirmation.",
-    "The assay detects nucleic acid, with clinical meaning dependent on validity and context.",
-    "Not all strains possess the type b capsule.",
-    "Unapproved manipulations can create exposure risks; classification is not authorization to work with an isolate."
-   ],
-   "a": 3,
-   "w": "Unapproved manipulations can create exposure risks; classification is not authorization to work with an isolate. Brucella species are small Gram-negative coccobacilli of significant occupational laboratory risk. Suspected material should be managed by trained professionals using appropriate risk-assessed pathways; diagnostic reasoning can use inert educational data."
-  },
-  {
-   "q": "Which genus is commonly associated with animal exposure and small Gram-negative coccobacilli?",
-   "o": [
-    "Serology",
-    "Pasteurella",
-    "Bordetella",
-    "Suspected Brucella"
-   ],
-   "a": 1,
-   "w": "Pasteurella species may be associated with animal bites or scratches. Morphology and exposure context suggest a differential, not confirmation; reliable identification and specimen relevance are required."
-  },
-  {
-   "q": "A simulated animal-associated wound report describes compatible coccobacilli. Which genus is a possibility?",
-   "o": [
-    "Haemophilus",
-    "Pasteurella",
-    "Fastidious Gram-negative organism",
-    "No; capsular typing is separate"
-   ],
-   "a": 1,
-   "w": "Exposure and morphology support a differential that requires confirmation."
-  },
-  {
-   "q": "Consider this practical scenario: A simulated animal-associated wound report describes compatible coccobacilli. Which genus is a possibility? The proposed interpretation is “Pasteurella”. Which explanation best supports it?",
-   "o": [
-    "The assays measure different targets and have different interpretive limitations.",
-    "Multiple fastidious and nonfastidious organisms share small-rod morphology.",
-    "Combining morphology with factor requirements supports the genus.",
-    "Exposure and morphology support a differential that requires confirmation."
-   ],
-   "a": 3,
-   "w": "Exposure and morphology support a differential that requires confirmation. Pasteurella species may be associated with animal bites or scratches. Morphology and exposure context suggest a differential, not confirmation; reliable identification and specimen relevance are required."
-  },
-  {
-   "q": "Which measurement detects a host antibody response rather than direct bacterial genetic material?",
-   "o": [
-    "Haemophilus",
-    "Suspected Brucella",
-    "Serology",
-    "Pasteurella"
-   ],
-   "a": 2,
-   "w": "Serology assesses antibodies or antigens depending on assay design; NAAT detects nucleic acid. Their usefulness varies with organism, timing and validation. A single result is not interchangeable across diseases."
-  },
-  {
-   "q": "A recorded antibody result is positive but an organism-specific NAAT result is unavailable. What can be inferred?",
-   "o": [
-    "Detection of the selected organism-associated target",
-    "Group-specific and confirmatory evidence",
-    "Evidence of an antibody reaction, not direct sequence detection",
-    "X and V factors"
-   ],
-   "a": 2,
-   "w": "The assays measure different targets and have different interpretive limitations."
-  },
-  {
-   "q": "Consider this practical scenario: A recorded antibody result is positive but an organism-specific NAAT result is unavailable. What can be inferred? The proposed interpretation is “Evidence of an antibody reaction, not direct sequence detection”. Which explanation best supports it?",
-   "o": [
-    "Exposure and morphology support a differential that requires confirmation.",
-    "Hemin and NAD-associated requirements characterize the conventional profile.",
-    "The assay detects nucleic acid, with clinical meaning dependent on validity and context.",
-    "The assays measure different targets and have different interpretive limitations."
-   ],
-   "a": 3,
-   "w": "The assays measure different targets and have different interpretive limitations. Serology assesses antibodies or antigens depending on assay design; NAAT detects nucleic acid. Their usefulness varies with organism, timing and validation. A single result is not interchangeable across diseases."
-  },
-  {
-   "q": "Which workflow is appropriate for uncertain fastidious bacterial identification?",
-   "o": [
-    "Suspected Brucella",
-    "Integrated practical approach",
-    "Haemophilus parainfluenzae",
-    "Pasteurella"
-   ],
-   "a": 1,
-   "w": "Verify specimen identity, clinical context and existing report; interpret morphology and validated factor or molecular results; check controls and seek specialist guidance where needed. The historical teaching category is not a fixed modern taxonomic family."
-  },
-  {
-   "q": "A worksheet identifies all small Gram-negative rods as Haemophilus. What is missing?",
-   "o": [
-    "Evidence of an antibody reaction, not direct sequence detection",
-    "X and V factors",
-    "Group-specific and confirmatory evidence",
-    "Notify supervisor and follow specialist referral policy"
-   ],
-   "a": 2,
-   "w": "Multiple fastidious and nonfastidious organisms share small-rod morphology."
-  },
-  {
-   "q": "Consider this practical scenario: A worksheet identifies all small Gram-negative rods as Haemophilus. What is missing? The proposed interpretation is “Group-specific and confirmatory evidence”. Which explanation best supports it?",
-   "o": [
-    "Multiple fastidious and nonfastidious organisms share small-rod morphology.",
-    "Hemin and NAD-associated requirements characterize the conventional profile.",
-    "The assays measure different targets and have different interpretive limitations.",
-    "Exposure and morphology support a differential that requires confirmation."
+    "Invalid molecular control"
    ],
    "a": 0,
-   "w": "Multiple fastidious and nonfastidious organisms share small-rod morphology. Verify specimen identity, clinical context and existing report; interpret morphology and validated factor or molecular results; check controls and seek specialist guidance where needed. The historical teaching category is not a fixed modern taxonomic family."
+   "w": "Capsular identification is distinct from species identification."
+  },
+  {
+   "q": "What is a major purpose of a validated control?",
+   "o": [
+    "Eliminate clinical assessment",
+    "Replace specimen identity",
+    "Assess reliability of the assay",
+    "Prove vaccine failure"
+   ],
+   "a": 2,
+   "w": "Controls support meaningful interpretation."
+  },
+  {
+   "q": "Which prevention is specifically relevant to Hib?",
+   "o": [
+    "Microscopy only",
+    "Universal antibiotic use",
+    "All animal-fever control alone",
+    "Type b conjugate vaccination"
+   ],
+   "a": 3,
+   "w": "The vaccine targets the type b capsular antigen."
+  },
+  {
+   "q": "Which preventive principle is particularly relevant to brucellosis?",
+   "o": [
+    "Ignoring exposure history",
+    "Hib typing alone",
+    "Safe animal-food and occupational practices",
+    "Pertussis vaccination alone"
+   ],
+   "a": 2,
+   "w": "Zoonotic prevention addresses the transmission route."
+  },
+  {
+   "q": "Which report is best when a reference result remains pending?",
+   "o": [
+    "Report a failed control as negative",
+    "State validated findings and the pending confirmation",
+    "Call every coccobacillus Brucella",
+    "Invent a subtype"
+   ],
+   "a": 1,
+   "w": "Communicate the evidence and its limits."
   }
  ]
 };
@@ -50054,422 +50206,441 @@ const T_L200_MICP_11 = {
  "courseId": "micp",
  "topicIndex": 11,
  "title": "Mycobacterial Pathogenesis and Diagnosis — Practical Approach",
- "minutes": 35,
+ "minutes": 17,
  "note": [
   {
-   "q": "Which property of the lipid-rich cell envelope underlies acid-fast staining?",
-   "body": "Mycobacteria possess mycolic-acid-rich cell envelopes that influence retention of specific stains and permeability. Acid-fastness is a staining property, not a complete species identification. Teaching uses approved images and validated reports.\n\nMy Socratic question: An inert teaching micrograph shows red acid-fast rods against contrasting background. What is the broad finding?\n\nThe answer: Acid-fast bacilli.\n\nCrucial insight: The staining reaction supports an acid-fast morphology; species needs additional evidence."
+   "q": "Why mycobacteria require a different diagnostic approach.",
+   "body": "Through the previous lessons, Gram staining helped us organise bacteria into groups. Mycobacteria require a different approach because their cell envelope contains abundant lipids, including long-chain mycolic acids associated with the arabinogalactan-peptidoglycan structure. This envelope contributes to acid-fast staining behaviour and influences permeability. In ordinary Gram-stained teaching images mycobacteria may stain poorly or irregularly. That is why a conventional Gram stain cannot be relied upon to exclude them.\n\nAcid-fastness refers to retention of the primary stain despite the decolourising challenge in an appropriate staining method. It is a physical and chemical property of the cell envelope, not an indication that the organism produces acid. In this practical we will interpret prepared acid-fast microscopy images, molecular reports, specialist culture and susceptibility reports. The central clinical example is tuberculosis (TB), which is caused by members of the Mycobacterium tuberculosis complex. Other acid-fast organisms, including non-tuberculous mycobacteria (NTM), can resemble them in a stained image. For safety, do not handle or process suspected TB clinical specimens as an unsupervised practical; use prepared slides and fictional records.\n\nMy Socratic question: Why is a normal-looking Gram stain insufficient to rule out pulmonary tuberculosis?\n\nThe answer is: The lipid-rich mycobacterial envelope contributes to poor or variable conventional Gram staining; appropriate mycobacterial tests are needed.\n\nCrucial insight: The cell envelope predicts the staining behaviour. It does not identify the species."
   },
   {
-   "q": "Which method demonstrates acid-fast organisms microscopically but cannot establish all species and resistance traits?",
-   "body": "Smear microscopy detects visible acid-fast bacilli in an appropriately prepared specimen. It has limited sensitivity and specificity compared with species-targeted tests; organisms may be nonviable. A negative smear does not exclude tuberculosis.\n\nMy Socratic question: A smear is negative but another validated assay detects M. tuberculosis complex. Is this inherently contradictory?\n\nThe answer: No; methods have different detection limits.\n\nCrucial insight: Smear requires visible organisms, while molecular assays detect selected nucleic-acid targets."
+   "q": "From inhaled bacillus to granuloma.",
+   "body": "Pulmonary TB follows exposure to infectious airborne particles containing M. tuberculosis complex. Bacilli may reach the alveoli, where macrophages take them up. Instead of being uniformly destroyed, the organism can persist within some macrophages. The adaptive response, especially cell-mediated immunity, helps organise infected macrophages and other immune cells into granulomatous lesions. Granulomas may limit spread, but their presence does not guarantee that all organisms have been eliminated. Caseous necrosis is a classical associated pathological finding, although not every granuloma is due to TB.\n\nNow distinguish TB infection from TB disease. A person with TB infection may have an immune response without symptoms or evidence of active disease. TB disease involves pathological activity and may occur in the lungs or other anatomical sites. Immunosuppression, including HIV-associated immune impairment, can increase the risk of progression and may change clinical presentation. A laboratory result must be interpreted in this broader clinical picture rather than treating every positive immune test as proof of infectious pulmonary disease.\n\nMy Socratic question: If a granuloma forms, why does that not automatically mean the infection has been eradicated?\n\nThe answer is: Granulomas can contain or organise an immune response around persisting bacilli rather than sterilise every infected site.\n\nCrucial insight: Immune containment and complete elimination are different outcomes."
   },
   {
-   "q": "Which distinction separates immunologic evidence of exposure/infection from active symptomatic disease?",
-   "body": "Infection and active disease are distinct. Tests reflecting immune sensitization can support TB infection but do not by themselves distinguish active disease from latent infection. Clinical, imaging and microbiologic findings are integrated by trained clinicians.\n\nMy Socratic question: A simulated immune-based TB test is positive without microbiologic or clinical disease evidence. What is the limitation?\n\nThe answer: It does not independently establish active TB.\n\nCrucial insight: Immune sensitization is not direct proof of active replicating disease."
+   "q": "Match diagnostic evidence to the site of disease.",
+   "body": "Consider a patient with cough, weight loss and fever whose clinician suspects pulmonary TB. These symptoms are compatible with TB but also occur in other conditions. A respiratory specimen may be appropriate for microbiological investigation. In extrapulmonary disease, the specimen choice depends on the involved site and clinical judgement. The diagnostic laboratory must consider specimen identity, site, adequacy and the approved testing algorithm.\n\nA specimen reported as saliva-like material may not adequately represent a lower respiratory process. A negative result on unsuitable material is therefore not equivalent to a confidently assessed representative specimen. Conversely, an abnormal radiograph supports clinical investigation but does not identify a bacterium. Reliable diagnosis combines the clinical history, imaging when appropriate, microbiological tests and sometimes histopathology. The student's task is to interpret existing reports and identify missing information; specimen collection, transport and processing must follow local clinical and specialist laboratory protocols by trained staff.\n\nMy Socratic question: Why does specimen suitability influence the value of a negative report?\n\nThe answer is: Failure to detect a target may arise because the sampled material does not adequately represent the diseased site, not because disease is absent.\n\nCrucial insight: The specimen links the pathology to the laboratory result."
   },
   {
-   "q": "Which host response organizes macrophages and lymphocytes around persistent antigenic stimuli?",
-   "body": "Mycobacteria interact with macrophages and can induce cellular immune responses. Granulomatous inflammation helps contain persistent agents but is not unique to TB. Tissue morphology needs clinical and microbiologic correlation.\n\nMy Socratic question: A histology teaching image displays granulomatous inflammation. Does this prove TB?\n\nThe answer: No; granulomas have multiple etiologies.\n\nCrucial insight: A tissue response is not organism-specific; further validated evidence is required."
+   "q": "Read the prepared Ziehl–Neelsen and fluorescence images.",
+   "body": "In a typical prepared Ziehl–Neelsen teaching image, acid-fast bacilli appear as slender red or pink rods against a contrasting blue background. This characteristic colour relationship reflects retention of the primary stain and counterstaining of non-acid-fast material. An auramine fluorescence teaching image instead depicts acid-fast structures that fluoresce against a darker background. Different stains and microscopy systems produce different visual presentations.\n\nAn experienced reader distinguishes convincing rod-like structures from scratches, debris and stain precipitate. The laboratory also uses appropriate quality-control processes and validated scoring conventions. In a simulated report, a higher AFB grade indicates more organisms observed under that defined method, but it does not give the exact number of viable organisms or independently confirm species. Acid-fast microscopy cannot distinguish every M. tuberculosis complex organism from NTM. A negative smear cannot exclude TB, particularly in paucibacillary disease. Do not attempt clinical smear preparation in an ordinary classroom; use verified prepared slides or images and graded simulated results.\n\nMy Socratic question: A prepared Ziehl–Neelsen slide shows red slender rods. Can you conclude that the species is M. tuberculosis?\n\nThe answer is: No. This is compatible with acid-fast bacilli; identification requires specific validated testing.\n\nCrucial insight: Microscopy describes morphology and staining characteristics, not definitive species, viability or drug resistance."
   },
   {
-   "q": "Which approach detects M. tuberculosis complex-associated genetic targets?",
-   "body": "Validated molecular diagnostic assays detect selected nucleic-acid targets, often alongside selected resistance markers. They can provide rapid evidence, but target detection, viability, disease activity and complete susceptibility are different questions.\n\nMy Socratic question: A simulated organism-specific NAAT is positive for M. tuberculosis complex. What does it directly show?\n\nThe answer: Target nucleic acid detected.\n\nCrucial insight: The assay measures a genetic target rather than direct organism viability."
+   "q": "Molecular detection and rifampicin resistance.",
+   "body": "Now consider a simulated Xpert MTB/RIF or Xpert MTB/RIF Ultra output. The assay is designed to detect nucleic acid from the M. tuberculosis complex and assess a defined molecular marker associated with rifampicin resistance. A positive result for the organism target strongly supports microbiological diagnosis in an appropriate clinical context. The assay's resistance readout concerns rifampicin-related evidence, not a complete resistance profile for every anti-TB drug.\n\nRead the distinction between \"MTB detected; rifampicin resistance detected\" and \"MTB detected; rifampicin resistance indeterminate\". The first supports a resistance concern requiring action within the approved TB pathway; the second leaves that resistance question unresolved. Neither result should be rewritten as full susceptibility testing. Controls and assay-defined categories matter, and previous treatment can complicate interpretation because nucleic acid may persist. A negative result in a clinically concerning case does not eliminate the need for additional investigation under the local algorithm. The educational exercise is report interpretation, not performing the test on potentially infectious material.\n\nMy Socratic question: Why is a rifampicin-resistant molecular result not sufficient to label the organism resistant to every TB medication?\n\nThe answer is: The assay targets particular genetic evidence for rifampicin resistance. Resistance to other medicines requires additional validated evidence.\n\nCrucial insight: A rapid assay answers the particular questions its targets were designed to answer."
   },
   {
-   "q": "Which distinction separates a detected resistance-associated mutation from full susceptibility testing?",
-   "body": "Some validated molecular assays report selected resistance-associated regions. A negative marker result does not exclude resistance mechanisms outside the panel; phenotype and further testing may be needed under national policy.\n\nMy Socratic question: An assay reports no resistance marker in its limited target region. What is not justified?\n\nThe answer: Assuming susceptibility to every drug.\n\nCrucial insight: The assay cannot assess resistance mechanisms beyond its validated targets."
+   "q": "Specialist culture and susceptibility: what their reports mean.",
+   "body": "A validated specialist culture result provides evidence of viable organism recovery. Identification must establish that the recovered organism belongs to the M. tuberculosis complex rather than an NTM or an irrelevant finding. Although classical mycobacterial media and modern automated systems are part of the theory curriculum, they are not teaching-student methods to improvise: suspected TB specimens and cultures require appropriately authorised facilities and specialist procedures.\n\nCulture confirmation is important, but the clinical diagnosis of TB does not always require a positive culture. Some patients have clinically diagnosed disease despite negative microbiology. Molecular resistance assays and growth-based drug-susceptibility testing (DST) can provide complementary information. The first detects relevant genetic markers; the second evaluates the response of an isolate to drugs under a validated method. If findings conflict, a specialist needs to review the assay, target, outcome and clinical context. A student can compare anonymised or fictional result reports without accessing live organisms.\n\nMy Socratic question: How does a culture result differ biologically from a positive molecular target result?\n\nThe answer is: Confirmed culture demonstrates recovery of viable organisms; a molecular result demonstrates detection of the targeted nucleic acid, which may not prove viability.\n\nCrucial insight: Complementary evidence improves interpretation; it should not be forced into agreement."
   },
   {
-   "q": "Which diagnostic approach can demonstrate recovery of viable organisms in authorized facilities?",
-   "body": "Mycobacterial culture and subsequent identification can provide evidence of viability and support additional susceptibility work. These activities require specialized containment, trained personnel and validated procedures. This lesson interprets reported results only.\n\nMy Socratic question: A specialist report confirms growth and identifies M. tuberculosis complex. What extra property does recovery support?\n\nThe answer: Viable organism recovery under the validated method.\n\nCrucial insight: Culture evidence differs from detection of nucleic acid alone."
+   "q": "Interpret resistance terminology without confusing the categories.",
+   "body": "Drug-resistant TB describes infection with organisms resistant to one or more relevant anti-TB drugs. Rifampicin-resistant TB (RR-TB) means resistance to rifampicin, whether or not additional resistance is present. Multidrug-resistant TB (MDR-TB) requires resistance to at least isoniazid and rifampicin. Therefore a rifampicin resistance result alone cannot demonstrate that isoniazid resistance is present.\n\nWHO definitions further distinguish pre-extensively drug-resistant TB (pre-XDR-TB): rifampicin-resistant TB with resistance to any fluoroquinolone; and extensively drug-resistant TB (XDR-TB): this pattern plus resistance to at least one of bedaquiline or linezolid. These definitions reflect the current WHO classification and should not be confused with older definitions based on injectable agents. In a simulated DST record, classify only the resistances actually documented. The purpose is to support clinical reporting and referral, not to design a treatment regimen. Management of drug-resistant TB requires the appropriate clinical and public-health team.\n\nMy Socratic question: If rifampicin resistance is documented but isoniazid susceptibility has not been assessed, can you confirm MDR-TB?\n\nThe answer is: No. RR-TB is supported, while MDR-TB additionally requires evidence of isoniazid resistance.\n\nCrucial insight: Resistance categories are defined by specified evidence, not by the general severity of the illness."
   },
   {
-   "q": "Which category includes mycobacteria outside the M. tuberculosis complex that may also be acid-fast?",
-   "body": "Nontuberculous mycobacteria are diverse and may occur in the environment or cause disease in appropriate contexts. Acid-fast microscopy does not differentiate them from M. tuberculosis. Clinical criteria and definitive identification matter.\n\nMy Socratic question: An acid-fast smear is positive but the M. tuberculosis-complex target is negative. What is possible?\n\nThe answer: Nontuberculous mycobacteria or another test limitation.\n\nCrucial insight: Acid-fastness is not specific to the tuberculosis complex."
+   "q": "NTM and leprosy: acid-fast does not always mean TB.",
+   "body": "The genus Mycobacterium contains organisms outside the M. tuberculosis complex. NTM include the Mycobacterium avium complex (MAC) and M. kansasii, among many others. Some can cause pulmonary or extrapulmonary disease under suitable clinical conditions. Others may be present transiently without causing active disease. A positive NTM result therefore requires consideration of clinical symptoms, imaging, specimen type, species and relevant microbiological criteria. Repeated compatible respiratory results can contribute to that assessment, but the interpretation depends on the species and clinical guidelines.\n\nM. leprae, the major cause of leprosy, is another distinct mycobacterium. Its tropism for skin and peripheral nerves helps explain sensory loss and skin manifestations. It is not recovered by routine artificial-medium culture. Diagnosis depends on clinical assessment and appropriate specialist laboratory or histopathological evidence as indicated. For students, a labelled teaching image and fictional report offer the necessary contrast. Do not interpret an acid-fast image as an automatic diagnosis of pulmonary TB or a skin finding as an automatic diagnosis of leprosy.\n\nMy Socratic question: If an AFB-positive respiratory specimen is later identified as an NTM, why is this not necessarily an error in the original smear?\n\nThe answer is: The smear detects acid-fast morphology, which both groups can share. The later specific identification resolves the distinction.\n\nCrucial insight: A broader staining category and a narrower organism identification can both be correct."
   },
   {
-   "q": "Which safety principle governs handling of suspected infectious mycobacterial specimens?",
-   "body": "Mycobacteria, especially suspected TB specimens, present occupational risks. Work must occur only within approved risk-assessed clinical pathways. Verify identity, specimen suitability, transport and controls; this practical uses simulations and authorised results.\n\nMy Socratic question: A student receives an unlabelled potentially infectious TB specimen. What should happen?\n\nThe answer: Escalate and follow specimen rejection and safety policies.\n\nCrucial insight: Unknown identity and infectious risk make improvised processing unacceptable."
+   "q": "Immune tests, infection prevention and responsible reporting.",
+   "body": "Tuberculin skin tests (TST) and interferon-gamma release assays (IGRAs) assess immune responses associated with TB infection. Neither can independently distinguish active TB disease from infection without active disease. TST responses can be affected by previous BCG vaccination and other factors; IGRAs generally use antigens not present in BCG. Negative immune tests cannot universally rule out TB, especially when immunity is impaired. The clinical investigation addresses the possibility of disease using appropriate diagnostic evidence.\n\nBecause pulmonary or laryngeal TB can be transmitted through the air, early recognition and appropriate airborne infection prevention matter. BCG vaccination helps protect young children against severe forms of TB but does not completely prevent TB infection or disease. Laboratory staff must communicate significant results promptly through the established clinical and public-health notification pathways. In suspected clinical material, students should not independently process or manipulate a specimen; they should alert the supervisor and follow authorised specialist processes. The practical reasoning chain is patient context, appropriate sample, validated result, safe communication and follow-up.\n\nMy Socratic question: Why cannot a positive IGRA be reported as confirmed active pulmonary TB?\n\nThe answer is: It demonstrates a relevant immune response but does not determine whether the patient has active disease, its location or infectiousness.\n\nCrucial insight: Immune evidence and direct microbiological evidence answer different questions."
   },
   {
-   "q": "Which reporting approach integrates smear, molecular and specialist identification results without overclaiming?",
-   "body": "Record the actual assay outcomes, method limitations, controls and any discordance. Clinical assessment is needed for disease and management; trained reference services address complex results. Avoid using a single negative result to rule out disease.\n\nMy Socratic question: A simulated positive smear and negative TB-complex assay do not agree at species level. What is next?\n\nThe answer: Investigate discrepancy through validated pathway.\n\nCrucial insight: Smear detects acid-fast organisms broadly; assay targets and performance differ."
+   "q": "Consolidation and your final test.",
+   "body": "Consider a fictional clinic record. A patient has prolonged cough and weight loss. A prepared AFB smear is negative, a valid molecular report detects MTB complex and reports rifampicin resistance as indeterminate. The findings are not mutually exclusive. Microscopy may miss a low burden, molecular identification supplies different evidence, and rifampicin status remains unresolved. The report must communicate exactly what was detected and the pending resistance clarification. It must not change \"indeterminate\" to \"susceptible\".\n\nMy Socratic question: Why is mycobacterial investigation a sequence of complementary questions rather than a single definitive stain?\n\nThe answer is that morphology, organism identity, host immunity, viability and drug resistance are different biological properties. Each test measures a limited part of the investigation.\n\nCrucial insight: Understand the target of each test and communicate the boundaries of its conclusion. For this practical, interpret prepared slides and simulated reports rather than working with infectious material.\n\nNow your final test. (1) Does a negative AFB smear rule out TB? (2) A confirmed isolate is resistant to rifampicin and isoniazid but more results are pending. What classification is established? (3) An IGRA is positive in an asymptomatic person. Can it establish active pulmonary disease? Work them through. My answers: (1) No. (2) MDR-TB, and also RR-TB; further categories require additional resistance evidence. (3) No, further clinical assessment is needed to distinguish infection from disease."
   }
  ],
  "theory": [
   {
-   "q": "An inert teaching micrograph shows red acid-fast rods against contrasting background. What is the broad finding? Explain the scientific or quality-control reasoning behind your answer.",
-   "a": "Acid-fast bacilli. The staining reaction supports an acid-fast morphology; species needs additional evidence.\n\nMycobacteria possess mycolic-acid-rich cell envelopes that influence retention of specific stains and permeability. Acid-fastness is a staining property, not a complete species identification. Teaching uses approved images and validated reports."
+   "q": "Explain the structural basis of acid-fastness.",
+   "a": "Mycobacteria have a specialised envelope containing mycolic acids linked to an arabinogalactan-peptidoglycan framework. Their envelope contributes to retention of primary stain during acid-fast decolourisation."
   },
   {
-   "q": "A smear is negative but another validated assay detects M. tuberculosis complex. Is this inherently contradictory? Explain the scientific or quality-control reasoning behind your answer.",
-   "a": "No; methods have different detection limits. Smear requires visible organisms, while molecular assays detect selected nucleic-acid targets.\n\nSmear microscopy detects visible acid-fast bacilli in an appropriately prepared specimen. It has limited sensitivity and specificity compared with species-targeted tests; organisms may be nonviable. A negative smear does not exclude tuberculosis."
+   "q": "Describe pulmonary TB pathogenesis and distinguish TB infection from TB disease.",
+   "a": "Inhaled bacilli may reach alveoli, persist within macrophages and induce a cell-mediated granulomatous response. Infection may remain clinically silent; TB disease involves active pathology and can affect pulmonary or extrapulmonary sites."
   },
   {
-   "q": "A simulated immune-based TB test is positive without microbiologic or clinical disease evidence. What is the limitation? Explain the scientific or quality-control reasoning behind your answer.",
-   "a": "It does not independently establish active TB. Immune sensitization is not direct proof of active replicating disease.\n\nInfection and active disease are distinct. Tests reflecting immune sensitization can support TB infection but do not by themselves distinguish active disease from latent infection. Clinical, imaging and microbiologic findings are integrated by trained clinicians."
+   "q": "Discuss the importance of specimen type and quality in TB diagnosis.",
+   "a": "The site of suspected disease determines the relevant material. Correct identity, adequacy and validated testing are necessary; unsuitable specimens can reduce diagnostic yield. Interpret findings with clinical and imaging evidence."
   },
   {
-   "q": "A histology teaching image displays granulomatous inflammation. Does this prove TB? Explain the scientific or quality-control reasoning behind your answer.",
-   "a": "No; granulomas have multiple etiologies. A tissue response is not organism-specific; further validated evidence is required.\n\nMycobacteria interact with macrophages and can induce cellular immune responses. Granulomatous inflammation helps contain persistent agents but is not unique to TB. Tissue morphology needs clinical and microbiologic correlation."
+   "q": "Compare Ziehl–Neelsen and auramine microscopy and describe two limitations.",
+   "a": "Ziehl–Neelsen typically shows red acid-fast rods against blue background, while auramine shows fluorescent acid-fast structures. Neither alone confirms species or viability; negative smears do not exclude TB."
   },
   {
-   "q": "A simulated organism-specific NAAT is positive for M. tuberculosis complex. What does it directly show? Explain the scientific or quality-control reasoning behind your answer.",
-   "a": "Target nucleic acid detected. The assay measures a genetic target rather than direct organism viability.\n\nValidated molecular diagnostic assays detect selected nucleic-acid targets, often alongside selected resistance markers. They can provide rapid evidence, but target detection, viability, disease activity and complete susceptibility are different questions."
+   "q": "Explain what an Xpert MTB/RIF-type molecular test reports and what it cannot establish alone.",
+   "a": "It detects M. tuberculosis complex nucleic acid and assessed rifampicin resistance markers. It cannot alone establish complete susceptibility or viability, and indeterminate or negative results require context-dependent follow-up."
   },
   {
-   "q": "An assay reports no resistance marker in its limited target region. What is not justified? Explain the scientific or quality-control reasoning behind your answer.",
-   "a": "Assuming susceptibility to every drug. The assay cannot assess resistance mechanisms beyond its validated targets.\n\nSome validated molecular assays report selected resistance-associated regions. A negative marker result does not exclude resistance mechanisms outside the panel; phenotype and further testing may be needed under national policy."
+   "q": "Distinguish molecular and growth-based DST and state why specialist confirmation matters.",
+   "a": "Molecular DST detects resistance-associated genetic evidence while growth-based DST assesses drug response in a validated system. Each has limitations, and specialist review resolves discrepancies safely."
   },
   {
-   "q": "A specialist report confirms growth and identifies M. tuberculosis complex. What extra property does recovery support? Explain the scientific or quality-control reasoning behind your answer.",
-   "a": "Viable organism recovery under the validated method. Culture evidence differs from detection of nucleic acid alone.\n\nMycobacterial culture and subsequent identification can provide evidence of viability and support additional susceptibility work. These activities require specialized containment, trained personnel and validated procedures. This lesson interprets reported results only."
+   "q": "Define RR-TB, MDR-TB, pre-XDR-TB and XDR-TB using current definitions.",
+   "a": "RR means rifampicin resistant; MDR means at least rifampicin and isoniazid resistant; pre-XDR means RR plus fluoroquinolone resistance; XDR means pre-XDR plus resistance to bedaquiline or linezolid."
   },
   {
-   "q": "An acid-fast smear is positive but the M. tuberculosis-complex target is negative. What is possible? Explain the scientific or quality-control reasoning behind your answer.",
-   "a": "Nontuberculous mycobacteria or another test limitation. Acid-fastness is not specific to the tuberculosis complex.\n\nNontuberculous mycobacteria are diverse and may occur in the environment or cause disease in appropriate contexts. Acid-fast microscopy does not differentiate them from M. tuberculosis. Clinical criteria and definitive identification matter."
+   "q": "Contrast TB-complex identification, NTM findings and leprosy diagnosis.",
+   "a": "TB-complex evidence supports TB evaluation; NTM requires species and clinical relevance assessment; leprosy involves characteristic skin/peripheral nerve disease and specialist clinical and laboratory evaluation, not routine artificial-medium culture."
   },
   {
-   "q": "A student receives an unlabelled potentially infectious TB specimen. What should happen? Explain the scientific or quality-control reasoning behind your answer.",
-   "a": "Escalate and follow specimen rejection and safety policies. Unknown identity and infectious risk make improvised processing unacceptable.\n\nMycobacteria, especially suspected TB specimens, present occupational risks. Work must occur only within approved risk-assessed clinical pathways. Verify identity, specimen suitability, transport and controls; this practical uses simulations and authorised results."
+   "q": "Explain the distinction between TST/IGRA, BCG protection and direct tests of TB disease.",
+   "a": "TST and IGRA measure immune sensitisation, not active disease directly. BCG protects particularly against severe childhood disease but not all TB. Direct microbiological and clinical investigations assess suspected active disease."
   },
   {
-   "q": "A simulated positive smear and negative TB-complex assay do not agree at species level. What is next? Explain the scientific or quality-control reasoning behind your answer.",
-   "a": "Investigate discrepancy through validated pathway. Smear detects acid-fast organisms broadly; assay targets and performance differ.\n\nRecord the actual assay outcomes, method limitations, controls and any discordance. Clinical assessment is needed for disease and management; trained reference services address complex results. Avoid using a single negative result to rule out disease."
+   "q": "Outline a practical interpretation and reporting pathway for suspected mycobacterial disease.",
+   "a": "Relate symptoms and specimen site, validate available microscopy and molecular evidence, distinguish TB complex from NTM, interpret specialist culture and resistance reports, and communicate findings promptly with appropriate infection prevention and referral."
   }
  ],
- "videos": [],
+ "videos": [
+  {
+   "channel": "YouTube search",
+   "title": "Mycobacterial cell wall acid-fastness and prepared microscopy",
+   "note": "Understand staining features and limitations.",
+   "url": "https://www.youtube.com/results?search_query=Mycobacterial+cell+wall+acid-fastness+and+prepared+microscopy"
+  },
+  {
+   "channel": "YouTube search",
+   "title": "Tuberculosis granulomas and diagnostic evidence",
+   "note": "Follow the mechanism from infection to disease.",
+   "url": "https://www.youtube.com/results?search_query=Tuberculosis+granulomas+and+diagnostic+evidence"
+  },
+  {
+   "channel": "YouTube search",
+   "title": "TB molecular diagnosis and current drug resistance categories",
+   "note": "Interpret simulated assay and DST reports.",
+   "url": "https://www.youtube.com/results?search_query=TB+molecular+diagnosis+and+current+drug+resistance+categories"
+  }
+ ],
  "mcqs": [
   {
-   "q": "Which property of the lipid-rich cell envelope underlies acid-fast staining?",
+   "q": "Which cell-envelope component is associated with mycobacterial acid-fastness?",
    "o": [
-    "Acid-fastness conferred by the mycolic-acid-rich envelope",
-    "Acid-fast smear microscopy",
-    "Integrated report and discordance",
-    "Nontuberculous mycobacteria"
+    "Teichoic acid alone",
+    "Cellulose only",
+    "Mycolic acids",
+    "Viral capsid"
+   ],
+   "a": 2,
+   "w": "The lipid-rich mycobacterial envelope contributes to acid-fast staining."
+  },
+  {
+   "q": "What does acid-fastness describe?",
+   "o": [
+    "Retention of stain during acid-fast decolourisation",
+    "Rifampicin resistance",
+    "A guarantee of TB species",
+    "Production of acid in urine"
    ],
    "a": 0,
-   "w": "Mycobacteria possess mycolic-acid-rich cell envelopes that influence retention of specific stains and permeability. Acid-fastness is a staining property, not a complete species identification. Teaching uses approved images and validated reports."
+   "w": "It is a staining property."
   },
   {
-   "q": "An inert teaching micrograph shows red acid-fast rods against contrasting background. What is the broad finding?",
+   "q": "What is a major limitation of routine Gram staining for mycobacteria?",
    "o": [
-    "No; granulomas have multiple etiologies",
-    "Acid-fast bacilli",
-    "Target nucleic acid detected",
-    "No; methods have different detection limits"
-   ],
-   "a": 1,
-   "w": "The staining reaction supports an acid-fast morphology; species needs additional evidence."
-  },
-  {
-   "q": "Consider this practical scenario: An inert teaching micrograph shows red acid-fast rods against contrasting background. What is the broad finding? The proposed interpretation is “Acid-fast bacilli”. Which explanation best supports it?",
-   "o": [
-    "Smear detects acid-fast organisms broadly; assay targets and performance differ.",
-    "The staining reaction supports an acid-fast morphology; species needs additional evidence.",
-    "A tissue response is not organism-specific; further validated evidence is required.",
-    "Acid-fastness is not specific to the tuberculosis complex."
-   ],
-   "a": 1,
-   "w": "The staining reaction supports an acid-fast morphology; species needs additional evidence. Mycobacteria possess mycolic-acid-rich cell envelopes that influence retention of specific stains and permeability. Acid-fastness is a staining property, not a complete species identification. Teaching uses approved images and validated reports."
-  },
-  {
-   "q": "Which method demonstrates acid-fast organisms microscopically but cannot establish all species and resistance traits?",
-   "o": [
-    "Acid-fastness conferred by the mycolic-acid-rich envelope",
-    "Resistance-marker limitation",
-    "Integrated report and discordance",
-    "Acid-fast smear microscopy"
-   ],
-   "a": 3,
-   "w": "Smear microscopy detects visible acid-fast bacilli in an appropriately prepared specimen. It has limited sensitivity and specificity compared with species-targeted tests; organisms may be nonviable. A negative smear does not exclude tuberculosis."
-  },
-  {
-   "q": "A smear is negative but another validated assay detects M. tuberculosis complex. Is this inherently contradictory?",
-   "o": [
-    "Acid-fast bacilli",
-    "No; methods have different detection limits",
-    "No; granulomas have multiple etiologies",
-    "Escalate and follow specimen rejection and safety policies"
-   ],
-   "a": 1,
-   "w": "Smear requires visible organisms, while molecular assays detect selected nucleic-acid targets."
-  },
-  {
-   "q": "Consider this practical scenario: A smear is negative but another validated assay detects M. tuberculosis complex. Is this inherently contradictory? The proposed interpretation is “No; methods have different detection limits”. Which explanation best supports it?",
-   "o": [
-    "Smear detects acid-fast organisms broadly; assay targets and performance differ.",
-    "Culture evidence differs from detection of nucleic acid alone.",
-    "The assay cannot assess resistance mechanisms beyond its validated targets.",
-    "Smear requires visible organisms, while molecular assays detect selected nucleic-acid targets."
-   ],
-   "a": 3,
-   "w": "Smear requires visible organisms, while molecular assays detect selected nucleic-acid targets. Smear microscopy detects visible acid-fast bacilli in an appropriately prepared specimen. It has limited sensitivity and specificity compared with species-targeted tests; organisms may be nonviable. A negative smear does not exclude tuberculosis."
-  },
-  {
-   "q": "Which distinction separates immunologic evidence of exposure/infection from active symptomatic disease?",
-   "o": [
-    "Integrated report and discordance",
-    "Molecular testing targeting MTBC",
-    "Nontuberculous mycobacteria",
-    "TB infection versus active TB disease"
-   ],
-   "a": 3,
-   "w": "Infection and active disease are distinct. Tests reflecting immune sensitization can support TB infection but do not by themselves distinguish active disease from latent infection. Clinical, imaging and microbiologic findings are integrated by trained clinicians."
-  },
-  {
-   "q": "A simulated immune-based TB test is positive without microbiologic or clinical disease evidence. What is the limitation?",
-   "o": [
-    "No; granulomas have multiple etiologies",
-    "It does not independently establish active TB",
-    "Target nucleic acid detected",
-    "No; methods have different detection limits"
-   ],
-   "a": 1,
-   "w": "Immune sensitization is not direct proof of active replicating disease."
-  },
-  {
-   "q": "Consider this practical scenario: A simulated immune-based TB test is positive without microbiologic or clinical disease evidence. What is the limitation? The proposed interpretation is “It does not independently establish active TB”. Which explanation best supports it?",
-   "o": [
-    "Acid-fastness is not specific to the tuberculosis complex.",
-    "A tissue response is not organism-specific; further validated evidence is required.",
-    "Immune sensitization is not direct proof of active replicating disease.",
-    "Culture evidence differs from detection of nucleic acid alone."
-   ],
-   "a": 2,
-   "w": "Immune sensitization is not direct proof of active replicating disease. Infection and active disease are distinct. Tests reflecting immune sensitization can support TB infection but do not by themselves distinguish active disease from latent infection. Clinical, imaging and microbiologic findings are integrated by trained clinicians."
-  },
-  {
-   "q": "Which host response organizes macrophages and lymphocytes around persistent antigenic stimuli?",
-   "o": [
-    "Nontuberculous mycobacteria",
-    "Granuloma formation",
-    "Molecular testing targeting MTBC",
-    "Resistance-marker limitation"
-   ],
-   "a": 1,
-   "w": "Mycobacteria interact with macrophages and can induce cellular immune responses. Granulomatous inflammation helps contain persistent agents but is not unique to TB. Tissue morphology needs clinical and microbiologic correlation."
-  },
-  {
-   "q": "A histology teaching image displays granulomatous inflammation. Does this prove TB?",
-   "o": [
-    "No; methods have different detection limits",
-    "No; granulomas have multiple etiologies",
-    "Acid-fast bacilli",
-    "Nontuberculous mycobacteria or another test limitation"
-   ],
-   "a": 1,
-   "w": "A tissue response is not organism-specific; further validated evidence is required."
-  },
-  {
-   "q": "Consider this practical scenario: A histology teaching image displays granulomatous inflammation. Does this prove TB? The proposed interpretation is “No; granulomas have multiple etiologies”. Which explanation best supports it?",
-   "o": [
-    "Acid-fastness is not specific to the tuberculosis complex.",
-    "A tissue response is not organism-specific; further validated evidence is required.",
-    "The assay measures a genetic target rather than direct organism viability.",
-    "Immune sensitization is not direct proof of active replicating disease."
-   ],
-   "a": 1,
-   "w": "A tissue response is not organism-specific; further validated evidence is required. Mycobacteria interact with macrophages and can induce cellular immune responses. Granulomatous inflammation helps contain persistent agents but is not unique to TB. Tissue morphology needs clinical and microbiologic correlation."
-  },
-  {
-   "q": "Which approach detects M. tuberculosis complex-associated genetic targets?",
-   "o": [
-    "Molecular testing targeting MTBC",
-    "Risk assessment and authorized containment",
-    "Culture",
-    "Resistance-marker limitation"
+    "They may stain poorly or irregularly",
+    "It measures all drug resistance",
+    "It always identifies species",
+    "It proves latent infection"
    ],
    "a": 0,
-   "w": "Validated molecular diagnostic assays detect selected nucleic-acid targets, often alongside selected resistance markers. They can provide rapid evidence, but target detection, viability, disease activity and complete susceptibility are different questions."
+   "w": "Their envelope requires appropriate diagnostic methods."
   },
   {
-   "q": "A simulated organism-specific NAAT is positive for M. tuberculosis complex. What does it directly show?",
+   "q": "What is the initial host cell central to the pulmonary TB interaction?",
    "o": [
-    "Acid-fast bacilli",
-    "Target nucleic acid detected",
-    "No; granulomas have multiple etiologies",
-    "Viable organism recovery under the validated method"
-   ],
-   "a": 1,
-   "w": "The assay measures a genetic target rather than direct organism viability."
-  },
-  {
-   "q": "Consider this practical scenario: A simulated organism-specific NAAT is positive for M. tuberculosis complex. What does it directly show? The proposed interpretation is “Target nucleic acid detected”. Which explanation best supports it?",
-   "o": [
-    "Immune sensitization is not direct proof of active replicating disease.",
-    "A tissue response is not organism-specific; further validated evidence is required.",
-    "The assay measures a genetic target rather than direct organism viability.",
-    "The assay cannot assess resistance mechanisms beyond its validated targets."
+    "Platelet",
+    "Erythrocyte",
+    "Alveolar macrophage",
+    "Osteocyte"
    ],
    "a": 2,
-   "w": "The assay measures a genetic target rather than direct organism viability. Validated molecular diagnostic assays detect selected nucleic-acid targets, often alongside selected resistance markers. They can provide rapid evidence, but target detection, viability, disease activity and complete susceptibility are different questions."
+   "w": "Macrophages take up bacilli reaching the alveoli."
   },
   {
-   "q": "Which distinction separates a detected resistance-associated mutation from full susceptibility testing?",
+   "q": "What is a granuloma in TB best viewed as?",
    "o": [
-    "Granuloma formation",
-    "Acid-fast smear microscopy",
-    "Risk assessment and authorized containment",
-    "Resistance-marker limitation"
+    "Proof of sterilisation",
+    "A specific drug test",
+    "A bacterial spore",
+    "An organised immune response"
    ],
    "a": 3,
-   "w": "Some validated molecular assays report selected resistance-associated regions. A negative marker result does not exclude resistance mechanisms outside the panel; phenotype and further testing may be needed under national policy."
+   "w": "Granulomas may contain persisting bacilli."
   },
   {
-   "q": "An assay reports no resistance marker in its limited target region. What is not justified?",
+   "q": "What is the significance of caseous necrosis?",
    "o": [
-    "Acid-fast bacilli",
-    "Viable organism recovery under the validated method",
-    "Investigate discrepancy through validated pathway",
-    "Assuming susceptibility to every drug"
-   ],
-   "a": 3,
-   "w": "The assay cannot assess resistance mechanisms beyond its validated targets."
-  },
-  {
-   "q": "Consider this practical scenario: An assay reports no resistance marker in its limited target region. What is not justified? The proposed interpretation is “Assuming susceptibility to every drug”. Which explanation best supports it?",
-   "o": [
-    "The assay measures a genetic target rather than direct organism viability.",
-    "The assay cannot assess resistance mechanisms beyond its validated targets.",
-    "A tissue response is not organism-specific; further validated evidence is required.",
-    "Smear detects acid-fast organisms broadly; assay targets and performance differ."
-   ],
-   "a": 1,
-   "w": "The assay cannot assess resistance mechanisms beyond its validated targets. Some validated molecular assays report selected resistance-associated regions. A negative marker result does not exclude resistance mechanisms outside the panel; phenotype and further testing may be needed under national policy."
-  },
-  {
-   "q": "Which diagnostic approach can demonstrate recovery of viable organisms in authorized facilities?",
-   "o": [
-    "Culture",
-    "Molecular testing targeting MTBC",
-    "Granuloma formation",
-    "Nontuberculous mycobacteria"
+    "A classical finding compatible with TB",
+    "Proof of vaccine success",
+    "Unique proof of species",
+    "Evidence of rifampicin susceptibility"
    ],
    "a": 0,
-   "w": "Mycobacterial culture and subsequent identification can provide evidence of viability and support additional susceptibility work. These activities require specialized containment, trained personnel and validated procedures. This lesson interprets reported results only."
+   "w": "Pathology supports but does not uniquely establish TB."
   },
   {
-   "q": "A specialist report confirms growth and identifies M. tuberculosis complex. What extra property does recovery support?",
+   "q": "Which condition can increase risk of TB progression?",
    "o": [
-    "Assuming susceptibility to every drug",
-    "Investigate discrepancy through validated pathway",
-    "Nontuberculous mycobacteria or another test limitation",
-    "Viable organism recovery under the validated method"
-   ],
-   "a": 3,
-   "w": "Culture evidence differs from detection of nucleic acid alone."
-  },
-  {
-   "q": "Consider this practical scenario: A specialist report confirms growth and identifies M. tuberculosis complex. What extra property does recovery support? The proposed interpretation is “Viable organism recovery under the validated method”. Which explanation best supports it?",
-   "o": [
-    "Smear requires visible organisms, while molecular assays detect selected nucleic-acid targets.",
-    "Immune sensitization is not direct proof of active replicating disease.",
-    "Culture evidence differs from detection of nucleic acid alone.",
-    "The staining reaction supports an acid-fast morphology; species needs additional evidence."
-   ],
-   "a": 2,
-   "w": "Culture evidence differs from detection of nucleic acid alone. Mycobacterial culture and subsequent identification can provide evidence of viability and support additional susceptibility work. These activities require specialized containment, trained personnel and validated procedures. This lesson interprets reported results only."
-  },
-  {
-   "q": "Which category includes mycobacteria outside the M. tuberculosis complex that may also be acid-fast?",
-   "o": [
-    "TB infection versus active TB disease",
-    "Granuloma formation",
-    "Nontuberculous mycobacteria",
-    "Molecular testing targeting MTBC"
-   ],
-   "a": 2,
-   "w": "Nontuberculous mycobacteria are diverse and may occur in the environment or cause disease in appropriate contexts. Acid-fast microscopy does not differentiate them from M. tuberculosis. Clinical criteria and definitive identification matter."
-  },
-  {
-   "q": "An acid-fast smear is positive but the M. tuberculosis-complex target is negative. What is possible?",
-   "o": [
-    "Viable organism recovery under the validated method",
-    "No; methods have different detection limits",
-    "Escalate and follow specimen rejection and safety policies",
-    "Nontuberculous mycobacteria or another test limitation"
-   ],
-   "a": 3,
-   "w": "Acid-fastness is not specific to the tuberculosis complex."
-  },
-  {
-   "q": "Consider this practical scenario: An acid-fast smear is positive but the M. tuberculosis-complex target is negative. What is possible? The proposed interpretation is “Nontuberculous mycobacteria or another test limitation”. Which explanation best supports it?",
-   "o": [
-    "The staining reaction supports an acid-fast morphology; species needs additional evidence.",
-    "Acid-fastness is not specific to the tuberculosis complex.",
-    "Immune sensitization is not direct proof of active replicating disease.",
-    "A tissue response is not organism-specific; further validated evidence is required."
+    "Normal stain countercolour",
+    "Impaired cell-mediated immunity",
+    "Reading a teaching image",
+    "A valid negative control"
    ],
    "a": 1,
-   "w": "Acid-fastness is not specific to the tuberculosis complex. Nontuberculous mycobacteria are diverse and may occur in the environment or cause disease in appropriate contexts. Acid-fast microscopy does not differentiate them from M. tuberculosis. Clinical criteria and definitive identification matter."
+   "w": "Immunosuppression may compromise containment."
   },
   {
-   "q": "Which safety principle governs handling of suspected infectious mycobacterial specimens?",
+   "q": "What does a positive TST directly reflect?",
    "o": [
-    "Integrated report and discordance",
-    "Acid-fast smear microscopy",
-    "Granuloma formation",
-    "Risk assessment and authorized containment"
+    "Pulmonary infectiousness",
+    "Exact viable bacterial count",
+    "Complete drug profile",
+    "Immune sensitisation"
    ],
    "a": 3,
-   "w": "Mycobacteria, especially suspected TB specimens, present occupational risks. Work must occur only within approved risk-assessed clinical pathways. Verify identity, specimen suitability, transport and controls; this practical uses simulations and authorised results."
+   "w": "It assesses a host response."
   },
   {
-   "q": "A student receives an unlabelled potentially infectious TB specimen. What should happen?",
+   "q": "Which factor guides specimen choice?",
    "o": [
-    "Investigate discrepancy through validated pathway",
-    "No; methods have different detection limits",
-    "Escalate and follow specimen rejection and safety policies",
-    "Viable organism recovery under the validated method"
-   ],
-   "a": 2,
-   "w": "Unknown identity and infectious risk make improvised processing unacceptable."
-  },
-  {
-   "q": "Consider this practical scenario: A student receives an unlabelled potentially infectious TB specimen. What should happen? The proposed interpretation is “Escalate and follow specimen rejection and safety policies”. Which explanation best supports it?",
-   "o": [
-    "Culture evidence differs from detection of nucleic acid alone.",
-    "Immune sensitization is not direct proof of active replicating disease.",
-    "Smear detects acid-fast organisms broadly; assay targets and performance differ.",
-    "Unknown identity and infectious risk make improvised processing unacceptable."
-   ],
-   "a": 3,
-   "w": "Unknown identity and infectious risk make improvised processing unacceptable. Mycobacteria, especially suspected TB specimens, present occupational risks. Work must occur only within approved risk-assessed clinical pathways. Verify identity, specimen suitability, transport and controls; this practical uses simulations and authorised results."
-  },
-  {
-   "q": "Which reporting approach integrates smear, molecular and specialist identification results without overclaiming?",
-   "o": [
-    "Granuloma formation",
-    "Risk assessment and authorized containment",
-    "Nontuberculous mycobacteria",
-    "Integrated report and discordance"
-   ],
-   "a": 3,
-   "w": "Record the actual assay outcomes, method limitations, controls and any discordance. Clinical assessment is needed for disease and management; trained reference services address complex results. Avoid using a single negative result to rule out disease."
-  },
-  {
-   "q": "A simulated positive smear and negative TB-complex assay do not agree at species level. What is next?",
-   "o": [
-    "Assuming susceptibility to every drug",
-    "Investigate discrepancy through validated pathway",
-    "Viable organism recovery under the validated method",
-    "No; methods have different detection limits"
+    "Report font",
+    "Anatomical site of suspected disease",
+    "Exam seating order",
+    "Patient initials alone"
    ],
    "a": 1,
-   "w": "Smear detects acid-fast organisms broadly; assay targets and performance differ."
+   "w": "The specimen should represent the site of disease."
   },
   {
-   "q": "Consider this practical scenario: A simulated positive smear and negative TB-complex assay do not agree at species level. What is next? The proposed interpretation is “Investigate discrepancy through validated pathway”. Which explanation best supports it?",
+   "q": "What may a poor-quality respiratory specimen reduce?",
    "o": [
-    "Smear requires visible organisms, while molecular assays detect selected nucleic-acid targets.",
-    "The assay cannot assess resistance mechanisms beyond its validated targets.",
-    "Smear detects acid-fast organisms broadly; assay targets and performance differ.",
-    "The staining reaction supports an acid-fast morphology; species needs additional evidence."
+    "Diagnostic yield",
+    "Mycolic acid content in every bacillus",
+    "Patient age",
+    "Validity of all radiographs"
+   ],
+   "a": 0,
+   "w": "Inadequate sampling can reduce detection."
+  },
+  {
+   "q": "How do typical AFB appear in prepared Ziehl–Neelsen images?",
+   "o": [
+    "Purple cocci in clusters",
+    "Red or pink slender rods against blue",
+    "Large red blood cells only",
+    "Colourless perfect cubes"
+   ],
+   "a": 1,
+   "w": "Acid-fast organisms retain the primary red stain."
+  },
+  {
+   "q": "What does auramine microscopy exploit?",
+   "o": [
+    "Fluorescence from stained acid-fast structures",
+    "Haemolysis",
+    "Viral replication",
+    "Antibody agglutination"
+   ],
+   "a": 0,
+   "w": "It uses fluorescent detection."
+  },
+  {
+   "q": "What can an AFB-positive smear establish alone?",
+   "o": [
+    "Viability of every structure",
+    "Definitive TB species",
+    "Full susceptibility",
+    "Acid-fast structures observed"
+   ],
+   "a": 3,
+   "w": "Further specific evidence is necessary."
+  },
+  {
+   "q": "What is a negative AFB smear insufficient to do?",
+   "o": [
+    "Guide further assessment",
+    "Report observed negativity",
+    "Exclude TB disease",
+    "Provide a microscopy observation"
    ],
    "a": 2,
-   "w": "Smear detects acid-fast organisms broadly; assay targets and performance differ. Record the actual assay outcomes, method limitations, controls and any discordance. Clinical assessment is needed for disease and management; trained reference services address complex results. Avoid using a single negative result to rule out disease."
+   "w": "Negative smears may occur in TB."
+  },
+  {
+   "q": "Which assay is designed to detect MTB-complex nucleic acid and rifampicin resistance markers?",
+   "o": [
+    "Xpert MTB/RIF",
+    "Catalase test",
+    "Coagulase test",
+    "Widal test"
+   ],
+   "a": 0,
+   "w": "The molecular assay provides organism and defined resistance evidence."
+  },
+  {
+   "q": "How should rifampicin resistance indeterminate be interpreted?",
+   "o": [
+    "No specimen detected universally",
+    "Confirmed MDR-TB",
+    "Unresolved resistance status",
+    "Confirmed susceptibility"
+   ],
+   "a": 2,
+   "w": "Indeterminate is not a susceptible result."
+  },
+  {
+   "q": "What does molecular target detection not directly establish?",
+   "o": [
+    "Need for clinical context",
+    "Assay result category",
+    "Presence of the detected target",
+    "Viability of every detected organism"
+   ],
+   "a": 3,
+   "w": "Nucleic acid may persist."
+  },
+  {
+   "q": "What does validated positive culture with MTB-complex confirmation provide?",
+   "o": [
+    "An IGRA result",
+    "A Gram-stain colour alone",
+    "Only antibody evidence",
+    "Evidence of viable organism recovery"
+   ],
+   "a": 3,
+   "w": "Culture demonstrates recovery and confirmed identity."
+  },
+  {
+   "q": "Why is specialist review of discrepant DST findings important?",
+   "o": [
+    "All results must be rewritten positive",
+    "A discrepancy proves leprosy",
+    "Different methods assess different resistance evidence",
+    "No assay has limitations"
+   ],
+   "a": 2,
+   "w": "Method-specific differences can require specialist resolution."
+  },
+  {
+   "q": "What defines RR-TB?",
+   "o": [
+    "Fluoroquinolone sensitivity",
+    "Isoniazid resistance alone",
+    "Any negative smear",
+    "Rifampicin resistance"
+   ],
+   "a": 3,
+   "w": "RR-TB is defined by rifampicin resistance."
+  },
+  {
+   "q": "What defines MDR-TB?",
+   "o": [
+    "Positive IGRA",
+    "At least rifampicin and isoniazid resistance",
+    "Any one resistance",
+    "Isoniazid and pyrazinamide only"
+   ],
+   "a": 1,
+   "w": "Both core resistance findings are required."
+  },
+  {
+   "q": "Which pattern meets current pre-XDR-TB criteria?",
+   "o": [
+    "Rifampicin sensitivity only",
+    "Isoniazid resistance alone",
+    "Rifampicin and fluoroquinolone resistance",
+    "AFB positivity alone"
+   ],
+   "a": 2,
+   "w": "WHO defines pre-XDR through RR plus fluoroquinolone resistance."
+  },
+  {
+   "q": "Which additional resistance defines XDR-TB in pre-XDR disease?",
+   "o": [
+    "Bedaquiline or linezolid",
+    "No additional resistance",
+    "Any vitamin",
+    "Only an older injectable criterion"
+   ],
+   "a": 0,
+   "w": "Current classification uses at least one of those drugs."
+  },
+  {
+   "q": "Can RR-TB alone confirm MDR-TB?",
+   "o": [
+    "No; isoniazid resistance evidence is needed",
+    "Yes in every case",
+    "Yes if cough is severe",
+    "Yes if IGRA is positive"
+   ],
+   "a": 0,
+   "w": "MDR has a more specific resistance definition."
+  },
+  {
+   "q": "Which is an example of NTM?",
+   "o": [
+    "Haemophilus influenzae",
+    "Mycobacterium avium complex",
+    "Staphylococcus aureus",
+    "Bordetella pertussis"
+   ],
+   "a": 1,
+   "w": "MAC is outside the MTB complex."
+  },
+  {
+   "q": "Why may an NTM respiratory result require further assessment?",
+   "o": [
+    "NTM never causes disease",
+    "Detection may not equal active disease",
+    "A single result always specifies pathology",
+    "NTM is always TB"
+   ],
+   "a": 1,
+   "w": "Species, clinical and microbiological criteria matter."
+  },
+  {
+   "q": "Which clinical feature is linked to leprosy pathogenesis?",
+   "o": [
+    "Universal whooping cough",
+    "Peripheral nerve involvement",
+    "All cases produce bloody diarrhoea",
+    "Mandatory pulmonary cavitation"
+   ],
+   "a": 1,
+   "w": "Skin and peripheral nerves are characteristic sites."
+  },
+  {
+   "q": "What does positive IGRA fail to distinguish independently?",
+   "o": [
+    "An assay from a radiograph",
+    "TB infection without disease versus active TB disease",
+    "A host immune response from no response",
+    "The presence of a valid result"
+   ],
+   "a": 1,
+   "w": "Disease status needs clinical assessment."
+  },
+  {
+   "q": "What is a key benefit of BCG vaccination?",
+   "o": [
+    "Direct detection of rifampicin resistance",
+    "Elimination of clinical evaluation",
+    "Absolute lifelong protection from all TB",
+    "Protection against severe childhood TB"
+   ],
+   "a": 3,
+   "w": "BCG does not eliminate all risk."
+  },
+  {
+   "q": "What is the appropriate response to a suspected infectious TB specimen outside authorised student workflows?",
+   "o": [
+    "Treat it as noninfectious after a negative smear",
+    "Perform independent processing",
+    "Notify the supervisor and follow specialist referral policy",
+    "Ignore the risk"
+   ],
+   "a": 2,
+   "w": "Suspected material needs authorised handling and risk management."
   }
  ]
 };
