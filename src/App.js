@@ -3,6 +3,7 @@
 // ============================================================
 import React, { useState, useEffect, useRef, useCallback, useMemo } from "react";
 import { createPortal } from "react-dom";
+import {muscleForTopic} from "./muscleActionData";
 import SeasonalExperience from "./SeasonalExperience";
 import dashboardStyles from "./dashboardStyles";
 import learningStyles from "./learningStyles";
@@ -5721,6 +5722,7 @@ function TopicView({ app, rootCls }) {
   const atlasAnchor=atlasAnchorForTopic(t.courseId,t.topicIndex);
   const mechanism = topicAnimation||atlasAnchor?null:mechanismForTopic(t.title);
   const practicalStations = stationsForTopic(t.courseId,t.topicIndex);
+  const muscleContext=muscleForTopic(t.courseId,t.topicIndex,t.title);
   const abdominalContext=t.courseId==="an2"&&[0,1,2,3,10,11].includes(t.topicIndex);
   const histologySlide=micrographForTopic(t.courseId,t.topicIndex);
   const referencePlate=plateForTopic(t.courseId,t.topicIndex);
@@ -6051,6 +6053,7 @@ function TopicView({ app, rootCls }) {
       </div>
       <div className="divider" />
       <div id="learn-visual" className="eyebrow learn-anchor" style={{ marginBottom: 12 }}>Visualise it</div>
+      {muscleContext&&<div className="vl-home-card"><div><h3>Muscle action · movement lab</h3><p>Follow the muscle from its attachments to its contraction and visible movement.</p></div><button className="btn btn-a" type="button" onClick={()=>app.go("visual-lab",{courseId:t.courseId,topicId:t.topicIndex,muscleAction:muscleContext})}>Watch muscle action</button></div>}
       {(abdominalContext||regionalContext)&&<div className="vl-home-card"><div><h3>{regionalContext?"Regional 3D anatomy":"Abdominal region · 3D dissection"}</h3><p>Inspect actual registered surface meshes and regional relationships.</p></div><button type="button" className="btn btn-a" onClick={()=>app.go("visual-lab",{courseId:t.courseId,topicId:t.topicIndex})}>Open 3D dissection</button></div>}
       {histologySlide&&<div id="learn-histology" className="learn-anchor"><HistologyLab key={histologySlide.id} app={app} compact/></div>}
       {PRACTICAL_COURSE_IDS.has(t.courseId)&&<div className="vl-home-card"><div><h3>Practise in VITRO</h3><p>Enter the virtual clinical laboratory and assess your practical competencies.</p></div><button className="btn btn-a" type="button" onClick={()=>app.go("vitro",{courseId:t.courseId,practicalId:t.topicIndex,practicalTitle:t.title})}>Open VITRO</button></div>}
@@ -15462,6 +15465,7 @@ export default function App() {
     courseId: route.courseId, 
     topicId: route.topicId, 
     topicTitle: TOPICS[route.courseId]?.[route.topicId] || "",
+    muscleAction: route.muscleAction,
     atlasMode: route.atlasMode,
     practicalId: route.practicalId,
     practicalTitle: route.practicalTitle,

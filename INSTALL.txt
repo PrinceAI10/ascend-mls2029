@@ -1,66 +1,37 @@
-ASCEND — ATTENDANCE STREAK + EXAM XP GIFT
-Applies on top of ASCEND_Final_Experience_Update.zip. No academic notes or
-credentials changed. Back up your existing project AND Supabase database.
-Do not clear browser storage: pending XP is queued there.
+ASCEND — MUSCLE ACTION LAB
+Release: 24 December 2026
 
-1. Test database scripts in a staging Supabase project first.
-   - Run database/01_INSTALL_ATTENDANCE_RPC.sql. It replaces the existing
-     ascend_sync_progress_v2 RPC and adds a pure attendance helper. Existing
-     row-level security, grants, event IDs, and reward calculation are retained.
-     No student row is changed by installation itself.
-   - Run database/04_STAGING_ATTENDANCE_TEST.sql. It should report PASS.
-   - Run database/02_READ_ONLY_AUDIT.sql and review totals (only aggregates).
-     Review any streak locks separately; they are not removed automatically.
-2. Once tested, install the same RPC in production BEFORE the new frontend.
-3. Copy all 3 files from src/ into the existing src/ directory (replace App.js
-   and progressSync.js; add attendance.js). Leave all other files untouched.
-4. npm run build; deploy after successful local and staging tests.
-5. Sign in to a demo account and load Home. Confirm +1 streak on the first
-   day, no extra when reloading or opening another tab. Use UTC/Ghana day.
-   Complete the Daily Challenge independently and verify its XP once.
-   Test regular quiz, Passco, reading and VITRO XP; check account isolation,
-   offline/online recovery, mobile and two-device sync.
-   Older cached daily sessions without question-set identity may need to be
-   retaken once; already credited daily XP cannot be awarded twice.
-6. Once progress is synced, run 02_READ_ONLY_AUDIT.sql in production and copy
-   the exact gift_cutoff_utc value into the single cutoff declaration in
-   03_GIFT_100_XP_ONCE.sql (replace NULL with TIMESTAMPTZ '<copied value>').
-   Save that exact cutoff. Back up again, then run 03 once as database owner.
-   The gift script adds 100 XP to existing linked eligible profiles, preserving
-   the larger known balance and its award ledger, and records a unique ID.
-   Re-run the audit and verify the notices. If retrying use SAME cutoff.
-   New accounts created after cutoff don't enter this cohort.
-   Orphaned/archived/test profiles, duplicate legacy emails, legacy identities
-   also registered with Auth, and accounts without known creation date/profile
-   are not automatically given a gift; review separately to avoid duplication.
-   Previously queued rewards are not erased. Do not manually increment records.
-7. A gift notice appears on eligible accounts' Home after confirmed progress
-   loads; dismissal is per account/device and doesn't affect the XP amount.
+Prerequisite: the existing ASCEND deployment with the latest Usability/Human Lab,
+Visibility and Attendance/XP Gift updates already applied.
 
-RULES
-- First authenticated, visible Home visit on a Ghana/UTC calendar day is one
-  attendance day. Reloads or same-day devices do not increase it twice.
-- Attendance alone earns no XP. Daily Challenge remains separate; one XP reward
-  per day, 5 participation XP + up to 15 XP for correct answers (multiplier
-  applies). Existing quiz/reading/Passco/VITRO/forum XP rules remain.
-- Existing 7-day 1.5x multiplier for eligible rewards and 7-day freeze earning,
-  up to two freezes; one missed day can use one freeze on the next visit.
-  Existing semester closure semantics are retained. Legacy streak is anchored
-  to its latest recorded date, rather than inventing undocumented visits.
-  If no reliable date exists, old count is saved as best streak and the new
-  run starts from the first visit. Genuine gaps reset the active run, not XP.
-  Future dates rejected; newly submitted attendance dates older than 14 days
-  are not accepted. Offline visits within the window can sync. The existing
-  app uses client activity evidence, not a fully server-verified anti-cheat system.
-- 10 XP starter balance for new accounts; first uninitialized RPC balance
-  minimum 10. Existing accounts' earned XP is not reset.
-- If no course in a student's semester has published MCQs, no fictional daily
-  quiz is awarded, but opening Home still counts as attendance.
+1. Back up your existing project or commit it to Git.
+2. Extract this ZIP.
+3. Copy all six files in the ZIP's src/ folder into your project's src/:
+   REPLACE App.js, VisualLab.jsx, AnatomyLab.jsx, RegionalAnatomy.jsx
+   ADD MuscleActionLab.jsx and muscleActionData.js
+4. Keep the existing public/anatomy assets and all other project files as-is.
+5. npm run build
+6. Commit and deploy to Vercel after the build succeeds.
 
-VERIFICATION
-Node source parsing and mocked progress tests passed, including concurrent
-tabs, retries, stale cloud responses, award deduplication, legacy anchor,
-freeze, date boundary, same-day streak and separate daily XP. Actual SQL has
-NOT been executed here; PostgreSQL is unavailable in this workspace. The full
-React project/build, production Supabase, OAuth and browser layouts remain
-to be tested. Do not claim the live complaint is resolved before verification.
+No SQL migration, API key changes, dependency installation, content registry
+changes, new XP awards or database changes are required.
+
+Quick acceptance test:
+- Human Lab > Muscle action. Switch regions, select a muscle, play/pause,
+  adjust speed, scrub to 100%, and reset.
+- Human Lab > Abdominal dissection > Right psoas major > See muscle action.
+  It should open the hip-flexion scene. The psoas minor reference opens a
+  separate weak lumbar-flexion scene, not hip flexion.
+- Human Lab > Regional 3D > Whole-body model > select a supported muscle.
+- Anatomy II > The Abdomen & Abdominal Walls > Visualise it > Watch muscle action.
+  Thorax and Respiratory System also link to the diaphragm. Relevant muscular
+  and respiratory physiology topics link to a corresponding action.
+- Confirm mobile controls wrap and both SVG and notes remain legible.
+- Verify ordinary login, XP and streak continue to work as before.
+
+The animation diagrams are schematic 2D joint/muscle illustrations; the
+existing cadaver-derived 3D mesh viewer is not deformed. The illustrated
+angles, attachment markers, motion progress, and muscle shapes are not
+quantitative biomechanical measurements. For paired muscles, representative
+side is indicated by the scene. OpenStax reference links are available in
+the lab.

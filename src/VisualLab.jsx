@@ -1,3 +1,5 @@
+import MuscleActionLab from "./MuscleActionLab";
+import {muscleActionForName} from "./muscleActionData";
 import ReferencePlates from "./ReferencePlates";
 import OfflineAtlas from "./OfflineAtlas";
 import React, { useEffect, useRef, useState } from "react";
@@ -322,7 +324,7 @@ function drawBody(canvas,system,angle,zoom,selected) {
   ctx.globalAlpha=1; return hits;
 }
 function distance(p,a,b){const dx=b.x-a.x,dy=b.y-a.y,den=dx*dx+dy*dy;const t=den?Math.max(0,Math.min(1,((p.x-a.x)*dx+(p.y-a.y)*dy)/den)):0;return Math.hypot(p.x-a.x-t*dx,p.y-a.y-t*dy);}
-export function HumanExplorer() {
+export function HumanExplorer({onMuscleAction}={}) {
   const [system,setSystem]=useState("organs"),[angle,setAngle]=useState(0),[zoom,setZoom]=useState(1),[selected,setSelected]=useState("Brain");
   const canvas=useRef(null),hit=useRef([]),drag=useRef(null);
   const current=SYSTEMS[system],structures=[...new Map(current.items.map(x=>[x.name,x])).values()];
@@ -347,7 +349,7 @@ export function HumanExplorer() {
       <canvas ref={canvas} onPointerDown={pointerDown} onPointerMove={pointerMove} onPointerUp={pointerUp} onPointerCancel={()=>{drag.current=null;}} aria-label="Rotatable schematic body. Use the rotation slider and structure buttons to explore."/>
       <div className="vl-rotate"><label>Rotate <input aria-label="Rotate model" type="range" min="0" max="360" value={angle} onChange={e=>setAngle(Number(e.target.value))}/></label><label>Zoom <input aria-label="Zoom model" type="range" min="0.75" max="1.4" step="0.05" value={zoom} onChange={e=>setZoom(Number(e.target.value))}/></label><button type="button" className="btn btn-g btn-sm" onClick={()=>{setAngle(0);setZoom(1);}}>Reset view</button></div>
       <p className="vl-note">Drag horizontally to rotate; select a structure or use the list.</p>
-    </div><div className="vl-inspector"><h3>{current.title}</h3><div className="vl-structures" role="group" aria-label="Structures">{structures.map(s=><button type="button" key={s.name} aria-pressed={selected===s.name} onClick={()=>setSelected(s.name)}>{s.name}</button>)}</div><div className="vl-stage" aria-live="polite"><h4>{detail?.name}</h4><p>{detail?.description}</p></div></div></div>
+    </div><div className="vl-inspector"><h3>{current.title}</h3><div className="vl-structures" role="group" aria-label="Structures">{structures.map(s=><button type="button" key={s.name} aria-pressed={selected===s.name} onClick={()=>setSelected(s.name)}>{s.name}</button>)}</div><div className="vl-stage" aria-live="polite"><h4>{detail?.name}</h4><p>{detail?.description}</p>{onMuscleAction&&muscleActionForName(detail?.name)&&<button type="button" className="btn btn-a btn-sm" onClick={()=>onMuscleAction(muscleActionForName(detail.name))}>See muscle action</button>}</div></div></div>
     <p className="vl-note">Original simplified 3D shapes for orientation and function; not anatomically exact, to scale, or a substitute for the illustrated Atlas.</p>
     {current.mechanism && <MechanismPlayer key={current.mechanism} mechanism={MECHANISMS.find(m=>m.id===current.mechanism)}/>}
   </section>;
@@ -356,13 +358,15 @@ export function HumanExplorer() {
 export default function VisualLab({app}) {
   const relevant=app.courseId==="an2"&&[0,1].includes(app.topicId);
   const regional=app.courseId==="an2"&&[2,3,4,5,6,7,8,9,10,11].includes(app.topicId);
-  const [tab,setTab]=useState(()=>micrographForTopic(app.courseId,app.topicId)?"histology":relevant?"anatomy":regional?"regions":"body");
+  const [muscleId,setMuscleId]=useState(app.muscleAction||null);
+  const openMuscle=id=>{setMuscleId(id);setTab("muscles");};
+  const [tab,setTab]=useState(()=>app.muscleAction?"muscles":micrographForTopic(app.courseId,app.topicId)?"histology":relevant?"anatomy":regional?"regions":"body");
   return <div className="view vl-lab">
     <button type="button" className="back" onClick={()=>app.courseId!=null&&app.topicId!=null?app.go("topic",{courseId:app.courseId,topicId:app.topicId}):app.go("home")}>← Back</button>
-    <header className="vl-lab-header"><span className="vl-kicker">ASCEND Human Lab</span><h1>Explore the human body.</h1><p>Inspect anatomical structures in 3D, study regional dissections and examine tissue reference slides.</p></header>
-    <div className="vl-tabs" role="group" aria-label="Human Lab mode">{[["body","Body overview"],["regions","Regional 3D"],["anatomy","Abdominal dissection"],["histology","Histology"],["plates","Reference plates"]].map(([id,label])=><button type="button" key={id} aria-pressed={tab===id} onClick={()=>setTab(id)}>{label}</button>)}</div>
+    <header className="vl-lab-header"><span className="vl-kicker">ASCEND Human Lab</span><h1>Explore the human body.</h1><p>Inspect anatomical structures in 3D, study regional dissections examine tissue reference slides and watch muscles move joints.</p></header>
+    <div className="vl-tabs" role="group" aria-label="Human Lab mode">{[["body","Body overview"],["regions","Regional 3D"],["anatomy","Abdominal dissection"],["muscles","Muscle action"],["histology","Histology"],["plates","Reference plates"]].map(([id,label])=><button type="button" key={id} aria-pressed={tab===id} onClick={()=>setTab(id)}>{label}</button>)}</div>
     {(tab==="anatomy"||tab==="regions"||tab==="plates"||tab==="histology")&&<OfflineAtlas/>}
-    {tab==="anatomy"?<AnatomyLab app={app}/>:tab==="regions"?<RegionalAnatomy app={app}/>:tab==="plates"?<ReferencePlates app={app}/>:tab==="histology"?<HistologyLab app={app}/>:<HumanExplorer/>}
+    {tab==="anatomy"?<AnatomyLab app={app} onMuscleAction={openMuscle}/>:tab==="regions"?<RegionalAnatomy app={app} onMuscleAction={openMuscle}/>:tab==="muscles"?<MuscleActionLab key={muscleId||"default"} initialId={muscleId}/>:tab==="plates"?<ReferencePlates app={app}/>:tab==="histology"?<HistologyLab app={app}/>:<HumanExplorer onMuscleAction={openMuscle}/>}
     <p className="vl-note">For illustrated mechanisms, visit Atlas. For clinical practicals, enter VITRO Lab.</p>
   </div>;
 }
