@@ -1,0 +1,23 @@
+[
+  {
+    "key": "an2:0",
+    "title": "The Abdomen & Abdominal Walls",
+    "before": 2613,
+    "after": 3822,
+    "socratic": 10,
+    "theory": 10,
+    "mcqs": 50,
+    "editedMcqs": 21
+  },
+  {
+    "key": "an2:1",
+    "title": "Peritoneum and Peritoneal Cavity",
+    "before": 2259,
+    "after": 3759,
+    "socratic": 10,
+    "theory": 10,
+    "mcqs": 50,
+    "editedMcqs": 16
+  }
+]
+PASS exact registry, 229 unchanged topics, all 231 keys and two updated lesson structures.

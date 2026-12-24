@@ -1,27 +1,15 @@
-ASCEND | EXAM COMMAND CENTRE
+ASCEND | ACADEMIC EXCELLENCE — ANATOMY II BATCH 1
 24 December 2026
 
-1. Back up or commit your current code.
-2. Extract this ZIP and copy these files to your existing project src/ directory:
-   App.js                    REPLACE (based on the Production Reliability Update)
-   StudyIntelligence.jsx     REPLACE
-   ExamCommandCentre.jsx     ADD
-   examEngine.js             ADD
-   questionOrder.js          KEEP if identical, otherwise merge (same file as Production Reliability Update)
-3. Keep contentData.js from the Final Academic Audit, and keep all existing visual,
-   attendance, authentication, sync and database files. If you have modified App.js or
-   StudyIntelligence.jsx independently, merge before replacing.
-4. Run npm run build and test a Vercel preview. The existing Course Mastery route
-   is now labelled Exam centre. No new top-level navigation route.
-5. Sign in with a test account. Open Exam centre, check the revision target and
-   course scores, select 30/60/100 questions, answer, navigate, refresh, switch
-   tabs, return, submit, inspect explanations and open a recommended lesson.
-   Test timer expiration with an appropriate staging/mock clock; do not change
-   production data. Test both mobile and desktop.
-6. Deploy only after these tests pass. No Supabase SQL or API key changes.
-   Do not clear browser storage.
-
-This update is formative: mock scores and self-reported tasks do not award
-XP or overwrite topic quiz grades. A mock is saved locally, per account and
-semester, and its wall-clock timer continues when away. A new mock replaces
-the saved result after confirmation. Mock data is not synced across devices.
+1. Back up or commit your current repository.
+2. Extract the ZIP. Replace your existing src/contentData.js with the file in src/.
+   This is based on ASCEND_Level200_S1_Final_Audit.zip, with only an2:0 and an2:1 rewritten.
+   If your existing content file includes any independent edits after that audit, merge
+   those two declarations instead of overwriting the whole file.
+3. Keep App.js, Exam Command Centre, questionOrder.js, Atlas, Human Lab, VITRO Lab,
+   authentication, progressSync.js and all other code unchanged.
+4. Run npm run build, deploy a preview and open Anatomy II topics 1 and 2.
+   Verify each chapter's 10 sections, 10 Socratic prompts, 10 theory answers,
+   50 MCQs, embedded animation and linked Human Lab. Start a fresh CBT rather
+   than relying on a cached attempt from before the update.
+5. No SQL or API changes. No new content registry keys. Do not clear browser storage.
