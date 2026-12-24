@@ -23536,86 +23536,86 @@ const T_AN2_PELVIS = {
  "minutes": 30,
  "note": [
   {
-   "q": "Why does the body build the pelvis as a bony ring, when most of the abdomen has only muscle for a wall?",
-   "body": "The abdomen is enclosed by muscle. The pelvic cavity is enclosed by bone. That difference is not accidental.\n\nMy Socratic question: the abdominal contents need protection, and the pelvic contents need protection too. So why is one enclosed by muscle and the other by bone?\n\nThe answer is the weight the pelvis must carry. Above the pelvis, the abdominal wall only has to contain pressure - it never has to transmit the entire weight of the body. Below the pelvis, the pelvic girdle has to do exactly that: it takes the full weight of the trunk and the upper limbs and passes it through the hip joints into the legs during every step. Muscle alone cannot do that. Bone can.\n\nThe bony pelvis is a ring made of the two hip bones (each itself a fusion of ilium, ischium, and pubis), the sacrum, and the coccyx. The ring closes at three joints - the two sacroiliac joints at the back, and the pubic symphysis at the front. Together, they form a stable arch that carries the spine's weight outward and downward to the legs.\n\nCrucial insight: the pelvis is a weight-transmitting arch, not just a cavity. That is why it is bone, why it is shaped like a ring, and why its joints are strong and largely immobile. When these joints are disrupted - by trauma or in late pregnancy when they soften - the whole weight-bearing mechanism fails."
+   "q": "Why is the bony pelvis a ring, and how does it transmit the weight of the trunk?",
+   "body": "The pelvis forms the interface between the axial skeleton and the lower limbs. In strict terminology the pelvic girdle consists of the two hip bones, whereas the bony pelvis includes those bones together with the sacrum and coccyx. Each hip bone is assembled from ilium superiorly, ischium posteroinferiorly and pubis anteroinferiorly. They meet at the acetabulum, a cup-shaped articular region receiving the femoral head. The ilium includes a broad ala, iliac crest and anterior and posterior iliac spines; the ischial spine projects medially and the ischial tuberosity receives load while sitting; the pubis forms the anterior pubic rami and symphysis. Pubis and ischium surround the obturator foramen, mostly closed by an obturator membrane except for a superior canal for obturator vessels and nerve. The sacrum is wedged between the ilia, with its promontory projecting anteriorly at the pelvic brim.\n\nMy Socratic question: How can a structure with three ring junctions and large foramina remain mechanically stable during walking while leaving room for organs, nerves and vessels?\n\nThe answer is the sacroiliac articulations transfer trunk load from the sacrum to each ilium, and the pubic symphysis links the anterior halves of the ring. The sacroiliac joints have articular and strong ligamentous components with limited motion; the symphysis is a secondary cartilaginous joint with a fibrocartilaginous disc. Stability is enhanced by interosseous and posterior sacroiliac ligaments, iliolumbar ligaments, muscular forces and the sacrospinous and sacrotuberous ligaments. These latter ligaments help resist excessive sacral rotation and convert the greater and lesser sciatic notches into foramina. During standing, load travels through sacrum and acetabula toward femoral heads. During sitting, ischial tuberosities support much of the load. Unlike a solid floor, the ring leaves an interior for viscera and routes to the lower limb and perineal region.\n\nUse a dry skeleton and rotate Human Lab from anterior to lateral to posterior. Locate the anterior superior iliac spine, pubic tubercle, acetabular rim, greater sciatic notch, ischial spine, lesser sciatic notch and ischial tuberosity. Orientation matters: in anatomical position, the pelvic inlet is tilted and the pubic symphysis lies anteriorly, not vertically below the sacrum. The iliac fossa provides origin for iliacus; the acetabular relationship explains load transfer to the hip; obturator internus lines part of the inner lateral wall. Pelvic ring trauma can disrupt bone, ligaments and nearby vessels or organs and may threaten haemodynamic stability; individual fracture patterns vary. Compare a ring injury with a fracture isolated to a non-ring-bearing projection rather than assuming all injuries have the same mechanical effect.\n\nCrucial insight: the pelvis combines a load-bearing ring with protected visceral space. Bony landmarks are also attachment sites and route markers, so mechanical and regional anatomy must be learned together."
   },
   {
-   "q": "The pelvic inlet and pelvic outlet are two different openings with different shapes. Why does the body need both?",
-   "body": "The pelvis is not one hole but two, stacked vertically. The pelvic inlet is the upper opening through which the abdominal contents pass into the pelvis. The pelvic outlet is the lower opening through which the pelvic contents pass into the perineum.\n\nMy Socratic question: if the pelvis is a continuous cavity, why does it need to be defined by two separate openings rather than simply having a top and bottom?\n\nThe answer is that the two openings have different jobs, and their shapes reflect those jobs. The pelvic inlet (the pelvic brim) is a rounded opening outlined by the sacral promontory, the arcuate lines of the ilium, the pectineal lines, and the pubic crest. It separates the greater pelvis (part of the abdomen) from the lesser pelvis (true pelvic cavity). Its shape determines how easily the fetus enters the pelvis during birth - in the female it is typically wider and rounder.\n\nThe pelvic outlet is smaller and more complex. It is bounded by the pubic arch in front, the ischial tuberosities at the sides, and the coccyx behind. It is closed by the pelvic floor muscles, through which the urethra, vagina (in females), and anal canal pass.\n\nCrucial insight: inlet and outlet shapes are clinical parameters. An obstetrician measures them to predict whether a vaginal delivery is possible. A too-narrow inlet prevents the fetal head from engaging; a too-narrow outlet prevents it from descending. This is why pelvic shape - not just size - is a critical variable in obstetrics."
+   "q": "What distinguishes the pelvic inlet, true pelvis and pelvic outlet?",
+   "body": "The pelvic brim is the continuous bony boundary defining the superior pelvic aperture, commonly called the inlet. Trace it from the sacral promontory along the sacral ala, arcuate line of the ilium, pectineal line and pubic crest to the superior pubic symphysis. The greater (false) pelvis is above the brim between the iliac fossae and forms part of the lower abdominal region. The lesser (true) pelvis lies below the brim between inlet and outlet. Its boundaries include the posterior sacrum and coccyx, lateral hip bones and pelvic wall muscles, and anterior pubic bones and symphysis. The lesser pelvis contains bladder, rectum, internal reproductive organs and associated structures. Its axis is curved, reflecting the shape of the sacrum and orientations of the inlet and outlet.\n\nMy Socratic question: Why does a measurement at the pelvic inlet not describe the dimensions encountered deeper in the true pelvis?\n\nThe answer is the inlet and outlet are different planes, and the middle pelvic region has its own bony constraints. The inferior pelvic aperture is bounded anteriorly by the inferior symphyseal region and pubic arch, laterally by ischiopubic rami and ischial tuberosities, posterolaterally by sacrotuberous ligaments, and posteriorly by coccyx. The ischial spines narrow the midpelvis and are clinically important anatomical landmarks. The anatomical conjugate extends from sacral promontory to superior symphysis; the obstetric conjugate is the shortest anteroposterior distance from promontory to the posterior symphyseal surface; the diagonal conjugate reaches the inferior symphyseal border. These terms describe different measurements rather than three names for one diameter. Interspinous and intertuberous distances relate to the middle and outlet levels, respectively.\n\nTypical female pelves often have a broader subpubic angle, relatively rounder or more transversely spacious inlet and wider outlet; male pelves often have a narrower subpubic arch. There is considerable continuous variation and overlap, and no isolated skeletal trait reliably defines a person’s sex or predicts delivery outcome. The dimensions of the maternal pelvis, fetal presentation and size, soft-tissue characteristics and labour dynamics all influence passage. A skeletal measurement alone cannot reliably establish whether vaginal delivery will be possible. In Anatomy Lab, study the male reference skeleton for general boundaries; use female reference illustrations for comparative geometry. Mark the ischial spine and distinguish it from the tuberosity, since the former indicates a midpelvic landmark and the latter marks the outlet. Then orient a sagittal diagram by locating sacral promontory, coccyx and pubic symphysis before estimating any aperture.\n\nCrucial insight: the brim is a boundary, the inlet is its enclosed superior opening, and the outlet is the inferior opening. The midpelvis has further constraints; keep the levels and measurements distinct."
   },
   {
-   "q": "The pelvic floor is made of muscle, yet it must support the weight of the abdominal contents. How does it not collapse?",
-   "body": "Above the pelvic floor sits the entire weight of the abdominal and pelvic contents - organs, fat, and the pressure generated by breathing and coughing. The pelvic floor is a thin muscular sheet. By intuition, it should not be able to hold all of that.\n\nMy Socratic question: what is it about the pelvic floor's structure that allows it to bear that load?\n\nThe answer is that the pelvic floor is not a flat sheet - it is a bowl, and it is oriented at an angle. The main muscle is the levator ani, which forms a funnel-shaped sheet sloping downward and forward from the pelvic side walls to the midline. Because it slopes rather than sits horizontally, the pressure from above is directed against a slanted surface, and the muscle fibres transmit the load to the bone rather than having to resist it all directly.\n\nThe levator ani has three named parts - pubococcygeus, iliococcygeus, and puborectalis. The puborectalis slings around the anorectal junction and pulls it forward, creating the anorectal angle that contributes to faecal continence. The coccygeus muscle lies behind levator ani.\n\nThe floor is reinforced by the perineal membrane and the perineal body - a fibromuscular node between the vagina and the anus in females, into which several muscles insert.\n\nCrucial insight: the pelvic floor is a dynamic sling, not a static plate. It maintains resting tone continuously, and it contracts reflexively when intra-abdominal pressure rises - during coughing, lifting, or laughing. When these muscles are damaged - most commonly during childbirth - the sling fails and pelvic organ prolapse or stress incontinence follows. This is why pelvic floor muscle training is the first-line treatment for these conditions."
+   "q": "How does the pelvic floor support the viscera and regulate the openings through it?",
+   "body": "Once the bony frame is clear, examine its muscular walls and floor. Obturator internus forms much of the lateral muscular wall, arising from the inner surface around the obturator foramen and membrane before its tendon exits through the lesser sciatic foramen toward the greater trochanter. Piriformis arises from the anterior sacral surface and passes through the greater sciatic foramen to the greater trochanter region; it divides the foramen into supra- and infrapiriform routes. Fascia covers these muscles, and a thickened tendinous arch in obturator fascia provides an origin for portions of levator ani. The pelvic diaphragm comprises paired levator ani and coccygeus muscles with fascia. Levator ani is commonly divided into puborectalis, pubococcygeus and iliococcygeus; boundaries and terminology for some functional subdivisions vary. Coccygeus extends from ischial spine toward sacrum and coccyx, closely related to the sacrospinous ligament.\n\nMy Socratic question: If the floor has permanent openings for the rectum, urethra and reproductive tract, how can it function as an effective barrier against pressure?\n\nThe answer is rather than being a rigid sheet it is an actively regulated, funnel-like muscular structure anchored to bone and fascia. Pubococcygeus fibres arise mainly from pubic region and adjacent tendinous arch, contributing to support around the visceral passages and attaching to connective tissue and posterior midline structures. Iliococcygeus arises from the posterior arch and ischial spine, extending toward the coccygeal and anococcygeal region. Puborectalis forms a U-shaped sling around the anorectal junction, maintaining an angle that contributes to faecal continence. When it relaxes in coordination with the anal sphincters, the anorectal angle can become less acute to facilitate defecation. The urogenital hiatus accommodates the urethra and, in female anatomy, vagina. A combination of basal tone, reflex response and coordinated voluntary contraction helps maintain closure and position.\n\nSacral motor branches, including the nerve to levator ani (often S3–S4), and variable contributions from pudendal or related pathways supply the muscular diaphragm; pudendal innervation is especially important to external sphincters and superficial perineal muscles. The functional pelvic floor extends beyond diaphragm itself to include connective tissue, perineal membrane and outlet muscles. During coughing, appropriate timing and force of pelvic muscle activation help respond to increased intra-abdominal pressure. During urination or defecation, some components relax while others coordinate, so persistent maximal contraction is not equivalent to normal function. Visualise these relations in the pelvic floor animation and regional mesh, then compare them with a labelled inferior or superior-view reference plate. A flat drawing alone may incorrectly suggest the diaphragm is horizontal or that the levator ani is a single uniform muscle.\n\nCrucial insight: the diaphragm carries dynamic load by muscle tone and fascial attachment, while its precisely positioned openings permit controlled function rather than representing simple defects."
   },
   {
-   "q": "Why does the perineum need its own separate anatomical region, when it is just the lower part of the pelvis?",
-   "body": "The perineum is the diamond-shaped region below the pelvic floor, bounded by the pubic symphysis in front, the ischial tuberosities at the sides, and the coccyx behind. It contains the external genitalia and the terminal parts of the urethra, vagina, and anal canal.\n\nMy Socratic question: the perineum is continuous with the pelvic cavity above. Why does it need its own named region with its own muscles, fascia, and blood supply?\n\nThe answer is that the perineum has a different job from the pelvis, and therefore a different architecture. The pelvis contains organs and transmits weight. The perineum provides the exit route for the urogenital and gastrointestinal systems, and it has to do two things the pelvis does not: control those exits voluntarily, and protect them from the outside environment.\n\nThe perineum is divided into two triangles by a line joining the ischial tuberosities. The urogenital triangle (front) contains the external genitalia and the openings of the urethra (and vagina in females). The anal triangle (back) contains the anal canal and the ischioanal fossae.\n\nEach triangle has its own muscles (superficial and deep perineal muscles in the urogenital triangle; external anal sphincter and levator ani in the anal triangle) and its own blood and nerve supply (from the pudendal nerve and internal pudendal vessels).\n\nCrucial insight: the perineum is where anatomy meets function most directly. The muscles of the perineum control urination, defecation, and sexual function. Damage to the pudendal nerve during childbirth - or during prolonged sitting - can cause perineal numbness, incontinence, and sexual dysfunction. The perineum is small, but it carries enormous clinical weight."
+   "q": "Why is the perineum studied in two triangles, and what occupies its superficial and deep spaces?",
+   "body": "The perineum is the diamond-shaped region inferior to the pelvic diaphragm. Its anterior point is pubic symphysis, posterior point coccyx, and lateral points ischial tuberosities; ischiopubic rami and sacrotuberous ligaments complete its side boundaries. A transverse line joining the ischial tuberosities separates the anterior urogenital triangle from the posterior anal triangle. This division is not merely for convenience: different openings, fascial spaces, nerves and vessels occupy each region. In the urogenital triangle, the perineal membrane spans the ischiopubic rami and provides attachment and support for erectile structures and associated muscles. The superficial perineal pouch is located between the perineal membrane and membranous superficial fascia (Colles fascia); the region superior to the membrane includes the deep perineal space. Modern descriptions recognise variation and continuity of deep spaces rather than a perfectly sealed urogenital diaphragm.\n\nMy Socratic question: Why does a tear in one part of the urogenital region produce a different pattern of fluid spread from an injury above the pelvic diaphragm?\n\nThe answer is fascial continuity and attachment determine the available pathways. The superficial pouch contains roots of erectile structures (crura of penis or clitoris and bulb of penis or vestibular bulbs), ischiocavernosus, bulbospongiosus and superficial transverse perineal muscles, together with associated vessels and nerves. In female anatomy it also contains greater vestibular glands. The urethra traverses the membrane and associated deep sphincter complex; in female anatomy the vagina also traverses the region. In males the deep pouch contains the external urethral sphincter region and bulbourethral glands. Female deep sphincter organisation includes compressor urethrae and urethrovaginal sphincter components. If the spongy urethra and surrounding coverings are disrupted, urine can track through the superficial space toward scrotum, penis and lower anterior abdominal wall in characteristic patterns, depending on which fascial layers remain intact. This differs from extravasation from a more proximal urethral injury.\n\nThe anal triangle contains anal canal, sphincters and paired fat-filled ischioanal fossae. Each fossa lies lateral to the anal canal and inferior to the sloping levator ani, bounded laterally by obturator internus and its fascia. The pudendal canal lies in that lateral wall; inferior rectal vessels and nerves cross the fat toward the anal canal. Fat allows expansion during defecation, and communications between spaces may permit spread of infection. The perineal body is a fibromuscular node between anal canal and genital structures where several muscles and fascia converge, contributing to outlet support. In the lab, trace the boundaries first, then identify the perineal membrane, erectile roots, sphincters, ischioanal fat and perineal body. Clinical conditions affecting these spaces are reasoned through fascial boundaries and specific injuries, not diagnosed merely by a location name.\n\nCrucial insight: the perineum has distinct functional spaces and routes. Their fascial attachments explain both normal access to pelvic outlets and patterns of pathological spread."
   },
   {
-   "q": "The pudendal nerve supplies the perineum. Why is it vulnerable to injury in a way most nerves are not?",
-   "body": "The pudendal nerve arises from S2, S3, and S4, and supplies sensation and motor control to the perineum - the external anal and urethral sphincters, the perineal muscles, and the skin of the external genitalia. It is a small nerve, but it is unusually vulnerable to compression.\n\nMy Socratic question: the pudendal nerve is deep within the pelvis. What is it about its course that makes it prone to injury?\n\nThe answer is that the pudendal nerve takes a peculiar path. It leaves the pelvis through the greater sciatic foramen, hooks around the ischial spine (the sacrospinous ligament), and re-enters the pelvis through the lesser sciatic foramen. From there it runs through the pudendal canal (Alcock's canal) along the lateral wall of the ischioanal fossa.\n\nThat hook around the ischial spine and the passage through the pudendal canal are the vulnerable points. Prolonged sitting on a hard surface compresses the nerve against the ischial tuberosity. Childbirth stretches and compresses it. Cycling for long hours compresses it repeatedly. All of these cause pudendal neuralgia - pain, numbness, and dysfunction in the perineum.\n\nCrucial insight: pudendal nerve entrapment is a recognisable clinical syndrome, sometimes called \"cyclist's syndrome\" or \"Alcock's canal syndrome.\" The anatomy of the nerve's course - specifically its relation to the ischial spine and the pudendal canal - explains both why it happens and why pudendal nerve blocks (injections at the ischial spine) can relieve it."
+   "q": "How does the pudendal nerve travel from the sacral plexus to the perineum?",
+   "body": "The sacral plexus forms on the anterior surface of piriformis, receiving the lumbosacral trunk (L4–L5 contribution) and sacral anterior rami. Branches supply the lower limb, gluteal region and pelvic structures. The pudendal nerve arises primarily from S2–S4 ventral rami and is the major somatic nerve of the perineum. To understand its course, revisit the ligaments and foramina. Sacrospinous ligament extends from sacrum and coccyx to ischial spine, while sacrotuberous ligament reaches the ischial tuberosity. Together they create the bony-ligamentous passage boundaries. Piriformis traverses the greater sciatic foramen; pudendal nerve and internal pudendal vessels usually leave the pelvic cavity below piriformis through that foramen, curve near the ischial spine posterior to the sacrospinous ligament and enter the perineum through the lesser sciatic foramen.\n\nMy Socratic question: Why does the nerve leave the pelvis before returning to a nearby region, and why is the ischial spine an important landmark?\n\nThe answer is the nerve reaches the perineal side of the pelvic diaphragm through a route constrained by muscles, ligaments and fossae rather than passing straight through the pelvic floor. Its course near the ischial spine and sacrospinous ligament is identifiable clinically and on anatomical images. It then travels with the internal pudendal vessels through a fascial tunnel in obturator internus fascia called the pudendal or Alcock canal. Principal branches include inferior rectal nerves for the external anal sphincter and adjacent skin, perineal branches supplying perineal structures and related external urethral sphincter components, and dorsal nerve of penis or clitoris for somatic sensation. Branching patterns vary, including the origin of inferior rectal nerves. The pudendal nerve carries somatic sensation and motor fibres; it is not equivalent to pelvic splanchnic nerves, despite shared S2–S4 segmental origin.\n\nInjury, compression or traction may affect the nerve or its branches during certain pelvic injuries, prolonged pressure or childbirth. Possible symptoms include altered perineal sensation or pain and disturbances of sphincter or sexual function, but these symptoms are not specific enough to identify a pudendal lesion on their own. An ischial-spine-related nerve block can target pudendal distribution in professional clinical practice; that anatomical relationship is the examinable fact, not a procedural guide. Distinguish the nerve to levator ani from the pudendal trunk, and distinguish the somatic dorsal nerve from cavernous autonomic pathways. In a lateral pelvic view, follow the greater sciatic foramen, ischial spine, lesser sciatic foramen and obturator fascia as sequential landmarks. Compared with the sciatic nerve, which proceeds into gluteal and lower-limb regions, the pudendal nerve returns to reach the perineum.\n\nCrucial insight: remember the complete spatial route, not just S2–S4. The somatic nerve’s relationship to the ischial spine, sciatic foramina and obturator fascia explains how it reaches the pelvic outlets."
   },
   {
-   "q": "The pelvic organs sit in a cavity surrounded by bone. Why do they not simply fall out through the pelvic floor?",
-   "body": "The pelvic organs - bladder, rectum, and in females the uterus and vagina - are suspended in the pelvic cavity by a complex set of ligaments, fascia, and muscles. There is no bone floor below them; the floor is muscular.\n\nMy Socratic question: gravity is constantly pulling the pelvic organs downward. What holds them up?\n\nThe answer is a coordinated support system, not a single structure. Three layers work together.\n\nFirst, the pelvic floor muscles (mainly levator ani), which form the muscular bowl beneath the organs. Second, the endopelvic fascia and its condensations - the ligaments that suspend each organ to the pelvic side wall: the cardinal and uterosacral ligaments for the uterus, the pubocervical fascia for the bladder, and the rectovaginal fascia for the rectum. Third, the perineal body, which anchors the lower end of the support system.\n\nThese structures do not act alone. The support is dynamic - the pelvic floor muscles contract reflexively whenever intra-abdominal pressure rises, tightening the whole system at the moment it is needed.\n\nCrucial insight: pelvic organ prolapse occurs when this support system fails - usually from a combination of childbirth injury, chronic straining, and loss of oestrogen after menopause. The organ descends into or through the vagina. Understanding which structure has failed - muscle, fascia, or both - determines the surgical repair. The anatomy is not abstract; it is the surgical blueprint."
+   "q": "How do pelvic fascia, visceral relationships and peritoneal reflections maintain organ position?",
+   "body": "The pelvic cavity contains organs that must fill, empty and move relative to each other. The bladder lies anteriorly behind pubic symphysis, in the retropubic space, and expands superiorly with filling. The rectum follows the sacral curvature posteriorly, transitioning at the anorectal junction. In male anatomy seminal vesicles lie posterior to bladder, prostate lies below bladder, and the rectovesical pouch is a peritoneal reflection between bladder and rectum. In female anatomy uterus and vagina intervene between bladder and rectum, producing the vesicouterine and rectouterine (Douglas) pouches. Peritoneum covers selected surfaces rather than forming a complete envelope around every pelvic organ. The distal ureter enters the bladder obliquely; in males ductus deferens crosses above it, and in females uterine artery crosses above it near the cervix. These crossing relationships are clinically important because separate tubes and vessels can be injured together.\n\nMy Socratic question: Why can a flexible organ such as the bladder or uterus preserve its position during changing volume without needing a rigid attachment directly to bone?\n\nThe answer is visceral pelvic fascia and parietal fascia form connective-tissue pathways and attachments in association with vessels and nerves, while pelvic floor muscles control the size and orientation of the openings. Parietal fascia lines the muscles and walls; visceral fascia invests organs. The endopelvic connective tissue and its condensations provide regional support rather than a universally separable set of thick ligaments. Cardinal and uterosacral complexes support cervix and upper vagina, while paravaginal connective tissue helps support the mid-vaginal wall. The perineal body and membrane contribute at the outlet. Broad ligament carries peritoneal and vascular relationships but provides limited mechanical restraint by itself. These structures function together and adapt to organ filling and movement.\n\nWhen anterior vaginal support fails, the anterior vaginal wall may descend with the bladder (commonly called cystocele); posterior wall prolapse may involve rectal wall bulging (rectocele); apical prolapse involves uterus or vaginal apex. Different defects can coexist, and pelvic support dysfunction can affect male structures as well. The muscular diaphragm and fascial attachments resist descent and maintain urethral position important for continence, while sphincter and neurologic function determine actual closure. Pelvic floor muscle training or mechanical support can be useful in appropriate clinical contexts but anatomical classification alone does not determine treatment. On a sagittal reference plate, trace bladder–uterus or prostate–rectum relationships, then identify the peritoneal pouches and ureter crossings. A practical station may ask which structure is most at risk near the uterine artery: the distal ureter passes beneath it. Do not infer that the peritoneal pouch is the same as a fascial space or that all pelvic vessels lie intraperitoneally.\n\nCrucial insight: organ position reflects a coordinated flexible support system. Memorise anterior-to-posterior relations, peritoneal reflections and important crossings before considering the consequences of disruption."
   },
   {
-   "q": "The pelvic autonomic nerves are complex. Why does the pelvis need such an elaborate autonomic supply, when the gut already has its own nervous system?",
-   "body": "The pelvis contains a dense network of autonomic nerves - the superior and inferior hypogastric plexuses, the pelvic splanchnic nerves, and the pelvic plexus. This is one of the most complex autonomic regions in the body.\n\nMy Socratic question: the gut's enteric nervous system can run the gut on its own. Why does the pelvis need such an elaborate extrinsic autonomic supply?\n\nThe answer is that the pelvic organs have functions the enteric nervous system cannot handle alone. The bladder must store urine for hours and then empty on command. The internal anal sphincter must remain closed except during defecation. The reproductive organs must respond to sexual arousal and, in females, to the hormonal cycle. These are not gut functions; they are pelvic organ functions, and they require coordination from the autonomic nervous system.\n\nThe pelvic autonomic supply is a mix of sympathetic and parasympathetic. Sympathetic fibres come from the lumbar splanchnic nerves and the superior hypogastric plexus; they generally promote storage - relaxing the detrusor muscle of the bladder and contracting the internal urethral sphincter. Parasympathetic fibres come from the pelvic splanchnic nerves (S2-S4); they generally promote emptying - contracting the detrusor and relaxing the internal sphincter.\n\nCrucial insight: the interplay between sympathetic and parasympathetic is what makes bladder and bowel control possible. Damage to the pelvic splanchnic nerves - as in pelvic surgery or spinal cord injury - causes urinary retention and constipation. Damage to the sympathetic supply causes incontinence. The pelvic autonomic system is what translates higher-level commands (like \"hold it in\" or \"let go\") into coordinated organ responses."
+   "q": "How do somatic and autonomic nerves coordinate bladder function, defecation and sexual physiology?",
+   "body": "Within the pelvis, voluntary skeletal-muscle pathways and involuntary visceral control have different routes. The superior hypogastric plexus lies anterior to the lower lumbar region and sacral promontory; it receives sympathetic pathways and visceral afferents, then divides into right and left hypogastric nerves descending into the pelvis. The inferior hypogastric plexuses lie lateral to pelvic viscera and receive hypogastric nerves, sacral sympathetic contributions and parasympathetic pelvic splanchnic nerves from S2–S4. These networks give organ-related branches, including vesical, rectal, prostatic and uterovaginal pathways. Sacral splanchnic nerves from the sympathetic trunks are sympathetic, whereas pelvic splanchnic nerves from sacral spinal ventral rami are parasympathetic. The somatic pudendal nerve is distinct from both.\n\nMy Socratic question: What switches the bladder from relaxed storage with a closed outlet to effective emptying, without relying only on voluntary control of the sphincter?\n\nThe answer is during storage, sympathetic pathways from thoracolumbar spinal levels via hypogastric nerves contribute to detrusor relaxation (including beta-3 mechanisms) and smooth-muscle outlet resistance (including alpha-1 mechanisms); somatic pudendal activity maintains the striated external urethral sphincter. Bladder filling activates sensory pathways. When coordinated micturition is appropriate, central control facilitates parasympathetic pathways through pelvic splanchnic nerves, activating detrusor contraction chiefly through muscarinic receptors, while reducing sympathetic and somatic outlet activity. Relaxation of the outlet and external sphincter permits emptying. Anatomy of the bladder-neck smooth muscle differs between individuals and between typical male and female anatomy; it is not simply an identical discrete ring in all cases. A contraction against a closed outlet is therefore not coordinated voiding.\n\nRectal distension and enteric reflexes cooperate with parasympathetic input, internal and external sphincters, abdominal pressure and puborectalis. Sexual function also combines networks: parasympathetic cavernous pathways contribute vasodilation and erection, sympathetic pathways participate in emission, and somatic pathways support sensation and rhythmic perineal muscle contraction. Visceral pain afferent routes depend on the structure and peritoneal relationships; the pelvic pain line is a useful broad concept but not an absolute rule for all organs. Pelvic surgery or injury can disrupt autonomic pathways near rectum, prostate or cervix and influence bladder, bowel and sexual functions. A clinical deficit is not proof of a single plexus injury; central pathways and organs themselves also contribute. In practical revision, draw a three-column pathway from spinal levels to nerve type to target. Compare pelvic splanchnic, sacral splanchnic and pudendal nerves explicitly. A labelled diagram or visual lab model gives spatial orientation but may not include every small autonomic fibre.\n\nCrucial insight: the sacral origin S2–S4 does not identify the nerve type on its own. Link somatic, parasympathetic and sympathetic pathways to different effectors and coordinated phases of function."
   },
   {
-   "q": "The pelvic bones fuse into one structure in adults, yet they start as separate bones in children. Why does the body fuse them?",
-   "body": "In children, the pelvis is made of separate bones - ilium, ischium, and pubis - joined by cartilage. In adults, they have fused into a single hip bone on each side, with no visible seam where they once met.\n\nMy Socratic question: why does the body fuse these bones, when keeping them separate would allow more flexibility?\n\nThe answer is the same reason the pelvis is made of bone at all - weight transmission. Separately articulated bones would not reliably transmit the enormous forces the pelvis must handle during walking, running, and jumping. By fusing, the three bones form a single rigid arch that distributes weight reliably across the hip joints.\n\nThe fusion happens at the acetabulum (the hip socket) in the region called the triradiate cartilage, which closes around puberty. After fusion, only the three joints of the pelvis remain - the two sacroiliac joints and the pubic symphysis - and each of these is designed to be strong and largely immobile.\n\nCrucial insight: the fusion point - the triradiate cartilage - is clinically significant. In children, before fusion, a fracture through the pelvis can injure this growth centre and produce long-term deformity. After fusion, the bone is one piece and behaves accordingly. Knowing the developmental timeline explains why paediatric pelvic fractures are managed differently from adult ones."
+   "q": "How do the internal iliac arteries, veins and lymphatic pathways organise the pelvic region?",
+   "body": "Follow blood into the pelvis from the abdominal aorta, which divides into common iliac arteries around the L4 vertebral level, with individual variation. Each common iliac divides into external and internal iliac arteries near the pelvic brim. The external iliac continues under the inguinal ligament as the femoral artery, whereas internal iliac descends into the true pelvis and supplies viscera, pelvic wall, perineal region and parts of the gluteal region. A conventional internal iliac branching model distinguishes posterior and anterior divisions. Posterior division commonly gives iliolumbar, lateral sacral and superior gluteal arteries. Anterior division often gives umbilical and superior vesical branches, obturator, middle rectal, internal pudendal and inferior gluteal arteries, with inferior vesical commonly described in males and uterine and vaginal branches in females. Branching origins and trunks vary, so this is a learning map, not an invariant pattern.\n\nMy Socratic question: If internal iliac arteries are the major visceral supply, why do some pelvic organs and structures also receive vessels directly from the abdominal aorta or other arterial systems?\n\nThe answer is development and regional connections produce overlapping territories. Ovarian and testicular arteries retain high abdominal origins despite the final position of the gonads. Superior rectal artery is the terminal branch of inferior mesenteric artery and connects with middle and inferior rectal pathways. Uterine arteries connect with ovarian branches; pelvic vessels also connect with external iliac and femoral territories, including variable obturator connections near the superior pubic ramus. The internal pudendal artery travels with the pudendal nerve around the ischial spine and through the pudendal canal, supplying much of the perineum. Venous blood from pelvic viscera enters plexuses and tributaries of internal iliac veins, which unite with external iliac veins to form common iliac veins and then the inferior vena cava. Rectal venous return has portal and systemic connections, while gonadal venous drainage follows its characteristic right–left pattern.\n\nLymphatic pathways often broadly follow blood vessels but drain different tissues to distinct nodes. Internal iliac nodes receive drainage from many deeper pelvic structures, external iliac nodes from several anterior pelvic organs and pathways, and sacral nodes from posterior pelvic structures. Common iliac groups receive drainage onward toward lumbar nodes. Testes and ovaries primarily drain directly toward lumbar (para-aortic) nodes; scrotal skin and much of vulva drain to superficial inguinal nodes. Anal canal drainage above and below the pectinate line differs: proximal regions often drain to pelvic or mesenteric-related groups, while distal skin-associated regions drain toward superficial inguinal nodes. Cervical and uterine lymph routes overlap between pelvic and lumbar groups and vary by part. Cross-connections matter in the spread of malignancy and infection, but an individual node enlargement has many possible causes. Work through a pelvic vessel map with two colours and distinguish each destination from its supply; avoid assigning all pelvic organs a single artery or lymph node.\n\nCrucial insight: internal iliac branching organises the main map, but embryological origin, anastomoses and drainage landmarks explain the exceptions. Learn arteries, veins and lymphatics as separate networks."
   },
   {
-   "q": "The pelvic floor must relax during childbirth, but also maintain continence the rest of the time. How can one structure do both?",
-   "body": "The pelvic floor muscles are among the most impressive in the body. They hold the abdominal contents in place for decades, and then, during childbirth, they stretch to allow a baby to pass through.\n\nMy Socratic question: how can the same muscles be strong enough for continence and flexible enough for birth?\n\nThe answer is a combination of muscle fibre types, hormonal effects, and the mechanics of stretching. The levator ani contains a mix of slow-twitch (type I) fibres, which maintain continuous resting tone for continence, and fast-twitch (type II) fibres, which contract quickly when intra-abdominal pressure rises suddenly. It is a muscle built for both endurance and speed.\n\nDuring pregnancy, hormones (especially relaxin) soften the pelvic ligaments and fascia, increasing the compliance of the whole support system. During labour, the pelvic floor muscles stretch enormously - the levator hiatus can expand from about 3 cm to over 10 cm in diameter. The stretch is possible because the muscles are not stretched beyond their physiological limit in a normal delivery; but when the stretch is excessive or the delivery is difficult, the muscle fibres tear.\n\nCrucial insight: pelvic floor injury during childbirth is common - especially in first deliveries and instrumental deliveries. The most typical injury is an avulsion of the pubovisceral portion of levator ani from its attachment to the pubic bone. This injury is invisible on the outside but has long-term consequences: pelvic organ prolapse, urinary incontinence, and faecal incontinence. The anatomy of the pelvic floor is what makes these consequences predictable."
+   "q": "How do pelvic development, the outlet and pelvic floor mechanics explain injury and continence changes?",
+   "body": "The ilium, ischium and pubis develop as distinct ossification regions joined in the growing hip bone at the triradiate cartilage of the acetabulum. Fusion progresses through adolescence, with individual variation. Injury involving this growth region can alter acetabular development. In the mature skeleton the os coxae behaves as one bone, but the ring retains its articulations and a small degree of movement. Pelvic soft tissues include fascia, ligaments, skeletal muscle and nerves, each experiencing different forces in gait, posture, lifting, coughing and during pregnancy. Levator ani includes slow and fast motor units, supporting sustained tone as well as rapid recruitment for changing pressure. Continence requires sufficient closure and appropriate relaxation, not simply a very strong contraction at every moment.\n\nMy Socratic question: Why might damage to a bony pelvic ring, a levator attachment and a nerve each produce different consequences even if all are described as pelvic injuries?\n\nThe answer is these injuries affect different components of the load-transfer and outlet mechanisms. A fracture may compromise structural stability and damage venous plexuses or arterial branches; the bladder or urethra may also be injured in certain patterns. A muscle detachment or overstretch can reduce dynamic support, widen the hiatus or alter the anorectal angle. A nerve lesion can disrupt motor coordination or sensation despite intact gross muscle anatomy. Pregnancy-related tissue remodelling and hormonal changes, uterine growth and the forces of vaginal delivery can affect different tissues. Levator avulsion is one recognised pelvic floor injury, but the frequency of specific injuries depends on population, assessment method and delivery circumstances. Perineal lacerations, sphincter injury and nerve stretch are other important mechanisms and are not equivalent to levator avulsion.\n\nStress urinary incontinence involves leakage associated with increases in pressure such as coughing or exertion, with mechanisms including urethral closure and support deficits. Other forms of urinary or faecal incontinence involve different mechanisms, including neurologic dysfunction, sphincter damage, stool characteristics and altered bladder activity. Pelvic floor dysfunction can also involve pain and excessive resting tone or impaired relaxation. During childbirth, the fetal passage and maternal soft tissues change dynamically; do not memorise a single universal levator diameter or assume every delivery causes permanent injury. In laboratory medicine, pelvic trauma may require assessment of blood loss and associated organ injury through clinical teams; specimen findings do not by themselves locate a specific torn structure. In an anatomy station, connect the lesion in the question to its specific anatomical role: pelvic ring to stability and blood loss, perineal body to outlet reinforcement, puborectalis to anorectal angle, pudendal branch to somatic function, and visceral plexus to organ regulation.\n\nCrucial insight: stable bone, active muscle, intact connective tissue and coordinated neural control are different requirements. A change in one component can alter pelvic function without identical damage to all the others."
   },
   {
-   "q": "The pelvis and perineum are often taught as separate topics. Why is that division partly artificial?",
-   "body": "In many anatomy courses, \"pelvis\" and \"perineum\" are taught as two distinct regions, with separate lectures, separate examinations, and separate diagrams. But the body does not recognise this boundary.\n\nMy Socratic question: is the division between pelvis and perineum a real anatomical boundary, or an artificial one?\n\nThe answer is that it is partly artificial - a teaching convenience, not a fundamental division. The pelvic cavity and perineum are continuous. The pelvic floor muscles (levator ani, coccygeus) have parts above and parts below the pelvic floor line. The pudendal nerve supplies structures in both regions. The pelvic organs exit through the perineum. The pelvic fascia becomes the perineal fascia.\n\nThe line that divides them - a horizontal plane through the pelvic floor - is a functional boundary, not an embryological or structural one. The pelvis contains the organs and transmits weight; the perineum is the exit region with voluntary sphincters and external genitalia. But the two work as one system.\n\nCrucial insight: this continuity matters clinically. Pelvic organ prolapse is a disease of both regions - the support system fails in the pelvis, and the consequences appear in the perineum. Pelvic floor muscle training strengthens the whole system, not just one part. And surgical approaches to pelvic organs - vaginal, perineal, abdominal - depend on understanding how the two regions connect. The division is a teaching tool; the patient's body works as a whole."
+   "q": "How do the pelvis and perineum form one spatial system without losing their distinct anatomical boundaries?",
+   "body": "Finish by building a three-dimensional mental map from the pubic symphysis and sacrum. The pelvic brim delimits the entrance into the lesser pelvis. The lateral wall contains obturator internus and routes through the obturator canal; the posterior wall includes sacrum and piriformis, with routes through the greater sciatic foramen. The pelvic diaphragm forms a sloping inferior boundary made chiefly of levator ani and coccygeus. The perineum lies below it, organised into urogenital and anal triangles, continuous with certain fascial and vascular routes but anatomically distinct from the pelvic cavity above. The perineal membrane and perineal body help organise the anterior outlet, while ischioanal fossae provide spaces on either side of the anal canal. Bladder, reproductive organs and rectum occupy the pelvis in characteristic anterior-to-posterior relation and their outlet structures traverse the diaphragm and perineal region.\n\nMy Socratic question: When an examiner asks you to trace a structure from inside the pelvis to the perineum, why is naming the nerve, vessel or organ insufficient without landmarks?\n\nThe answer is because anatomical knowledge must predict where a structure changes region and what else can be affected at the same site. Pudendal nerve provides the classic example: S2–S4, greater sciatic foramen, ischial spine, lesser sciatic foramen, pudendal canal and terminal distribution. The internal pudendal artery travels with it, while pelvic autonomic plexuses remain closely associated with viscera. The urethra passes through continence-related muscular and fascial structures; the anorectal junction is shaped by puborectalis and then the anal canal passes through sphincters into the anal triangle. Each route crosses specific boundaries without making the pelvis and perineum interchangeable. In the pelvis, the ureter crosses under uterine artery or ductus deferens depending on anatomy, illustrating another valuable spatial relationship.\n\nPractise four linked lab stations. First, identify ilium, ischial spine, tuberosity, sacral promontory and pubic arch in a skeletal or CAD model; point out inlet versus outlet. Second, trace levator ani subdivisions, coccygeus, obturator internus and piriformis; decide which are pelvic wall muscles and which form the diaphragm. Third, label urogenital and anal triangles, perineal membrane, body and ischioanal fossae on a reference view; inspect urethral and anorectal routes. Fourth, follow internal iliac arterial branches, pudendal nerve and pelvic autonomic pathways, then map the different lymphatic routes of gonads and perineal skin. Use Human Lab for verified male pelvic surfaces and Atlas/reference plates for structures or female anatomy absent from those meshes. Explain in one sentence what a lesion at each landmark could influence. That converts spatial recall into practical anatomical reasoning without claiming that a simplified diagram captures every small structure.\n\nCrucial insight: the diaphragm defines an anatomical boundary, but vessels, nerves, outlets and fascial continuities connect the two regions. Learn them as an integrated map with precise distinctions."
   }
  ],
  "theory": [
   {
-   "q": "Name the bones that form the pelvic girdle and the joints that unite them.",
-   "a": "The pelvic girdle is formed by the two hip bones (each a fusion of ilium, ischium, and pubis), the sacrum, and the coccyx. The joints are: the two sacroiliac joints (between the ilium and sacrum), the pubic symphysis (between the two pubic bones), and the sacrococcygeal joint."
+   "q": "Name the bones of the pelvic girdle and bony pelvis, and describe their joints, ligamentous supports and load transfer.",
+   "a": "Pelvic girdle strictly comprises two hip bones; bony pelvis additionally includes sacrum and coccyx. Each os coxae contains fused ilium, ischium and pubis meeting at acetabulum. Two sacroiliac joints link sacrum and ilia posteriorly and pubic symphysis links bodies of pubic bones anteriorly. The symphysis is secondary cartilaginous; sacroiliac articulations have synovial and strong ligamentous components. Sacrococcygeal articulation connects sacrum and coccyx. Interosseous and posterior sacroiliac, iliolumbar, sacrospinous and sacrotuberous ligaments stabilise the region. Trunk forces pass from sacrum through hip bones and acetabula to femoral heads in standing, or toward ischial tuberosities when seated."
   },
   {
-   "q": "Define the pelvic inlet and pelvic outlet, and state the clinical importance of each.",
-   "a": "The pelvic inlet (pelvic brim) is the upper opening from the greater to the lesser pelvis, bounded by the sacral promontory, arcuate lines, pectineal lines, and pubic crest. The pelvic outlet is the lower opening from the lesser pelvis to the perineum, bounded by the pubic arch, ischial tuberosities, and coccyx. Their shapes determine the feasibility of vaginal delivery in obstetrics."
+   "q": "Define the inlet, greater and lesser pelvis, outlet and important pelvic diameters.",
+   "a": "The brim traces sacral promontory, sacral ala, arcuate line, pectineal line, pubic crest and upper symphysis; it defines inlet and separates greater pelvis above from lesser pelvis below. The outlet is bounded by inferior symphysis and pubic arch anteriorly, ischiopubic rami and ischial tuberosities laterally, sacrotuberous ligaments posterolaterally and coccyx posteriorly. Anatomical conjugate relates promontory to upper symphysis; obstetric conjugate is shortest distance to posterior symphysis; diagonal conjugate reaches inferior symphyseal border. Interspinous dimension relates to midpelvis and intertuberous to outlet. Pelvic geometry varies considerably; birth feasibility depends on fetal dimensions, position, soft tissues and labour dynamics as well as maternal bony anatomy."
   },
   {
-   "q": "Name the muscles of the pelvic floor and describe their arrangement.",
-   "a": "The pelvic floor is formed mainly by the levator ani (with three parts: pubococcygeus, iliococcygeus, and puborectalis) and the coccygeus. The levator ani forms a funnel-shaped muscular bowl, sloping downward and forward from the pelvic side walls. The puborectalis slings around the anorectal junction to maintain the anorectal angle."
+   "q": "Name pelvic wall muscles, the pelvic diaphragm and the functions and innervation of levator ani.",
+   "a": "Obturator internus lines lateral wall, its tendon exiting lesser sciatic foramen; piriformis lines posterior wall and exits greater sciatic foramen. Pelvic diaphragm is levator ani plus coccygeus and fascia. Pubococcygeus extends from pubic region and arch to midline attachments, iliococcygeus from posterior tendinous arch and ischial spine toward posterior midline, and puborectalis forms a U-shaped sling around anorectal junction. Coccygeus extends from ischial spine to lateral sacrum/coccyx. Levator ani supports organs, narrows hiatus and assists continence; puborectalis maintains anorectal angle. Sacral branches including nerve to levator ani and variable pudendal contributions supply muscles; pudendal innervation is important to external sphincters. Coordinated relaxation also enables emptying."
   },
   {
-   "q": "Describe the divisions of the perineum and the contents of each.",
-   "a": "The perineum is divided by a line joining the ischial tuberosities into two triangles. The urogenital triangle (anterior) contains the external genitalia and the openings of the urethra (and vagina in females), along with the superficial and deep perineal muscles. The anal triangle (posterior) contains the anal canal and the ischioanal fossae."
+   "q": "Define the perineum, its triangles, superficial and deep spaces, and the ischioanal fossae.",
+   "a": "Diamond-shaped perineum lies inferior to diaphragm, bounded by symphysis, ischiopubic rami, ischial tuberosities, sacrotuberous ligaments and coccyx. Line across tuberosities separates urogenital and anal triangles. Superficial pouch below membrane contains erectile roots, bulbospongiosus, ischiocavernosus, superficial transverse muscles; female greater vestibular glands also lie here. Deep region above membrane contains external urethral sphincter complex, male bulbourethral glands and other associated structures. The anal triangle contains anus, sphincters and fat-filled ischioanal fossae, with obturator fascia laterally, levator ani superior-medially and inferior rectal neurovascular structures crossing. The perineal body is a midline fibromuscular attachment point. Fascial boundaries influence spread of fluid or infection."
   },
   {
-   "q": "Describe the course of the pudendal nerve and explain its vulnerability to injury.",
-   "a": "The pudendal nerve arises from S2-S4, leaves the pelvis through the greater sciatic foramen, hooks around the ischial spine (sacrospinous ligament), and re-enters through the lesser sciatic foramen to run through the pudendal canal. It is vulnerable to compression at the ischial spine (prolonged sitting, cycling) and in the pudendal canal (childbirth), causing pudendal neuralgia."
+   "q": "Trace the pudendal nerve and internal pudendal vessels, naming landmarks and principal nerve branches.",
+   "a": "Pudendal nerve arises from anterior rami S2–S4. It exits greater sciatic foramen inferior to piriformis, curves near ischial spine behind sacrospinous ligament, enters lesser sciatic foramen and travels in pudendal canal formed by obturator internus fascia alongside internal pudendal vessels. Inferior rectal branches supply external anal sphincter and skin, perineal branches supply perineal muscles and skin, and dorsal nerve of penis/clitoris carries important somatic sensation. Branching varies. Internal pudendal artery generally arises from anterior internal iliac division and supplies perineal tissues. Ischial-spine relation explains anatomical access and possible compression or traction; injury may disturb sensation and sphincter function. Pudendal nerve is somatic, not pelvic splanchnic parasympathetic."
   },
   {
-   "q": "Describe the support system of the pelvic organs.",
-   "a": "Support is provided by three layers: the pelvic floor muscles (levator ani), the endopelvic fascia and its condensations (cardinal and uterosacral ligaments for the uterus, pubocervical fascia for the bladder, rectovaginal fascia for the rectum), and the perineal body. The support is dynamic, with the muscles contracting reflexively when intra-abdominal pressure rises."
+   "q": "Describe the pelvic visceral relations, peritoneal pouches and organ support systems.",
+   "a": "Bladder lies anteriorly behind symphysis, rectum posteriorly against sacrum. Male prostate is inferior to bladder, seminal vesicles posterior; rectovesical pouch lies between bladder and rectum. Female uterus/vagina intervene; vesicouterine and rectouterine pouches reflect peritoneum between organs. The ureter passes under uterine artery near cervix and under ductus deferens near male bladder. Dynamic support arises from levator ani and coccygeus; visceral and parietal fascia connect organs to walls, with cardinal and uterosacral complexes assisting apical vaginal/uterine support. Perineal body and membrane reinforce lower outlet. Different support failures can cause anterior, apical or posterior prolapse; sphincter control and neuromuscular coordination additionally determine continence."
   },
   {
-   "q": "Explain the autonomic nerve supply of the pelvis and its effects on bladder function.",
-   "a": "Sympathetic fibres (from lumbar splanchnic nerves and superior hypogastric plexus) promote storage - relaxing the detrusor and contracting the internal urethral sphincter. Parasympathetic fibres (from pelvic splanchnic nerves, S2-S4) promote emptying - contracting the detrusor and relaxing the internal sphincter. The balance between them controls bladder function."
+   "q": "Explain autonomic and somatic control of the bladder during storage and voiding.",
+   "a": "Superior hypogastric plexus sends hypogastric nerves to paired inferior hypogastric plexuses, which receive sympathetic sacral contributions and parasympathetic pelvic splanchnic fibres from S2–S4. During storage, sympathetic hypogastric pathways promote detrusor relaxation and outlet smooth-muscle resistance, and somatic pudendal pathways maintain external sphincter tone. During coordinated voiding, pelvic splanchnic parasympathetic pathways activate detrusor muscarinic receptors; central networks inhibit storage/outlet pathways, enabling sphincter relaxation. Sensory afferents communicate filling state. Sacral splanchnic nerves are sympathetic, pelvic splanchnic parasympathetic. Injury to pelvic plexus may affect voiding, bowel and sexual functions; intact sphincters alone do not ensure normal bladder emptying."
   },
   {
-   "q": "Describe the arterial supply of the pelvis.",
-   "a": "The pelvic organs are supplied mainly by branches of the internal iliac artery: the superior and inferior vesical arteries (bladder), the uterine artery (uterus), the middle rectal artery (rectum), the internal pudendal artery (perineum), and the obturator artery (medial thigh). The rectum also receives supply from the superior rectal artery (from the inferior mesenteric artery) and the middle and inferior rectal arteries."
+   "q": "Describe the common divisions and branches of the internal iliac artery, their territories and important connections.",
+   "a": "Posterior division commonly gives iliolumbar, lateral sacral and superior gluteal arteries, supplying walls and gluteal region. Anterior division commonly gives umbilical/superior vesical, obturator, middle rectal, inferior gluteal and internal pudendal, with inferior vesical, uterine and vaginal branches according to anatomy; variation is common. Internal pudendal supplies perineum via sciatic foramina and pudendal canal. External iliac becomes femoral beneath inguinal ligament. Rectal supply also includes superior rectal from IMA; uterine and ovarian arterial branches connect, and gonadal arteries arise high from aorta. Pelvic venous plexuses mainly drain via internal iliac veins to common iliac veins and IVC, with important portal and gonadal exceptions."
   },
   {
-   "q": "Explain the clinical significance of pelvic fractures.",
-   "a": "Pelvic fractures can be life-threatening because the pelvis is rich in blood vessels and contains major venous plexuses. A fracture can tear these vessels and cause massive retroperitoneal haemorrhage. Fractures can also injure the bladder, urethra, rectum, and pelvic nerves. The mechanism of injury and the pattern of fracture determine the structures at risk."
+   "q": "Explain how pelvic fractures and injuries can affect stability, vessels, organs and pelvic floor function.",
+   "a": "The pelvic ring depends on intact osseous and ligamentous components. Ring disruption may impair load transfer, and injury to pelvic venous plexuses or arteries can cause serious haemorrhage; bladder and urethra may also be injured depending on fracture pattern. Growth-plate injury near triradiate cartilage may impair acetabular development in children. Muscle detachment or perineal body injury reduces dynamic or connective-tissue support, and sacral, pudendal or visceral nerve injury can disrupt continence and organ function. Pregnancy and delivery may increase strain on muscles and fascia; specific injuries and outcomes vary. Distinguish mechanical instability, blood loss, outlet defects and neurological dysfunction rather than assuming one explains every complication."
   },
   {
-   "q": "Describe the lymphatic drainage of the pelvis.",
-   "a": "Lymph from the pelvic organs drains primarily to the internal iliac nodes, then to the common iliac nodes and the para-aortic nodes. The rectum drains to the inferior mesenteric nodes (upper rectum), internal iliac nodes (middle rectum), and superficial inguinal nodes (lower rectum and anal canal). The external genitalia drain to the superficial inguinal nodes."
+   "q": "Describe pelvic and perineal lymphatic drainage with gonadal and anorectal exceptions.",
+   "a": "Deep pelvic organs drain through overlapping pathways into internal iliac, external iliac and sacral nodes, onward through common iliac and lumbar nodes. Ovarian and testicular lymph principally follows gonadal vessels to lumbar/para-aortic nodes because of embryological origin. Most scrotal skin and vulvar superficial tissue drain toward superficial inguinal nodes; deeper external genital parts may use other groups. Proximal anal canal drains mainly toward pelvic or mesenteric-associated pathways depending on level; below pectinate line lymph commonly reaches superficial inguinal nodes. Uterine drainage varies across cervix, body and fundus, including pelvic and lumbar groups and possible round-ligament route to superficial inguinal nodes. These routes guide anatomical reasoning but are not an individual staging prediction."
   }
  ],
  "videos": [
@@ -23640,554 +23640,554 @@ const T_AN2_PELVIS = {
  ],
  "mcqs": [
   {
-   "q": "The pelvis is built as a bony ring rather than a muscular wall mainly because it must:",
+   "q": "Which bones make up the pelvic girdle in its strict anatomical sense?",
    "o": [
-    "Store fat",
-    "Transmit the weight of the trunk and upper limbs to the legs",
-    "Protect the kidneys",
-    "Allow free movement of the trunk"
-   ],
-   "a": 1,
-   "w": "The bony pelvic ring transmits the entire weight of the upper body through the hip joints into the legs."
-  },
-  {
-   "q": "The pelvic girdle is formed by:",
-   "o": [
-    "Two hip bones, the sacrum, and the coccyx",
-    "Two femurs and the sacrum",
-    "Two hip bones and the lumbar vertebrae",
-    "The sacrum and the coccyx only"
+    "Right and left hip bones",
+    "Pubic bones and lumbar vertebrae only",
+    "Sacrum and coccyx only",
+    "Femora and sacrum"
    ],
    "a": 0,
-   "w": "The pelvic girdle consists of two hip bones, the sacrum and the coccyx."
+   "w": "The girdle consists of paired ossa coxae; the bony pelvis also includes sacrum and coccyx."
   },
   {
-   "q": "Each hip bone is formed by the fusion of the:",
+   "q": "Which three bones meet within each developing acetabulum?",
    "o": [
-    "Ilium, sacrum and pubis",
-    "Ilium, ischium and pubis",
-    "Ischium, sacrum and coccyx",
-    "Pubis, sacrum and coccyx"
-   ],
-   "a": 1,
-   "w": "Each hip bone fuses from the ilium, ischium and pubis."
-  },
-  {
-   "q": "The pelvis closes into a ring at which three joints?",
-   "o": [
-    "Two sacroiliac joints and the pubic symphysis",
-    "Two hip joints and the sacrococcygeal joint",
-    "Two sacroiliac joints and the hip joint",
-    "The pubic symphysis and two hip joints"
-   ],
-   "a": 0,
-   "w": "The two sacroiliac joints and the pubic symphysis close the pelvic ring."
-  },
-  {
-   "q": "The pelvic joints are strong and largely immobile because:",
-   "o": [
-    "They have no ligaments",
-    "They must reliably transmit the body's weight during walking and running",
-    "They are lined by synovial fluid only",
-    "They are made of cartilage"
-   ],
-   "a": 1,
-   "w": "Strength and near-immobility of the pelvic joints allow reliable weight transmission during movement."
-  },
-  {
-   "q": "The pelvic inlet is also called the:",
-   "o": [
-    "Pelvic outlet",
-    "Pelvic brim",
-    "Pelvic floor",
-    "Pubic arch"
-   ],
-   "a": 1,
-   "w": "The pelvic inlet is also called the pelvic brim."
-  },
-  {
-   "q": "The pelvic inlet separates the:",
-   "o": [
-    "Greater pelvis from the lesser pelvis",
-    "Abdominal cavity from the thoracic cavity",
-    "Two hip bones",
-    "Sacrum from the coccyx"
-   ],
-   "a": 0,
-   "w": "The pelvic inlet separates the greater pelvis (part of the abdomen) from the lesser pelvis (true pelvic cavity)."
-  },
-  {
-   "q": "The pelvic outlet is bounded posteriorly by the:",
-   "o": [
-    "Sacral promontory",
-    "Coccyx",
-    "Pubic symphysis",
-    "Arcuate line"
-   ],
-   "a": 1,
-   "w": "The coccyx forms the posterior boundary of the pelvic outlet."
-  },
-  {
-   "q": "In the female, the pelvic inlet is typically:",
-   "o": [
-    "Wider and rounder than in the male",
-    "Narrower and heart-shaped",
-    "Identical to the male",
-    "Larger than the pelvic outlet"
-   ],
-   "a": 0,
-   "w": "The female pelvic inlet is wider and rounder, adapted for childbirth."
-  },
-  {
-   "q": "An obstetrician measures the pelvic inlet and outlet mainly to:",
-   "o": [
-    "Diagnose kidney disease",
-    "Predict whether a vaginal delivery is possible",
-    "Assess posture",
-    "Determine blood type"
-   ],
-   "a": 1,
-   "w": "Inlet and outlet diameters help predict whether the fetal head can pass through the pelvis."
-  },
-  {
-   "q": "The main muscle of the pelvic floor is the:",
-   "o": [
-    "Obturator internus",
-    "Levator ani",
-    "Piriformis",
-    "Bulbospongiosus"
-   ],
-   "a": 1,
-   "w": "The levator ani forms the main muscular bowl of the pelvic floor."
-  },
-  {
-   "q": "The three named parts of the levator ani are:",
-   "o": [
-    "Pubococcygeus, iliococcygeus and puborectalis",
-    "Pubococcygeus, piriformis and coccygeus",
-    "Bulbospongiosus, ischiocavernosus and transversus perinei",
-    "Iliacus, psoas and quadratus lumborum"
-   ],
-   "a": 0,
-   "w": "The three parts of levator ani are pubococcygeus, iliococcygeus and puborectalis."
-  },
-  {
-   "q": "The pelvic floor does not collapse under the weight of abdominal contents because:",
-   "o": [
-    "It is made of cartilage",
-    "It is a slanted bowl that transmits load to the bones",
-    "It has no resting tone",
-    "It rests on bone directly"
-   ],
-   "a": 1,
-   "w": "Its funnel-shaped, slanted orientation directs load against the pelvic bones rather than resisting it directly."
-  },
-  {
-   "q": "The part of levator ani that slings around the anorectal junction, helping maintain faecal continence, is the:",
-   "o": [
-    "Iliococcygeus",
-    "Puborectalis",
-    "Coccygeus",
-    "Piriformis"
-   ],
-   "a": 1,
-   "w": "The puborectalis sling maintains the anorectal angle and contributes to faecal continence."
-  },
-  {
-   "q": "When intra-abdominal pressure rises suddenly, the pelvic floor muscles:",
-   "o": [
-    "Relax",
-    "Contract reflexively to maintain support",
-    "Stop working",
-    "Stretch passively without contracting"
-   ],
-   "a": 1,
-   "w": "The pelvic floor contracts reflexively during coughing, lifting or laughing to reinforce the support system."
-  },
-  {
-   "q": "The perineum is divided into two triangles by a line joining the:",
-   "o": [
-    "Ischial spines",
-    "Ischial tuberosities",
-    "Pubic tubercles",
-    "Sacroiliac joints"
-   ],
-   "a": 1,
-   "w": "A line joining the ischial tuberosities divides the perineum into urogenital and anal triangles."
-  },
-  {
-   "q": "The anterior triangle of the perineum is called the:",
-   "o": [
-    "Anal triangle",
-    "Urogenital triangle",
-    "Ischioanal triangle",
-    "Pelvic triangle"
-   ],
-   "a": 1,
-   "w": "The anterior triangle is the urogenital triangle."
-  },
-  {
-   "q": "The perineum's main difference from the pelvic cavity above is that it:",
-   "o": [
-    "Contains no muscles",
-    "Contains the exit routes for urogenital and gastrointestinal systems, with voluntary sphincters",
-    "Has no nerve supply",
-    "Contains only bone"
-   ],
-   "a": 1,
-   "w": "The perineum provides the voluntary sphincter control and external openings absent from the pelvic cavity itself."
-  },
-  {
-   "q": "The perineal body is best described as:",
-   "o": [
-    "A piece of bone",
-    "A fibromuscular node into which several perineal muscles insert",
-    "A nerve plexus",
-    "A cartilage ring"
-   ],
-   "a": 1,
-   "w": "The perineal body is a fibromuscular node between the vagina and anus in females (and urethra and anus in males) anchoring several muscles."
-  },
-  {
-   "q": "The chief artery supplying the perineum is the:",
-   "o": [
-    "Internal pudendal artery",
-    "External pudendal artery only",
-    "Obturator artery",
-    "Inferior epigastric artery"
-   ],
-   "a": 0,
-   "w": "The internal pudendal artery is the chief artery of the perineum."
-  },
-  {
-   "q": "The pudendal nerve arises from which spinal segments?",
-   "o": [
-    "L1-L3",
-    "S2-S4",
-    "T10-T12",
-    "C3-C5"
-   ],
-   "a": 1,
-   "w": "The pudendal nerve arises from the anterior rami of S2, S3 and S4."
-  },
-  {
-   "q": "The pudendal nerve hooks around which structure in its course?",
-   "o": [
-    "The ischial spine",
-    "The pubic symphysis",
-    "The sacral promontory",
-    "The coccyx"
-   ],
-   "a": 0,
-   "w": "The pudendal nerve leaves the pelvis through the greater sciatic foramen, hooks around the ischial spine, and re-enters via the lesser sciatic foramen."
-  },
-  {
-   "q": "Pudendal neuralgia is commonly associated with:",
-   "o": [
-    "Prolonged standing",
-    "Prolonged sitting on a hard surface",
-    "Walking",
-    "Running"
-   ],
-   "a": 1,
-   "w": "Prolonged sitting compresses the pudendal nerve against the ischial tuberosity or within the pudendal canal."
-  },
-  {
-   "q": "The pudendal nerve runs through which named canal?",
-   "o": [
-    "Inguinal canal",
-    "Pudendal (Alcock's) canal",
-    "Adductor canal",
-    "Femoral canal"
-   ],
-   "a": 1,
-   "w": "The pudendal canal (Alcock's canal) lies along the lateral wall of the ischioanal fossa."
-  },
-  {
-   "q": "Pudendal nerve injury during childbirth can cause:",
-   "o": [
-    "Vision loss",
-    "Perineal numbness, incontinence and sexual dysfunction",
-    "Foot drop",
-    "Hearing loss"
-   ],
-   "a": 1,
-   "w": "The pudendal nerve supplies the perineum; its injury can cause perineal sensory loss and sphincter dysfunction."
-  },
-  {
-   "q": "Pelvic organ support is provided by three layers. These include all of the following EXCEPT:",
-   "o": [
-    "Levator ani",
-    "Endopelvic fascia and its condensations",
-    "The perineal body",
-    "The obturator internus"
+    "Pubis, sacrum and femur",
+    "Ischium, sacrum and femur",
+    "Ilium, sacrum and coccyx",
+    "Ilium, ischium and pubis"
    ],
    "a": 3,
-   "w": "The obturator internus is not part of the pelvic organ support system."
+   "w": "The three components of os coxae unite at the acetabulum."
   },
   {
-   "q": "The ligament that suspends the uterus and cervix to the pelvic side wall is the:",
+   "q": "Which landmark carries much of the load when a person is seated upright?",
    "o": [
-    "Round ligament",
-    "Cardinal (transverse cervical) ligament",
-    "Ovarian ligament",
-    "Broad ligament only"
-   ],
-   "a": 1,
-   "w": "The cardinal ligament suspends the uterus and cervix to the pelvic side wall."
-  },
-  {
-   "q": "Pelvic organ prolapse is caused most commonly by:",
-   "o": [
-    "Ageing alone",
-    "Childbirth injury combined with menopausal loss of oestrogen",
-    "Chronic diarrhoea only",
-    "High-protein diet"
-   ],
-   "a": 1,
-   "w": "The combination of childbirth-related injury and menopausal oestrogen loss is the main cause of prolapse."
-  },
-  {
-   "q": "A cystocele is best described as:",
-   "o": [
-    "Prolapse of the bladder into the anterior vaginal wall",
-    "Prolapse of the rectum into the posterior vaginal wall",
-    "Prolapse of the uterus through the introitus",
-    "Prolapse of the small bowel"
+    "Ischial tuberosity",
+    "Pubic tubercle",
+    "Ischial spine",
+    "Anterior inferior iliac spine"
    ],
    "a": 0,
-   "w": "A cystocele is bladder prolapse into the anterior vaginal wall."
+   "w": "The tuberosities bear seated loads; the spines provide separate pelvic landmarks."
   },
   {
-   "q": "The first-line non-surgical treatment for pelvic organ prolapse is:",
+   "q": "Which joints link the major bony ring anteriorly and posteriorly?",
    "o": [
-    "Hormone replacement only",
-    "Pelvic floor muscle training",
-    "Immediate hysterectomy",
-    "Bed rest"
+    "Sacrococcygeal and bilateral hip joints only",
+    "Pubic symphysis and bilateral sacroiliac joints",
+    "Bilateral obturator joints and pubic symphysis",
+    "Bilateral knee and sacroiliac joints"
    ],
    "a": 1,
-   "w": "Pelvic floor muscle training is the first-line non-surgical treatment for prolapse and stress incontinence."
+   "w": "Sacroiliac joints link sacrum to ilia; symphysis completes the anterior ring."
   },
   {
-   "q": "The sympathetic nerve supply to the bladder promotes:",
+   "q": "What type of joint is the pubic symphysis?",
    "o": [
-    "Emptying",
-    "Storage",
-    "Detrusor contraction only",
-    "Relaxation of the internal urethral sphincter only"
+    "Pivot synovial joint",
+    "Ball-and-socket synovial joint",
+    "Secondary cartilaginous joint",
+    "Suture"
    ],
-   "a": 1,
-   "w": "Sympathetic supply promotes storage, relaxing the detrusor and contracting the internal urethral sphincter."
+   "a": 2,
+   "w": "The fibrocartilaginous symphysis permits limited movement and contributes ring stability."
   },
   {
-   "q": "The parasympathetic nerve supply to the bladder promotes:",
+   "q": "Which bony landmark represents the posterior midline boundary of the pelvic inlet?",
    "o": [
-    "Storage only",
-    "Emptying, contracting the detrusor and relaxing the internal sphincter",
-    "Contraction of the external sphincter",
-    "Relaxation of the detrusor only"
-   ],
-   "a": 1,
-   "w": "Parasympathetic supply promotes emptying by contracting the detrusor and relaxing the internal urethral sphincter."
-  },
-  {
-   "q": "The pelvic splanchnic nerves provide which type of supply to the pelvic organs?",
-   "o": [
-    "Sympathetic",
-    "Parasympathetic",
-    "Somatic motor",
-    "Somatic sensory"
-   ],
-   "a": 1,
-   "w": "Pelvic splanchnic nerves (S2-S4) provide parasympathetic supply to the hindgut and pelvic organs."
-  },
-  {
-   "q": "The superior hypogastric plexus is formed mainly by:",
-   "o": [
-    "Parasympathetic fibres",
-    "Sympathetic fibres",
-    "Somatic motor fibres",
-    "Sensory fibres"
-   ],
-   "a": 1,
-   "w": "The superior hypogastric plexus carries mainly sympathetic fibres to the pelvis."
-  },
-  {
-   "q": "Damage to the pelvic splanchnic nerves during pelvic surgery can cause:",
-   "o": [
-    "Increased urine output",
-    "Urinary retention and constipation",
-    "Better bladder control",
-    "No change in function"
-   ],
-   "a": 1,
-   "w": "Loss of parasympathetic supply from pelvic splanchnic nerves impairs bladder emptying and hindgut motility."
-  },
-  {
-   "q": "In children, the hip bone exists as separate bones joined by:",
-   "o": [
-    "Fibrous tissue",
-    "Cartilage",
-    "Bone",
-    "Synovial membrane"
-   ],
-   "a": 1,
-   "w": "In children, the ilium, ischium and pubis are joined by cartilage before fusing."
-  },
-  {
-   "q": "The three bones of the hip fuse at the:",
-   "o": [
-    "Acetabulum (triradiate cartilage)",
     "Sacral promontory",
-    "Pubic symphysis",
-    "Ischial spine"
+    "Ischial tuberosity",
+    "Posterior inferior iliac spine",
+    "Coccygeal tip"
    ],
    "a": 0,
-   "w": "Fusion of the ilium, ischium and pubis occurs at the acetabulum, through the triradiate cartilage."
+   "w": "The promontory marks the posterior midline brim; coccyx marks posterior outlet."
   },
   {
-   "q": "The triradiate cartilage typically closes:",
+   "q": "What does the pelvic brim separate?",
    "o": [
-    "In the first year of life",
-    "Around puberty",
-    "In old age",
-    "At birth"
+    "Pelvic cavity from ischioanal fossa",
+    "Superficial pouch from deep pouch",
+    "Anal triangle from urogenital triangle",
+    "Greater pelvis from lesser pelvis"
+   ],
+   "a": 3,
+   "w": "The brim defines the entrance to the lesser or true pelvis."
+  },
+  {
+   "q": "Which structure forms the posterior midline boundary of the pelvic outlet?",
+   "o": [
+    "Iliac crest",
+    "Coccyx",
+    "Sacral promontory",
+    "L4 vertebral body"
    ],
    "a": 1,
-   "w": "The triradiate cartilage closes around puberty, when the hip bone becomes one."
+   "w": "The coccyx forms the posterior outlet boundary, whereas sacral promontory relates to inlet."
   },
   {
-   "q": "In a child, a fracture through the triradiate cartilage can cause:",
+   "q": "Which structures form the lateral landmarks of the pelvic outlet?",
    "o": [
-    "No long-term problem",
-    "Long-term pelvic deformity",
-    "Only temporary pain",
-    "Immediate paralysis"
-   ],
-   "a": 1,
-   "w": "Before fusion, injury to the triradiate growth centre can produce lasting pelvic deformity."
-  },
-  {
-   "q": "After fusion, the pelvis behaves:",
-   "o": [
-    "As three separate bones",
-    "As a single rigid hip bone on each side",
-    "As a fully mobile joint",
-    "As cartilage"
-   ],
-   "a": 1,
-   "w": "After fusion, each hip bone behaves as one rigid unit, which is why adult pelvic fractures are managed differently from paediatric ones."
-  },
-  {
-   "q": "The levator ani contains both slow-twitch and fast-twitch fibres so that it can:",
-   "o": [
-    "Only contract briefly",
-    "Maintain resting tone and respond quickly to sudden pressure rises",
-    "Store fat",
-    "Absorb nutrients"
-   ],
-   "a": 1,
-   "w": "Slow-twitch fibres maintain continuous tone; fast-twitch fibres respond rapidly to sudden increases in intra-abdominal pressure."
-  },
-  {
-   "q": "During pregnancy, the pelvic ligaments and fascia soften due to:",
-   "o": [
-    "Increased calcitonin",
-    "Relaxin and other pregnancy hormones",
-    "Reduced blood flow",
-    "Increased bone mass"
-   ],
-   "a": 1,
-   "w": "Relaxin and other pregnancy hormones soften the pelvic ligaments and fascia, increasing compliance of the support system."
-  },
-  {
-   "q": "The most common pelvic floor injury during childbirth is:",
-   "o": [
-    "Fracture of the pubic symphysis",
-    "Avulsion of the pubovisceral portion of levator ani from the pubic bone",
-    "Rupture of the sacroiliac joint",
-    "Tear of the obturator internus"
-   ],
-   "a": 1,
-   "w": "Avulsion of the pubovisceral portion of levator ani from the pubic bone is the most common pelvic floor injury in childbirth."
-  },
-  {
-   "q": "Long-term consequences of pelvic floor injury during childbirth include:",
-   "o": [
-    "Improved continence",
-    "Pelvic organ prolapse and incontinence",
-    "Faster recovery of strength",
-    "Reduced need for pelvic floor training"
-   ],
-   "a": 1,
-   "w": "Pelvic floor injury can lead to pelvic organ prolapse and urinary or faecal incontinence later in life."
-  },
-  {
-   "q": "A first vaginal delivery is a risk factor for pelvic floor injury because:",
-   "o": [
-    "The levator hiatus expands from about 3 cm to over 10 cm in diameter",
-    "The pelvic floor relaxes permanently",
-    "The pubic symphysis fuses",
-    "The coccyx dislocates"
+    "Ischial tuberosities",
+    "Sacral alae",
+    "Anterior superior iliac spines",
+    "Ischial spines"
    ],
    "a": 0,
-   "w": "The levator hiatus can stretch from about 3 cm to over 10 cm during delivery, which is a major mechanical stress on the muscles."
+   "w": "Ischial tuberosities mark the outlet and also define the line separating perineal triangles."
   },
   {
-   "q": "The boundary between the pelvis and perineum is:",
+   "q": "Which diameter describes the shortest distance from sacral promontory to the posterior surface of the pubic symphysis?",
    "o": [
-    "A horizontal plane through the pelvic floor",
-    "A vertical plane through the mid-clavicular line",
-    "A diagonal plane through the sacrum",
-    "The pubic symphysis"
+    "Diagonal conjugate",
+    "Intertuberous diameter",
+    "Obstetric conjugate",
+    "Interspinous diameter"
+   ],
+   "a": 2,
+   "w": "The obstetric conjugate differs from the diagonal conjugate, which extends to the inferior border of symphysis."
+  },
+  {
+   "q": "Which two muscular groups constitute the pelvic diaphragm?",
+   "o": [
+    "Rectus abdominis and transversus abdominis",
+    "Piriformis and obturator internus",
+    "Levator ani and coccygeus",
+    "Bulbospongiosus and ischiocavernosus"
+   ],
+   "a": 2,
+   "w": "Levator ani and coccygeus with fascia form the main muscular diaphragm."
+  },
+  {
+   "q": "Which named components together form levator ani in the usual description?",
+   "o": [
+    "Coccygeus, obturator internus and piriformis",
+    "Bulbospongiosus, gracilis and iliococcygeus",
+    "Puborectalis, pubococcygeus and iliococcygeus",
+    "Puborectalis, iliacus and psoas major"
+   ],
+   "a": 2,
+   "w": "The three conventional subdivisions perform complementary support and outlet functions."
+  },
+  {
+   "q": "Which muscle lines much of the lateral pelvic wall and exits through the lesser sciatic foramen as a tendon?",
+   "o": [
+    "Obturator internus",
+    "Coccygeus",
+    "Pubococcygeus",
+    "Piriformis"
    ],
    "a": 0,
-   "w": "The pelvic floor divides pelvis from perineum - a functional boundary, not a structural or embryological one."
+   "w": "Obturator internus tendon turns through the lesser sciatic foramen toward the femur."
   },
   {
-   "q": "Which muscle has parts both above and below the pelvic floor line?",
+   "q": "What is the principal mechanical role of puborectalis at the anorectal junction?",
    "o": [
-    "Levator ani",
-    "Obturator externus",
-    "Rectus abdominis",
-    "Psoas major"
+    "Rotates the femur laterally",
+    "Maintains an anorectal angulation contributing to continence",
+    "Compresses the common iliac arteries",
+    "Opens the internal urethral sphincter directly"
+   ],
+   "a": 1,
+   "w": "Its U-shaped sling helps form and maintain anorectal angle and relaxes during coordinated defecation."
+  },
+  {
+   "q": "How does normal pelvic floor function respond to a sudden rise in abdominal pressure?",
+   "o": [
+    "The pubic symphysis separates completely",
+    "The pelvic diaphragm becomes a rigid bony plate",
+    "All pelvic muscles necessarily relax simultaneously",
+    "Coordinated recruitment helps maintain organ support and outlet closure"
+   ],
+   "a": 3,
+   "w": "Timed muscle recruitment and connective-tissue support help resist transient loading."
+  },
+  {
+   "q": "What line divides the perineum into two triangles?",
+   "o": [
+    "Line joining anterior superior iliac spines",
+    "Line joining sacral alae",
+    "Line joining iliopectineal eminences",
+    "Line joining ischial tuberosities"
+   ],
+   "a": 3,
+   "w": "The anterior urogenital triangle and posterior anal triangle meet along the intertuberous line."
+  },
+  {
+   "q": "Which region contains the urethral outlet and roots of external erectile structures?",
+   "o": [
+    "Greater pelvis",
+    "Rectouterine pouch",
+    "Anal triangle only",
+    "Urogenital triangle"
+   ],
+   "a": 3,
+   "w": "The urogenital triangle occupies the anterior perineum."
+  },
+  {
+   "q": "Which structure separates the superficial perineal pouch from the deep perineal region?",
+   "o": [
+    "Perineal membrane",
+    "Obturator membrane",
+    "Sacrotuberous ligament",
+    "Pelvic brim"
    ],
    "a": 0,
-   "w": "The levator ani has parts above and below the pelvic floor line, showing its continuity with the perineum."
+   "w": "The perineal membrane is a key fascial landmark between superficial and deep spaces."
   },
   {
-   "q": "Pelvic organ prolapse is best understood as a disease of:",
+   "q": "What best characterises the perineal body?",
    "o": [
-    "The pelvis only",
-    "Both the pelvis and perineum together",
-    "The perineum only",
-    "The urinary system only"
+    "Fibromuscular node anchoring several muscles and fascia",
+    "Fat-filled lateral recess of pelvic diaphragm",
+    "Pudendal nerve ganglion",
+    "Independent synovial articulation"
    ],
-   "a": 1,
-   "w": "Prolapse is a failure of the support system that involves both regions - the pelvic support structures fail and the consequences appear in the perineum."
+   "a": 0,
+   "w": "Multiple perineal muscles and connective tissues converge at this important support structure."
   },
   {
-   "q": "The pelvic fascia becomes the perineal fascia, illustrating that:",
+   "q": "Which artery supplies most of the perineal region through the pudendal canal?",
    "o": [
-    "The two regions have completely separate fascia",
-    "The two regions are anatomically continuous",
-    "Perineal fascia comes from the abdomen only",
-    "Fascia does not cross regions"
+    "External iliac artery directly",
+    "Superior gluteal artery",
+    "Internal pudendal artery",
+    "Superior mesenteric artery"
    ],
-   "a": 1,
-   "w": "The continuity of fascia from pelvis to perineum illustrates that the two are anatomically one system."
+   "a": 2,
+   "w": "Internal pudendal artery generally comes from the anterior division of internal iliac."
   },
   {
-   "q": "The 'pelvis vs perineum' division in textbooks is best described as:",
+   "q": "The pudendal nerve arises principally from which anterior rami?",
    "o": [
-    "A rigid anatomical barrier",
-    "A teaching convenience rather than a fundamental division",
-    "A pathological state",
-    "An embryological reality only"
+    "S2–S4",
+    "L4–S1",
+    "S4–Co1",
+    "L1–L2"
+   ],
+   "a": 0,
+   "w": "S2–S4 contribute somatic pudendal fibres; parasympathetic pelvic splanchnics share these segmental levels but are different nerves."
+  },
+  {
+   "q": "What bony landmark does the pudendal nerve pass near between the greater and lesser sciatic foramina?",
+   "o": [
+    "Acetabular fossa",
+    "Ischial spine",
+    "Anterior superior iliac spine",
+    "Pubic crest"
    ],
    "a": 1,
-   "w": "The division is a teaching tool; clinically the pelvis and perineum work as one continuous system."
+   "w": "It curves near the ischial spine posterior to sacrospinous ligament."
+  },
+  {
+   "q": "Through which foramen does the pudendal nerve enter the perineum after leaving the pelvic cavity?",
+   "o": [
+    "Greater sciatic foramen above piriformis",
+    "Lesser sciatic foramen",
+    "Obturator canal",
+    "Deep inguinal ring"
+   ],
+   "a": 1,
+   "w": "The greater sciatic foramen is its exit from pelvis; lesser sciatic foramen is its entry toward perineum."
+  },
+  {
+   "q": "Which fascia forms the principal walls of the pudendal canal?",
+   "o": [
+    "Posterior rectus sheath",
+    "Transversalis fascia at deep ring",
+    "Obturator internus fascia",
+    "Iliacus fascia"
+   ],
+   "a": 2,
+   "w": "The canal is a tunnel in obturator internus fascia on lateral ischioanal region."
+  },
+  {
+   "q": "Which pudendal branch directly contributes motor supply to external anal sphincter?",
+   "o": [
+    "Obturator nerve",
+    "Inferior rectal nerve",
+    "Femoral nerve",
+    "Superior gluteal nerve"
+   ],
+   "a": 1,
+   "w": "Inferior rectal branches usually cross the ischioanal fossa toward the external anal sphincter."
+  },
+  {
+   "q": "What occupies the space of the ischioanal fossa and permits expansion during defecation?",
+   "o": [
+    "Adipose tissue",
+    "Hyaline cartilage",
+    "Seminal vesicle fluid",
+    "Ovarian follicles"
+   ],
+   "a": 0,
+   "w": "Fat in paired fossae accommodates changing shape around the anal canal; vessels and nerves traverse it."
+  },
+  {
+   "q": "Which fascial connective-tissue structures particularly contribute to apical uterine and vaginal support?",
+   "o": [
+    "Mesosalpinx and fimbriae",
+    "Inguinal ligament and iliotibial tract",
+    "Suspensory ovarian ligament only",
+    "Cardinal and uterosacral complexes"
+   ],
+   "a": 3,
+   "w": "Apical support depends on lateral and posterior attachments plus the dynamic pelvic floor."
+  },
+  {
+   "q": "Which peritoneal recess is located between posterior uterus and anterior rectum?",
+   "o": [
+    "Retropubic space",
+    "Rectovesical pouch in male anatomy",
+    "Rectouterine pouch",
+    "Vesicouterine pouch"
+   ],
+   "a": 2,
+   "w": "The rectouterine pouch is a peritoneal reflection posterior to uterus."
+  },
+  {
+   "q": "In a typical male pelvis, which structure lies posterior to bladder and superior to prostate?",
+   "o": [
+    "Ischial tuberosity",
+    "Seminal vesicle",
+    "Glans penis",
+    "Bulbourethral gland"
+   ],
+   "a": 1,
+   "w": "Seminal vesicles lie posterior to bladder and contribute ducts to ejaculatory ducts."
+  },
+  {
+   "q": "Which structure is most directly endangered by injury to the crossing beneath the uterine artery near cervix?",
+   "o": [
+    "Femoral nerve",
+    "Distal ureter",
+    "Urachus",
+    "Ductus deferens"
+   ],
+   "a": 1,
+   "w": "The ureter passes underneath the uterine artery near the cervix."
+  },
+  {
+   "q": "Which autonomic activity generally promotes bladder storage?",
+   "o": [
+    "Sympathetic detrusor relaxation and support of smooth-muscle outlet tone",
+    "Somatic inhibition of external sphincter alone",
+    "Unopposed pelvic splanchnic activation",
+    "Parasympathetic detrusor contraction with reduced outlet resistance"
+   ],
+   "a": 0,
+   "w": "Sympathetic pathways facilitate storage; somatic activity contributes external sphincter closure."
+  },
+  {
+   "q": "Which coordinated change promotes normal voiding?",
+   "o": [
+    "Detrusor relaxation with increased sphincter activity",
+    "Detrusor contraction with reduced outlet and external sphincter activity",
+    "Continuous inhibition of bladder sensory pathways",
+    "Simultaneous maximal contraction of detrusor and external sphincter"
+   ],
+   "a": 1,
+   "w": "Voiding requires detrusor activation with appropriately reduced resistance at outlet."
+  },
+  {
+   "q": "Which nerves provide sacral parasympathetic input to inferior hypogastric plexus?",
+   "o": [
+    "Superior gluteal nerves",
+    "Pelvic splanchnic nerves",
+    "Sacral splanchnic nerves",
+    "Pudendal nerves"
+   ],
+   "a": 1,
+   "w": "Pelvic splanchnics arise from S2–S4 and are parasympathetic. Sacral splanchnics are sympathetic."
+  },
+  {
+   "q": "Which network transmits hypogastric nerves toward paired inferior hypogastric plexuses?",
+   "o": [
+    "Lumbar plexus femoral division",
+    "Brachial plexus",
+    "Superior hypogastric plexus",
+    "Pudendal canal"
+   ],
+   "a": 2,
+   "w": "Superior hypogastric plexus continues as right and left hypogastric nerves into pelvic networks."
+  },
+  {
+   "q": "Which component supplies voluntary motor control to the external urethral sphincter?",
+   "o": [
+    "Vagal motor fibres",
+    "Somatic pudendal pathways",
+    "Pelvic parasympathetic fibres only",
+    "Sympathetic lumbar trunk alone"
+   ],
+   "a": 1,
+   "w": "Somatic control through pudendal pathways acts on striated sphincter muscle."
+  },
+  {
+   "q": "Which type of nerve is the sacral splanchnic nerve?",
+   "o": [
+    "Somatic motor only",
+    "Special sensory only",
+    "Parasympathetic",
+    "Sympathetic"
+   ],
+   "a": 3,
+   "w": "Sacral splanchnics are sympathetic contributions from sacral sympathetic trunks; pelvic splanchnics are parasympathetic."
+  },
+  {
+   "q": "Which artery commonly arises from the posterior division of internal iliac?",
+   "o": [
+    "Uterine artery",
+    "Superior vesical artery",
+    "Internal pudendal artery",
+    "Superior gluteal artery"
+   ],
+   "a": 3,
+   "w": "The posterior division typically supplies pelvic walls and superior gluteal region."
+  },
+  {
+   "q": "Which arterial branch generally traverses obturator canal?",
+   "o": [
+    "Superior gluteal artery",
+    "Internal pudendal artery",
+    "Obturator artery",
+    "Middle rectal artery"
+   ],
+   "a": 2,
+   "w": "Obturator vessels and nerve pass through the obturator canal to medial thigh."
+  },
+  {
+   "q": "Which artery supplies the upper rectum and originates from the inferior mesenteric artery?",
+   "o": [
+    "Middle rectal artery",
+    "Internal pudendal artery",
+    "Superior rectal artery",
+    "Inferior rectal artery"
+   ],
+   "a": 2,
+   "w": "Superior rectal is terminal continuation of IMA; middle/inferior rectal routes come from pelvic systemic arteries."
+  },
+  {
+   "q": "Which arterial supply follows the high embryological origin of the ovary rather than the internal iliac division?",
+   "o": [
+    "Obturator artery",
+    "Ovarian artery from abdominal aorta",
+    "Vaginal artery",
+    "Middle rectal artery"
+   ],
+   "a": 1,
+   "w": "Ovarian arteries usually arise directly from abdominal aorta."
+  },
+  {
+   "q": "Which pelvic venous pathway normally leads toward systemic venous return?",
+   "o": [
+    "External iliac vein → inferior mesenteric vein → portal vein",
+    "Internal iliac vein → abdominal aorta → inferior vena cava",
+    "Internal iliac vein → common iliac vein → inferior vena cava",
+    "Internal iliac vein → portal vein → common iliac vein"
+   ],
+   "a": 2,
+   "w": "Pelvic visceral veins generally drain through iliac pathways; superior rectal and gonadal vessels have distinct patterns."
+  },
+  {
+   "q": "Which nodes usually receive lymph from scrotal skin rather than testicular parenchyma?",
+   "o": [
+    "Mediastinal nodes",
+    "Lumbar para-aortic nodes",
+    "Superior mesenteric nodes",
+    "Superficial inguinal nodes"
+   ],
+   "a": 3,
+   "w": "Cutaneous genital lymph follows local superficial drainage, while testicular lymph follows embryological gonadal vessels."
+  },
+  {
+   "q": "Which nodal group commonly receives lymph from anal skin below the pectinate line?",
+   "o": [
+    "Axillary nodes",
+    "Superficial inguinal nodes",
+    "Bronchopulmonary nodes",
+    "Coeliac nodes"
+   ],
+   "a": 1,
+   "w": "The pectinate line marks important differences in embryology, sensation and lymphatic drainage."
+  },
+  {
+   "q": "What is the triradiate cartilage of the developing hip bone?",
+   "o": [
+    "Elastic cartilage within obturator membrane",
+    "Fibrocartilage disc between pubic bodies",
+    "Cartilage covering the sacrococcygeal joint only",
+    "Growth region where ilium, ischium and pubis meet"
+   ],
+   "a": 3,
+   "w": "Triradiate cartilage participates in acetabular growth; injury can alter development."
+  },
+  {
+   "q": "Which physiological feature explains why pelvic floor dysfunction may cause problems even if muscles can produce high force?",
+   "o": [
+    "Normal function also requires appropriate timing and relaxation",
+    "Skeletal muscles cannot maintain resting tone",
+    "Pelvic muscles function only as static ligaments",
+    "All continence is determined by hip joint mobility"
+   ],
+   "a": 0,
+   "w": "Continence and emptying rely on coordinated support, closure and release, not strength alone."
+  },
+  {
+   "q": "Which structure converts the greater and lesser sciatic notches into distinct foramina in association with the sacrotuberous ligament?",
+   "o": [
+    "Anterior longitudinal ligament",
+    "Ligamentum teres of femur",
+    "Sacrospinous ligament",
+    "Inguinal ligament"
+   ],
+   "a": 2,
+   "w": "Sacrospinous ligament attaches to ischial spine and contributes to the partition between the foramina."
+  },
+  {
+   "q": "A pelvic ring injury causes major bleeding. Which anatomical structures are plausible sources?",
+   "o": [
+    "Endometrial spiral arteries in every patient",
+    "The obturator membrane without any vascular injury",
+    "Femoral head articular cartilage alone",
+    "Pelvic venous plexuses or branches of pelvic arteries"
+   ],
+   "a": 3,
+   "w": "Pelvic ring fractures can damage arterial or venous structures; bleeding source depends on the injury."
+  },
+  {
+   "q": "Which muscle divides the greater sciatic foramen into supra- and infrapiriform regions?",
+   "o": [
+    "Piriformis",
+    "Obturator internus",
+    "Iliococcygeus",
+    "Superficial transverse perineal"
+   ],
+   "a": 0,
+   "w": "Piriformis passes through the greater sciatic foramen and defines two neurovascular routes."
+  },
+  {
+   "q": "Which fascial continuity helps explain potential spread of fluid from a superficial perineal injury to the lower anterior abdominal wall when relevant attachments are intact?",
+   "o": [
+    "Colles fascia continuity with Scarpa fascia",
+    "Tunica albuginea continuity with pleural fascia",
+    "Pelvic diaphragm continuity with femoral cartilage",
+    "Peritoneal cavity continuity with skull periosteum"
+   ],
+   "a": 0,
+   "w": "Colles and Scarpa membranous fascia are anatomically continuous; spread depends on injury and intact attachments."
+  },
+  {
+   "q": "Which statement best explains the relationship between the pelvic cavity and the perineum?",
+   "o": [
+    "The perineum lies superior to the pelvic inlet",
+    "They are separated by the abdominal diaphragm",
+    "They are identical anatomical spaces with no meaningful boundary",
+    "The pelvic diaphragm separates them while outlets and neurovascular structures connect the regions"
+   ],
+   "a": 3,
+   "w": "Pelvic diaphragm is muscular boundary; organs and structures pass through or around its openings."
   }
  ]
 };
@@ -24200,86 +24200,86 @@ const T_AN2_REPRO = {
  "minutes": 30,
  "note": [
   {
-   "q": "Why does the male reproductive system need so many ducts, when the female system seems to get by with fewer?",
-   "body": "Follow the sperm from where it is made to where it leaves the body. It is produced in the seminiferous tubules of the testis, then travels through the epididymis, the vas deferens, the ejaculatory duct, and the urethra - four named ducts in sequence before it even leaves the body. The egg, by contrast, travels from the ovary into the fallopian tube and then into the uterus - and that is the whole journey.\n\nMy Socratic question: why does sperm need a duct system this elaborate, when the egg travels through a single tube?\n\nThe answer is that sperm need to mature. When they leave the testis, they are immotile and cannot fertilise anything - they are structurally complete but functionally useless. The epididymis, a coiled tube six metres long packed into a few centimetres, is where they spend two to three weeks maturing, acquiring motility and the ability to bind and penetrate an egg. The vas deferens then stores and transports them; the ejaculatory duct delivers them into the urethra; and the urethra carries them out.\n\nThe egg, by contrast, is already mature when it is released. It has been developing in the ovary for months, and ovulation simply releases it. It needs no maturation duct because its maturation happened before release.\n\nCrucial insight: the male duct system exists because sperm are delivered immature and must be finished on the way out. This is why a blockage anywhere along the duct - epididymitis, vasectomy, ejaculatory duct obstruction - prevents fertility even though the testis is producing sperm normally. The ducts are not plumbing; they are a maturation assembly line."
+   "q": "How does a sperm cell travel from the testis to the exterior, and why is every compartment necessary?",
+   "body": "Begin inside a lobule of the testis rather than in the urethra. The dense tunica albuginea surrounds the testicular parenchyma and sends septa inward, dividing it into lobules. Coiled seminiferous tubules contain developing germ cells and supporting Sertoli cells; interstitial Leydig cells lie between them. Sertoli cells nourish the germ cells and form the blood–testis barrier, while Leydig cells produce testosterone under luteinising hormone (LH) stimulation. Follicle-stimulating hormone (FSH) acts on Sertoli cells. Spermatogenesis involves mitotic proliferation, meiosis and differentiation of spermatids into spermatozoa. Spermatozoa leave the seminiferous tubules through straight tubules, reach the rete testis in the mediastinum testis, and travel through the efferent ductules to the head of the epididymis.\n\nMy Socratic question: Why is it possible to identify sperm production in the testis but find no sperm in a semen specimen?\n\nThe answer is production, maturation, transport and ejaculation are different processes. The head, body and tail of the epididymis lie along the posterior testicular surface. The epithelial lining and fluid environment support sperm maturation, including development of progressive motility potential; the tail is an important storage site. Sperm acquire further fertilising competence through capacitation after ejaculation in the female tract or under appropriate laboratory conditions. The thick muscular ductus deferens leaves the epididymal tail, passes within the spermatic cord and inguinal canal into the pelvis, then crosses superior to the ureter near the bladder. Its distal ampulla joins the duct of a seminal vesicle to form an ejaculatory duct passing through the prostate to the prostatic urethra. The urethra continues through its intermediate (membranous) and spongy portions to the external urethral opening.\n\nThe seminal vesicles lie posterior to the urinary bladder and anterior to the rectum; they add fluid rather than store sperm. The prostate contributes enzymes and other constituents, and bulbourethral glands release mucus into the proximal spongy urethra. The penis contains paired corpora cavernosa and a single corpus spongiosum surrounding the urethra; distension of erectile tissue preserves the ability to transfer semen. Sympathetic pathways coordinate emission into the urethra, somatic and autonomic pathways participate in expulsion, and bladder-neck closure normally limits retrograde passage. An obstructed duct can lead to obstructive azoospermia despite retained testicular production, whereas nonobstructive azoospermia results from impaired production or maturation. A semen analysis alone cannot reliably identify the specific obstruction. In Human Lab, follow the gross testis–duct–prostate relationships and use histology to distinguish the source of sperm from the source of seminal fluid.\n\nCrucial insight: sperm production depends on testicular tissue, sperm maturation on epididymal function, and delivery on a patent ductal route. A failure at one stage does not prove failure at all the others."
   },
   {
-   "q": "The testis develops in the abdomen but ends up in the scrotum. Why does it leave the body?",
-   "body": "In early fetal life, the testis develops high in the abdomen, near the kidney. By birth, it has descended through the abdominal wall, through the inguinal canal, and into the scrotum. It is the only organ that migrates this far in normal development.\n\nMy Socratic question: the abdomen is safe, warm, and well-protected. Why does the testis leave it?\n\nThe answer is temperature. Spermatogenesis - the process that produces sperm - requires a temperature about two to three degrees below core body temperature. At 37 degrees, the enzymes of meiosis function poorly, and sperm production is impaired or halted. The scrotum, sitting outside the body wall, keeps the testis cooler, and its specialised muscles (the cremaster and dartos) adjust the testis's position to regulate temperature further.\n\nThe descent is guided by the gubernaculum, a ligament that pulls the testis down through the inguinal canal. When this process fails - a condition called cryptorchidism - the testis remains in the abdomen, and because of the higher temperature, spermatogenesis fails and the risk of testicular cancer rises significantly.\n\nCrucial insight: the anatomical cost of external testes - vulnerability to trauma, the risk of torsion, the need for a passage through the abdominal wall - is the price paid for temperature control. Cryptorchidism is a failure of this system, and it is one of the most common congenital anomalies in males, affecting roughly three percent of full-term births."
+   "q": "Why do the testes descend, and how do their original abdominal attachments explain adult anatomy?",
+   "body": "The gonads develop on the posterior abdominal wall near the embryonic kidneys, then male gonads descend toward the scrotum. The gubernaculum guides this process, with hormonal influences and changes in surrounding structures. A peritoneal outpouching, the processus vaginalis, precedes descent along the inguinal route. Its distal portion generally persists as the tunica vaginalis, a serous sac with visceral and parietal layers. Between these layers is a potential space containing a small amount of lubricating fluid; the tunica albuginea lies deeper and forms the fibrous testicular capsule. The proximal processus vaginalis normally obliterates, separating this space from the peritoneal cavity. The scrotum itself consists of skin and superficial fascia containing dartos smooth muscle, with its midline septum.\n\nMy Socratic question: If the testis is located in the scrotum, why are its arteries and lymphatics connected to the posterior abdominal wall instead of following those of the scrotal skin?\n\nThe answer is the organ carries structures related to its developmental origin. Testicular arteries normally arise from the abdominal aorta below the renal arteries. The pampiniform venous plexus surrounds them within the spermatic cord, facilitating heat exchange. The right testicular vein generally drains directly into the inferior vena cava; the left generally drains into the left renal vein. Testicular lymphatics principally drain to lumbar (para-aortic) nodes near the vessels of origin. In contrast, most scrotal skin lymph drains to superficial inguinal nodes. The spermatic cord also contains ductus deferens, its arterial supply, cremasteric vessels, autonomic fibres, lymphatics and the genital branch of the genitofemoral nerve. The ilioinguinal nerve passes through part of the inguinal canal but is not a true cord content.\n\nDescent leaves contributions from abdominal wall layers: internal spermatic fascia from transversalis fascia, cremasteric muscle and fascia mainly from internal oblique, and external spermatic fascia from external oblique aponeurosis. Transversus abdominis arches superior to the canal and does not contribute an equivalent cord layer. Dartos wrinkles the scrotal skin to alter surface area; cremaster can elevate the testis. The pampiniform plexus and these muscles help maintain a temperature below core body temperature, supporting spermatogenesis. Cryptorchidism means an incompletely descended testis and is associated with increased risk of impaired fertility and malignancy; a unilateral abnormality does not automatically imply infertility. A persistent processus vaginalis can permit an indirect inguinal hernia or communicating hydrocele. Dilated pampiniform veins form a varicocele, often left-sided. Acute testicular torsion can compromise testicular blood supply and is an emergency. Use the inguinal canal diagram and pelvic model to relate these conditions to development rather than memorising isolated names.\n\nCrucial insight: the location of an adult organ can change during development while its vessels and lymphatic destinations retain the original regional pattern."
   },
   {
-   "q": "The prostate surrounds the urethra. Why would an organ wrap itself around a tube?",
-   "body": "The prostate sits below the bladder and surrounds the first part of the urethra, the prostatic urethra. It is not beside the urethra; it is wrapped around it, like a doughnut with the urethra passing through the hole.\n\nMy Socratic question: why is the prostate arranged around the urethra rather than beside it?\n\nThe answer is function. The prostate secretes about thirty percent of the seminal fluid, an alkaline fluid that neutralises the acidity of the vagina and helps sperm survive. To deliver this fluid into the ejaculatory stream, the prostate's ducts must open directly into the urethra. Wrapping around the urethra puts the prostatic ducts in the ideal position to empty their secretion directly into the outgoing semen.\n\nThe prostate has five lobes (anterior, posterior, two lateral, and median) and a dense fibromuscular capsule. The median lobe, sitting directly behind the urethra, is the one most commonly affected by benign prostatic hyperplasia (BPH) - it enlarges inward and presses on the urethra, obstructing urine flow.\n\nCrucial insight: the prostate's position explains its symptoms. Because it surrounds the urethra, any enlargement - benign or malignant - obstructs urine flow. BPH causes hesitancy, weak stream, and incomplete emptying. Prostate cancer typically arises in the posterior lobe, which is why it can be detected by digital rectal examination (the posterior lobe is palpable through the rectal wall)."
+   "q": "Why does the prostate surround the urethra, and how does its zonal anatomy explain clinical findings?",
+   "body": "The prostate is a glandular and fibromuscular organ immediately inferior to the urinary bladder. Its broad base adjoins the bladder neck and its apex is near the external urethral sphincter and perineal membrane. Anteriorly it is separated from the pubic symphysis by the retropubic space and fascia; posteriorly it is related to the rectum through intervening connective tissue including the rectoprostatic fascia. The prostate is therefore accessible to assessment through the anterior rectal wall. The prostatic urethra receives numerous small prostatic ducts; the ejaculatory ducts enter near the seminal colliculus. Prostatic glands contribute citrate, zinc, prostate-specific antigen (PSA) and other enzymes that participate in semen composition and liquefaction. Seminal vesicles provide a large proportion of seminal fluid, including fructose and other constituents; semen pH reflects the mixed secretions, not a single gland.\n\nMy Socratic question: Why may a relatively small increase in tissue near the urethra affect urination while a lesion in another part of the same organ causes little early obstruction?\n\nThe answer is position is as important as volume. Modern clinical anatomy describes a peripheral glandular zone, central zone surrounding the ejaculatory ducts, transition zone around the proximal urethra, and anterior fibromuscular stroma. The transition zone is the principal region involved in benign prostatic hyperplasia (BPH), which may narrow the urethral channel or affect bladder-neck dynamics. Most prostatic adenocarcinomas arise in the peripheral zone, which is accessible posteriorly during rectal examination, although not every tumour is palpable and disease can arise in other zones. Older lobe terminology is useful for descriptive anatomy but does not map perfectly onto these zones. Median-lobe enlargement can protrude toward the bladder, but describing BPH as a disease exclusively of that lobe is inaccurate.\n\nArterial branches to the prostate commonly arise from the inferior vesical, middle rectal and internal pudendal systems, with anatomical variation. The prostatic venous plexus communicates with vesical veins and vertebral venous pathways; lymph drainage is mainly to pelvic nodes including internal iliac and obturator groups. Pelvic autonomic pathways pass close to the prostate and are clinically important in operations involving the organ. In laboratory medicine, PSA is a prostate-associated marker, not a cancer-specific diagnosis; benign enlargement, inflammation and other factors can affect its concentration. Interpret results with the clinical context, not by equating a raised value with malignancy. Semen liquefaction, ejaculate composition and urine findings also have distinct biological mechanisms. Identify bladder, prostate, seminal vesicles, rectum and the path of the urethra in the male pelvic model before exploring microscopic glandular tissue.\n\nCrucial insight: urethral narrowing depends on periurethral relationships; posterior examination depends on rectal proximity; and laboratory markers reflect tissue biology rather than a uniquely diagnostic disease label."
   },
   {
-   "q": "The uterus is a muscular organ that must stay closed for nine months and then open completely. How can it do both?",
-   "body": "The uterus is a thick-walled muscular organ, roughly the size and shape of a pear when non-pregnant. Over pregnancy, it stretches to hold a fetus, placenta, and amniotic fluid - expanding to twenty times its normal size. Then, during labour, its muscle contracts forcefully to push the fetus out, and its cervix dilates from a few millimetres to ten centimetres.\n\nMy Socratic question: how does a muscle that stays firm and closed throughout pregnancy suddenly become an organ that opens and contracts?\n\nThe answer is a combination of muscle architecture, hormonal change, and a barrier system. The uterine muscle (myometrium) is arranged in interlocking spiral bundles that can stretch enormously without tearing - the fibres simply unfold. Throughout pregnancy, high progesterone keeps the muscle quiescent, preventing contractions.\n\nAt term, three things happen. First, the progesterone-to-oestrogen ratio changes, removing the brake. Second, the muscle cells develop gap junctions, allowing them to contract in coordination as a single unit. Third, oxytocin receptors are upregulated - and oxytocin released from the posterior pituitary triggers rhythmic contractions. The cervix simultaneously softens and dilates, driven partly by prostaglandins.\n\nCrucial insight: the uterus's ability to do both jobs - hold and release - comes from being under continuous hormonal control. This is why premature labour (progesterone withdrawal too early) or post-term pregnancy (failure of hormonal transition) are both dangerous. The uterus is not a passive bag; it is an organ whose behaviour is tuned by hormones, and clinical management of labour is largely about managing that tuning."
+   "q": "How do the uterus and uterine tubes provide a route for fertilisation, implantation and pregnancy?",
+   "body": "The female internal reproductive organs include ovaries, uterine tubes, uterus and vagina. Identify their positions in a sagittal pelvis: the uterus is generally between bladder anteriorly and rectum posteriorly, often anteverted relative to the vagina and anteflexed at the cervix–body junction. Position varies with neighbouring organ filling and among individuals. The uterine body has a fundus superior to the openings of its tubes, a body, an isthmus and a cervix projecting into the upper vagina. The cervical canal communicates upward via the internal os and downward via the external os. The paired uterine tubes are held in the mesosalpinx; from lateral to medial they consist of fimbriae around the infundibulum, the expanded ampulla, narrow isthmus and intramural part within the uterine wall. Their lateral openings communicate with the peritoneal cavity rather than sealing directly to the ovarian surface.\n\nMy Socratic question: Why must the endometrium, uterine tube and ovary coordinate even though each has its own distinct structure?\n\nThe answer is ovulation releases a secondary oocyte from the ovarian follicle into the region near the infundibulum. Fimbrial movements, ciliary activity and muscular contractions support transport into and through the tube. Fertilisation most often occurs in the ampulla. The oocyte is normally arrested at metaphase II and completes meiosis II after sperm entry; the resulting early embryo undergoes cleavage as it moves toward the uterus. Successful implantation requires a receptive endometrium and a developing blastocyst. Tubal damage or altered transport can contribute to ectopic implantation, which is most commonly tubal and can cause life-threatening haemorrhage. Neither simple anatomical proximity nor normal ovulation guarantees fertilisation or implantation.\n\nTrace the uterus wall from outside inward. Perimetrium is the serosa where it has peritoneal covering; myometrium is the thick smooth-muscle layer responsible for contractions; the endometrium is a mucosal lining with glands and stroma. The functional layer responds cyclically and sheds during menstruation; the deeper basal layer regenerates it. Arcuate arteries run chiefly in the myometrium; radial branches extend towards the endometrium, with straight arteries supplying basal tissue and spiral arteries supplying the functional layer. The uterine artery usually arises from the anterior division of internal iliac artery and crosses superior to the ureter near the cervix. Ovarian arteries usually arise directly from the abdominal aorta and anastomose with uterine branches. Venous drainage is via uterine plexuses and pelvic veins; lymph follows several routes including iliac, sacral and lumbar nodes, with possible fundal drainage along the round ligament to superficial inguinal nodes. In pregnancy myometrial hypertrophy and remodelling permit expansion; labour requires coordinated contractions and cervical remodelling, not mere mechanical opening. Use the animation to trace the oocyte and early embryo, and the female reference plates to locate each region.\n\nCrucial insight: one continuous transport route links ovulation, fertilisation, the uterine tube and implantation. Its success depends on both anatomical architecture and regulated tissue function."
   },
   {
-   "q": "The vagina is a muscular tube lined by stratified squamous epithelium. Why that epithelium, and not something more delicate?",
-   "body": "The vagina has to withstand friction during intercourse, stretch during childbirth, and defend against infection - all without the protection of skin or mucus glands.\n\nMy Socratic question: why is the vagina lined by stratified squamous epithelium rather than a more delicate single layer?\n\nThe answer is protection. Stratified squamous epithelium is the body's abrasion-resistant lining - the same tissue that lines the mouth, oesophagus, and skin. It has multiple layers so the surface cells can be worn away and replaced without breaching the barrier. A single-layer epithelium - simple columnar or simple squamous - would be too fragile for the mechanical stresses the vagina faces.\n\nThe epithelium is also hormonally responsive. Under oestrogen, it thickens and produces glycogen, which is broken down by Lactobacillus bacteria into lactic acid, maintaining the vagina's acidic pH (around 4.0) and protecting against pathogens. After menopause, when oestrogen falls, the epithelium thins, the pH rises, and the vagina becomes more vulnerable to infection and atrophy.\n\nCrucial insight: vaginal health is oestrogen-dependent, which is why the lining changes through the life cycle. Before puberty, the epithelium is thin and the pH is high. In reproductive years, it is thick and acidic. After menopause, it thins again. This cycle is not incidental - it explains why the vaginal microbiome, the risk of infection, and the symptoms of vaginal atrophy all shift with hormonal status."
+   "q": "Why does the vagina have a protective epithelium, and how do its surrounding structures determine function?",
+   "body": "The vagina is a distensible fibromuscular canal extending from the cervix to the vestibule of the vulva. In the pelvis it is closely related to the bladder and urethra anteriorly and rectum posteriorly. The cervix projects into its upper end and forms anterior, posterior and lateral vaginal fornices. The posterior fornix is near the rectouterine pouch; anteriorly the vesicouterine pouch reflects peritoneum between uterus and bladder. External genital structures collectively form the vulva: mons pubis, labia majora and minora, clitoris, vestibule containing urethral and vaginal openings, vestibular bulbs and associated glands. The vagina itself has no major intrinsic mucous glands; secretions arise from cervical mucus, epithelial transudation and vestibular gland contributions around the opening. Its mucosa is nonkeratinised stratified squamous epithelium with folds (rugae), over connective tissue and a muscular wall.\n\nMy Socratic question: How can an epithelium that must resist friction also help maintain an environment that discourages some pathogenic organisms?\n\nThe answer is stratification permits superficial cells to be lost while deeper layers preserve a protective barrier. In many reproductive-age individuals, oestrogen supports epithelial maturation and glycogen accumulation. Glycogen-derived substrates can support Lactobacillus-dominated microbial communities producing lactic acid. The vaginal pH is often acidic but varies with age, menstruation, microbiome, pregnancy, medications and recent physiological exposures. Before puberty and after menopause, lower oestrogen commonly produces a thinner, less glycogen-rich epithelium and a higher pH. Not every healthy vaginal microbiome has identical species or acidity. Treat these as mechanisms and typical tendencies rather than a universal numerical rule.\n\nArteries supplying the vagina arise from vaginal, uterine and related internal iliac branches; venous plexuses drain into internal iliac tributaries. The upper vagina has chiefly visceral sensory pathways, while the distal portion has more somatic innervation through perineal branches. Lymphatic drainage varies by level: upper portions commonly drain to pelvic nodes, while the lower part can drain to superficial inguinal nodes. The cervix differs histologically from the vagina: ectocervix is typically squamous and endocervical canal predominantly mucus-secreting columnar epithelium. The transformation zone is the region of changing epithelial type around the squamocolumnar junction and is important for cervical screening. Cervical cytology and HPV testing assess risk and epithelial abnormalities under appropriate protocols; a vaginal pH result cannot by itself establish a cause of symptoms. Notice the different routes of urinary and reproductive openings in the vestibule. Identifying them correctly prevents confusing internal anatomy with external genitalia in practical specimens.\n\nCrucial insight: the vaginal wall is both a mechanical interface and a hormone-responsive mucosal environment; location, lining and microbiology work together but are not interchangeable."
   },
   {
-   "q": "The ovaries release eggs, but they also produce hormones. Why is the same organ responsible for both?",
-   "body": "Every other endocrine gland is separate from its target organ. The thyroid makes hormones, but the thyroid is not the thyroid of any other system. The ovary is different - it is both the site of egg production and the source of the hormones that control the reproductive cycle.\n\nMy Socratic question: why is the ovary both a gamete-producing organ and a hormone-producing organ?\n\nThe answer is that the two functions are inseparable. The hormones oestrogen and progesterone are produced by the follicle that surrounds the developing egg and by the corpus luteum that forms after ovulation. If the egg production stopped, the hormone production would stop too - they share the same anatomical structures.\n\nThe ovarian cycle has two phases. In the follicular phase, the follicle grows around the egg and produces oestrogen. When the egg is released at ovulation, the remains of the follicle become the corpus luteum, which produces progesterone in the luteal phase. If pregnancy does not occur, the corpus luteum degenerates, progesterone falls, and menstruation follows.\n\nCrucial insight: this coupling of gamete and hormone production is why ovarian function can be assessed by measuring hormones. A woman's fertility and her hormone profile are two sides of the same coin. When the ovary fails - through premature ovarian failure, chemotherapy, or menopause - both egg production and hormone production fail together. This is why menopause is not just the end of fertility; it is a whole-body endocrine change."
+   "q": "How do the ovaries unite gamete development, endocrine function and the ovarian cycle?",
+   "body": "The ovaries are paired gonads on the lateral pelvic region, each attached to the broad ligament by a short mesovarium. The ovarian ligament connects the ovary to the uterine region; the suspensory ligament runs toward the lateral pelvic wall and carries ovarian vessels, lymphatics and nerves. The surface is usually covered by simple cuboidal to low columnar epithelium over a connective-tissue tunica albuginea. Beneath it the cortex contains follicles at different stages of development, and the medulla contains relatively loose vascular connective tissue. Primordial follicles contain primary oocytes arrested in prophase I from fetal life. Developing follicles acquire granulosa layers, theca layers and, at antral stages, a fluid-filled antrum. The size, histology and endocrine activity of these structures change together.\n\nMy Socratic question: Why do follicular structures have different hormone-producing cell layers, and why does one follicle usually become dominant rather than every growing follicle ovulating?\n\nThe answer is cyclic pulsatile hypothalamic gonadotrophin-releasing hormone (GnRH) stimulates pituitary FSH and LH. LH stimulates theca interna cells to produce androgen precursors; FSH promotes granulosa-cell aromatase activity, converting those precursors into oestrogens. FSH supports growing antral follicles, but rising oestradiol and inhibin reduce FSH secretion, favouring selection of a dominant follicle that remains responsive. Sustained high oestradiol near midcycle facilitates positive feedback and the LH surge, which promotes final oocyte maturation and ovulation. The primary oocyte completes meiosis I before ovulation, resulting in a secondary oocyte and first polar body. Normally the secondary oocyte is arrested in metaphase II until fertilisation. Ovulation is thus a regulated transformation, not simply an egg falling out of a passive organ.\n\nAfter ovulation the remaining granulosa and theca cells luteinise into the corpus luteum, which secretes progesterone, oestrogens and inhibin. Progesterone promotes the secretory phase of the endometrium and changes cervical mucus. Without pregnancy, luteal regression lowers steroid support; the corpus luteum becomes a corpus albicans and the next menstrual cycle begins. After implantation, trophoblastic human chorionic gonadotrophin (hCG) supports luteal function until placental steroid production becomes sufficient. Ovarian arteries arise from the abdominal aorta; right ovarian venous drainage usually reaches IVC, left the left renal vein, and lymph principally reaches para-aortic nodes. In histology, recognise the antrum, theca, granulosa and oocyte instead of treating all circles as follicles of equal stage. For MLS, hormone concentrations vary across cycle timing and assays; one FSH, LH or progesterone result needs interpretation against the appropriate clinical question. Serum and urine hCG assays use different specimen and analytical characteristics.\n\nCrucial insight: follicular cells convert developmental changes into endocrine signals, so the ovary communicates with both pituitary and uterus while producing a gamete."
   },
   {
-   "q": "The fetal circulation has three special shunts that close at birth. Why are they needed in the womb, and why do they disappear?",
-   "body": "The fetus does not use its lungs to breathe - oxygen comes from the placenta. This means the fetal circulatory system has to route blood in a way that bypasses the lungs and directs oxygenated blood to the brain and body.\n\nMy Socratic question: the newborn baby has the same heart as the fetus, but it suddenly uses lungs. How does the same organ handle both jobs?\n\nThe answer is three shunts, present only in fetal life. The ductus venosus bypasses the liver, carrying oxygenated blood from the umbilical vein directly to the inferior vena cava. The foramen ovale is a hole between the right and left atria that allows blood to bypass the lungs. The ductus arteriosus connects the pulmonary artery to the aorta, also bypassing the lungs.\n\nAt birth, everything changes. With the first breath, the lungs expand, pulmonary resistance falls, and pulmonary blood flow increases. Pressure in the left atrium rises, closing the foramen ovale. Rising oxygen levels cause the ductus arteriosus to constrict. The umbilical vessels close, and the ductus venosus closes with them. Within days, all three shunts have permanently closed.\n\nCrucial insight: the shunts are a temporary adaptation to life in the womb. When they fail to close - patent ductus arteriosus, patent foramen ovale - the newborn is left with a circulation that is trying to do both jobs."
+   "q": "Why does fetal circulation use three shunts, and what changes when the placenta is disconnected?",
+   "body": "Pregnancy introduces an additional temporary organ: the placenta, where maternal and fetal circulations exchange gases, nutrients and wastes across a tissue barrier. The two blood circulations do not normally mix freely. Maternal blood bathes chorionic villi; fetal blood circulates within villous capillaries. Fetal oxygen delivery does not depend on pulmonary ventilation because fetal lungs are fluid-filled and pulmonary vascular resistance is high. The umbilical cord typically contains two umbilical arteries carrying fetal blood to the placenta and one umbilical vein returning relatively oxygenated blood from it. These labels depend on direction relative to the fetal heart, not oxygen content. The fetal circulation is arranged with parallel pathways suited to placental exchange and high pulmonary resistance.\n\nMy Socratic question: How can blood returning from the placenta reach organs such as the developing brain without first being oxygenated by the fetal lungs?\n\nThe answer is three shunts redirect selected streams. The ductus venosus channels a portion of umbilical venous flow toward the inferior vena cava, while the remaining blood perfuses hepatic pathways. In the right atrium the foramen ovale permits preferential flow toward the left atrium, then left ventricle and ascending aorta, contributing relatively oxygen-rich blood to coronary and cerebral territories. Other blood enters the right ventricle and pulmonary trunk. Much of that output passes through the ductus arteriosus to the descending aorta because pulmonary vascular resistance is high, although some blood perfuses fetal lungs. The descending aorta supplies the lower body and sends blood through umbilical arteries back to the placenta. Mixing occurs at several sites, so fetal vessels do not contain entirely pure oxygenated or deoxygenated blood.\n\nAfter birth lung expansion and oxygenation lower pulmonary vascular resistance. Pulmonary flow and left atrial return increase; removal of placental circulation alters systemic resistance and venous return. Left atrial pressure normally exceeds right atrial pressure, pressing the flap of the foramen ovale against the septum. Functional closure can precede anatomical union; a patent foramen ovale may persist. Rising oxygen tension and reduced circulating prostaglandin influence ductus arteriosus constriction; it later becomes the ligamentum arteriosum. Ductus venosus becomes ligamentum venosum, umbilical vein becomes ligamentum teres hepatis, and distal umbilical arteries become medial umbilical ligaments while proximal portions remain functional. The fossa ovalis marks the site of the former atrial communication. Link this to later cardiovascular anatomy and identify the ligamentum arteriosum near the aortic arch and left pulmonary artery in a suitable reference plate. Persistent ductal or septal communications have variable clinical consequences; colour alone is not sufficient to determine blood oxygen saturation.\n\nCrucial insight: placental gas exchange and fetal pressure relationships explain why blood bypasses selected organs before birth; respiratory and circulatory transitions explain closure of shunts after birth."
   },
   {
-   "q": "The female reproductive system has its own cycle, while the male system is constant. Why the difference?",
-   "body": "A man produces sperm continuously from puberty to old age. A woman releases one egg roughly every twenty-eight days, and only for a defined reproductive window. The difference is fundamental.\n\nMy Socratic question: why does the female system cycle while the male system does not?\n\nThe answer is the cost of reproduction. In males, the cost of producing sperm is relatively low - millions of gametes are made daily, and each one is small. In females, the cost is very high - each egg is enormous compared to a sperm, and pregnancy involves nine months of investment. The female system has to time everything carefully, which requires a cycle.\n\nThe menstrual cycle is controlled by the hypothalamic-pituitary-ovarian axis. The hypothalamus releases GnRH in pulses, stimulating the pituitary to release FSH and LH. FSH drives follicle development; oestrogen from the growing follicle prepares the uterus and, at high levels, triggers the LH surge that causes ovulation. The corpus luteum then produces progesterone, which maintains the uterine lining until pregnancy is established or the cycle restarts.\n\nCrucial insight: the female cycle is not just a reproductive convenience; it is a whole-body event. Hormonal changes affect the breasts, the bones, the brain, and the cardiovascular system. This is why menstrual disorders can present with symptoms far from the reproductive system, and why pregnancy affects every organ. The male system is simpler because the reproductive investment is simpler."
+   "q": "How do the ovarian and uterine cycles coordinate, and how does labour differ from menstrual contraction?",
+   "body": "The first day of menstrual bleeding defines day 1 of a cycle. A 28-day cycle is a teaching example, not a requirement; the timing of ovulation and phase lengths vary. The ovarian sequence has follicular, ovulatory and luteal phases. The uterine sequence includes menstruation, proliferative and secretory phases. The hypothalamus, anterior pituitary, ovarian follicles and corpus luteum communicate through feedback. During the follicular phase, expanding follicles produce oestradiol; endometrial glands and stroma proliferate from the retained basal layer. Rising oestradiol helps create more permeable cervical mucus near ovulation. After ovulation, progesterone from the corpus luteum changes the endometrium into a more secretory, receptive lining, increases mucus viscosity and can raise basal body temperature slightly.\n\nMy Socratic question: Why is the menstrual cycle a coordinated tissue cycle rather than merely a monthly change in one circulating hormone?\n\nThe answer is steroid signals act on different targets at different times. Sustained preovulatory oestradiol facilitates the LH surge; an earlier low or moderate oestradiol level largely contributes negative feedback. Following ovulation, progesterone and oestradiol support the endometrium. If there is no sustained trophoblastic hCG signal, luteal regression withdraws steroid support and promotes inflammatory, vascular and tissue-remodelling processes leading to shedding. During established pregnancy the endometrium differentiates into decidua, and uterine smooth muscle generally remains relatively quiescent while growth occurs. Menstrual contractions involve prostaglandins and uterine mechanics, but they are distinct from coordinated labour contractions and the cervical remodelling required for delivery.\n\nAt term in humans, circulating progesterone does not need to fall steeply for labour to begin. Functional progesterone withdrawal refers to altered tissue responsiveness and gene regulation. Increased myometrial excitability, connexin-mediated gap junctions, prostaglandins, inflammatory signalling and oxytocin-receptor expression contribute to coordinated contractions; the cervix softens and dilates through extracellular-matrix changes. Oxytocin can reinforce contractions in a feedback process, but is not the sole universal initiator. Male reproductive function is also under pulsatile endocrine control: GnRH regulates LH and FSH, LH supports Leydig testosterone production, FSH and testosterone support Sertoli-cell functions, and inhibin contributes feedback. Spermatogenesis can proceed continuously after puberty without an equivalent menstrual cycle, but varies with age and health. In MLS, interpret hormone results with timing, pregnancy state and test purpose. Avoid treating one arbitrary cycle day or one reference interval as suitable for every individual.\n\nCrucial insight: ovarian, uterine and pituitary processes are coupled through feedback and tissue responsiveness. Pregnancy and labour create distinct adaptations rather than repeating the monthly cycle at a larger scale."
   },
   {
-   "q": "The pelvic floor supports the pelvic organs. Why is it especially important in the female?",
-   "body": "The pelvic floor is a muscular and fascial support system, and it exists in both sexes. But the consequences of its failure are much more common and more severe in females.\n\nMy Socratic question: both males and females have a pelvic floor. Why is its function so much more critical in females?\n\nThe answer is the vagina. The vagina passes through the pelvic floor, creating a gap in the muscular support that does not exist in the male. This gap is the weak point through which pelvic organs can descend - the bladder into the anterior vaginal wall (cystocele), the uterus into the vaginal canal (uterine prolapse), or the rectum into the posterior wall (rectocele). The male has no comparable vaginal opening, so the same muscles provide stronger support.\n\nThe problem is compounded by childbirth. Vaginal delivery stretches the pelvic floor enormously, and injuries - especially avulsion of the levator ani from the pubic bone - are common. Combined with the menopausal loss of oestrogen (which thins the tissues), this creates a lifelong risk of prolapse and incontinence.\n\nCrucial insight: pelvic floor dysfunction is a disease of female anatomy, not female weakness. The vagina creates a structural vulnerability that no amount of exercise can entirely overcome. This is why pelvic floor muscle training, pessaries, and surgical repair are the standard treatments - and why"
+   "q": "How do pelvic floor muscles and connective tissue maintain the position of the reproductive organs?",
+   "body": "The uterus and upper vagina are supported by a coordinated system, not rigid suspension from a single band. The pelvic diaphragm consists mainly of levator ani (puborectalis, pubococcygeus and iliococcygeus) and coccygeus muscles plus associated fascia. The diaphragm forms a funnel-like muscular floor with openings for pelvic structures. The anterior hiatus transmits the urethra and, in females, vagina; the anorectal junction passes through a related posterior opening. Fascial supports connect organs to the pelvic walls, and the perineal membrane and perineal body reinforce portions of the outlet. The uterosacral and cardinal (transverse cervical) connective-tissue complexes help support the cervix and upper vagina. The broad ligament is a double peritoneal fold carrying structures; it is not the principal mechanical support. Round ligaments help maintain uterine orientation rather than bearing most pelvic load.\n\nMy Socratic question: If the uterus, bladder and vagina can move and change size, what prevents these organs from descending when abdominal pressure suddenly rises?\n\nThe answer is active muscle tone and connective-tissue tension cooperate. Levator ani contracts to elevate and narrow the pelvic hiatus, while perineal and sphincter muscles contribute to outlet control. Fascial attachments keep organ walls appropriately positioned and transfer loads toward the bones and muscles. During cough or strain, pressure rises both above and within pelvic organs; coordinated support and urethral closure help maintain continence. Pregnancy increases loading; vaginal childbirth can stretch muscle, fascia, perineal body and neural pathways. Recovery and risk of injury vary. Pelvic organ prolapse can result when these interacting supports weaken, with anterior, apical or posterior vaginal compartments affected. Prolapse may involve bladder, uterus or vaginal apex, rectal wall or other structures, and clinical descriptions distinguish the affected compartment.\n\nPelvic floor dysfunction affects people of different sexes and has multiple contributors including childbirth, age, connective tissue characteristics, chronic increases in abdominal pressure and prior surgery. Loss of continence can occur independently of obvious organ descent. Pelvic floor muscle training seeks to improve strength and coordination and may benefit selected conditions; a pessary can mechanically support prolapse in appropriately fitted and monitored care. Neither measure is uniformly appropriate for every patient, and pain may reflect excessive muscle activity rather than weakness. For anatomical interpretation, use female pelvic reference plates to locate uterus, vaginal axis, bladder neck and rectum; the male regional model helps show the shared bony and muscular framework but does not supply equivalent female organ meshes. A simple comparison clarifies why injury at the perineal body can affect support, while injury at the lateral cervix can alter apical position or nearby ureteral relationships.\n\nCrucial insight: pelvic organ support is a dynamic interaction of muscular closure, connective-tissue attachments and organ geometry, not a single fixed ligament."
   },
   {
-   "q": "The male and female reproductive systems are often taught as two separate topics. Why should they be understood together?",
-   "body": "Most anatomy courses treat the male and female reproductive systems as parallel topics - one lecture on male, one on female, with occasional comparisons. But the two systems are deeply interconnected, both embryologically and clinically.\n\nMy Socratic question: what do the male and female reproductive systems share that makes them worth studying together?\n\nThe answer is threefold. First, they share embryological origins: both develop from the same indifferent gonadal ridge, and male and female structures are homologous - the penis and clitoris, the scrotum and labia majora, the testes and ovaries, the prostate and Skene's glands. A defect in one often has a corresponding defect in the other. Second, they share hormonal control: the same hypothalamic-pituitary axis drives both systems, with the same hormones (GnRH, FSH, LH) and the same feedback mechanisms. Third, they share clinical territory: fertility, contraception, and sexually transmitted infections are all problems of both systems, and treatments often affect both partners.\n\nCrucial insight: the male and female reproductive systems are not mirror opposites; they are two variations on the same theme. Learning them together reveals the homology and the shared control systems - and makes both easier to remember than learning them as separate lists of unrelated structures."
+   "q": "How can male and female reproductive anatomy be understood through shared embryological structures and distinct functions?",
+   "body": "Consolidate anatomy by starting with common embryonic structures. Gonadal ridges develop alongside mesonephric and paramesonephric ducts and embryonic external genital primordia. In a typical testicular developmental pathway, Sertoli-cell anti-Müllerian hormone promotes regression of paramesonephric ducts, while testosterone supports mesonephric duct differentiation into structures including epididymal duct, ductus deferens and seminal vesicle. Dihydrotestosterone helps guide development of the prostate and male external genitalia. In a typical ovarian developmental pathway, paramesonephric ducts contribute uterine tubes, uterus and upper vaginal region, with urogenital sinus contributing to lower vaginal development. The exact epithelial contributions are more complex than a rigid numerical fraction. The genital tubercle contributes penis or clitoris; labioscrotal swellings contribute scrotum or labia majora. Homology means shared developmental origin, not an identical adult role.\n\nMy Socratic question: Why are gonadal lymphatic drainage, reproductive duct anatomy and external genital anatomy so often tested together in clinical anatomy?\n\nThe answer is their patterns expose how development determines adult relationships. Ovaries and testes retain lumbar lymphatic drainage because they originate high on the posterior abdominal wall. Much of the scrotal skin and vulva drain to superficial inguinal nodes, whereas deeper organs and specific regions can drain to pelvic nodes. The duct pathways differ because embryonic ducts are retained or regress in distinct ways. Shared GnRH, LH and FSH signalling controls gonadal endocrine function, but each mature gonad has specialised cell types and timing. Ovarian and testicular hormone patterns vary with age, individual physiology and disease; avoid reducing anatomy to a single presumed hormonal pattern.\n\nApply this as a practical reasoning exercise. A histological specimen with seminiferous tubules identifies testicular tissue; a follicle with granulosa layers and antrum identifies ovarian tissue. A pelvic section showing a uterus between bladder and rectum indicates the female internal reproductive route; a gland surrounding proximal urethra below bladder indicates prostate. In a duct-tracing question, follow the fertilisation-related route through fimbriae, ampulla and uterine cavity separately from the sperm route through rete testis, epididymis and ductus deferens. In a vascular question, distinguish gonadal vessels from internal iliac visceral branches; in a lymph question, distinguish testis from skin and cervix from fundus. Integrate clinical examples such as tubal ectopic pregnancy, torsion, duct obstruction, prostatic enlargement and prolapse through tissue location rather than attempting diagnosis from one symptom or marker. Use Atlas and Human Lab reference plates to compare complementary views, and label all structures before consulting the answers.\n\nCrucial insight: shared origins explain anatomical correspondences and vascular patterns; distinct adult architectures explain the different tasks each reproductive organ performs. Structure first, route next, consequence last."
   }
  ],
  "theory": [
   {
-   "q": "Name the male reproductive organs and state the function of each.",
-   "a": "Testes - produce sperm and testosterone. Epididymis - maturation and storage of sperm. Vas deferens - transports sperm from epididymis to ejaculatory duct. Seminal vesicles - secrete fructose-rich fluid (energy for sperm). Prostate gland - secretes alkaline fluid that neutralises vaginal acidity. Bulbourethral glands - secrete lubricating pre-ejaculatory fluid. Urethra - carries urine and semen out. Penis - delivers semen."
+   "q": "Name the male reproductive organs and trace the route of sperm from production to ejaculation.",
+   "a": "Seminiferous tubules in testicular lobules contain germ cells and Sertoli cells; Leydig cells in interstitium produce testosterone. Sperm pass through straight tubules → rete testis → efferent ductules → epididymal head, body and tail, where maturation and storage occur → ductus deferens through spermatic cord and inguinal canal → ampulla → ejaculatory duct, created by union with the duct of the seminal vesicle → prostatic, intermediate and spongy urethra → external urethral opening. Seminal vesicles contribute fructose-rich fluid, prostate supplies citrate, zinc and proteolytic enzymes including PSA, and bulbourethral glands contribute mucus. The erectile tissues of the penis facilitate delivery. Obstruction, impaired sperm production, and defective ejaculation are distinct mechanisms."
   },
   {
-   "q": "Describe the descent of the testis and the clinical significance of cryptorchidism.",
-   "a": "The testis develops in the abdomen, descends through the inguinal canal guided by the gubernaculum, and reaches the scrotum before birth. Cryptorchidism is failure of descent - the testis remains in the abdomen or inguinal canal - and causes impaired spermatogenesis due to higher temperature, plus increased risk of testicular cancer."
+   "q": "Describe testicular descent, coverings, vascular supply and the clinical significance of cryptorchidism.",
+   "a": "The gonad develops on the posterior abdominal wall and descends through the deep inguinal ring, canal and superficial ring toward the scrotum under gubernacular and hormonal influences. The processus vaginalis normally closes proximally, leaving distal tunica vaginalis. Cord coverings include internal spermatic fascia (transversalis fascia), cremasteric layer (mainly internal oblique) and external spermatic fascia (external oblique aponeurosis). Dartos, cremaster and pampiniform plexus help regulate temperature. Arterial supply arises from aorta; right testicular vein usually drains to IVC and left to left renal vein. Lymph principally goes to lumbar nodes, unlike scrotal skin which drains to superficial inguinal nodes. Cryptorchidism raises risks of impaired spermatogenesis and malignancy. Patent processus vaginalis may lead to indirect hernia or communicating hydrocele."
   },
   {
-   "q": "Name the parts of the prostate and describe the function of the prostate.",
-   "a": "The prostate has five lobes (anterior, posterior, two lateral, median). It secretes about thirty percent of seminal fluid - an alkaline fluid that neutralises vaginal acidity and helps sperm survive. Its position around the prostatic urethra means any enlargement obstructs urine flow."
+   "q": "Describe prostate position, zones, secretions and the clinical importance of its urethral relation.",
+   "a": "The base abuts bladder neck; apex lies inferiorly near external urethral sphincter. Posterior surface relates to rectum; anterior surface faces retropubic space and symphysis. Prostatic urethra passes through the gland and receives prostatic ducts and paired ejaculatory ducts. The transition zone surrounds the proximal urethra and is the main site of BPH; peripheral zone forms much posterior and lateral glandular tissue and is the commonest site of carcinoma; central zone surrounds ejaculatory ducts; anterior fibromuscular stroma is largely nonglandular. Prostatic fluid supplies citrate, zinc and enzymes involved in semen liquefaction, including PSA. BPH can obstruct urinary flow due to location, while a peripheral tumour may not obstruct early. DRE accesses posterior tissue; PSA is not cancer-specific."
   },
   {
-   "q": "Name the female reproductive organs and state the function of each.",
-   "a": "Ovaries - produce eggs, oestrogen, and progesterone. Fallopian tubes - site of fertilisation; transport egg. Uterus - supports fetal development during pregnancy. Cervix - lower part of uterus; dilates during labour. Vagina - receives sperm, serves as birth canal. External genitalia (vulva) - protect the internal organs."
+   "q": "Describe the organs of the female reproductive tract, their gross features and the normal route from ovulation to implantation.",
+   "a": "Ovaries contain follicles, produce gametes and steroid hormones. Mesovarium attaches ovary to broad ligament, ovarian ligament connects toward uterus, suspensory ligament conveys vessels. Uterine tube comprises infundibulum with fimbriae, ampulla (common fertilisation site), isthmus and intramural portion. The ovulated secondary oocyte enters the tubal region through ciliary and muscular transport; after fertilisation, cleavage-stage embryo progresses to uterine cavity and blastocyst may implant in receptive endometrium. Uterus includes fundus, body, isthmus and cervix and lies between bladder and rectum. Vagina extends from cervix to vestibule. Vulva includes labia, clitoris, vestibule and associated erectile structures and glands. Tubal transport failure can contribute to ectopic implantation."
   },
   {
-   "q": "Describe the layers of the uterus and their functions.",
-   "a": "Endometrium - inner lining; thickens under oestrogen and is shed during menstruation. Myometrium - thick muscular layer; stretches during pregnancy and contracts during labour. Perimetrium - outer serous layer. The endometrium has two layers: the functional layer (shed during menstruation) and the basal layer (retained for regeneration)."
+   "q": "Describe uterine wall layers, the cervix and the sequence of pregnancy-to-labour adaptations.",
+   "a": "Perimetrium is outer serosa where peritonealised, myometrium is smooth muscle, and endometrium contains hormone-responsive glands and stroma. Basalis regenerates the functional layer; functionalis proliferates and becomes secretory, then sheds with steroid withdrawal in a nonpregnant cycle. The cervix contains connective tissue and mucus-secreting endocervical epithelium; the ectocervix is typically squamous and the transformation zone is important for screening. Implantation establishes decidual change, and pregnancy promotes uterine growth, vascular remodelling and quiescence. Human labour involves functional progesterone withdrawal, altered excitability, prostaglandins, gap junctions and increased oxytocin responsiveness; circulating progesterone need not fall dramatically before birth. Cervical matrix remodelling and dilation permit delivery."
   },
   {
-   "q": "Describe the blood supply of the uterus.",
-   "a": "The uterine artery arises from the internal iliac artery and travels in the broad ligament to supply the uterus. It anastomoses with the ovarian artery (from the aorta) along the side of the uterus, providing a dual blood supply. The uterine artery is the main supply, but the ovarian artery contributes."
+   "q": "Describe the blood supply, venous return and lymphatic drainage of uterus, tubes and ovaries.",
+   "a": "Uterine artery usually arises from anterior division of internal iliac and travels toward cervix in parametrial tissue, crossing superior to ureter. Ascending branches anastomose with ovarian artery, which originates from abdominal aorta and traverses suspensory ligament. Uterine arcuate arteries supply myometrium and radial branches extend toward endometrium, with straight arteries for basalis and spiral arteries for functionalis. Tubes receive branches from both uterine and ovarian arteries. Uterine venous plexus drains into internal iliac veins; right ovarian vein usually enters IVC and left ovarian vein left renal vein. Ovarian lymph goes predominantly to lumbar nodes; uterine drainage varies by region, including external/internal iliac, sacral and lumbar routes and possible round-ligament drainage to superficial inguinal nodes."
   },
   {
-   "q": "Describe the ovarian cycle and the hormones involved.",
-   "a": "Follicular phase - FSH drives follicle development; the follicle secretes oestrogen. Ovulation - a surge of LH (triggered by high oestrogen) releases the egg. Luteal phase - the ruptured follicle becomes the corpus luteum, which secretes progesterone. If pregnancy does not occur, the corpus luteum degenerates, progesterone falls, and menstruation follows."
+   "q": "Explain the ovarian and uterine cycles and how hCG changes the luteal phase.",
+   "a": "Pulsatile GnRH stimulates FSH and LH. LH-dependent theca androgens are aromatised by FSH-supported granulosa cells into oestradiol; follicular growth corresponds to endometrial proliferation. Sustained high oestradiol promotes positive feedback and LH surge, prompting meiosis I completion, follicular rupture and release of secondary oocyte arrested in metaphase II. Corpus luteum then produces progesterone and oestrogen; progesterone promotes secretory endometrium. Without a sustained pregnancy signal, luteal regression removes steroid support and menstruation follows. Implanting trophoblast produces hCG, which supports luteal progesterone until placental production is sufficient. A 28-day illustration is not universal; cycle stage and assay characteristics matter when interpreting hormone tests."
   },
   {
-   "q": "Describe the fetal circulatory shunts and their fate at birth.",
-   "a": "Ductus venosus - bypasses the liver (carries umbilical blood to IVC). Foramen ovale - bypasses the lungs (right to left atrial shunt). Ductus arteriosus - bypasses the lungs (pulmonary artery to aorta). At birth, they close: ductus venosus becomes the ligamentum venosum, foramen ovale becomes the fossa ovalis, and ductus arteriosus becomes the ligamentum arteriosum."
+   "q": "Trace oxygenated fetal blood, the three shunts, and their postnatal remnants.",
+   "a": "Relatively oxygen-rich blood returns from placenta through umbilical vein; some passes through liver and some via ductus venosus toward IVC. Preferential streaming through foramen ovale channels part of right atrial return to left atrium, left ventricle and ascending aorta. Right ventricular output enters pulmonary trunk; a substantial portion passes through ductus arteriosus to descending aorta because fetal pulmonary resistance is high. Umbilical arteries return blood to placenta. After lung expansion and cessation of placental circulation, pressure and oxygen changes favour functional closure. Foramen ovale leaves fossa ovalis, ductus arteriosus becomes ligamentum arteriosum and ductus venosus becomes ligamentum venosum. Umbilical vein becomes ligamentum teres hepatis; distal umbilical arteries become medial umbilical ligaments."
   },
   {
-   "q": "Describe the pelvic floor and its role in supporting female pelvic organs.",
-   "a": "The pelvic floor is formed by levator ani and coccygeus, supported by the endopelvic fascia and perineal body. In females, the vagina passes through the pelvic floor, creating a structural weak point. Failure of support - from childbirth injury, chronic straining, or menopausal tissue thinning - leads to pelvic organ prolapse and incontinence."
+   "q": "Describe the major reproductive organ supports and explain pelvic organ prolapse anatomically.",
+   "a": "Pelvic diaphragm consists of levator ani (puborectalis, pubococcygeus, iliococcygeus) and coccygeus. Muscle tone and narrowing of hiatus respond to load. Endopelvic fascial attachments and cardinal/uterosacral complexes help hold cervix and upper vagina; paravaginal attachments and perineal membrane/body contribute lower support. Broad ligament chiefly provides peritoneal relations rather than strongest mechanical support. Failure of dynamic and connective-tissue support can lead to descent of anterior, apical or posterior vaginal compartments, sometimes with bladder or rectal wall involvement. Childbirth-related injury, age and other factors may contribute; dysfunction can involve weakness, incoordination or excessive tone. Continence also depends on sphincters and neural control."
   },
   {
-   "q": "List the common clinical conditions affecting the reproductive system.",
-   "a": "Male: cryptorchidism, testicular torsion, epididymitis, benign prostatic hyperplasia (BPH), prostate cancer, testicular cancer. Female: polycystic ovary syndrome (PCOS), endometriosis, uterine fibroids, pelvic inflammatory disease, ectopic pregnancy, cervical cancer, ovarian cancer, pelvic organ prolapse, infertility. Both: sexually transmitted infections, infertility."
+   "q": "Compare male and female reproductive anatomy through embryology, homologous structures and clinical examples.",
+   "a": "Both gonads derive from gonadal ridges. In typical male development Sertoli AMH promotes regression of paramesonephric ducts and Leydig testosterone supports mesonephric duct derivatives such as epididymal duct and ductus deferens; DHT influences prostate and male external genitalia. In typical female development paramesonephric ducts contribute uterine tubes, uterus and upper vaginal region with urogenital sinus contribution inferiorly. Penis and clitoris share genital tubercle origin; scrotum and labia majora arise from labioscrotal swellings. Both gonads retain high abdominal arterial and lymphatic relations. Relevant examples include testicular torsion, duct obstruction, BPH, ectopic pregnancy, ovarian pathology and prolapse. Shared developmental origins explain homologous structures, not identical functions."
   }
  ],
  "videos": [
@@ -24304,554 +24304,554 @@ const T_AN2_REPRO = {
  ],
  "mcqs": [
   {
-   "q": "Sperm are produced in the:",
+   "q": "Which testicular compartment contains germ cells undergoing spermatogenesis?",
    "o": [
-    "Epididymis",
-    "Seminiferous tubules of the testis",
-    "Vas deferens",
-    "Prostate gland"
+    "Interstitial tissue",
+    "Seminiferous tubules",
+    "Epididymal duct",
+    "Rete testis"
    ],
    "a": 1,
-   "w": "Sperm are produced in the seminiferous tubules of the testis, then pass through the duct system to mature."
+   "w": "Developing germ cells and Sertoli cells occupy seminiferous tubules; interstitium contains Leydig cells."
   },
   {
-   "q": "The main function of the epididymis is:",
+   "q": "Which cells respond to LH to produce most testicular testosterone?",
    "o": [
-    "To produce sperm",
-    "To store and mature sperm, giving them motility and fertilising ability",
-    "To secrete seminal fluid",
-    "To produce testosterone"
-   ],
-   "a": 1,
-   "w": "Sperm mature and acquire motility during their roughly 2-3 week passage through the epididymis."
-  },
-  {
-   "q": "The vas deferens transports sperm from the epididymis to the:",
-   "o": [
-    "Urethra directly",
-    "Ejaculatory duct",
-    "Seminal vesicle",
-    "Prostate only"
-   ],
-   "a": 1,
-   "w": "The vas deferens carries sperm to the ejaculatory duct, which opens into the prostatic urethra."
-  },
-  {
-   "q": "The male duct system exists as a maturation assembly line mainly because:",
-   "o": [
-    "Sperm are produced fully mature",
-    "Sperm leave the testis immature and must complete maturation during transit",
-    "The testes cannot store sperm",
-    "Sperm are made in the epididymis"
-   ],
-   "a": 1,
-   "w": "Sperm leave the testis structurally complete but functionally immature, requiring the epididymis and ducts to finish the process."
-  },
-  {
-   "q": "A blockage anywhere along the male duct system (epididymis, vas deferens, or ejaculatory duct) will:",
-   "o": [
-    "Prevent fertility even if the testis produces sperm normally",
-    "Increase sperm production",
-    "Only affect testosterone",
-    "Have no effect on fertility"
-   ],
-   "a": 0,
-   "w": "Because sperm must travel the full duct system to mature and be delivered, a blockage causes infertility despite normal testicular sperm production."
-  },
-  {
-   "q": "The testes develop in the abdomen but descend into the scrotum because:",
-   "o": [
-    "There is more space",
-    "Spermatogenesis requires a temperature about 2-3 degrees below core body temperature",
-    "The scrotum has a better blood supply",
-    "They must avoid the kidneys"
-   ],
-   "a": 1,
-   "w": "Spermatogenesis is temperature-sensitive and proceeds optimally at a temperature lower than core body temperature."
-  },
-  {
-   "q": "The structure that guides testicular descent is the:",
-   "o": [
-    "Gubernaculum",
-    "Processus vaginalis",
-    "Inguinal ligament",
-    "Tunica vaginalis"
-   ],
-   "a": 0,
-   "w": "The gubernaculum guides the testis through the inguinal canal into the scrotum."
-  },
-  {
-   "q": "Cryptorchidism refers to:",
-   "o": [
-    "An undescended testis",
-    "Testicular torsion",
-    "Testicular cancer",
-    "Epididymitis"
-   ],
-   "a": 0,
-   "w": "Cryptorchidism is failure of the testis to descend into the scrotum."
-  },
-  {
-   "q": "Cryptorchidism increases the risk of:",
-   "o": [
-    "Prostate cancer",
-    "Impaired spermatogenesis and testicular cancer",
-    "Kidney stones",
-    "Bladder cancer"
-   ],
-   "a": 1,
-   "w": "The higher abdominal temperature impairs spermatogenesis and significantly increases the risk of testicular germ cell tumours."
-  },
-  {
-   "q": "The scrotum regulates testicular temperature via:",
-   "o": [
-    "Rigid fixation of the testes",
-    "The cremaster and dartos muscles adjusting testicular position and scrotal surface area",
-    "Continuous sweating only",
-    "The pampiniform plexus only"
-   ],
-   "a": 1,
-   "w": "The cremaster and dartos muscles adjust the position of the testis and surface area of the scrotum to regulate temperature."
-  },
-  {
-   "q": "The prostate is positioned:",
-   "o": [
-    "Above the bladder",
-    "Below the bladder, surrounding the prostatic urethra",
-    "Behind the rectum only",
-    "Inside the scrotum"
-   ],
-   "a": 1,
-   "w": "The prostate sits below the bladder and surrounds the first part of the urethra."
-  },
-  {
-   "q": "The prostate is arranged around the urethra mainly because:",
-   "o": [
-    "Its ducts open directly into the urethra, delivering secretion into the ejaculate",
-    "It stores sperm",
-    "It produces testosterone",
-    "It filters blood"
-   ],
-   "a": 0,
-   "w": "Prostatic ducts open into the prostatic urethra, allowing prostate secretion to be added to the ejaculate."
-  },
-  {
-   "q": "The prostate contributes to semen by secreting:",
-   "o": [
-    "An acidic fluid",
-    "An alkaline fluid that helps protect sperm from vaginal acidity",
-    "Only fructose",
-    "Only prostaglandins"
-   ],
-   "a": 1,
-   "w": "Prostatic secretion is alkaline, helping to neutralise the acidity of the vagina and support sperm survival."
-  },
-  {
-   "q": "Benign prostatic hyperplasia (BPH) most commonly affects which lobe of the prostate?",
-   "o": [
-    "Anterior lobe",
-    "Posterior lobe",
-    "Median lobe",
-    "Lateral lobes only"
-   ],
-   "a": 2,
-   "w": "The median lobe typically enlarges inward and obstructs urine flow."
-  },
-  {
-   "q": "The posterior lobe of the prostate is clinically important because:",
-   "o": [
-    "It is the site of most BPH",
-    "It is palpable on digital rectal examination, allowing detection of prostate cancer",
-    "It contains the urethra",
-    "It secretes most semen"
-   ],
-   "a": 1,
-   "w": "The posterior lobe lies against the rectum and is palpable on DRE, allowing detection of prostate cancer."
-  },
-  {
-   "q": "The uterus remains quiescent through most of pregnancy because:",
-   "o": [
-    "It has no muscle",
-    "High progesterone keeps the myometrium relaxed",
-    "The cervix is sealed by cartilage",
-    "There is no blood supply"
-   ],
-   "a": 1,
-   "w": "High progesterone levels throughout pregnancy suppress uterine contractions, keeping the uterus quiet."
-  },
-  {
-   "q": "At term, the uterus begins to contract because:",
-   "o": [
-    "Progesterone rises further",
-    "The progesterone-to-oestrogen ratio shifts toward oestrogen, removing the brake",
-    "The uterus loses its blood supply",
-    "The cervix closes"
-   ],
-   "a": 1,
-   "w": "The shift toward relative oestrogen dominance removes progesterone's inhibitory effect and permits contractions."
-  },
-  {
-   "q": "Coordinated uterine contractions at term depend on:",
-   "o": [
-    "Individual muscle cells contracting independently",
-    "Gap junctions forming between myometrial cells",
-    "Loss of oxytocin receptors",
-    "Decreased blood flow"
-   ],
-   "a": 1,
-   "w": "Gap junctions allow the myometrial cells to contract as a coordinated unit."
-  },
-  {
-   "q": "Oxytocin triggers labour by:",
-   "o": [
-    "Relaxing the myometrium",
-    "Stimulating rhythmic uterine contractions via upregulated oxytocin receptors",
-    "Softening the pubic symphysis",
-    "Blocking prostaglandins"
-   ],
-   "a": 1,
-   "w": "Oxytocin acts on upregulated receptors in the myometrium to trigger rhythmic contractions."
-  },
-  {
-   "q": "The uterus's ability to both hold a fetus and then open at term depends on:",
-   "o": [
-    "Continuous hormonal control, especially progesterone and oestrogen balance",
-    "Rigid connective tissue",
-    "Passive stretching only",
-    "Absence of muscle"
-   ],
-   "a": 0,
-   "w": "Continuous hormonal control, particularly the progesterone-oestrogen balance, allows the uterus to hold during pregnancy and then contract at term."
-  },
-  {
-   "q": "The vagina is lined by:",
-   "o": [
-    "Simple squamous epithelium",
-    "Stratified squamous epithelium",
-    "Transitional epithelium",
-    "Simple columnar epithelium"
-   ],
-   "a": 1,
-   "w": "Stratified squamous epithelium resists the friction and abrasion the vagina faces."
-  },
-  {
-   "q": "The vagina is lined by stratified squamous epithelium rather than a thinner single layer because:",
-   "o": [
-    "It is more permeable",
-    "It must resist mechanical abrasion and friction",
-    "It absorbs nutrients faster",
-    "It produces hormones"
-   ],
-   "a": 1,
-   "w": "Multiple layers allow surface cells to be worn away and replaced without breaching the barrier."
-  },
-  {
-   "q": "Vaginal acidity (around pH 4) is maintained by:",
-   "o": [
-    "Progesterone",
-    "Lactobacillus bacteria breaking down glycogen to lactic acid",
-    "Mucus secretion from goblet cells",
-    "FSH"
-   ],
-   "a": 1,
-   "w": "Under oestrogen, the epithelium produces glycogen that Lactobacillus converts to lactic acid, maintaining the acidic pH."
-  },
-  {
-   "q": "After menopause, the vaginal epithelium thins because:",
-   "o": [
-    "Oestrogen falls",
-    "Progesterone rises",
-    "The Lactobacillus population expands",
-    "Blood flow increases"
-   ],
-   "a": 0,
-   "w": "Loss of oestrogen after menopause thins the epithelium, raises the pH, and increases vulnerability to infection and atrophy."
-  },
-  {
-   "q": "Which statement about the vaginal epithelium through the life cycle is TRUE?",
-   "o": [
-    "The epithelium is thick and acidic throughout life",
-    "It is thin before puberty, thick and acidic during reproductive years, and thin again after menopause",
-    "It stays the same from birth to old age",
-    "It is thickest in infancy"
-   ],
-   "a": 1,
-   "w": "The epithelium is oestrogen-dependent - thin before puberty, thick and acidic during reproductive years, and thin again after menopause."
-  },
-  {
-   "q": "The ovary is unique among endocrine glands because:",
-   "o": [
-    "It produces only hormones",
-    "It both produces gametes (eggs) and secretes hormones",
-    "It has no blood supply",
-    "It produces only gametes"
-   ],
-   "a": 1,
-   "w": "The ovary is both a gamete-producing organ and an endocrine gland - the two functions share the same anatomical structures."
-  },
-  {
-   "q": "During the follicular phase of the ovarian cycle, the growing follicle secretes mainly:",
-   "o": [
-    "Progesterone",
-    "Oestrogen",
-    "LH",
-    "FSH"
-   ],
-   "a": 1,
-   "w": "The developing follicle secretes oestrogen during the follicular phase."
-  },
-  {
-   "q": "After ovulation, the ruptured follicle becomes the:",
-   "o": [
-    "Corpus albicans immediately",
-    "Corpus luteum",
-    "Graafian follicle",
-    "Zona pellucida"
-   ],
-   "a": 1,
-   "w": "The ruptured follicle transforms into the corpus luteum, which secretes progesterone."
-  },
-  {
-   "q": "The corpus luteum secretes mainly:",
-   "o": [
-    "Oestrogen only",
-    "Progesterone",
-    "FSH",
-    "LH"
-   ],
-   "a": 1,
-   "w": "The corpus luteum secretes progesterone in the luteal phase, maintaining the endometrium."
-  },
-  {
-   "q": "If pregnancy does not occur, the corpus luteum:",
-   "o": [
-    "Persists indefinitely",
-    "Degenerates, progesterone falls, and menstruation follows",
-    "Converts into a new follicle",
-    "Produces more progesterone"
-   ],
-   "a": 1,
-   "w": "Without hCG rescue, the corpus luteum degenerates after about 14 days, causing progesterone to fall and menstruation to start."
-  },
-  {
-   "q": "The ductus venosus in the fetus functions to:",
-   "o": [
-    "Connect the pulmonary artery to the aorta",
-    "Bypass the liver, carrying blood from the umbilical vein to the inferior vena cava",
-    "Connect the right and left atria",
-    "Carry blood to the placenta"
-   ],
-   "a": 1,
-   "w": "The ductus venosus bypasses the liver, delivering oxygenated umbilical blood directly to the IVC."
-  },
-  {
-   "q": "The foramen ovale in the fetus functions to:",
-   "o": [
-    "Bypass the lungs by shunting blood from the right atrium to the left atrium",
-    "Bypass the liver",
-    "Connect the pulmonary artery to the aorta",
-    "Carry blood to the placenta"
-   ],
-   "a": 0,
-   "w": "The foramen ovale shunts blood from the right atrium directly to the left atrium, bypassing the lungs."
-  },
-  {
-   "q": "The ductus arteriosus in the fetus functions to:",
-   "o": [
-    "Bypass the liver",
-    "Connect the pulmonary artery to the aorta, bypassing the lungs",
-    "Connect the two atria",
-    "Carry oxygenated blood to the head"
-   ],
-   "a": 1,
-   "w": "The ductus arteriosus shunts blood from the pulmonary artery to the descending aorta."
-  },
-  {
-   "q": "At birth, the foramen ovale closes because:",
-   "o": [
-    "Oxygen levels fall",
-    "Left atrial pressure rises with increased pulmonary blood flow, closing the flap",
-    "Progesterone falls",
-    "The umbilical cord is cut only"
-   ],
-   "a": 1,
-   "w": "With the first breath, pulmonary blood flow rises, left atrial pressure exceeds right, and the flap closes."
-  },
-  {
-   "q": "The ductus arteriosus becomes which structure after birth?",
-   "o": [
-    "Ligamentum teres",
-    "Ligamentum venosum",
-    "Ligamentum arteriosum",
-    "Fossa ovalis"
-   ],
-   "a": 2,
-   "w": "The closed ductus arteriosus becomes the ligamentum arteriosum."
-  },
-  {
-   "q": "The main reason the female reproductive system cycles while the male system is constant is:",
-   "o": [
-    "Hormonal differences alone",
-    "The much higher cost of reproduction in females",
-    "Females have no hormones",
-    "Males lack gametes"
-   ],
-   "a": 1,
-   "w": "The high cost of egg production and pregnancy in females requires careful timing (a cycle); the male's low-cost continuous sperm production does not."
-  },
-  {
-   "q": "The menstrual cycle is controlled by which axis?",
-   "o": [
-    "Adrenal-pituitary axis",
-    "Hypothalamic-pituitary-ovarian axis",
-    "Thyroid-parathyroid axis",
-    "Renal-adrenal axis"
-   ],
-   "a": 1,
-   "w": "The cycle is controlled by the hypothalamic-pituitary-ovarian (HPO) axis."
-  },
-  {
-   "q": "Which hormone surge triggers ovulation?",
-   "o": [
-    "FSH surge",
-    "LH surge",
-    "Oestrogen decline",
-    "Progesterone peak"
-   ],
-   "a": 1,
-   "w": "A surge of LH at mid-cycle triggers ovulation."
-  },
-  {
-   "q": "Which statement about the female cycle is TRUE?",
-   "o": [
-    "It only affects the reproductive organs",
-    "Hormonal changes affect breasts, bones, brain and cardiovascular system",
-    "It has no effect outside the uterus",
-    "It is entirely local to the ovary"
-   ],
-   "a": 1,
-   "w": "The female cycle is a whole-body event, affecting breasts, bones, brain and the cardiovascular system."
-  },
-  {
-   "q": "The male reproductive system differs from the female in that:",
-   "o": [
-    "It has no hormonal control",
-    "It produces sperm continuously from puberty onward rather than in cycles",
-    "It produces no gametes",
-    "It is inactive until middle age"
-   ],
-   "a": 1,
-   "w": "The male reproductive system produces sperm continuously from puberty, with no cyclical pattern."
-  },
-  {
-   "q": "The pelvic floor is more critical in females than males mainly because:",
-   "o": [
-    "Females have a weaker pelvic floor by nature",
-    "The vagina passes through the pelvic floor, creating a structural gap",
-    "Females have larger organs",
-    "Females have no pelvic floor"
-   ],
-   "a": 1,
-   "w": "The vagina creates a gap in the muscular support that does not exist in the male, making the female pelvic floor more vulnerable."
-  },
-  {
-   "q": "Which of the following is NOT a common form of pelvic organ prolapse in females?",
-   "o": [
-    "Cystocele",
-    "Rectocele",
-    "Uterine prolapse",
-    "Hydrocele"
+    "Primary spermatocytes",
+    "Epididymal principal cells",
+    "Sertoli cells",
+    "Leydig cells"
    ],
    "a": 3,
-   "w": "A hydrocele is a collection of fluid around the testis in males; it is not a pelvic organ prolapse."
+   "w": "LH acts chiefly on Leydig cells in testicular interstitium. FSH acts chiefly on Sertoli cells."
   },
   {
-   "q": "Pelvic floor muscle training is used in females to:",
+   "q": "Which junctional arrangement contributes directly to the blood–testis barrier?",
    "o": [
-    "Prevent ovulation",
-    "Strengthen the support system for prolapse and incontinence",
-    "Replace hormonal therapy",
-    "Reduce fertility"
+    "Desmosomes between sperm heads",
+    "Fenestrations in peritubular capillaries",
+    "Tight junctions between adjacent Leydig cells",
+    "Tight junctions between adjacent Sertoli cells"
    ],
-   "a": 1,
-   "w": "Pelvic floor muscle training strengthens the support system, benefiting prolapse and incontinence."
+   "a": 3,
+   "w": "Sertoli–Sertoli junctions separate basal and adluminal seminiferous epithelial compartments."
   },
   {
-   "q": "A pessary is used in female pelvic floor dysfunction to:",
+   "q": "After leaving the straight tubules, which structure does testicular fluid reach before the efferent ductules?",
    "o": [
-    "Replace the uterus",
-    "Provide mechanical support to prolapsed organs",
-    "Block hormones",
-    "Prevent pregnancy"
-   ],
-   "a": 1,
-   "w": "A pessary is a device inserted into the vagina to provide mechanical support for prolapsed organs."
-  },
-  {
-   "q": "The female pelvic floor's vulnerability to prolapse is best described as:",
-   "o": [
-    "A weakness of character",
-    "A structural vulnerability created by the vagina",
-    "Purely a disease of ageing",
-    "Easily reversible with exercise alone"
-   ],
-   "a": 1,
-   "w": "The vagina creates a structural vulnerability that no amount of exercise can fully overcome - it is an anatomical, not a moral, issue."
-  },
-  {
-   "q": "The male and female reproductive systems share which of the following?",
-   "o": [
-    "Nothing in common",
-    "The same hypothalamic-pituitary hormonal control (GnRH, FSH, LH)",
-    "The same anatomy",
-    "No homology"
-   ],
-   "a": 1,
-   "w": "Both systems are controlled by the same hypothalamic-pituitary-gonadal axis with GnRH, FSH and LH."
-  },
-  {
-   "q": "The penis is homologous to which female structure?",
-   "o": [
-    "Labia majora",
-    "Clitoris",
-    "Vagina",
-    "Uterus"
-   ],
-   "a": 1,
-   "w": "The penis and clitoris develop from the same embryonic tissue - they are homologous."
-  },
-  {
-   "q": "The scrotum is homologous to which female structure?",
-   "o": [
-    "Labia majora",
-    "Labia minora",
-    "Clitoris",
-    "Vagina"
+    "Rete testis",
+    "Ductus deferens",
+    "Ejaculatory duct",
+    "Epididymal tail"
    ],
    "a": 0,
-   "w": "The scrotum and labia majora develop from the same embryonic tissue."
+   "w": "Rete testis is a collecting network in the mediastinum testis; efferent ductules convey fluid to the epididymal head."
   },
   {
-   "q": "The testes and ovaries are homologous because:",
+   "q": "A patient has active spermatogenesis but complete bilateral ductus deferens obstruction. Which mechanism best accounts for azoospermia?",
    "o": [
-    "They develop from the same indifferent gonadal ridge",
-    "They look identical",
-    "They produce the same hormones",
-    "They are located in the same place"
+    "Failure of sperm transport into the ejaculate",
+    "Failure of Leydig-cell steroid synthesis",
+    "Disappearance of all seminal vesicle secretions",
+    "Loss of pituitary LH synthesis"
    ],
    "a": 0,
-   "w": "Both develop from the same indifferent gonadal ridge during embryological development."
+   "w": "Obstructive azoospermia can occur despite sperm production; accessory fluid may still be present."
   },
   {
-   "q": "The most useful way to study the two reproductive systems is:",
+   "q": "Which structure is formed by union of the ampulla of ductus deferens and duct of a seminal vesicle?",
    "o": [
-    "As completely separate topics",
-    "Together, recognising their homology and shared hormonal control",
-    "Only as they relate to disease",
-    "By ignoring their embryology"
+    "Epididymal duct",
+    "Prostatic utricle",
+    "Ejaculatory duct",
+    "Efferent ductule"
+   ],
+   "a": 2,
+   "w": "The paired ejaculatory ducts open into prostatic urethra near the seminal colliculus."
+  },
+  {
+   "q": "Which embryological structure is particularly associated with guiding testicular descent?",
+   "o": [
+    "Gubernaculum",
+    "Mesovarium",
+    "Median umbilical ligament",
+    "Genital tubercle"
+   ],
+   "a": 0,
+   "w": "Gubernaculum participates in descent, alongside hormonal and abdominal/inguinal changes."
+  },
+  {
+   "q": "A patent proximal processus vaginalis most directly predisposes to which anatomical condition?",
+   "o": [
+    "Femoral hernia below inguinal ligament",
+    "Communicating hydrocele or indirect inguinal hernia",
+    "Direct hernia through the posterior wall medial to inferior epigastric vessels",
+    "Umbilical hernia through linea alba alone"
    ],
    "a": 1,
-   "w": "Studying them together reveals their homology and shared control systems, making both easier to remember."
+   "w": "Persistent continuity between the peritoneal cavity and tunica vaginalis permits fluid or viscera to enter the inguinal route."
+  },
+  {
+   "q": "Which testicular covering is derived mainly from transversalis fascia?",
+   "o": [
+    "Cremasteric fascia",
+    "Tunica albuginea",
+    "Internal spermatic fascia",
+    "External spermatic fascia"
+   ],
+   "a": 2,
+   "w": "Internal spermatic fascia is acquired at the deep ring from transversalis fascia."
+  },
+  {
+   "q": "Which vascular arrangement supports countercurrent thermal exchange in the spermatic cord?",
+   "o": [
+    "Inferior epigastric arteries surrounding the cremaster",
+    "Pampiniform venous plexus surrounding the testicular artery",
+    "Scrotal lymphatics surrounding the ductus deferens",
+    "Prostatic venous plexus surrounding seminal vesicles"
+   ],
+   "a": 1,
+   "w": "Closely associated venous and arterial channels facilitate heat exchange."
+  },
+  {
+   "q": "What is the most typical drainage destination for the left testicular vein?",
+   "o": [
+    "Left internal iliac vein",
+    "Inferior mesenteric vein",
+    "Left external iliac vein",
+    "Left renal vein"
+   ],
+   "a": 3,
+   "w": "Left testicular vein typically drains to left renal vein; the right usually enters IVC."
+  },
+  {
+   "q": "Which nodes receive the principal lymphatic drainage of testicular tissue rather than scrotal skin?",
+   "o": [
+    "Superficial inguinal nodes",
+    "Axillary nodes",
+    "Popliteal nodes",
+    "Lumbar para-aortic nodes"
+   ],
+   "a": 3,
+   "w": "Testicular lymphatics retain the gonad’s high abdominal embryological drainage."
+  },
+  {
+   "q": "Which glandular product participates in semen liquefaction after ejaculation?",
+   "o": [
+    "Prostate-specific antigen",
+    "Anti-Müllerian hormone",
+    "Follicle-stimulating hormone",
+    "Human chorionic gonadotrophin"
+   ],
+   "a": 0,
+   "w": "PSA is a prostatic protease that contributes to liquefaction of seminal coagulum."
+  },
+  {
+   "q": "Which glandular zone is the principal site of benign prostatic hyperplasia?",
+   "o": [
+    "Peripheral zone",
+    "Transition zone",
+    "Anterior fibromuscular stroma",
+    "Central zone"
+   ],
+   "a": 1,
+   "w": "BPH commonly originates in periurethral transition-zone tissue, explaining potential obstruction."
+  },
+  {
+   "q": "The majority of prostatic adenocarcinomas arise in which glandular zone?",
+   "o": [
+    "Peripheral zone",
+    "Anterior fibromuscular stroma",
+    "Central zone",
+    "Transition zone"
+   ],
+   "a": 0,
+   "w": "The peripheral zone is the commonest site, although malignancy can occur elsewhere and rectal examination has limitations."
+  },
+  {
+   "q": "Which organ is immediately superior to the base of the prostate?",
+   "o": [
+    "Urinary bladder",
+    "Bulb of penis",
+    "Rectum",
+    "Perineal membrane"
+   ],
+   "a": 0,
+   "w": "The prostate base adjoins the bladder neck; prostate apex is inferior near the urethral sphincter."
+  },
+  {
+   "q": "Which cell/tissue adaptation best explains human myometrium becoming more contractile at term without a large fall in circulating progesterone?",
+   "o": [
+    "Functional withdrawal of progesterone signalling with increased contractile responsiveness",
+    "Complete loss of placental progesterone secretion in early labour",
+    "Permanent suppression of myometrial gap junctions",
+    "A universal cessation of oestrogen production"
+   ],
+   "a": 0,
+   "w": "Human labour can involve changed progesterone responsiveness, inflammatory mediators and increased excitability despite persistent circulating progesterone."
+  },
+  {
+   "q": "What is the role of connexin-containing gap junctions in labour?",
+   "o": [
+    "Replacing the cervical collagen matrix with cartilage",
+    "Electrical coupling that facilitates coordinated myometrial contraction",
+    "Sealing uterine cavity against all fluid movement",
+    "Preventing all calcium entry into myometrial cells"
+   ],
+   "a": 1,
+   "w": "Gap junctions permit electrical and small-molecule communication between smooth-muscle cells."
+  },
+  {
+   "q": "Which endometrial region normally regenerates the lining after menstruation?",
+   "o": [
+    "Outer longitudinal myometrium",
+    "Stratum functionalis",
+    "Stratum basalis",
+    "Perimetrium"
+   ],
+   "a": 2,
+   "w": "The retained basal layer regenerates the hormone-responsive functional layer."
+  },
+  {
+   "q": "Which anatomical relationship explains risk of ureteral injury near the cervix during uterine surgery?",
+   "o": [
+    "Uterine artery is a direct branch of ovarian vein",
+    "Ureter passes through the uterine cavity",
+    "Ureter passes inferior to the uterine artery",
+    "Ureter passes inside the round ligament"
+   ],
+   "a": 2,
+   "w": "The distal ureter crosses beneath the uterine artery (water under the bridge)."
+  },
+  {
+   "q": "What epithelium normally lines the vagina?",
+   "o": [
+    "Simple columnar ciliated",
+    "Transitional urothelium",
+    "Pseudostratified ciliated columnar",
+    "Nonkeratinised stratified squamous"
+   ],
+   "a": 3,
+   "w": "The multilayered squamous lining resists abrasion in the distensible vaginal canal."
+  },
+  {
+   "q": "Which cervical region is a particular focus of cervical cytology and HPV-related screening?",
+   "o": [
+    "Tunica albuginea of ovary",
+    "Myometrium at uterine fundus",
+    "Transformation zone around the changing squamocolumnar junction",
+    "Fimbrial epithelium of uterine tube"
+   ],
+   "a": 2,
+   "w": "The transformation zone contains dynamic metaplastic epithelium susceptible to clinically important HPV-related changes."
+  },
+  {
+   "q": "Which mechanism helps maintain an acidic vaginal environment in many reproductive-age individuals?",
+   "o": [
+    "Oestrogen-supported epithelium and lactic acid production by microbial communities",
+    "Progesterone-dependent renal acid secretion into vagina",
+    "Production of bile acids by endocervical cells",
+    "Continuous secretion of gastric hydrochloric acid by vaginal glands"
+   ],
+   "a": 0,
+   "w": "Lactobacilli and other microbiome factors can contribute acidity; vaginal pH and communities vary."
+  },
+  {
+   "q": "Which uterine tube segment is usually the site of fertilisation?",
+   "o": [
+    "Cervical canal",
+    "Ampulla",
+    "Intramural segment",
+    "Isthmus"
+   ],
+   "a": 1,
+   "w": "The expanded ampulla is the usual site of encounter of sperm and oocyte."
+  },
+  {
+   "q": "Which vaginal region is most closely related to the rectouterine pouch?",
+   "o": [
+    "Superficial perineal pouch",
+    "Posterior fornix",
+    "Anterior vaginal wall at the urethral opening",
+    "Vaginal vestibule"
+   ],
+   "a": 1,
+   "w": "The posterior fornix lies close to the rectouterine peritoneal reflection."
+  },
+  {
+   "q": "Which ligament carries ovarian vessels toward the lateral pelvic wall?",
+   "o": [
+    "Uterosacral ligament",
+    "Round ligament of uterus",
+    "Ovarian ligament proper",
+    "Suspensory ligament of ovary"
+   ],
+   "a": 3,
+   "w": "The suspensory (infundibulopelvic) ligament carries ovarian vessels, lymphatics and nerves."
+  },
+  {
+   "q": "Which follicular cell population uses FSH-supported aromatase to produce oestradiol from androgen precursors?",
+   "o": [
+    "Theca externa fibroblasts",
+    "Ovarian surface epithelial cells",
+    "Granulosa cells",
+    "Luteal capillary endothelium"
+   ],
+   "a": 2,
+   "w": "Granulosa aromatase converts theca-derived androgen precursors into oestrogens."
+  },
+  {
+   "q": "At normal ovulation, the released human oocyte is usually arrested at which meiotic stage?",
+   "o": [
+    "Metaphase II",
+    "Prophase I",
+    "Anaphase I",
+    "Telophase II"
+   ],
+   "a": 0,
+   "w": "Meiosis I completes before ovulation; the secondary oocyte normally completes meiosis II upon fertilisation."
+  },
+  {
+   "q": "Which structure primarily produces progesterone in the nonpregnant luteal phase?",
+   "o": [
+    "Corpus luteum",
+    "Primordial follicle",
+    "Corpus albicans",
+    "Tunica albuginea"
+   ],
+   "a": 0,
+   "w": "Luteinised follicular cells produce progesterone that supports secretory endometrium."
+  },
+  {
+   "q": "Which event directly explains why the functional endometrium sheds after luteal regression?",
+   "o": [
+    "Continuous LH surge throughout menstruation",
+    "Increased secretion of progesterone from corpus albicans",
+    "Withdrawal of ovarian steroid support",
+    "Persistent elevation of placental hCG"
+   ],
+   "a": 2,
+   "w": "Regression reduces progesterone and oestradiol; inflammatory and vascular changes contribute to menstruation."
+  },
+  {
+   "q": "Which fetal shunt directs part of umbilical venous flow toward the inferior vena cava?",
+   "o": [
+    "Umbilical artery",
+    "Foramen ovale",
+    "Ductus venosus",
+    "Ductus arteriosus"
+   ],
+   "a": 2,
+   "w": "Ductus venosus diverts some placental return away from hepatic microcirculation."
+  },
+  {
+   "q": "Through which fetal communication can right atrial blood pass directly toward left atrium?",
+   "o": [
+    "Ductus venosus",
+    "Ductus arteriosus",
+    "Coronary sinus",
+    "Foramen ovale"
+   ],
+   "a": 3,
+   "w": "The atrial communication enables preferential right-to-left flow before birth."
+  },
+  {
+   "q": "Which fetal shunt connects the pulmonary arterial region to the descending aortic region?",
+   "o": [
+    "Umbilical vein",
+    "Ductus arteriosus",
+    "Foramen ovale",
+    "Ductus venosus"
+   ],
+   "a": 1,
+   "w": "High fetal pulmonary resistance promotes ductal bypass of lung circulation."
+  },
+  {
+   "q": "What change promotes functional closure of the foramen ovale after birth?",
+   "o": [
+    "Placental venous return increases after cord separation",
+    "Left atrial pressure exceeds right atrial pressure",
+    "Right atrial pressure rises above left atrial pressure",
+    "Pulmonary vascular resistance increases permanently"
+   ],
+   "a": 1,
+   "w": "Increased pulmonary venous return and altered right atrial return favour flap closure."
+  },
+  {
+   "q": "Which postnatal ligament is the remnant of ductus arteriosus?",
+   "o": [
+    "Ligamentum venosum",
+    "Ligamentum arteriosum",
+    "Medial umbilical ligament",
+    "Ligamentum teres hepatis"
+   ],
+   "a": 1,
+   "w": "Ductus arteriosus constricts functionally and later remodels into ligamentum arteriosum."
+  },
+  {
+   "q": "Which maternal blood marker produced by trophoblast supports the early corpus luteum?",
+   "o": [
+    "Prolactin",
+    "Inhibin B",
+    "Follicle-stimulating hormone",
+    "Human chorionic gonadotrophin"
+   ],
+   "a": 3,
+   "w": "Trophoblastic hCG acts on luteal LH receptors, supporting progesterone secretion early in pregnancy."
+  },
+  {
+   "q": "Which uterine cycle phase most closely corresponds to the ovarian luteal phase?",
+   "o": [
+    "Proliferative phase",
+    "Prepubertal phase",
+    "Follicular recruitment independent of endometrium",
+    "Secretory phase"
+   ],
+   "a": 3,
+   "w": "Luteal progesterone converts oestrogen-primed endometrium into secretory tissue."
+  },
+  {
+   "q": "What endocrine change immediately precedes and triggers ovulatory events?",
+   "o": [
+    "Sustained suppression of LH by hCG",
+    "Progesterone withdrawal from an established placenta",
+    "Sudden loss of all FSH receptors in ovary",
+    "LH surge following sustained high oestradiol"
+   ],
+   "a": 3,
+   "w": "Sustained high oestradiol supports positive feedback and the preovulatory LH surge."
+  },
+  {
+   "q": "A labelled histological section shows a large antrum and an oocyte surrounded by granulosa cells. Which tissue is present?",
+   "o": [
+    "Endometrial spiral artery",
+    "Prostatic acinus",
+    "Developing ovarian follicle",
+    "Seminiferous tubule"
+   ],
+   "a": 2,
+   "w": "An antrum, granulosa layer and oocyte characterise an antral ovarian follicle."
+  },
+  {
+   "q": "Which statement accurately compares male and female gonadal endocrine control?",
+   "o": [
+    "Only the testis participates in hormone feedback",
+    "Both depend on GnRH and gonadotrophins, but their tissue cycles differ",
+    "Only the ovary receives FSH signals",
+    "Both undergo monthly endometrial shedding"
+   ],
+   "a": 1,
+   "w": "GnRH, LH and FSH regulate both gonads, with different cell types, outputs and timing."
+  },
+  {
+   "q": "Which combined structures principally support the uterus and upper vagina at the apex?",
+   "o": [
+    "Cardinal and uterosacral connective-tissue complexes",
+    "Mesosalpinx and ovarian cortex",
+    "Round ligament and fimbriae alone",
+    "Ureter and vesical trigone"
+   ],
+   "a": 0,
+   "w": "Apical support depends heavily on cardinal and uterosacral connective tissues in coordination with muscle and other fascia."
+  },
+  {
+   "q": "An anterior vaginal wall descends with the bladder. What anatomical compartment defect is described?",
+   "o": [
+    "Isolated uterine tubal herniation",
+    "Patent processus vaginalis",
+    "Anterior compartment prolapse (cystocele)",
+    "Posterior rectal wall prolapse into vagina (rectocele)"
+   ],
+   "a": 2,
+   "w": "Anterior compartment prolapse can involve the bladder."
+  },
+  {
+   "q": "Which pelvic region is represented by a fibromuscular attachment point between the anal canal and genital outlet?",
+   "o": [
+    "Inferior hypogastric plexus",
+    "Perineal body",
+    "Suspensory ligament of ovary",
+    "Acetabular labrum"
+   ],
+   "a": 1,
+   "w": "The perineal body anchors several perineal muscles and fascia and contributes to outlet support."
+  },
+  {
+   "q": "Which muscle sling helps maintain the anorectal angle during continence?",
+   "o": [
+    "Puborectalis",
+    "Iliacus",
+    "Obturator externus",
+    "Piriformis"
+   ],
+   "a": 0,
+   "w": "Puborectalis loops around the anorectal junction and contributes to continence."
+  },
+  {
+   "q": "Why is vaginal childbirth one possible contributor to later pelvic support dysfunction?",
+   "o": [
+    "It always causes permanent rupture of every levator subdivision",
+    "The uterus normally detaches completely from its vessels",
+    "Muscular, neural and fascial tissues may undergo stretch or injury",
+    "The pubic symphysis always fuses immediately after delivery"
+   ],
+   "a": 2,
+   "w": "Childbirth-related injury is variable and may involve several components; risk is not universal."
+  },
+  {
+   "q": "Which hormone from fetal Sertoli cells promotes paramesonephric duct regression in typical male development?",
+   "o": [
+    "Oestradiol",
+    "Human chorionic gonadotrophin",
+    "Anti-Müllerian hormone",
+    "Oxytocin"
+   ],
+   "a": 2,
+   "w": "Anti-Müllerian hormone promotes Müllerian duct regression; testosterone supports mesonephric derivatives."
+  },
+  {
+   "q": "Which pair shares origin from the genital tubercle?",
+   "o": [
+    "Prostate and uterine tube",
+    "Penis and clitoris",
+    "Testis and labium majus",
+    "Seminal vesicle and ovary"
+   ],
+   "a": 1,
+   "w": "The genital tubercle contributes to the penis or clitoris in typical development."
+  },
+  {
+   "q": "Which pair arises from labioscrotal swellings?",
+   "o": [
+    "Rete testis and clitoris",
+    "Prostate and uterus",
+    "Epididymis and uterine tube",
+    "Scrotum and labia majora"
+   ],
+   "a": 3,
+   "w": "External genital structures can be homologous through shared developmental primordia."
+  },
+  {
+   "q": "Which typical mesonephric duct derivative forms part of the male sperm transport route?",
+   "o": [
+    "Ductus deferens",
+    "Prostatic urethra",
+    "Uterine tube",
+    "Corpora cavernosa"
+   ],
+   "a": 0,
+   "w": "Ductus deferens develops from mesonephric duct; prostate and external tissues have other origins."
+  },
+  {
+   "q": "Which paired organs share a high abdominal embryological origin despite their different adult positions?",
+   "o": [
+    "Bulbourethral glands and uterine body",
+    "Seminal vesicles and labia",
+    "Prostate and vagina",
+    "Testes and ovaries"
+   ],
+   "a": 3,
+   "w": "Gonadal ridges produce testes or ovaries; both retain characteristic high gonadal vessels and lumbar lymphatic routes."
   }
  ]
 };

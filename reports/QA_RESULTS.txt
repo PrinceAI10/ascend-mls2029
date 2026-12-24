@@ -1,24 +1,25 @@
 [
   {
-    "key": "an2:2",
-    "title": "Gastrointestinal Tract and Accessory Organs",
-    "before": 2646,
-    "after": 3929,
+    "key": "an2:5",
+    "title": "Pelvis and Perineum",
+    "before": 2684,
+    "after": 4674,
     "socratic": 10,
     "theory": 10,
     "mcqs": 50,
-    "editedMcqs": 23
+    "editedMcqs": 50
   },
   {
-    "key": "an2:3",
-    "title": "Neurovasculature of the GI Tract",
-    "before": 2679,
-    "after": 3965,
+    "key": "an2:4",
+    "title": "Reproductive System",
+    "before": 2521,
+    "after": 4521,
     "socratic": 10,
     "theory": 10,
     "mcqs": 50,
-    "editedMcqs": 36
+    "editedMcqs": 50
   }
 ]
 PASS exact registry, 229 unchanged topics, all 231 keys and two updated lesson structures.
-PASS JavaScript module syntax; animation anchors retained.
+PASS 100 authored correct answers, balanced source indexes (13/13/12/12 each), 20 theory answers, same animation anchors.
+PASS JavaScript syntax

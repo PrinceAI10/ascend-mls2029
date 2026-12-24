@@ -1,23 +1,18 @@
-ASCEND — Human Lab selection contrast
+ASCEND | ACADEMIC EXCELLENCE – ANATOMY II BATCH 3
 24 December 2026
 
-Requires the Muscle Action Update already installed. Back up current source,
-extract and replace these three files in your project:
-  src/AnatomyLab.jsx
-  src/RegionalAnatomy.jsx
-  src/VisualLab.jsx
-
-Selected anatomy uses vivid jade/mint green (#26D889); the unselected blue,
-gold and pale bone colours remain as before. The selection applies to the
-shared WebGL renderer, including regional models and spotter targets, and
-the schematic body explorer. A swatch and text legend identify the colour.
-The actual muscle-contraction diagrams retain their gold action colour.
-This is a visual highlight, not a change to tissue colours or model data.
-
-No App.js, database, dependencies, API keys, mesh assets or account edits.
-Run npm run build and deploy a preview. Select two structures in each of
-abdominal dissection, regional 3D and schematic explorer; switch, isolate,
-hide and run a spotter. Check contrast on mobile and desktop.
-QA used JSX parsing and mocked WebGL renderer checks; real GPU/browser
-testing and production build are not performed here. If you changed those
-three files since Muscle Action Update, merge the small selection edits.
+1. Commit or back up your current repository.
+2. Extract the ZIP and replace src/contentData.js with the included file.
+   This is cumulative: Batches 1 and 2 (an2:0–3) are retained, and only
+   an2:4 and an2:5 are rewritten relative to Batch 2.
+   If your live file contains independent changes after Batch 2,
+   merge the two declarations rather than overwriting.
+3. Keep App.js, Exam Command Centre, questionOrder.js, Human Lab (including
+   the separate selection update), Atlas, VITRO Lab, authentication, XP,
+   streak and all other files unchanged.
+4. Run npm run build, then deploy a preview. Open Anatomy II topics 5 and 6.
+   Verify the 10 sections, 10 Socratic prompts, 10 theory answers, 50 MCQs,
+   embedded animation and lab navigation for each. Start a fresh quiz
+   attempt; these are entirely new questions with newly balanced answer keys.
+   Do not clear browser storage or account progress to perform this update.
+5. No SQL, API, dependency or environment variable changes.
