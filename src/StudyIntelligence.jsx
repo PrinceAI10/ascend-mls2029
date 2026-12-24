@@ -1,4 +1,5 @@
 import React,{useState,useMemo,useEffect} from "react";
+import { reorderQuestion } from "./questionOrder";
 
 const DAY=86400000;
 export const PROFICIENCY_THRESHOLD=70;
@@ -163,13 +164,18 @@ export function nextAdaptiveItem(bank,history){
   return weight(a)-weight(b)||a.id.localeCompare(b.id);
  })[0]||null;
 }
+function presentAdaptiveItem(item) {
+ if(!item)return null;
+ const q=reorderQuestion({q:item.question,o:item.options,a:item.answer,w:item.explanation});
+ return {...item,options:q.o,answer:q.a};
+}
 export function AdaptivePractice({app,snapshot}){
  const bank=useMemo(()=>buildAdaptiveBank(snapshot),[snapshot]);
  const [active,setActive]=useState(false),[history,setHistory]=useState([]),[choice,setChoice]=useState(null),[item,setItem]=useState(null),[finished,setFinished]=useState(false);
  const limit=Math.min(10,bank.length),score=history.filter(h=>h.correct).length;
- const start=()=>{setHistory([]);setChoice(null);setFinished(false);setItem(nextAdaptiveItem(bank,[]));setActive(true);};
+ const start=()=>{setHistory([]);setChoice(null);setFinished(false);setItem(presentAdaptiveItem(nextAdaptiveItem(bank,[])));setActive(true);};
  const select=i=>{if(choice!==null||!item||finished)return;setChoice(i);setHistory(h=>[...h,{id:item.id,topicKey:item.topicKey,title:item.title,course:item.course,correct:i===item.answer}]);};
- const next=()=>{if(history.length>=limit){setFinished(true);return;}const q=nextAdaptiveItem(bank,history);if(!q){setFinished(true);return;}setItem(q);setChoice(null);};
+ const next=()=>{if(history.length>=limit){setFinished(true);return;}const q=nextAdaptiveItem(bank,history);if(!q){setFinished(true);return;}setItem(presentAdaptiveItem(q));setChoice(null);};
  const weak=history.filter(h=>!h.correct).reduce((m,h)=>{m[h.topicKey]=h;return m;},{});
  return <section className="card as-plan"><div className="am-head"><div><h3>Adaptive practice</h3><p className="am-note">Ten questions drawn from your existing course banks. Miss an answer and the next item favours another question from that topic.</p></div>{active&&<button className="btn btn-g btn-sm" onClick={()=>{setActive(false);setItem(null);setHistory([]);setChoice(null);setFinished(false);}}>End session</button>}</div>
  {!active?<button className="btn btn-a" disabled={!limit} onClick={start}>Start {limit||0}-question session</button>:finished?<><MetricsForPractice score={score} total={history.length}/><h4>Topics to revisit</h4>{Object.keys(weak).length?Object.entries(weak).map(([key,h])=>{const q=bank.find(q=>q.topicKey===key);return <button key={key} className="am-topic" onClick={()=>q&&app.go("topic",{courseId:q.courseId,topicId:q.topicId})}><span>{h.title}<small>{h.course}</small></span><strong>Review</strong></button>}):<p>All attempted items correct in this session.</p>}<button className="btn btn-a btn-sm" onClick={start}>Start another session</button></>:item?<><p className="am-note">{item.course} · {item.title} · Question {Math.min(limit,history.length+(choice===null?1:0))}/{limit}</p><h4>{item.question}</h4><div className="as-answers">{item.options.map((o,i)=><button type="button" key={i} className="btn btn-g" disabled={choice!==null} aria-pressed={i===choice} onClick={()=>select(i)}>{o}</button>)}</div>{choice!==null&&<><p role="status" className="as-feedback"><b>{choice===item.answer?"Correct.":"Not quite. Correct answer: "+item.options[item.answer]+"."}</b> {item.explanation}</p><button className="btn btn-a btn-sm" onClick={next}>{history.length>=limit?"View session results":"Next question"}</button></>}</>:<p>No questions available.</p>}

@@ -1,13 +1,15 @@
-PASS — all six source files parse and transform with Babel (React JSX).
-PASS — 20 distinct muscle actions; name mapping including left/right prefixes;
-       course-specific links; unrelated-course exclusion.
-PASS — all 60 diagram states (rest, mid-action, endpoint) rendered through a
-       JSX harness; no NaN or Infinity; endpoint SVG contact sheet inspected.
-PASS — reversing four narrowly scoped App.js edits reproduces the latest
-       attendance-release App.js byte for byte (including login, XP,
-       streak, progress, course registries and API logic).
-
-LIMITATIONS — complete npm build and authenticated Vercel browser smoke test
-not run here because the complete installed project and live deployment
-credentials are not available. Run npm run build and the installation
-checklist before publishing. No SQL required.
+PASS JSX/JS transform: App.js
+PASS JSX/JS transform: StudyIntelligence.jsx
+PASS JSX/JS transform: questionOrder.js
+PASS preserved course registries, authentication, API, XP/attendance and countdown functions
+{
+  sets: 1302,
+  questions: 6510,
+  changed: 6224,
+  protectedCount: 30,
+  optionPositions: [ 1652, 1565, 1677, 1616 ]
+}
+PASS migration (all options), invalid/stale rejection, adaptive correctness and positional question protection
+PASS: same-day idempotence, consecutive visits, independent XP/CBT, one-day freeze, real gap, historical anchor, missing-history best, milestone bank, semester floor, UTC date boundary.
+PASS: rapid saves, retries, offline/reload recovery, lost response, account separation, simultaneous devices, one-time award deduplication.
+PASS: stale acknowledged response and cross-tab cached outbox recovery.

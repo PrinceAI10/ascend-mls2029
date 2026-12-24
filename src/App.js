@@ -4,6 +4,7 @@
 import React, { useState, useEffect, useRef, useCallback, useMemo } from "react";
 import { createPortal } from "react-dom";
 import {muscleForTopic} from "./muscleActionData";
+import { reorderQuestion, questionSetSignature, restoreDailySession } from "./questionOrder";
 import SeasonalExperience from "./SeasonalExperience";
 import dashboardStyles from "./dashboardStyles";
 import learningStyles from "./learningStyles";
@@ -2876,7 +2877,7 @@ function seededShuffle(arr, rng) {
 // Builds today's 5-question CBT set for a course, spread across its topic
 // syllabus rather than clustered in one topic. Deterministic per
 // courseId+dateKey so it's stable across reloads/devices for the same day.
-function dailyQuestionsFor(courseId, dateKey, count = 5) {
+function dailyQuestionsFor(courseId, dateKey, count = 5, randomizeOptions = true) {
   const topicIndices = Object.keys(CONTENT)
     .filter((k) => k.startsWith(courseId + ":"))
     .map((k) => parseInt(k.split(":")[1], 10))
@@ -2899,7 +2900,9 @@ function dailyQuestionsFor(courseId, dateKey, count = 5) {
     const pick = shuffledPool.find((p) => !usedKeys.has(p.key));
     if (!pick) continue;
     usedKeys.add(pick.key);
-    questions.push({ ...pick.mcq, topicIndex: topicIdx, topicTitle: topic.title });
+    const item = { ...pick.mcq, topicIndex: topicIdx, topicTitle: topic.title };
+    // A separate seeded RNG leaves the selected stems and their order unchanged.
+    questions.push(randomizeOptions ? reorderQuestion(item, seededRng(`daily-options-v1|${courseId}|${dateKey}|${pick.key}`)) : item);
   }
   return questions;
 }
@@ -3928,16 +3931,7 @@ const Wordmark = ({ hero = false }) => (
 // ==================== SHUFFLE FUNCTIONS ====================
 // Shuffle a single question's options and update the correct answer index
 function shuffleQuestion(item) {
-  const order = item.o.map((_, i) => i);
-  for (let i = order.length - 1; i > 0; i--) {
-    const j = Math.floor(Math.random() * (i + 1));
-    [order[i], order[j]] = [order[j], order[i]];
-  }
-  return {
-    ...item,
-    o: order.map((k) => item.o[k]),
-    a: order.indexOf(item.a)
-  };
+  return reorderQuestion(item);
 }
 
 // LLMs generating MCQs sometimes write four options and a correct-answer
@@ -6506,7 +6500,7 @@ function CoursesView({ app }) {
   // reloads, changes tomorrow. Pulled from the course's full topic syllabus.
   const questions = useMemo(() => dailyQuestionsFor(dayMeta.courseId, tk, 5), [dayMeta.courseId, tk]);
   // Identify this exact question set, so a changed course/bank cannot score old answers.
-  const questionSignature = JSON.stringify(questions.map(q => [q.q,q.o,q.a]));
+  const questionSignature = questionSetSignature(questions);
   const completeAnswers = answers => questions.length > 0 && Array.isArray(answers) &&
     answers.length === questions.length && answers.every((a,i) => Number.isInteger(a) && a >= 0 && a < questions[i].o.length);
 
@@ -6520,12 +6514,13 @@ function CoursesView({ app }) {
   useEffect(() => {
     try {
       const saved = JSON.parse(localStorage.getItem(dailyStorageKey) || "null");
-      if (saved && saved.tk === tk && saved.courseId === c.id && saved.signature === questionSignature &&
-          Array.isArray(saved.answers) && saved.answers.length === questions.length) {
-        const clean = saved.answers.map((a,i) => Number.isInteger(a) && a >= 0 && a < questions[i].o.length ? a : null);
-        setAnswers(clean);
-        setQIndex(Math.max(0,Math.min(Number(saved.qIndex) || 0, questions.length - 1)));
-        setFinished(!!saved.finished && completeAnswers(clean));
+      const legacyQuestions = saved && saved.signature !== questionSignature
+        ? dailyQuestionsFor(c.id, tk, 5, false) : questions;
+      const session = restoreDailySession(saved, questions, legacyQuestions, tk, c.id);
+      if (session) {
+        setAnswers(session.answers);
+        setQIndex(session.qIndex);
+        setFinished(session.finished);
       }
     } catch {}
     setRestored(true);
@@ -12358,8 +12353,11 @@ function HomeView({ app }) {
     if (doneToday) return { answered: 5, total: 5 };
     try {
       const saved = JSON.parse(localStorage.getItem("ascend_daily_cbt:" + app.accountId + ":" + tk) || "null");
-      if (saved && saved.tk === tk && saved.courseId === todayCourse?.id && Array.isArray(saved.answers) && saved.answers.length) {
-        return { answered: saved.answers.filter((a) => a !== null && a !== undefined).length, total: saved.answers.length };
+      if (saved && todayCourse?.id) {
+        const current = dailyQuestionsFor(todayCourse.id, tk, 5);
+        const legacy = saved.signature === questionSetSignature(current) ? current : dailyQuestionsFor(todayCourse.id, tk, 5, false);
+        const session = restoreDailySession(saved, current, legacy, tk, todayCourse.id);
+        if (session) return { answered: session.answers.filter(a => a !== null).length, total: current.length };
       }
     } catch {}
     return { answered: 0, total: 5 };
