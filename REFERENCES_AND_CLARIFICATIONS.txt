@@ -1,0 +1,64 @@
+ASCEND — academic verification references
+
+All prose and questions are newly authored from the provided topic outlines and
+the sample's pedagogical format. These references support technical distinctions;
+they are not a claim to have reviewed the full KNUST slides.
+
+Topic 1 — Blood Pressure Measurement:
+American Heart Association, Measurement of Blood Pressure in Humans (2019):
+https://doi.org/10.1161/HYP.0000000000000087
+NICE, Hypertension in adults: diagnosis and management:
+https://www.ncbi.nlm.nih.gov/books/NBK547161/
+Blood pressure thresholds differ by guideline and context. Emphasise standardized
+measurement and assessment, rather than diagnosing from a student practical.
+
+Topics 2 and 5 — Pulmonary function and Vitalograph:
+OpenStax, The Process of Breathing:
+https://openstax.org/books/anatomy-and-physiology/pages/22-3-the-process-of-breathing
+ATS/ERS, Standardization of Spirometry 2019 Update:
+https://doi.org/10.1164/rccm.201908-1590ST
+ERS/ATS, Technical standard on interpretive strategies for routine lung function tests (2022):
+https://doi.org/10.1183/13993003.01499-2021
+ATS, official statement on race and ethnicity in PFT interpretation:
+https://site.thoracic.org/about-us/news/ats-publishes-official-statement-on-race-ethnicity-and-pulmonary-function-test-interpretation
+Spirometry does not directly determine RV or TLC, low FVC alone does not prove
+restriction, and low ratio plus low TLC is required to confirm a mixed pattern.
+The lecture overview mentions ethnicity; the notes explain historic equations and
+the current race-neutral GLI alternative. Use local validated reference policy.
+Vitalograph is a brand with multiple models; follow the model-specific manual.
+The 2022 bronchodilator criterion uses >10% of predicted, not percent of baseline.
+
+Topic 3 — PCV:
+PATH, Anemia Detection in Health Services guide (microhematocrit method):
+https://www.path.org/publications/files/TS_anemia_guide_health_workers.pdf
+The supplied overview specifically states 5,000 rpm for 5 min; this is retained
+as the stated curriculum value, NOT a universal validated operating setting.
+RCF depends on effective radius and rpm squared. Many validated microhaematocrit
+methods use around 10,000 ×g for five minutes. Check the actual instrument and
+lecturer's SOP instead of silently substituting a different setting or using an
+unverified rpm. Reference intervals are illustrative, not universal.
+
+Topic 4 — Cardiac pump activity:
+OpenStax, Anatomy & Physiology 2e, 19.4 Cardiac Physiology:
+https://openstax.org/books/anatomy-and-physiology-2e/pages/19-4-cardiac-physiology
+The existing title is retained exactly even though the outline focuses on pump
+activity, HR and SV. Practical method is presented as a controlled model/dataset
+unless a validated SV measurement is actually available.
+
+Topic 6 — Urinalysis:
+AAFP, Office-Based Urinalysis: A Comprehensive Review (2022):
+https://www.aafp.org/afp/2022/0700/office-based-urinalysis
+Specimen handling, pad reaction times, sediment processing and reporting methods
+must follow the approved equipment/strip manufacturer and laboratory SOP.
+
+Topic 7 — Blood Typing:
+Canadian Blood Services, Pre-transfusion testing:
+https://professionaleducation.blood.ca/en/transfusion/clinical-guide/pre-transfusion-testing
+Canadian Blood Services, HDFN and perinatal immune thrombocytopenia:
+https://professionaleducation.blood.ca/en/transfusion/clinical-guide/hemolytic-disease-fetus-and-newborn-and-perinatal-immune
+NCBI Blood Groups and Red Cell Antigens, ABO:
+https://www.ncbi.nlm.nih.gov/books/NBK2267/
+NCBI, Rh Blood Group System:
+https://www.ncbi.nlm.nih.gov/books/NBK594252/
+Clinical RBC and plasma compatibility differ; ABO/RhD alone are insufficient to
+release a unit. Teaching typing reactions do not replace the transfusion service.

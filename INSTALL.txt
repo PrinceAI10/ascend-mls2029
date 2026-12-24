@@ -1,37 +1,48 @@
-ASCEND — MUSCLE ACTION LAB
-Release: 24 December 2026
+ASCEND — PHYSIOLOGY II PRACTICALS (SMS 283P)
+Expanded academic notes, 24 December 2026
 
-Prerequisite: the existing ASCEND deployment with the latest Usability/Human Lab,
-Visibility and Attendance/XP Gift updates already applied.
+OPTION A — full file replacement
+1. Back up or commit your current source.
+2. Extract this ZIP. Replace only your src/contentData.js with the supplied src/contentData.js.
+   This is based on the latest available ASCEND contentData.js from the Level 200 release.
+   If you have made any content edits since then, use Option B instead to preserve them.
+3. Leave App.js, all visual labs, auth, XP, streak, registries and database untouched.
+4. Run npm run build, check the seven notes in the specified order, and deploy if successful.
 
-1. Back up your existing project or commit it to Git.
-2. Extract this ZIP.
-3. Copy all six files in the ZIP's src/ folder into your project's src/:
-   REPLACE App.js, VisualLab.jsx, AnatomyLab.jsx, RegionalAnatomy.jsx
-   ADD MuscleActionLab.jsx and muscleActionData.js
-4. Keep the existing public/anatomy assets and all other project files as-is.
-5. npm run build
-6. Commit and deploy to Vercel after the build succeeds.
+OPTION B — targeted find and replace (if contentData.js changed independently)
+1. Open current src/contentData.js. Find "const T_L200_PH2P_0 = {".
+2. Select that declaration and the following six complete topic declarations ending
+   at the terminating }; for T_L200_PH2P_6. Do NOT select the next declaration.
+3. Replace only that selected region with the entire PH2P_REPLACEMENT.js.txt contents.
+   Alternatively replace each of the seven named declarations separately.
+4. Do not append the new declarations on top of the old ones: duplicate declaration
+   errors will result. Do not change CONTENT registry entries.
+5. Run npm run build.
 
-No SQL migration, API key changes, dependency installation, content registry
-changes, new XP awards or database changes are required.
+Existing registry mapping (already verified; do NOT add again):
+ "ph2p:0": T_L200_PH2P_0,
+ "ph2p:1": T_L200_PH2P_1,
+ "ph2p:2": T_L200_PH2P_2,
+ "ph2p:3": T_L200_PH2P_3,
+ "ph2p:4": T_L200_PH2P_4,
+ "ph2p:5": T_L200_PH2P_5,
+ "ph2p:6": T_L200_PH2P_6,
 
-Quick acceptance test:
-- Human Lab > Muscle action. Switch regions, select a muscle, play/pause,
-  adjust speed, scrub to 100%, and reset.
-- Human Lab > Abdominal dissection > Right psoas major > See muscle action.
-  It should open the hip-flexion scene. The psoas minor reference opens a
-  separate weak lumbar-flexion scene, not hip flexion.
-- Human Lab > Regional 3D > Whole-body model > select a supported muscle.
-- Anatomy II > The Abdomen & Abdominal Walls > Visualise it > Watch muscle action.
-  Thorax and Respiratory System also link to the diaphragm. Relevant muscular
-  and respiratory physiology topics link to a corresponding action.
-- Confirm mobile controls wrap and both SVG and notes remain legible.
-- Verify ordinary login, XP and streak continue to work as before.
+No SQL or package changes required. The seven titles retain their original course
+ID and zero-based topic indices; App.js topic titles were checked against them.
+No new API, diagram or account changes.
 
-The animation diagrams are schematic 2D joint/muscle illustrations; the
-existing cadaver-derived 3D mesh viewer is not deformed. The illustrated
-angles, attachment markers, motion progress, and muscle shapes are not
-quantitative biomechanical measurements. For paired muscles, representative
-side is indicated by the scene. OpenStax reference links are available in
-the lab.
+Notes are original expansions based on the supplied topic overviews and the
+uploaded Stimulus Frequency and Skeletal Muscle rendered-note sample. Actual
+lecture slide documents were not supplied in this turn, so the course-specific
+apparatus and any unreported local reference limits should be verified by the
+lecturer. See REFERENCES_AND_CLARIFICATIONS.txt for evidence and protocol caveats.
+All practicals are educational and supervised, not personal medical advice.
+
+QA (local): JS syntax check and actual ES-module import passed. 231 registry
+entries; exactly seven topic declarations changed. Undoing those seven changes
+reproduces original source byte-for-byte. All 210 MCQ stems distinct, each with
+four unique choices, valid zero-based key and explanation. Each topic includes
+10 sequential sections, 10 Socratic prompts with answers, 10 crucial insights,
+10 theory Q&As, 30 MCQs and three YouTube search suggestions. No full React
+production build or live authenticated browser test was performed here.
