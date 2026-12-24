@@ -3,7 +3,7 @@ import {muscleActionForName} from "./muscleActionData";
 import ReferencePlates from "./ReferencePlates";
 import OfflineAtlas from "./OfflineAtlas";
 import React, { useEffect, useRef, useState } from "react";
-import AnatomyLab from "./AnatomyLab";
+import AnatomyLab,{HUMAN_LAB_SELECTION,SelectionLegend} from "./AnatomyLab";
 import RegionalAnatomy from "./RegionalAnatomy";
 import HistologyLab, {micrographForTopic} from "./HistologyLab";
 
@@ -296,7 +296,7 @@ function drawBody(canvas,system,angle,zoom,selected) {
   const ctx=canvas.getContext("2d"); if(!ctx) return [];
   const w=canvas.width,h=canvas.height,scale=Math.min(w/120,h/220)*zoom,cx=w/2,cy=h*.49;
   const css=getComputedStyle(canvas), color=name=>css.getPropertyValue(name).trim();
-  const gold=color("--amber"), goldLight=color("--amber-2"), blue=color("--live"), body="#66788C", background="#A4B0BE";
+  const gold=color("--amber"),  blue=color("--live"), body="#66788C", background="#A4B0BE";
   ctx.clearRect(0,0,w,h);
   const p = point => projectPoint(point,angle,scale,cx,cy);
   const all=[...BODY.map(item=>({...item,shell:true})),...SYSTEMS[system].items];
@@ -306,7 +306,7 @@ function drawBody(canvas,system,angle,zoom,selected) {
   all.sort((a,b)=>Number(!!b.shell)-Number(!!a.shell)||depth(a)-depth(b));
   for(const item of all){
     const active=!item.shell && item.name===selected;
-    const shade=item.shell?body:active?goldLight:system==="skeletal"?gold:blue;
+    const shade=item.shell?body:active?HUMAN_LAB_SELECTION:system==="skeletal"?gold:blue;
     ctx.globalAlpha=item.shell ? .22 : active ? 1 : .96;
     ctx.lineCap="round";ctx.lineJoin="round";
     if(item.type==="line"){
@@ -317,7 +317,7 @@ function drawBody(canvas,system,angle,zoom,selected) {
       const rx=Math.sqrt(item.rx**2*Math.cos(a)**2+item.rz**2*Math.sin(a)**2)*scale,ry=item.ry*scale;
       ctx.beginPath();ctx.ellipse(center.x,center.y,rx,ry,0,0,Math.PI*2);
       const gradient=ctx.createRadialGradient(center.x-rx*.25,center.y-ry*.28,0,center.x,center.y,Math.max(rx,ry));
-      gradient.addColorStop(0,shade);gradient.addColorStop(1,item.shell?body:active?gold:background);ctx.fillStyle=gradient;ctx.fill();ctx.strokeStyle=shade;ctx.lineWidth=active?2.5:1;ctx.stroke();
+      gradient.addColorStop(0,shade);gradient.addColorStop(1,item.shell?body:active?"#158F59":background);ctx.fillStyle=gradient;ctx.fill();ctx.strokeStyle=shade;ctx.lineWidth=active?2.5:1;ctx.stroke();
       if (!item.shell)hits.push({name:item.name,a:center,b:center,r:Math.max(7,Math.min(rx,ry))});
     }
   }
@@ -346,10 +346,11 @@ export function HumanExplorer({onMuscleAction}={}) {
     <div className="vl-tabs" role="group" aria-label="Body systems">{Object.entries(SYSTEMS).map(([id,v])=><button type="button" key={id} aria-pressed={system===id} onClick={()=>chooseSystem(id)}>{v.title}</button>)}</div>
     <div className="vl-body-grid"><div className="vl-viewport">
       <div className="vl-orientation">{angle<45||angle>315?"Anterior":angle<135?"Oblique / lateral":angle<225?"Posterior":"Oblique / lateral"} · {Math.round(angle)}°</div>
+      <SelectionLegend/>
       <canvas ref={canvas} onPointerDown={pointerDown} onPointerMove={pointerMove} onPointerUp={pointerUp} onPointerCancel={()=>{drag.current=null;}} aria-label="Rotatable schematic body. Use the rotation slider and structure buttons to explore."/>
       <div className="vl-rotate"><label>Rotate <input aria-label="Rotate model" type="range" min="0" max="360" value={angle} onChange={e=>setAngle(Number(e.target.value))}/></label><label>Zoom <input aria-label="Zoom model" type="range" min="0.75" max="1.4" step="0.05" value={zoom} onChange={e=>setZoom(Number(e.target.value))}/></label><button type="button" className="btn btn-g btn-sm" onClick={()=>{setAngle(0);setZoom(1);}}>Reset view</button></div>
       <p className="vl-note">Drag horizontally to rotate; select a structure or use the list.</p>
-    </div><div className="vl-inspector"><h3>{current.title}</h3><div className="vl-structures" role="group" aria-label="Structures">{structures.map(s=><button type="button" key={s.name} aria-pressed={selected===s.name} onClick={()=>setSelected(s.name)}>{s.name}</button>)}</div><div className="vl-stage" aria-live="polite"><h4>{detail?.name}</h4><p>{detail?.description}</p>{onMuscleAction&&muscleActionForName(detail?.name)&&<button type="button" className="btn btn-a btn-sm" onClick={()=>onMuscleAction(muscleActionForName(detail.name))}>See muscle action</button>}</div></div></div>
+    </div><div className="vl-inspector"><h3>{current.title}</h3><div className="vl-structures" role="group" aria-label="Structures">{structures.map(s=><button type="button" key={s.name} aria-pressed={selected===s.name} style={selected===s.name?{borderColor:HUMAN_LAB_SELECTION,boxShadow:"inset 3px 0 "+HUMAN_LAB_SELECTION}:undefined} onClick={()=>setSelected(s.name)}>{s.name}</button>)}</div><div className="vl-stage" aria-live="polite"><h4>{detail?.name}</h4><p>{detail?.description}</p>{onMuscleAction&&muscleActionForName(detail?.name)&&<button type="button" className="btn btn-a btn-sm" onClick={()=>onMuscleAction(muscleActionForName(detail.name))}>See muscle action</button>}</div></div></div>
     <p className="vl-note">Original simplified 3D shapes for orientation and function; not anatomically exact, to scale, or a substitute for the illustrated Atlas.</p>
     {current.mechanism && <MechanismPlayer key={current.mechanism} mechanism={MECHANISMS.find(m=>m.id===current.mechanism)}/>}
   </section>;

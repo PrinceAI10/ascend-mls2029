@@ -77,6 +77,11 @@ export function rotationMatrix(yaw,pitch){
  // Column-major Rx * Ry, WebGL expects column-major matrices.
  return new Float32Array([cy,sp*sy,-cp*sy,0,cp,sp,sy,-sp*cy,cp*cy]);
 }
+// A separate semantic selection accent: keep the existing anatomical palette.
+export const HUMAN_LAB_SELECTION = "#26D889";
+export function SelectionLegend() {
+ return <span style={{display:"inline-flex",alignItems:"center",gap:6,flexWrap:"wrap",fontSize:12,fontWeight:600}}><span aria-hidden="true" style={{width:12,height:12,borderRadius:3,background:HUMAN_LAB_SELECTION,border:"1px solid #146445",flexShrink:0}}/>Highlighted structure</span>;
+}
 function rgb(v){const s=v.trim();if(/^#[0-9a-f]{6}$/i.test(s))return [1,3,5].map(i=>parseInt(s.slice(i,i+2),16)/255);return [.64,.68,.75];}
 const VS=`attribute vec3 aPos;attribute vec3 aNorm;uniform mat3 uRot;uniform float uScale;uniform float uAspect;uniform vec3 uCenter;uniform float uDepth;varying vec3 n;varying vec3 p;void main(){p=uRot*(aPos-uCenter);n=normalize(uRot*aNorm);gl_Position=vec4(p.x*uScale/uAspect,p.y*uScale,-p.z*uDepth,1.);}`;
 const FS=`precision mediump float;varying vec3 n;varying vec3 p;uniform vec3 uColor;uniform bool uPick;void main(){if(uPick){gl_FragColor=vec4(uColor,1.);return;}vec3 normal=normalize(n);if(!gl_FrontFacing)normal=-normal;vec3 light=normalize(vec3(-.45,.65,1.));float diffuse=max(dot(normal,light),0.);float rim=pow(1.-abs(normal.z),2.);float shine=pow(max(dot(normal,normalize(light+vec3(0.,0.,1.))),0.),24.);gl_FragColor=vec4(uColor*(.56+.38*diffuse)+vec3(.07)*rim+vec3(.13)*shine,1.);}`;
@@ -97,14 +102,14 @@ export function createRenderer(canvas,models,parts=PARTS,framing=null){
   const w=Math.max(1,Math.round(rect.width*dpr)),h=Math.max(1,Math.round(rect.height*dpr));
   if(canvas.width!==w||canvas.height!==h){canvas.width=w;canvas.height=h;}
   const css=getComputedStyle(canvas);
-  const gold=rgb(css.getPropertyValue("--amber")),amber=rgb(css.getPropertyValue("--amber-2")),blue=rgb(css.getPropertyValue("--live")),bone=rgb("#EAF0FA");
+  const gold=rgb(css.getPropertyValue("--amber")),selection=rgb(HUMAN_LAB_SELECTION),blue=rgb(css.getPropertyValue("--live")),bone=rgb("#EAF0FA");
   gl.viewport(0,0,w,h);gl.clearColor(0,0,0,0);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);gl.enable(gl.DEPTH_TEST);gl.disable(gl.BLEND);if(picking)gl.disable(gl.DITHER);else gl.enable(gl.DITHER);
   gl.useProgram(program);gl.uniformMatrix3fv(uniforms.uRot,false,rotationMatrix(state.yaw,state.pitch));
   const focus=state.focus&&byId.get(state.selected)?.center?byId.get(state.selected):framing;const scale=(focus?.scale||.00335)*state.zoom*Math.min(1,w/h*(framing?1:1.65));gl.uniform1f(uniforms.uScale,scale);gl.uniform3fv(uniforms.uCenter,focus?.center||[0,980,115]);gl.uniform1f(uniforms.uDepth,focus?.depth||scale*.65);gl.uniform1f(uniforms.uAspect,w/h);gl.uniform1i(uniforms.uPick,picking?1:0);
   gl.enableVertexAttribArray(aPos);gl.enableVertexAttribArray(aNorm);
   for(const b of buffers){
    if(!state.groups.includes(b.group)||state.hidden.includes(b.id)||state.isolated&&b.id!==state.selected)continue;
-   const shade=picking?encodePick(b.pick):b.id===state.selected?amber:state.spotter?blue.map(v=>v*.72+.12):["bones","skull","spine","thorax","upper limb","lower limb","carpals","metacarpals","tarsals","metatarsals","phalanges"].includes(b.group)?bone:["vessels","organs","urinary","respiratory","cardiac","heart","coronary vessels","great vessels","digestive"].includes(b.group)?blue:gold;
+   const shade=picking?encodePick(b.pick):b.id===state.selected?selection:state.spotter?blue.map(v=>v*.72+.12):["bones","skull","spine","thorax","upper limb","lower limb","carpals","metacarpals","tarsals","metatarsals","phalanges"].includes(b.group)?bone:["vessels","organs","urinary","respiratory","cardiac","heart","coronary vessels","great vessels","digestive"].includes(b.group)?blue:gold;
    gl.uniform3fv(uniforms.uColor,shade);gl.bindBuffer(gl.ARRAY_BUFFER,b.vb);gl.vertexAttribPointer(aPos,3,gl.FLOAT,false,24,0);gl.vertexAttribPointer(aNorm,3,gl.FLOAT,false,24,12);gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER,b.ib);gl.drawElements(gl.TRIANGLES,b.count,gl.UNSIGNED_SHORT,0);
   }
  }
@@ -166,6 +171,7 @@ export default function AnatomyLab({app,onMuscleAction}){
   <div className="am-workspace">
    <div className="am-viewport">
     <div className="am-view-head"><span>{Math.round(yaw)}° · Tilt {Math.round(pitch)}°</span><span>{isolated?"Isolated":"Dissection view"}</span></div>
+    <SelectionLegend/>
     <canvas key={attempt} ref={canvas} aria-label="Rotatable abdominal anatomy. Use structure buttons and rotation controls." onPointerDown={down} onPointerMove={move} onPointerUp={up} onPointerCancel={()=>{drag.current=null;}}/>
     {!ready&&<div className="am-loading" role="status">{error?<><p>{error}</p><button className="btn btn-a btn-sm" onClick={()=>setAttempt(n=>n+1)}>Retry</button><button className="btn btn-g btn-sm" onClick={()=>app.go("atlas",{courseId:"an2",topicId:0})}>Open illustrated Atlas</button></>:<p>Loading anatomical surface meshes…</p>}</div>}
     <div className="am-view-controls"><button className="btn btn-g btn-sm" onClick={()=>{setYaw(0);setPitch(0);}}>Anterior</button><button className="btn btn-g btn-sm" onClick={()=>{setYaw(180);setPitch(0);}}>Posterior</button><button className="btn btn-g btn-sm" onClick={()=>{setYaw(90);setPitch(0);}}>Lateral</button><button className="btn btn-g btn-sm" onClick={()=>{setYaw(0);setPitch(0);setZoom(1);setHidden([]);setIsolated(false);}}>Reset</button></div>
@@ -174,7 +180,7 @@ export default function AnatomyLab({app,onMuscleAction}){
    <aside className="am-inspector">
     {target?<div className="as-spotter"><h4>Identify the highlighted structure</h4><p>Rotate the model if needed. Select the matching anatomical name.</p><p>{results.correct}/{results.total} correct this session</p>{ready?<div className="as-answers">{options.map(id=><button type="button" className="btn btn-g btn-sm" key={id} disabled={chosen!==null} aria-pressed={chosen===id} onClick={()=>submitSpotter(id)}>{PARTS.find(p=>p.id===id)?.name}</button>)}</div>:<p>Wait for the 3D model before answering.</p>}{chosen!==null&&<><p role="status" className="as-feedback"><b>{chosen===target[0]?"Correct.":"Not quite."}</b> {part?.name}. {part?.detail}</p><button type="button" className="btn btn-a btn-sm" onClick={()=>startSpotter((spotter+1)%SPOTTERS.length)}>Next structure</button></>}</div>:<><h3>Dissection layers</h3><div className="am-checks">{Object.entries(GROUP_NAMES).map(([id,name])=><label key={id}><input type="checkbox" checked={groups.includes(id)} onChange={()=>{setPreset("");setGroups(prev=>prev.includes(id)?prev.filter(g=>g!==id):[...prev,id]);setIsolated(false);}}/>{name}</label>)}</div>
     <label className="am-search">Find a structure<input type="search" value={query} placeholder="e.g. psoas, vertebra, rectus" onChange={e=>setQuery(e.target.value)}/></label>
-    <div className="am-structures" role="group" aria-label="Select anatomical structure">{listed.map(p=><button key={p.id} type="button" aria-pressed={selected===p.id} onClick={()=>select(p.id)}>{p.name}{hidden.includes(p.id)?" (hidden)":""}</button>)}</div>
+    <div className="am-structures" role="group" aria-label="Select anatomical structure">{listed.map(p=><button key={p.id} type="button" aria-pressed={selected===p.id} style={selected===p.id?{borderColor:HUMAN_LAB_SELECTION,boxShadow:"inset 3px 0 "+HUMAN_LAB_SELECTION}:undefined} onClick={()=>select(p.id)}>{p.name}{hidden.includes(p.id)?" (hidden)":""}</button>)}</div>
     {query.toLowerCase().includes("psoas")&&<p className="am-note">Psoas minor: reference below; no separate mesh in this dataset.</p>}
     <div className="am-detail"><h3>{part?.name||"Select a structure"}</h3><p>{part?.detail}</p>{onMuscleAction&&muscleActionForName(part?.name)&&<button type="button" className="btn btn-a btn-sm" onClick={()=>onMuscleAction(muscleActionForName(part.name))}>See muscle action</button>}{part&&<div className="am-view-controls"><button className="btn btn-a btn-sm" aria-pressed={isolated} onClick={()=>{setIsolated(v=>!v);setHidden(prev=>prev.filter(x=>x!==selected));setGroups(prev=>prev.includes(part.group)?prev:[...prev,part.group]);}}>{isolated?"Show layers":"Isolate"}</button><button className="btn btn-g btn-sm" onClick={()=>{setIsolated(false);setHidden(prev=>prev.includes(selected)?prev.filter(x=>x!==selected):[...prev,selected]);}}>{hidden.includes(selected)?"Show selected":"Hide selected"}</button></div>}</div></>}
    </aside>

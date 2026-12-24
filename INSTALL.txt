@@ -1,14 +1,23 @@
-ASCEND | ACADEMIC EXCELLENCE — ANATOMY II BATCH 2
+ASCEND — Human Lab selection contrast
 24 December 2026
 
-1. Commit or back up your current repository.
-2. Extract the ZIP and replace src/contentData.js with the included file.
-   This is cumulative: Batch 1 (an2:0 and an2:1) is retained, with
-   an2:2 and an2:3 rewritten. If you independently edited the content
-   file afterwards, merge those two declarations rather than overwriting.
-3. Keep all other files, including authentication, XP, streaks, Exam Command
-   Centre, question ordering, Atlas, Human Lab and VITRO Lab unchanged.
-4. Run npm run build, then deploy a preview. Open Anatomy II topics 3 and 4.
-   Verify the 10 sections, 10 Socratic prompts, 10 theory answers, 50 MCQs,
-   embedded animation and lab navigation. Use a fresh quiz attempt.
-5. No SQL, API, environment-variable or registry changes.
+Requires the Muscle Action Update already installed. Back up current source,
+extract and replace these three files in your project:
+  src/AnatomyLab.jsx
+  src/RegionalAnatomy.jsx
+  src/VisualLab.jsx
+
+Selected anatomy uses vivid jade/mint green (#26D889); the unselected blue,
+gold and pale bone colours remain as before. The selection applies to the
+shared WebGL renderer, including regional models and spotter targets, and
+the schematic body explorer. A swatch and text legend identify the colour.
+The actual muscle-contraction diagrams retain their gold action colour.
+This is a visual highlight, not a change to tissue colours or model data.
+
+No App.js, database, dependencies, API keys, mesh assets or account edits.
+Run npm run build and deploy a preview. Select two structures in each of
+abdominal dissection, regional 3D and schematic explorer; switch, isolate,
+hide and run a spotter. Check contrast on mobile and desktop.
+QA used JSX parsing and mocked WebGL renderer checks; real GPU/browser
+testing and production build are not performed here. If you changed those
+three files since Muscle Action Update, merge the small selection edits.
