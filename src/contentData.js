@@ -22208,86 +22208,86 @@ const T_AN2_GI = {
  "minutes": 28,
  "note": [
   {
-   "q": "Why does the gut need a sphincter at every junction, when a simple tube would work?",
-   "body": "The gut is a single tube, roughly nine metres long, running from mouth to anus. Food has to travel in one direction, at a controlled speed, with each segment given time to do its job. If the tube were continuous with no gates, contents would slosh back and forth, and the digestive process would fail.\n\nMy Socratic question: what stops the contents from moving backward, given that peristalsis pushes them forward against gravity as often as with it?\n\nThe answer is sphincters - rings of thickened smooth muscle that act as one-way valves. Where the oesophagus meets the stomach sits the lower oesophageal sphincter. At the stomach's exit sits the pyloric sphincter. Where the small intestine meets the large sits the ileocaecal valve. At the anus sit the internal and external anal sphincters.\n\nEach sphincter has a specific job. The lower oesophageal sphincter stays closed to prevent stomach acid from climbing back up - when it fails, the result is gastro-oesophageal reflux disease. The pyloric sphincter controls how fast chyme leaves the stomach, giving the small intestine time to process it. The ileocaecal valve prevents colonic contents from flowing back into the small intestine. And the anal sphincters coordinate voluntary and involuntary control of defecation.\n\nCrucial insight: without sphincters, the gut is not a digestive tract - it is just a tube. Each sphincter is a precise gate that gives the segment above it control over the segment below. When one fails, the failure produces a specific, named clinical condition."
+   "q": "Why does the gut need specialised junctions and wall layers, when a simple tube would work?",
+   "body": "Begin with a continuous route rather than an isolated collection of organs. The alimentary canal extends from mouth to pharynx, oesophagus, stomach, small intestine, large intestine, rectum and anal canal. The tongue, teeth and salivary glands contribute to mechanical processing, lubrication and early digestion without becoming part of the tube through which all food travels. The liver, gallbladder and pancreas contribute important secretions to the intestinal lumen. The spleen belongs to the lymphoid system, not the digestive accessory organs, but it shares close anatomical relations and vascular connections with this region. The total length of the tube varies between individuals and between live and cadaveric measurements, especially because muscle tone changes after death.\n\nMy Socratic question: Why is the gut constructed from regions with different wall structures and regulated junctions instead of one uniform muscular tube?\n\nThe answer is that every stage has a different physical and chemical task. The mouth prepares a bolus; the oesophagus transmits it; the stomach stores, mixes and releases it; the small intestine digests and absorbs; the colon reclaims water and electrolytes and compacts waste. Junctional sphincters and valve-like structures coordinate transit and reduce backward flow, but not every anatomical junction has a discrete sphincter. A functioning tube also needs local mixing movements, transport surfaces, glands and a vascular supply.\n\nTrace the wall from lumen outward. The mucosa includes epithelium, lamina propria and muscularis mucosae where present. The submucosa supports larger vessels, lymphatics and the submucosal nerve plexus. The muscularis externa generally contains inner circular and outer longitudinal muscle with the myenteric plexus between them; regional exceptions include the stomach and portions of the oesophagus. The outer serosa is visceral peritoneum where present; adventitia anchors regions lacking a free serosal surface. Histological differences explain function: stratified squamous epithelium resists abrasion in oesophagus, glandular epithelium secretes protective fluid in stomach, villi specialise the small intestine for absorption, and colonic crypts contain abundant goblet cells. In Anatomy Lab, identify a structure by its continuity and neighbours before using its surface shape. This gross-to-micro sequence provides the framework for all subsequent sections.\n\nCrucial insight: the gut is a series of specialised interfaces joined into a coordinated tube. Its wall layers, attachments, movement and junctions reflect the function demanded at each site."
   },
   {
    "q": "The oesophagus is a straight tube for food. Why does its lower end need a special anti-reflux barrier?",
-   "body": "The oesophagus carries food from the pharynx to the stomach, a distance of roughly 25 centimetres. It has no digestive function of its own - its job is pure transport, driven by peristaltic waves of smooth muscle.\n\nAt its lower end, the oesophagus meets the stomach, where acid and digestive enzymes are waiting. If those contents were free to move back up, they would burn the oesophageal lining, which has no protective mucus layer like the stomach does.\n\nMy Socratic question: the lower oesophageal sphincter is only one muscle. Why is a single muscle enough to stop the stomach's contents?\n\nThe answer is that the anti-reflux barrier is not just the sphincter. It is four structures working together.\n\nFirst, the lower oesophageal sphincter itself - a physiological high-pressure zone, not a distinct anatomical ring. Second, the right crus of the diaphragm, which wraps around the oesophagus as it passes through the oesophageal hiatus - this acts as an external pinch valve. Third, the acute angle at which the oesophagus enters the stomach - the angle of His - creates a flap-valve effect when gastric pressure rises. Fourth, the mucosal rosette at the gastro-oesophageal junction adds a plug-like seal.\n\nCrucial insight: when these four structures fail - most often because of a hiatus hernia, where the stomach slides up through the diaphragm - the result is gastro-oesophageal reflux disease. Chronic reflux can lead to Barrett's oesophagus, a premalignant change. This is why the anatomy of the anti-reflux barrier matters clinically, not just academically."
+   "body": "The oesophagus is a muscular conduit usually about 25 cm in an adult, extending from the pharyngoesophageal junction around C6 to the gastric cardia. It descends behind the trachea, traverses the posterior mediastinum, and crosses the diaphragm through the oesophageal hiatus near T10 before reaching the stomach. Natural constrictions are found near the upper oesophageal sphincter, the region of the aortic arch and left main bronchus, and the diaphragmatic hiatus. These are useful anatomical landmarks rather than identical fixed diameters in every person. Its wall has protective nonkeratinised stratified squamous epithelium; the muscularis transitions from predominantly skeletal muscle superiorly through mixed muscle to predominantly smooth muscle inferiorly.\n\nMy Socratic question: If pressure in the abdominal stomach is sometimes higher than that in the thoracic oesophagus, what prevents gastric contents repeatedly moving backward?\n\nThe answer is the gastro-oesophageal junction is a coordinated antireflux barrier. The lower oesophageal sphincter is chiefly a physiological high-pressure zone rather than a sharply separated anatomical ring. The crural diaphragm, short intra-abdominal oesophageal segment, phrenoesophageal attachments and geometry of the gastro-oesophageal angle contribute. During swallowing, relaxation of the sphincter accompanies coordinated peristalsis; between swallows the barrier limits reflux.\n\nThe upper sphincter largely incorporates the cricopharyngeal region and protects the airway-related pharyngeal passage from inappropriate flow. In the thorax, oesophageal adventitia attaches it to surrounding tissue, whereas its short abdominal part has variable peritoneal cover. In sliding hiatus hernia the gastro-oesophageal junction moves above the diaphragm; in paraoesophageal forms a portion of stomach may herniate alongside the oesophagus while the junction remains relatively normally positioned, although mixed types occur. These altered relationships may impair the antireflux barrier, but reflux disease can occur without a hernia and a hernia can be asymptomatic. Barrett oesophagus is a metaplastic change associated with chronic reflux and increased risk of oesophageal adenocarcinoma; diagnosis depends on clinical evaluation and appropriate histology. Trace the oesophagus in a sagittal view between trachea and vertebral column, then across diaphragm to gastric cardia. Distinguish the T10 anatomical hiatus from the physiological sphincter near the junction.\n\nCrucial insight: the oesophagus is a transport tube with coordinated propulsion and an antireflux system; its diaphragmatic and thoracic relationships explain the transition, not just the presence of one sphincter."
   },
   {
    "q": "The stomach is a muscular bag. Why do its muscle layers run in three directions instead of just one?",
-   "body": "The stomach is a J-shaped organ whose job is not just to store food but to churn it into a semi-liquid paste called chyme. To churn effectively, the stomach has to squeeze its contents in every direction at once.\n\nMy Socratic question: most of the gut has two muscle layers, running in perpendicular directions. Why does the stomach need a third?\n\nThe answer is mechanical. The rest of the gut needs only to push contents forward, so an inner circular layer and an outer longitudinal layer suffice. The stomach needs to grind, so it adds an innermost oblique layer. The three layers together allow the stomach to twist and churn in every direction, breaking food into ever-smaller particles and mixing them with acid and enzymes.\n\nThe stomach has four regions, each with a different job. The cardia surrounds the oesophageal opening. The fundus is the dome above the cardia, storing swallowed air and food. The body is the largest region, the site of acid and pepsinogen secretion. The pylorus is the funnel-shaped exit, controlling gastric emptying via the pyloric sphincter.\n\nCrucial insight: the three-layer muscularis is what makes the stomach a blender, not just a bag. When the pyloric sphincter fails to open - a condition called pyloric stenosis, common in infants - the stomach cannot empty, and the classic sign is projectile vomiting."
+   "body": "The stomach lies chiefly in epigastric and left hypochondriac regions, with position varying by filling and body habitus. Gross divisions are the cardia at oesophageal entry, fundus superior to that junction, body as the large central region, and pyloric part subdivided into antrum and canal leading to duodenum. The lesser curvature faces toward the lesser omentum and liver; the greater curvature connects to greater omentum and gastrosplenic region. Anterior relations include diaphragm, left liver and abdominal wall; posteriorly the lesser sac separates much of the stomach from the so-called stomach bed, including pancreas, left renal and suprarenal region, spleen and related structures.\n\nMy Socratic question: Why does the stomach need inner oblique fibres in addition to the circular and longitudinal muscular layers common elsewhere in the gut?\n\nThe answer is that it must mix a retained meal in several directions while controlling delivery to the duodenum. Longitudinal contraction shortens regions, circular contraction narrows the lumen, and oblique fibres help the complex grinding and mixing pattern. The three muscle layers are less sharply separable in some areas; the pyloric sphincter develops chiefly by thickening of circular smooth muscle. The fundus and proximal body can accommodate a meal by receptive relaxation, while antral contractions propel contents toward the pylorus and return much of it for further grinding.\n\nThe empty gastric mucosa forms rugae, folds involving mucosa and submucosa that flatten as the stomach fills. Gastric pits lead into different gland regions: chief and parietal cells are especially characteristic of oxyntic glands in body/fundus; chief cells release pepsinogen, parietal cells produce acid and intrinsic factor, and mucus-producing surface cells help protect the lining. Gastrin is associated with antral G cells. Acid and pepsin activity must be separated from the epithelial barrier; mucus, bicarbonate, blood flow and repair help maintain it. A posterior lesion may relate to the pancreas or nearby vascular structures; an anterior perforation may communicate with the greater peritoneal space, but clinical patterns depend on site and severity. Hypertrophic pyloric stenosis narrows gastric outflow in infants and classically produces nonbilious vomiting. These associations follow anatomy: obstruction before bile enters the second duodenal part normally excludes bile from vomitus.\n\nCrucial insight: locate the stomach divisions and curvatures, imagine their neighbour relations, then relate accommodation, acid secretion, mixing and emptying to the wall architecture."
   },
   {
-   "q": "The small intestine is six metres long. Why such length, when the stomach already broke food down?",
-   "body": "By the time chyme leaves the stomach, the food is a semi-liquid paste. But it is not yet absorbed. The small intestine has to finish digestion, absorb nutrients, and reclaim water - all in the roughly four hours chyme spends inside it.\n\nMy Socratic question: the small intestine is the longest part of the gut. Why does absorption require so much length?\n\nThe answer is surface area. The small intestine's job is to bring a huge amount of surface into contact with the food passing through, so that digestion products and nutrients can cross into the blood.\n\nThe small intestine achieves this with three levels of folding. First, the macroscopic folds called plicae circulares - visible ridges that spiral around the inner surface. Second, the microscopic villi - finger-like projections of the mucosa covering the entire surface. Third, the microvilli - tiny projections on the surface of each absorptive cell, giving the brush border. Together, these three levels increase the surface area by roughly 600-fold.\n\nThe small intestine has three regions. The duodenum is short and C-shaped, receiving bile and pancreatic juice. The jejunum is the middle section, where most absorption occurs. The ileum is the final section, specialised for absorbing vitamin B12, bile salts, and the remaining nutrients.\n\nCrucial insight: the surface area of the small intestine is roughly the size of a tennis court. If it were a smooth tube, the length required to achieve the same absorption would be impossible to fit inside the abdomen. The three levels of folding are what make absorption practical."
+   "q": "Why is the small intestine so long and extensively folded, when the stomach already breaks food down?",
+   "body": "The small intestine comprises duodenum, jejunum and ileum. The shortest, widest part, the duodenum, curves around pancreatic head and has superior, descending, horizontal and ascending segments. Most is secondarily retroperitoneal; the proximal part has different peritoneal relations. The hepatopancreatic ampulla usually opens at the major papilla on the medial wall of its descending part. The minor papilla may transmit the accessory pancreatic duct. The horizontal part passes anterior to the aorta and inferior vena cava and posterior to the superior mesenteric vessels. The ascending part reaches the duodenojejunal flexure near the suspensory muscle of duodenum, classically known as the ligament of Treitz.\n\nMy Socratic question: How can the small intestine fit an enormous absorptive area into a limited abdominal volume while retaining an effective blood and lymph supply?\n\nThe answer is its mobile jejunoileal loops are suspended from a relatively short mesenteric root. The mucosa and submucosa form plicae circulares; finger-like mucosal villi project from their surface; enterocyte apical microvilli form the brush border. These are nested levels of surface enlargement, not three equivalent muscle folds. Capillaries receive water-soluble absorptive products, while central lacteals receive much of the long-chain lipid packaged as chylomicrons. Crypts contain renewing epithelial cell populations and other cells involved in secretion and local defence.\n\nCompare jejunum and ileum on a cadaver rather than relying on an imaginary line between them. Jejunum is usually more proximal and left upper, thicker-walled, more vascular in appearance, with prominent circular folds, longer vasa recta and fewer arterial arcade tiers. Ileum is usually more distal and lower/right, with thinner wall, fewer obvious folds distally, more arcades and shorter vasa recta; mesenteric fat extends closer to its margin. Aggregated lymphoid follicles (Peyer patches) are especially prominent in distal ileum. These trends overlap. Most nutrients are absorbed throughout relevant small bowel regions, while the terminal ileum plays a special role in intrinsic factor–vitamin B12 complex uptake and active bile salt reabsorption. The ileocaecal region regulates emptying into the caecum and restricts reflux. In an Atlas model, trace duodenum fixed beside pancreatic head then contrast the freer loops and common mesentery of jejunum and ileum.\n\nCrucial insight: learn the duodenal relations and compare jejunum with ileum using multiple clues. Absorption works because increased luminal surface is paired with a vascular and lymphatic network."
   },
   {
    "q": "The large intestine reclaims water but has no villi. How does it absorb at all?",
-   "body": "By the time contents reach the large intestine, most nutrients are gone. What remains is water, electrolytes, and undigested fibre. The colon's job is to reclaim most of that water - roughly 1.5 litres per day - and to host the gut microbiome.\n\nMy Socratic question: the small intestine uses villi to absorb. The colon has no villi. So how does it absorb water?\n\nThe answer is that water absorption does not need villi. Villi increase surface area for absorbing nutrients, which require transporter proteins. Water moves passively by osmosis, and the colon does not need to amplify its surface for that. Instead, the colon absorbs sodium actively, and water follows osmotically.\n\nThe colon has four regions. The caecum is a blind pouch receiving contents from the ileum via the ileocaecal valve. The ascending, transverse, and descending colon wrap around the abdomen. The sigmoid colon is an S-shaped segment leading to the rectum. The rectum stores faeces before defecation. The anus is the exit, guarded by internal and external sphincters.\n\nThe colon also houses the gut microbiome - trillions of bacteria that ferment undigested fibre, produce vitamin K and some B vitamins, and shape immune function.\n\nCrucial insight: the colon is not a passive drain. It is an active organ that reclaims water, hosts a microbial ecosystem, and shapes whole-body health. When it fails - as in ulcerative colitis - the loss of water reabsorption produces diarrhoea, and the loss of barrier function can allow bacteria into the bloodstream."
+   "body": "The large intestine begins with caecum, continues as ascending colon, right colic flexure, transverse colon, left colic flexure, descending colon, sigmoid colon, rectum and anal canal. The appendix is a blind narrow diverticulum arising from caecum, with variable tip position. The three longitudinal muscle bands (taeniae coli) converge near its base, making them a useful identification landmark. Haustra are sacculations of the colon; epiploic appendages are fat-containing peritoneal projections characteristic of many colonic segments. The rectum does not possess the discrete taeniae, haustra and epiploic appendages of typical colon: the longitudinal muscle spreads into a continuous layer.\n\nMy Socratic question: If the colon lacks the villi of the small intestine, how can it still recover water and electrolytes efficiently?\n\nThe answer is that its simple columnar epithelium has absorptive cells with microvilli and extensive straight crypts as well as goblet cells. Absorption of ions and fermentation products creates osmotic and electrochemical gradients that support water movement. Goblet-cell mucus lubricates increasing-solid contents. Gut microbiota metabolise residual substrates to short-chain fatty acids and other compounds, some absorbed by the colon; microbial contribution to vitamin availability varies. The absence of large villi corresponds to a different absorptive workload, not absence of an absorptive surface.\n\nAscending and descending colon are conventionally secondarily retroperitoneal; transverse and sigmoid colon retain mesocolon and have greater mobility. The rectum has decreasing peritoneal cover inferiorly and follows sacral curvature. In the anal canal, the pectinate line marks an important transition derived from different embryological regions, with changes in epithelium, vessels, innervation and lymphatic drainage. The internal anal sphincter is a thickening of circular smooth muscle with involuntary control; the external sphincter consists of striated muscle under somatic influence, and puborectalis contributes the anorectal angle. Continence depends on muscle coordination, rectal sensation and stool consistency, not one valve alone. Observe the caecum in right iliac region and trace the colon frame around the small bowel; locate flexures beneath liver and spleen. Identify the transition into sigmoid and rectum by relationships rather than an exact arbitrary external distance.\n\nCrucial insight: the colon modifies the residue rather than merely storing it. Its visible features distinguish it from small bowel, and the distal canal integrates involuntary and voluntary control."
   },
   {
    "q": "The liver is one organ, but its functional anatomy reads like four. Why?",
-   "body": "The liver is the largest internal organ, weighing about 1.5 kilograms. Functionally, it does hundreds of jobs at once - metabolism, detoxification, bile production, protein synthesis, immune defence. Yet anatomically, it is organised into four lobes.\n\nMy Socratic question: the liver looks like a single organ. Why does its internal anatomy matter enough to be divided into lobes and segments?\n\nThe answer is that the liver's functional divisions do not match its surface appearance. The surface shows a large right lobe and a smaller left lobe, separated by the falciform ligament. But internally, the liver is organised by its blood supply and bile drainage - the Couinaud segments - and each segment has its own portal vein branch, hepatic artery branch, and bile duct.\n\nThe surface landmarks matter clinically because surgeons use them to plan resections. The falciform ligament separates the right and left lobes. The ligamentum teres runs in its free edge - the obliterated umbilical vein. On the visceral surface, the gallbladder marks the division between the right and left functional lobes. The porta hepatis is the gateway where the portal vein, hepatic artery, and bile duct enter and leave.\n\nThe liver also has a dual blood supply. The portal vein brings nutrient-rich blood from the gut, roughly 75 percent of the liver's blood flow. The hepatic artery brings oxygenated blood, roughly 25 percent.\n\nCrucial insight: the liver has two blood supplies and two drains - the hepatic veins drain into the inferior vena cava, and the bile ducts drain into the gut. This organisation is what allows the liver to filter everything absorbed from the gut before it reaches the rest of the body - the first-pass effect."
+   "body": "The liver occupies mainly right hypochondriac and epigastric regions, extending leftward beneath the diaphragm. Its smooth diaphragmatic surface is convex; its visceral surface relates to stomach, duodenum, gallbladder, right kidney and colonic region. The falciform ligament marks a superficial anatomical division between right and left lobes anteriorly; caudate and quadrate lobes are named on the visceral aspect. The bare area lies where liver contacts diaphragm without the usual peritoneal cover, bounded substantially by coronary reflections. The porta hepatis is a transverse hilum on the visceral surface through which portal venous and arterial branches enter and hepatic ducts, lymphatics and nerves pass.\n\nMy Socratic question: Why does the large visible right lobe not define the same boundary as the functional right liver?\n\nThe answer is functional territories are organised by the branching portal vein, hepatic artery and hepatic ducts rather than superficial ligament markings. The conventional functional plane between right and left hemiliver runs approximately from gallbladder fossa to inferior vena cava along the middle hepatic vein region. The Couinaud system describes eight functional segments with segmental inflow and biliary drainage; major hepatic veins generally run between territories. Segment I, the caudate, is relatively distinctive in its venous drainage to the IVC. Individual vascular anatomy varies.\n\nBlood arriving from portal vein accounts for roughly three quarters of hepatic flow, while hepatic artery provides the remainder, with both contributing oxygen. Their branches distribute blood to sinusoids. Blood moves toward central veins and ultimately hepatic veins which empty directly into IVC, not through the porta hepatis. Bile flows in the opposite general direction within a classical lobule: hepatocytes secrete it into canaliculi toward ductules and larger ducts. This distinction between inflow, venous outflow and biliary outflow is fundamental. The gross hepatoduodenal ligament contains portal vein, proper hepatic artery and common bile duct, whereas at the actual hilum the hepatic ductal structures are related to the entering vessels. In the classical portal area of histology, small branches of the artery, portal vein and bile duct form a portal tract. These three scales are related but should not be conflated. Trace the IVC posteriorly and identify the hepatic veins separately from the portal vein.\n\nCrucial insight: functional anatomy is a map of inflow, bile drainage and venous outflow. The surface lobes orient you, but the vascular territories explain segmental function."
   },
   {
    "q": "The gallbladder stores bile but does not produce it. Why store bile at all when the liver makes it continuously?",
-   "body": "The liver produces bile continuously - roughly 600 to 1000 millilitres per day. But the body only needs bile when fatty food arrives in the duodenum, which happens a few times a day, not continuously.\n\nMy Socratic question: if the liver makes bile continuously and the gut needs it intermittently, what bridges the gap?\n\nThe answer is the gallbladder - a pear-shaped sac on the visceral surface of the liver that stores and concentrates bile between meals.\n\nThe gallbladder has three parts. The fundus is the rounded upper end, projecting beyond the liver's inferior border. The body is the main storage region. The neck tapers into the cystic duct, which joins the common hepatic duct to form the common bile duct.\n\nBetween meals, bile flows backward into the gallbladder and is stored. The gallbladder mucosa absorbs water and electrolytes, concentrating the bile up to tenfold. When fatty food enters the duodenum, the hormone cholecystokinin (CCK) is released and stimulates the gallbladder to contract and the sphincter of Oddi to relax, releasing bile into the duodenum.\n\nCrucial insight: the gallbladder is a concentrator, not just a reservoir. If the gallbladder is removed - which is common treatment for gallstones - the liver's continuous bile still enters the gut, but the patient loses the ability to release a large bolus of concentrated bile when fat arrives, which can cause difficulty digesting very fatty meals."
+   "body": "The gallbladder is usually located in a fossa on the inferior visceral liver surface. It has a fundus that may project beyond the inferior liver border, a body against the liver, and a neck continuing into the cystic duct. Its mucosa absorbs water and electrolytes from hepatic bile, allowing the stored fluid to become more concentrated. The liver synthesises bile continuously; delivery and composition are regulated rather than switched off completely between meals. Right and left hepatic ducts unite into common hepatic duct; union with the cystic duct forms the common bile duct in the usual arrangement. The distal common bile duct descends near the pancreatic head and often joins the main pancreatic duct to open through the major duodenal papilla.\n\nMy Socratic question: Why does an obstruction at the cystic duct have a different anatomical effect from one in the common bile duct?\n\nThe answer is the cystic duct is the route between gallbladder and common hepatic/common bile duct junction. If it is blocked, gallbladder emptying may fail while liver bile can still travel down the common hepatic and common bile duct. A more distal blockage in the common bile duct can impede hepatic bile drainage, causing conjugated bilirubin retention and reduced entry of bile into the intestine. Obstruction close to a shared opening may also affect pancreatic drainage. Clinical effects depend on actual anatomy and duration.\n\nDuring a fatty meal, enteroendocrine I cells release cholecystokinin (CCK), promoting gallbladder contraction and coordinated sphincter relaxation; secretin contributes to bicarbonate-rich duct secretion in response to acid. Bile salts emulsify fats and participate in mixed micelle formation; bile is not itself a digestive enzyme. The cystic artery commonly branches from right hepatic artery. The hepatocystic triangle is bounded by cystic duct, common hepatic duct and inferior liver surface in the modern description; classical accounts of Calot triangle use cystic artery as a boundary. Vascular and duct configurations vary. On the model distinguish cystic duct, common hepatic duct and common bile duct by their junction, then trace to duodenum. In obstruction, explain the physiological finding from the blocked route rather than diagnosing a patient from one symptom.\n\nCrucial insight: the liver produces bile, the gallbladder stores and concentrates it, the ducts deliver it, and the sphincter regulates flow into duodenum. Location determines which drainage route is impaired."
   },
   {
    "q": "The pancreas has both endocrine and exocrine functions in the same organ. Why does this not cause problems?",
-   "body": "The pancreas sits behind the stomach, nestled against the duodenum. It has two very different jobs. As an exocrine gland, it produces digestive enzymes - about 1.5 litres of alkaline enzyme-rich fluid per day, delivered to the duodenum. As an endocrine gland, it produces insulin and glucagon, delivered to the bloodstream.\n\nMy Socratic question: two very different functions in one organ. Why does the digestive fluid not destroy the pancreas from the inside?\n\nThe answer is that the pancreas is built to keep those two functions physically separate and chemically safe.\n\nThe exocrine tissue is arranged in acini - clusters of cells that secrete enzyme precursors into a duct system. The enzymes are secreted as inactive zymogens, not as active enzymes. They only become active when they reach the duodenum. Trypsinogen is activated by enterokinase on the duodenal brush border; other zymogens are then activated by trypsin. This prevents the pancreas from digesting itself.\n\nThe endocrine tissue is arranged in islets of Langerhans, clusters of cells scattered through the pancreas. The islets are separated from the acini by connective tissue and drain their hormones directly into the bloodstream rather than into the ducts.\n\nCrucial insight: the separation of exocrine and endocrine functions, combined with the zymogen activation system, is what makes the pancreas safe. When these defences fail - as in acute pancreatitis, often triggered by gallstones or alcohol - the enzymes activate inside the pancreas, and the organ begins to digest itself."
+   "body": "The pancreas is an elongated gland posterior to the stomach, separated from much of it by the lesser sac. Its head lies in the C-shaped duodenal loop; uncinate process extends behind superior mesenteric vessels; the neck overlies the region where splenic and superior mesenteric veins usually unite into portal vein. The body crosses toward the left, and tail extends toward splenic hilum within the splenorenal ligament region. Most of the gland is secondarily retroperitoneal. The splenic artery courses along its superior border, splenic vein posteriorly, and pancreaticoduodenal arterial networks supply the head via coeliac and SMA territories.\n\nMy Socratic question: How can one organ secrete digestive substances into a duct while sending regulatory hormones into blood, without these two streams interfering?\n\nThe answer is its microscopic compartments have different destinations. Exocrine acinar cells secrete enzymes into ducts, and ductal epithelial cells supply bicarbonate-rich fluid. Endocrine islets release hormones directly into the capillary circulation, including insulin by beta cells, glucagon by alpha cells and somatostatin by delta cells. The main pancreatic duct normally runs from tail toward the head and often joins the common bile duct near the major papilla; variable accessory drainage may reach a minor papilla. Digestive enzymes and hormones are not secreted through the same channels.\n\nProtection against autodigestion includes packaging proteolytic enzymes as inactive precursors such as trypsinogen, compartmentalisation, endogenous inhibitors, secretory flow and regulated activation in the intestinal lumen. Brush-border enteropeptidase activates trypsinogen to trypsin, which activates other zymogens. Not all pancreatic enzymes are inactive when secreted: amylase and lipase are important exceptions. Acinar secretion responds to CCK and neural input; secretin supports bicarbonate-rich duct secretion which helps neutralise gastric acid in duodenum. Premature activation and other cellular injuries may contribute to pancreatitis, with several causes; common ones include gallstone-related obstruction and alcohol-related injury, but diagnosis and treatment require clinical evidence. Follow pancreatic neck, portal venous confluence, head/duodenum and tail/spleen on cross-sectional anatomy. These neighbouring relations explain why a pancreatic head lesion can affect biliary drainage.\n\nCrucial insight: exocrine outputs use ducts and digestive activation; endocrine outputs use blood. Learn the gland by structure, destination of secretion and its close vascular and biliary neighbours."
   },
   {
    "q": "The spleen is a lymphoid organ, not a digestive one. Why is it grouped with the GI tract?",
-   "body": "The spleen sits in the upper left abdomen, tucked behind the stomach and above the left kidney. Anatomically, it is separated from the gut. Yet in any anatomy course on the GI tract, the spleen appears alongside the liver, gallbladder, and pancreas.\n\nMy Socratic question: the spleen has no role in digestion. Why is it grouped with the accessory organs of the GI tract?\n\nThe answer is anatomical relations, not functional role. The spleen shares a peritoneal connection to the stomach - the gastrosplenic ligament - and sits in the same retroperitoneal region as the pancreas. It is surgically relevant to the GI tract because the blood supply to the spleen and the blood supply to the stomach, pancreas, and left colon come from the same arterial trunk - the splenic artery arises from the coeliac trunk.\n\nThe spleen has two functions. First, it filters the blood - removing old red blood cells, recycling iron, and removing antibody-coated bacteria. Second, it mounts immune responses - it is the site where B and T cells meet antigens and where antibody production is initiated.\n\nCrucial insight: the spleen is grouped with the GI organs because the surgeon who operates on the stomach or pancreas needs to know the spleen's position, blood supply, and ligaments. Splenic injury is a common complication of left upper abdominal trauma, and splenectomy is sometimes required - which is followed by an increased risk of encapsulated bacterial infections, since the spleen's immune filtering role is lost."
+   "body": "The spleen is a highly vascular lymphoid organ located deep to the left costal margin, typically protected by ribs around 9–11 and aligned roughly with the tenth rib. It lies between diaphragm and stomach, with visceral impressions related to kidney, colon and pancreas. The diaphragmatic surface is smooth and convex, the visceral surface irregular, and the hilum receives and transmits vessels. Superior border notches may help identify it. The spleen is intraperitoneal apart from its attachment at the hilum. Its major peritoneal attachments include gastrosplenic ligament to stomach and splenorenal ligament toward the posterior renal region.\n\nMy Socratic question: Why is the spleen taught alongside abdominal digestive organs even though it plays no direct role in digesting a meal?\n\nThe answer is that topographic and vascular anatomy do not follow organ-system classification perfectly. The splenic artery arises from coeliac trunk and travels toward the splenic hilum along the pancreas, giving branches to stomach and pancreatic regions. The splenic vein runs behind pancreas and usually joins the superior mesenteric vein to form portal vein. The gastrosplenic ligament carries short gastric and left gastro-omental vessels, while splenorenal ligament carries splenic vessels and relates to the tail of pancreas. These shared relationships make spleen, stomach and pancreas inseparable in regional anatomy.\n\nFunctionally, splenic red pulp filters blood and participates in removal of aged or abnormal red cells; white pulp contributes immune responses to blood-borne antigens. The spleen is not a lymph node filtering afferent lymph. It does not release pancreatic-like enzymes or bile into intestine. Its arterial branches supply regions with variable connections, and the organ can bleed significantly if injured because of its vascular structure. Splenic enlargement may extend inferiorly and medially from the left upper region but clinical identification requires examination and appropriate investigation. In a model, distinguish splenic hilum from gastric impressions, and trace splenic vein toward the portal confluence. Relate the tail of pancreas to the splenorenal fold without assuming it enters the splenic pulp. This will prepare you for the neurovascular lesson and for the haematoimmunological functions taught in other modules.\n\nCrucial insight: regional anatomy groups structures by physical relations; functional anatomy groups them by tasks. The spleen is lymphoid but shares essential vascular and peritoneal geography with digestive organs."
   },
   {
    "q": "The gut has its own nervous system. Why does it need one, when the brain already controls the body?",
-   "body": "The gut is the only internal organ with its own complete nervous system - the enteric nervous system, sometimes called the second brain. It contains roughly 500 million neurons, more than the spinal cord.\n\nMy Socratic question: the brain and spinal cord control the whole body. Why does the gut need its own nervous system?\n\nThe answer is that the gut has to run autonomously to survive. Digestion does not stop when you sleep, when you are unconscious, or when the brain's control is cut off. If the gut depended entirely on the brain, digestion would stop the moment you lost consciousness.\n\nThe enteric nervous system has two plexuses. The submucosal plexus (Meissner's) controls secretion and blood flow. The myenteric plexus (Auerbach's) controls motility. Together they can run the entire gut independently - they coordinate peristalsis, secretion, and blood flow.\n\nThe brain does not control the gut directly. It modulates it, through the vagus nerve and sympathetic nerves. The brain can speed the gut up or slow it down, but it cannot make it work from scratch. The enteric nervous system is what actually makes it work.\n\nCrucial insight: the second brain is why gut function survives even severe brain injury. It is also why conditions like irritable bowel syndrome, where the gut's own nerves malfunction, are treated as neurological disorders - not just digestive ones. The gut is autonomous, and its autonomy has clinical consequences."
+   "body": "The enteric nervous system is a network embedded in the gastrointestinal wall, integrating local sensory information, interneurons and motor pathways. The myenteric or Auerbach plexus lies between circular and longitudinal parts of muscularis externa and contributes strongly to motility. The submucosal or Meissner plexus lies in submucosa and influences secretion, absorption-related epithelial responses and local blood flow. Their organisation varies by region. Extrinsic autonomic pathways provide further coordination: vagus supplies much of foregut and midgut, pelvic splanchnic nerves supply hindgut regions, and sympathetic pathways reach abdominal organs through prevertebral plexuses. The enteric system can organise many local reflexes, yet it remains modulated by central and hormonal signals.\n\nMy Socratic question: If a bolus distends an intestinal segment, why must the gut simultaneously contract behind it and relax ahead instead of constricting the entire region?\n\nThe answer is propulsion requires a local circuit that distinguishes oral from aboral direction. Enteric sensory pathways detect chemical and mechanical changes, local interneurons coordinate motor outputs, and excitatory and inhibitory smooth-muscle pathways contribute to the advancing pressure gradient. Uniform constriction would trap contents. Segmentation, in contrast, mixes and redistributes luminal material to support contact with the mucosa. Pacemaking activity and smooth-muscle electrical behaviour contribute to the pattern; extrinsic nerves and hormones modify it according to the physiological state.\n\nNow link the entire lesson through a meal. Oesophageal peristalsis sends the bolus through a relaxed antireflux junction. Proximal stomach accommodates it and antrum mixes it; pylorus regulates chyme delivery. The duodenum receives acid, pancreatic bicarbonate and enzymes, and bile directed through biliary pathways. Jejunal and ileal villi and their neurovascular supply absorb nutrients; distal ileum retrieves bile salts and vitamin B12 complexes. The colon reclaims fluid and compacts residue, while rectal sensation and anal sphincter coordination regulate elimination. At each point surface structure, smooth-muscle action, local sensory control and vascular delivery function together. A change in one site can affect a distant region by hormonal, neural or luminal feedback. Test the chain by explaining why a failure of gastric emptying differs from failure of bile flow and from reduced terminal ileal absorption. The next topic will map blood vessels, portal flow, autonomic pathways and lymphatics to these regions.\n\nCrucial insight: the digestive tract is not a collection of independent organs. Its coordinated movement and secretion integrate neural control, geometry and the specialised anatomical function of each region."
   }
  ],
  "theory": [
   {
-   "q": "Outline the gross structures and functional significance of the major parts of the GI tract.",
-   "a": "Mouth - ingestion, mastication, initial digestion of starch by salivary amylase. Oesophagus - muscular tube conducting food to the stomach; the lower oesophageal sphincter and diaphragm prevent reflux. Stomach - storage, churning, and chemical digestion via acid and pepsinogen; three muscle layers churn, pyloric sphincter controls emptying. Small intestine (duodenum, jejunum, ileum) - final digestion and absorption; plicae, villi, and microvilli increase surface area ~600-fold. Large intestine (caecum, ascending, transverse, descending, sigmoid, rectum) - water and electrolyte absorption, faecal storage, microbiome host. Anal canal and sphincters - voluntary and involuntary control of defecation."
+   "q": "Outline the alimentary canal and explain how gross and microscopic regional specialisation supports digestion.",
+   "a": "The route is mouth, pharynx, oesophagus, stomach, duodenum, jejunum, ileum, caecum, colon, rectum and anal canal. The mucosa provides protection, secretion or absorption; submucosa carries larger vessels, lymphatics and nerves; muscularis externa propels and mixes; serosa or adventitia covers or stabilises the organ. Oesophagus resists abrasion, stomach stores and acidifies, small bowel digests/absorbs, colon reclaims fluid and compacts residue, and rectum/anal canal coordinate elimination. Each junction regulates flow to different degrees."
   },
   {
-   "q": "Name the accessory organs of the GI tract and their functions.",
-   "a": "Liver - metabolism, detoxification, protein synthesis, bile production, immune defence. Gallbladder - stores and concentrates bile; releases it under CCK when fat enters the duodenum. Pancreas - exocrine secretion of digestive enzymes and bicarbonate; endocrine secretion of insulin, glucagon, and other hormones. Spleen - not a digestive organ but grouped anatomically; filters blood and mounts immune responses."
+   "q": "Identify accessory digestive organs and distinguish the spleen from them.",
+   "a": "Teeth, tongue and salivary glands help prepare and lubricate food. Liver produces bile and handles absorbed nutrients; gallbladder stores, concentrates and releases bile; exocrine pancreas supplies enzymes and bicarbonate; endocrine islets release regulatory hormones into blood. The spleen is a lymphoid organ, not an accessory digestive gland. Its close relations to stomach, pancreatic tail and coeliac/portal circulation explain why abdominal regional anatomy studies it alongside digestive organs."
   },
   {
-   "q": "Describe the anti-reflux barrier at the gastro-oesophageal junction.",
-   "a": "Four components: the lower oesophageal sphincter (physiological high-pressure zone), the right crus of the diaphragm pinching the oesophagus at the hiatus, the acute angle of His (flap-valve effect), and the mucosal rosette at the junction. Failure (commonly due to hiatus hernia) causes gastro-oesophageal reflux disease."
+   "q": "Describe the oesophagus and the gastro-oesophageal antireflux barrier.",
+   "a": "The adult oesophagus extends approximately from C6 through posterior mediastinum to the hiatus around T10 and gastric cardia. Its protective squamous mucosa covers a muscular wall whose upper-to-lower composition shifts from skeletal toward smooth muscle. Upper sphincter is related to cricopharyngeus; lower sphincter is a physiological high-pressure zone aided by crural diaphragm, intra-abdominal segment and junctional geometry. Peristalsis and relaxation support swallowing. Reflux can occur with or without hiatus hernia."
   },
   {
-   "q": "Describe the four regions of the stomach and their functions.",
-   "a": "Cardia - surrounds the oesophageal opening. Fundus - dome above the cardia; stores swallowed air and food. Body - the largest region; site of acid and pepsinogen secretion. Pylorus - funnel-shaped exit; the pyloric sphincter controls gastric emptying."
+   "q": "Describe the stomach’s regions, curvatures, surfaces, bed and wall specialisation.",
+   "a": "Cardia receives oesophagus; fundus lies above the cardia; body is the large central reservoir; pyloric antrum and canal lead to duodenum. Greater curvature is linked to greater omentum, lesser curvature to lesser omentum. Anteriorly are diaphragm, liver and wall; posterior relations through the lesser sac include pancreas, splenic/renal regions. Rugae allow expansion. Oxyntic glands contain parietal and chief cells; mucosal defences resist acid and enzymes. The pyloric sphincter chiefly represents thickened circular muscle."
   },
   {
-   "q": "Why does the stomach have three muscle layers rather than two?",
-   "a": "Two layers (circular and longitudinal) push contents forward, but churning requires squeezing in every direction. The third, innermost oblique layer allows the stomach to twist and grind food into chyme."
+   "q": "Relate gastric muscle layers to accommodation, mixing and controlled emptying.",
+   "a": "Outer longitudinal, middle circular and inner oblique fibres provide a complex pattern of shortening, constriction and mixing. Proximal accommodation permits a meal without excessive pressure rise. Antral contractions deliver contents toward pylorus, which regulates outflow and allows much material to return for further mixing. The pylorus is not part of the gastro-oesophageal barrier. Thickening in hypertrophic pyloric stenosis restricts emptying before the site where bile enters the duodenum."
   },
   {
-   "q": "Describe the three levels of folding in the small intestine and their role.",
-   "a": "Plicae circulares - macroscopic folds of the mucosa and submucosa. Villi - microscopic finger-like projections of the mucosa. Microvilli - apical projections on the surface of enterocytes forming the brush border. Together they increase absorptive surface area roughly 600-fold."
+   "q": "Trace the duodenum and compare jejunum with ileum, relating folds to absorption.",
+   "a": "Duodenum has superior, descending, horizontal and ascending parts; most is secondarily retroperitoneal. Major papilla in descending part receives bile and pancreatic drainage; horizontal part passes posterior to superior mesenteric vessels. Jejunum and ileum are mobile with mesentery. Jejunum tends to have prominent folds, fewer arcades and longer vasa recta; ileum has more arcades, shorter vasa recta and distal Peyer patches. Plicae circulares, villi and microvilli increase surface; terminal ileum specialises in bile salt and intrinsic factor–B12 complex uptake."
   },
   {
-   "q": "Describe the functional anatomy of the liver.",
-   "a": "Four lobes - right, left, caudate, quadrate. Functionally divided into eight Couinaud segments, each with its own portal vein, hepatic artery, and bile duct branches. Dual blood supply - portal vein (~75 percent) and hepatic artery (~25 percent). Dual drainage - hepatic veins to IVC, bile ducts to the gut. Porta hepatis is the gateway for the portal triad."
+   "q": "Describe functional liver anatomy, including surface landmarks and circulation.",
+   "a": "The falciform ligament marks anatomical lobes, not the functional right-left plane. Functional division approximately follows gallbladder fossa to IVC; eight Couinaud segments are based on portal/arterial inflow and biliary drainage. Portal vein and hepatic artery supply sinusoids; central veins drain to hepatic veins and IVC. Bile travels toward ductules and hepatic ducts. Porta hepatis transmits portal and arterial structures and hepatic ducts; hepatic veins have separate posterior venous outflow."
   },
   {
-   "q": "Explain the role of the gallbladder and CCK in fat digestion.",
-   "a": "The gallbladder stores and concentrates bile between meals, absorbing water and electrolytes. When fatty food enters the duodenum, CCK is released and stimulates the gallbladder to contract and the sphincter of Oddi to relax, releasing a bolus of concentrated bile into the duodenum to emulsify fat."
+   "q": "Trace bile flow and explain gallbladder function in digestion.",
+   "a": "Hepatic bile flows via right and left hepatic ducts into common hepatic duct. Cystic duct connects gallbladder to the junction forming common bile duct, which often joins main pancreatic duct at the major papilla. Gallbladder absorbs water and electrolytes to concentrate stored bile. CCK coordinates gallbladder contraction and sphincter relaxation after a meal; bile salts emulsify lipid and help form micelles. Isolated cystic obstruction differs anatomically from common bile duct obstruction."
   },
   {
-   "q": "How does the pancreas avoid digesting itself?",
-   "a": "Exocrine enzymes are secreted as inactive zymogens, not as active enzymes. Trypsinogen is activated only in the duodenum by enterokinase; trypsin then activates other zymogens. The endocrine tissue is separated in islets and secretes hormones directly into the blood. Failure of this system causes acute pancreatitis."
+   "q": "Describe pancreatic regions, duct relations and mechanisms limiting autodigestion.",
+   "a": "Head in duodenal curve, uncinate behind mesenteric vessels, neck near portal confluence, body behind stomach, tail near splenic hilum. The main duct often joins common bile duct; endocrine islets deliver hormones into blood. Proteases are secreted largely as zymogens and kept compartmentalised with inhibitory safeguards; enteric enteropeptidase activates trypsinogen, and trypsin activates other zymogens. Not all enzymes are inactive: amylase and lipase are secreted in active forms. Ductal bicarbonate helps neutralise acid."
   },
   {
-   "q": "Describe the two plexuses of the enteric nervous system and their roles.",
-   "a": "Submucosal plexus (Meissner's) - controls glandular secretion and local blood flow. Myenteric plexus (Auerbach's) - controls gut motility by coordinating contraction of the muscle layers. Together they allow the gut to function autonomously from the CNS."
+   "q": "Explain the enteric plexuses and relate large intestine structure to continence and elimination.",
+   "a": "Myenteric plexus lies between muscle layers and coordinates motor patterns; submucosal plexus regulates secretion and local mucosal/vascular function. Extrinsic nerves and hormones modify local reflexes. Large intestine has absorptive cells, crypts with goblet cells, taeniae, haustra and fat appendages in typical colon. Rectum lacks those discrete exterior features. Internal anal sphincter is smooth muscle; external sphincter is striated, and puborectalis supports anorectal angle. Local and central control integrate storage, sensation and elimination."
   }
  ],
  "videos": [
@@ -22312,7 +22312,7 @@ const T_AN2_GI = {
  ],
  "mcqs": [
   {
-   "q": "Which structure prevents stomach contents from refluxing into the oesophagus?",
+   "q": "Which physiological high-pressure zone is central to limiting gastro-oesophageal reflux?",
    "o": [
     "Pyloric sphincter",
     "Lower oesophageal sphincter",
@@ -22320,7 +22320,7 @@ const T_AN2_GI = {
     "Sphincter of Oddi"
    ],
    "a": 1,
-   "w": "The lower oesophageal sphincter forms the main anti-reflux barrier at the gastro-oesophageal junction."
+   "w": "Lower oesophageal sphincter tone acts with the crural diaphragm and junctional geometry to resist reflux."
   },
   {
    "q": "The longest part of the GI tract is the:",
@@ -22331,7 +22331,7 @@ const T_AN2_GI = {
     "Stomach"
    ],
    "a": 1,
-   "w": "The small intestine is about 6 metres long, the longest part of the GI tract."
+   "w": "The small intestine is the longest major intestinal segment; its measured length varies with muscle tone, method and individual anatomy."
   },
   {
    "q": "Which of the following is NOT an accessory organ of the GI tract?",
@@ -22400,26 +22400,26 @@ const T_AN2_GI = {
    "w": "The duodenum receives bile from the gallbladder and pancreatic juice from the pancreas."
   },
   {
-   "q": "Vitamin B12 is primarily absorbed in the:",
+   "q": "Vitamin B12 bound to intrinsic factor is predominantly absorbed in which region?",
    "o": [
     "Duodenum",
     "Jejunum",
-    "Ileum",
+    "Terminal ileum",
     "Stomach"
    ],
    "a": 2,
-   "w": "The ileum is specialised for absorbing vitamin B12, bile salts, and remaining nutrients."
+   "w": "Intrinsic factor–B12 complexes undergo specific uptake in the terminal ileum; active bile salt recycling also occurs there."
   },
   {
    "q": "The ileocaecal valve functions to:",
    "o": [
-    "Prevent backward flow from the colon",
+    "Regulate ileal emptying and limit reflux from caecum",
     "Control gastric emptying",
     "Allow reflux into the ileum",
     "Secrete bile"
    ],
    "a": 0,
-   "w": "The ileocaecal valve prevents colonic contents from flowing back into the small intestine."
+   "w": "The ileocaecal region regulates transit and reduces backward movement; it is not an infallible one-way seal."
   },
   {
    "q": "Which region of the large intestine is a blind pouch?",
@@ -22455,18 +22455,18 @@ const T_AN2_GI = {
    "w": "The liver receives blood from the hepatic artery (~25 percent) and portal vein (~75 percent)."
   },
   {
-   "q": "The porta hepatis is the gateway for:",
+   "q": "Which structures pass through the porta hepatis rather than leaving the liver through posterior hepatic veins?",
    "o": [
     "Only the hepatic vein",
-    "The portal triad",
+    "Portal and hepatic arterial branches plus hepatic ducts",
     "Only the bile duct",
     "The inferior vena cava"
    ],
    "a": 1,
-   "w": "The portal triad (portal vein, hepatic artery, bile duct) enters and leaves at the porta hepatis."
+   "w": "Portal venous and arterial structures enter and hepatic ducts pass out at the hilum, whereas hepatic veins drain toward IVC."
   },
   {
-   "q": "The falciform ligament separates which two lobes of the liver?",
+   "q": "The falciform ligament marks which superficial anatomical liver division?",
    "o": [
     "Left and caudate",
     "Right and left",
@@ -22474,18 +22474,18 @@ const T_AN2_GI = {
     "Caudate and quadrate"
    ],
    "a": 1,
-   "w": "The falciform ligament separates the right and left lobes of the liver on the anterior surface."
+   "w": "It separates visible anatomical right and left lobes anteriorly; the functional right-left division follows vascular territories."
   },
   {
    "q": "The ligamentum teres is the remnant of which fetal vessel?",
    "o": [
     "Umbilical artery",
-    "Umbilical vein",
+    "Left umbilical vein",
     "Ductus arteriosus",
     "Ductus venosus"
    ],
    "a": 1,
-   "w": "The ligamentum teres is the obliterated umbilical vein, running in the free edge of the falciform ligament."
+   "w": "The fetal left umbilical vein becomes ligamentum teres hepatis in the free margin of falciform ligament."
   },
   {
    "q": "Bile is produced by the:",
@@ -22507,7 +22507,7 @@ const T_AN2_GI = {
     "Bilirubin"
    ],
    "a": 1,
-   "w": "The gallbladder mucosa absorbs water and electrolytes, concentrating bile up to tenfold."
+   "w": "Gallbladder mucosa absorbs water and electrolytes, concentrating bile by a variable amount."
   },
   {
    "q": "CCK (cholecystokinin) stimulates:",
@@ -22529,7 +22529,7 @@ const T_AN2_GI = {
     "Duodenum"
    ],
    "a": 3,
-   "w": "The sphincter of Oddi is at the opening of the common bile duct into the duodenum."
+   "w": "The sphincteric system at the distal biliary/pancreatic ducts regulates delivery through the major duodenal papilla; drainage configurations vary."
   },
   {
    "q": "Which part of the pancreas produces insulin and glucagon?",
@@ -22543,7 +22543,7 @@ const T_AN2_GI = {
    "w": "Islets of Langerhans are the endocrine tissue of the pancreas, producing insulin and glucagon."
   },
   {
-   "q": "Pancreatic enzymes are secreted as inactive zymogens to:",
+   "q": "Why are many pancreatic proteases secreted as inactive zymogens?",
    "o": [
     "Reduce energy cost",
     "Prevent self-digestion of the pancreas",
@@ -22551,29 +22551,29 @@ const T_AN2_GI = {
     "Increase enzyme activity"
    ],
    "a": 1,
-   "w": "Zymogens prevent the pancreas from digesting itself; they are activated in the duodenum."
+   "w": "Inactive protease precursors and other safeguards limit self-digestion. Not all pancreatic enzymes are zymogens; amylase and lipase are exceptions."
   },
   {
    "q": "Trypsinogen is activated in the duodenum by:",
    "o": [
-    "Enterokinase",
+    "Enteropeptidase (enterokinase)",
     "Chymotrypsin",
     "Pepsin",
     "Amylase"
    ],
    "a": 0,
-   "w": "Enterokinase on the duodenal brush border converts trypsinogen to active trypsin."
+   "w": "Brush-border enteropeptidase activates trypsinogen to trypsin, initiating an activation cascade."
   },
   {
    "q": "The spleen is grouped with GI organs because of:",
    "o": [
     "Its role in digestion",
-    "Its peritoneal connections and shared blood supply",
+    "Its peritoneal relations and shared regional vascular pathways",
     "Its enzyme secretion",
     "Its location in the pelvis"
    ],
    "a": 1,
-   "w": "The spleen shares peritoneal connections and arterial supply with the GI tract."
+   "w": "The spleen is lymphoid, not digestive. Its relationship to stomach and pancreas and drainage to portal circulation explain regional grouping."
   },
   {
    "q": "The gastrosplenic ligament connects the spleen to the:",
@@ -22590,12 +22590,12 @@ const T_AN2_GI = {
    "q": "The enteric nervous system is best described as:",
    "o": [
     "Part of the somatic nervous system",
-    "A separate nervous system controlling the gut",
+    "An intrinsic neural network within the gut wall",
     "Part of the sympathetic chain",
     "A branch of the vagus nerve only"
    ],
    "a": 1,
-   "w": "The enteric nervous system is a distinct nervous system that controls the gut autonomously."
+   "w": "The ENS organises local reflexes but is integrated with extrinsic autonomic and hormonal control."
   },
   {
    "q": "The myenteric (Auerbach's) plexus primarily controls:",
@@ -22631,7 +22631,7 @@ const T_AN2_GI = {
    "w": "The vagus modulates the enteric nervous system rather than replacing it."
   },
   {
-   "q": "Gastro-oesophageal reflux disease (GORD) is most often caused by:",
+   "q": "What physiological mechanism commonly contributes to gastro-oesophageal reflux disease?",
    "o": [
     "Excess gastric acid alone",
     "Failure of the anti-reflux barrier",
@@ -22639,29 +22639,29 @@ const T_AN2_GI = {
     "Duodenal ulcer"
    ],
    "a": 1,
-   "w": "GORD results from failure of the anti-reflux barrier, often due to hiatus hernia."
+   "w": "Reflux can result from impaired junctional barrier or transient sphincter relaxations, with or without hiatus hernia; acid production alone is not the explanation."
   },
   {
-   "q": "A hiatus hernia occurs when:",
+   "q": "A sliding hiatus hernia involves which anatomical displacement?",
    "o": [
-    "Part of the stomach slides through the oesophageal hiatus of the diaphragm",
+    "Gastro-oesophageal junction and adjacent stomach move above the diaphragm",
     "The pyloric sphincter fails",
     "The ileocaecal valve prolapses",
     "The gallbladder herniates"
    ],
    "a": 0,
-   "w": "In a hiatus hernia, part of the stomach moves up through the diaphragm's oesophageal hiatus."
+   "w": "Sliding hernia is characterised by upward movement of the junction. Other hiatus hernia types have distinct relationships."
   },
   {
    "q": "Barrett's oesophagus is:",
    "o": [
     "A benign tumour of the oesophagus",
-    "A premalignant change in the oesophageal lining",
+    "Metaplastic change associated with increased adenocarcinoma risk",
     "Inflammation of the oesophageal muscle",
     "A congenital anomaly"
    ],
    "a": 1,
-   "w": "Barrett's oesophagus is a premalignant change caused by chronic reflux, where squamous epithelium is replaced by columnar."
+   "w": "Barrett oesophagus involves replacement of usual squamous epithelium by metaplastic columnar epithelium; diagnostic criteria and confirmation require appropriate clinical assessment."
   },
   {
    "q": "Which of the following is NOT part of the anti-reflux barrier?",
@@ -22686,37 +22686,37 @@ const T_AN2_GI = {
    "w": "The acute angle at which the oesophagus enters the stomach creates a flap-valve that resists reflux."
   },
   {
-   "q": "Acute pancreatitis is most often caused by:",
+   "q": "Why can pathology at the pancreatic head interfere with bile drainage?",
    "o": [
-    "Viral infection",
-    "Gallstones or alcohol",
-    "Pancreatic cancer",
-    "Autoimmune disease"
+    "The common bile duct passes through the spleen",
+    "The distal common bile duct passes adjacent to or through the pancreatic head",
+    "The head of pancreas is below the sigmoid colon",
+    "Pancreatic tail forms the pylorus"
    ],
    "a": 1,
-   "w": "Gallstones and alcohol account for the majority of acute pancreatitis cases."
+   "w": "Pancreatic head and distal biliary tract have close anatomical relationships."
   },
   {
    "q": "Pyloric stenosis in infants classically presents with:",
    "o": [
-    "Projectile vomiting",
+    "Typically nonbilious projectile vomiting",
     "Bloody stool",
     "Constipation only",
     "Rectal bleeding"
    ],
    "a": 0,
-   "w": "Pyloric stenosis prevents gastric emptying, causing projectile vomiting after feeds."
+   "w": "Obstruction at pyloric outflow proximal to the normal site of bile entry can produce projectile nonbilious vomiting; evaluation is required."
   },
   {
-   "q": "Which of the following best describes the first-pass effect?",
+   "q": "Which statement best describes presystemic first-pass drug metabolism?",
    "o": [
-    "Nutrients absorbed from the gut pass through the liver before reaching the systemic circulation",
+    "Intestinal wall and liver may metabolise an absorbed oral drug before systemic entry",
     "Blood from the heart passes through the lungs once per cycle",
     "Bile is recycled through the ileum",
     "Pancreatic enzymes act once per meal"
    ],
    "a": 0,
-   "w": "The portal vein carries absorbed substances to the liver, where they are metabolised before entering the systemic circulation."
+   "w": "Portal drainage delivers many absorbed drugs to liver, while gut-wall metabolism may also reduce unchanged systemic drug availability."
   },
   {
    "q": "Portal hypertension is a complication of:",
@@ -22730,15 +22730,15 @@ const T_AN2_GI = {
    "w": "Portal hypertension is a common complication of cirrhosis and other chronic liver diseases."
   },
   {
-   "q": "The colon absorbs water primarily by:",
+   "q": "Colonic water absorption is primarily driven by which mechanism?",
    "o": [
-    "Active transport of water",
-    "Osmosis following active sodium absorption",
-    "Facilitated diffusion of water",
-    "Pinocytosis"
+    "Direct ATP-driven pumping of water",
+    "Osmotic gradients created by solute transport",
+    "Micellar transport of water by bile",
+    "Phagocytosis of luminal water"
    ],
    "a": 1,
-   "w": "Sodium is actively absorbed in the colon, and water follows osmotically."
+   "w": "Net ion and solute absorption promotes movement of water along osmotic gradients."
   },
   {
    "q": "The gut microbiome contributes to the body by:",
@@ -22749,7 +22749,7 @@ const T_AN2_GI = {
     "Storing fat"
    ],
    "a": 1,
-   "w": "Gut bacteria synthesise vitamin K and some B vitamins, and shape immune function."
+   "w": "Microbes can synthesise certain vitamins and produce short-chain fatty acids, although the amount of vitamin available to the host varies."
   },
   {
    "q": "Which segment of the colon lies between the transverse and sigmoid colon?",
@@ -22809,13 +22809,13 @@ const T_AN2_GI = {
   {
    "q": "A patient with chronic liver disease develops dilated veins around the umbilicus. Which underlying mechanism best explains this finding?",
    "o": [
-    "Portal hypertension causing portocaval anastomoses to open",
+    "Elevated portal pressure recruiting paraumbilical-systemic venous collaterals",
     "Infection of the umbilical cord remnant",
     "Direct invasion of the umbilicus by liver tumour",
     "Congenital absence of the umbilical vein"
    ],
    "a": 0,
-   "w": "Portal hypertension from liver disease forces blood through portocaval anastomoses, including the paraumbilical veins, producing the dilated veins known as caput medusae."
+   "w": "Caput medusae may occur when paraumbilical collaterals enlarge; not all dilated abdominal veins have the same cause."
   },
   {
    "q": "The taeniae coli are:",
@@ -22851,7 +22851,7 @@ const T_AN2_GI = {
    "w": "The appendix is a blind tube attached to the caecum."
   },
   {
-   "q": "Peyer's patches are aggregations of lymphoid tissue found in the:",
+   "q": "Aggregated Peyer patches are especially prominent in which small-intestinal region?",
    "o": [
     "Stomach",
     "Ileum",
@@ -22859,7 +22859,7 @@ const T_AN2_GI = {
     "Colon"
    ],
    "a": 1,
-   "w": "Peyer's patches are found in the ileum, forming part of the gut-associated lymphoid tissue (GALT)."
+   "w": "Peyer patches are especially prominent distally in ileum, as part of gut-associated lymphoid tissue."
   }
  ]
 };
@@ -22873,85 +22873,85 @@ const T_AN2_NEUROVASC = {
  "note": [
   {
    "q": "Why is the gut's blood supply divided into three separate arterial territories, rather than one vessel feeding the whole tract?",
-   "body": "The gut is a single continuous tube, roughly nine metres long, from oesophagus to rectum. Its blood supply, however, comes from three separate arteries arising from the abdominal aorta at three different levels.\n\nMy Socratic question: why would the body route blood to one continuous tube through three different arteries instead of one?\n\nThe answer is embryology. The gut forms from three separate embryological segments, and each retains its own arterial supply into adult life. The foregut - from the oesophagus down to the second part of the duodenum - is supplied by the coeliac trunk. The midgut - from the second part of the duodenum to the proximal two-thirds of the transverse colon - is supplied by the superior mesenteric artery. The hindgut - from the distal one-third of the transverse colon to the upper anal canal - is supplied by the inferior mesenteric artery.\n\nEach of these three arteries branches further, and the branches connect with each other at the boundaries - the foregut-midgut and midgut-hindgut junctions - through small anastomotic vessels. These connections are a safety feature: if one artery is blocked, blood can still reach the segment from the neighbouring territory.\n\nCrucial insight: the three-artery pattern is a fossil of our embryological development, preserved into adult anatomy. Knowing which segment belongs to which artery tells you which vessel is blocked when a segment of bowel is ischaemic - and the anastomoses at the boundaries usually protect the gut from a single-vessel blockage, unless the blockage is sudden or the anastomoses are too small to compensate."
+   "body": "The arterial map of the abdominal digestive region is built around three unpaired anterior branches of the abdominal aorta. Coeliac trunk usually arises near T12, superior mesenteric artery (SMA) near L1 and inferior mesenteric artery (IMA) near L3. Approximate vertebral levels vary. These arteries follow the developmental organisation of foregut, midgut and hindgut. In the abdominal tract the foregut extends to the region proximal to the major duodenal papilla, midgut from around that transition to the proximal two-thirds of transverse colon, and hindgut onward to the upper anal canal. This is a teaching map: embryological transition zones and adult arterial contributions overlap. The thoracic oesophagus has separate sources including thoracic aortic branches, and the distal rectum and anal canal receive additional pelvic arteries. The spleen receives coeliac-derived blood although it is not an alimentary foregut derivative.\n\nMy Socratic question: How does the three-territory map help you trace the blood supply of an organ without memorising every artery as an isolated name?\n\nThe answer is choose the embryological region first and then branch toward the organ. In the coeliac territory the common pattern is left gastric, splenic and common hepatic arteries. Left gastric ascends to distal oesophagus and runs along lesser curvature, joining right gastric. Splenic gives pancreatic and short gastric branches plus left gastro-omental. Common hepatic typically gives gastroduodenal, which supplies right gastro-omental and superior pancreaticoduodenal branches, before continuation as proper hepatic. Right gastric commonly links to the hepatic arterial system; right and left hepatic divisions supply liver, and cystic artery commonly arises from right hepatic. Variants are common. In the SMA territory, inferior pancreaticoduodenal, jejunal/ileal, ileocolic, right colic and middle colic branches supply the distal duodenum, pancreas region, small bowel and proximal colon. IMA gives left colic, sigmoid and superior rectal branches.\n\nVisualise three arteries vertically on Atlas, then mark two transition zones: pancreaticoduodenal arcades connect coeliac and SMA branches around pancreatic head; middle and left colic pathways communicate along the colon between SMA and IMA. The marginal artery along the mesenteric border of colon links many colic branches, but its development and continuity vary. Jejunal and ileal arteries form arcades giving vasa recta to bowel wall. Jejunal vasa recta are generally longer with fewer arcades, while ileal arcades are more numerous and vasa recta shorter. The appendicular artery commonly arises from ileocolic system in mesoappendix. To identify a vessel on a cadaver, establish its origin, course in a fold, distal territory and nearby structures: a vessel adjacent to pancreas is not automatically hepatic or splenic.\n\nCrucial insight: development predicts the broad arterial territory; branching and collateral connections explain actual organ supply. Learn the named vessels by tracing a continuous route."
   },
   {
    "q": "The foregut, midgut and hindgut each have their own artery - but does the venous drainage follow the same pattern?",
-   "body": "Arteries carry blood into the gut from the aorta. Veins carry it back out - but not directly to the heart. Instead, the venous blood from the entire gut passes first through the liver.\n\nMy Socratic question: why would the body route all the gut's venous blood through the liver before it reaches the heart?\n\nThe answer is the first-pass effect. Everything absorbed from the gut - nutrients, drugs, toxins, bacteria - enters the blood and would reach the entire body unfiltered if the veins drained straight to the heart. Instead, all of it flows through the portal vein to the liver, where the liver processes it first: storing or releasing nutrients, detoxifying harmful substances, and killing bacteria before they spread.\n\nThe venous drainage follows the arterial pattern, with one important twist. The superior mesenteric vein drains the midgut. The splenic vein drains the spleen, and picks up the inferior mesenteric vein, which drains the hindgut. These combine with the superior mesenteric vein to form the portal vein, which enters the liver at the porta hepatis. The foregut's venous blood drains through the gastric veins into the portal system too.\n\nCrucial insight: the portal system is a second capillary bed between the gut capillaries and the liver sinusoids, separated by the portal vein. There is no other place in the body where blood passes through two capillary beds in series before returning to the heart - and that unusual anatomy is what makes the liver the body's metabolic gatekeeper."
+   "body": "Unlike most systemic vascular beds, the hepatic portal system takes venous blood from much of the abdominal digestive tract and associated viscera to another microvascular bed before systemic return. Follow the direction: bowel capillaries to mesenteric tributaries, portal vein to intrahepatic branches, sinusoids to central veins, hepatic veins and IVC to heart. The portal vein is commonly formed behind pancreatic neck by superior mesenteric vein joining splenic vein. Inferior mesenteric vein usually joins splenic vein but may join SMV or their confluence. Gastric veins and other tributaries have variable direct or indirect entry. The named arteries and veins are not perfect one-to-one mirror images.\n\nMy Socratic question: Why is the liver positioned between most gut venous return and systemic circulation, rather than receiving only the same arterial supply as other organs?\n\nThe answer is gut-derived absorbed monosaccharides, amino acids and many other soluble substances enter mucosal capillaries and travel through portal blood. The liver receives this input early, regulating nutrients, storing or transforming substrates and metabolising many xenobiotics before the remaining blood enters systemic circulation. This anatomical disposition supports metabolic control and first-pass drug metabolism. Not all absorbed substances follow this path: much long-chain lipid travels initially through intestinal lymph, and distal oesophageal and anorectal regions have systemic as well as portal venous connections.\n\nThe portal vein runs in hepatoduodenal ligament posterior to the common bile duct and proper hepatic artery in the usual arrangement; at porta hepatis it divides into branches to liver. Hepatic arteries enter alongside portal branches, delivering additional oxygenated blood. Venous outflow is separate: hepatic veins converge toward IVC posteriorly. In a cross section, locate pancreas neck anterior to the confluence, splenic vein behind pancreatic body and SMV accompanying mesenteric root, often right of SMA. The inferior mesenteric vein drains distal colonic territory and superior rectal tributaries. A portal venous vessel normally transports blood toward liver, while hepatic veins normally lead away from it. In pharmacology, oral drug bioavailability may be reduced by metabolism in intestinal wall and liver before reaching systemic circulation; the extent varies with the drug and route. First-pass effect is not synonymous with digestion or guaranteed destruction of all orally absorbed material.\n\nCrucial insight: portal circulation links two capillary beds in series and enables early hepatic handling of gut-derived material. Trace the actual venous confluence and distinguish hepatic inflow from hepatic outflow."
   },
   {
-   "q": "The portal vein has no valves. What happens when blood backs up in it?",
-   "body": "The portal vein drains blood from the gut into the liver, and it has no valves to prevent blood from flowing backward. In a healthy person, this is not a problem, because the pressure is low and blood always flows from the gut towards the liver.\n\nMy Socratic question: what happens when the liver becomes diseased and blood can no longer flow through it easily?\n\nThe answer is portal hypertension. When the liver is scarred - as in cirrhosis - blood cannot pass through it freely. Pressure rises in the portal vein, and blood backs up. But because the portal system has no valves, that backed-up blood does not simply stop; it finds alternative routes to reach the heart.\n\nThese alternative routes are called portocaval anastomoses - places where the portal system connects to the systemic venous system. When portal pressure rises, these connections dilate and become visible. Four are clinically important: at the lower oesophagus (oesophageal varices, which can bleed catastrophically), around the umbilicus (caput medusae - dilated veins radiating from the navel), in the rectum (anorectal varices), and on the posterior abdominal wall (retroperitoneal varices).\n\nCrucial insight: portocaval anastomoses are silent in a healthy person and life-threatening in a patient with cirrhosis. Oesophageal varices in particular can rupture and cause massive haematemesis - one of the most feared emergencies in gastroenterology - and the anatomy of these four sites is exactly why bleeding can occur at each."
+   "q": "Portal hypertension: what happens when portal venous pressure rises?",
+   "body": "Portal hypertension means abnormal elevation of pressure within the portal venous system. Flow meets resistance, and pressure gradients develop between input and output. The portal vein generally lacks valves, so collateral flow can change direction when the relevant pressure gradients change. Valve absence alone is not the cause of portal hypertension; it is the increased resistance to flow, increased inflow, or both. Anatomical causes can be prehepatic, such as portal vein obstruction; intrahepatic, for example architectural change in cirrhosis or certain presinusoidal diseases; and posthepatic, such as hepatic venous outflow obstruction. The different locations influence what vessels dilate and which organs are affected.\n\nMy Socratic question: Why might increased resistance within a diseased liver produce visible changes at sites far from the liver?\n\nThe answer is there are pre-existing communications between portal tributaries and systemic veins. When the portal pressure gradient rises, alternative channels may recruit blood flow toward lower-pressure systemic vessels. Expansion of these collaterals can decompress part of the portal system but can also create fragile abnormal venous enlargements. The location of each communication follows the normal regional venous network.\n\nThe classical sites include lower oesophagus, where left gastric and oesophageal tributaries communicate with systemic oesophageal veins draining toward azygos system; paraumbilical region, where paraumbilical veins communicate with superficial abdominal wall veins; anorectal region, where superior rectal drainage communicates with middle/inferior rectal systemic drainage; and posterior/retroperitoneal regions, where colic and other portal tributaries communicate with systemic wall veins. These four examples do not exhaust collateral pathways. Dilated paraumbilical collateral veins can produce caput medusae; abnormal oesophageal or gastric channels may form varices; rectal varices are distinct from ordinary haemorrhoids. Splenic enlargement and ascites may accompany portal hypertension through related pressure and regulatory mechanisms. Clinical findings are not universal and do not specify the exact location of resistance by themselves. Draw the portal pressure gradient instead of imagining blood simply backing up indefinitely. Then trace one collateral: portal tributary, communicating vein, systemic route and ultimate return to heart.\n\nCrucial insight: portal hypertension is a haemodynamic problem expressed through a specific anatomical network. The collaterals are routes responding to altered pressure, not new arteries or guaranteed protective channels."
   },
   {
-   "q": "If portal blood backs up into the oesophageal veins, why is that particular site so dangerous compared to the others?",
-   "body": "Of the four portocaval anastomoses, the oesophageal one is by far the most dangerous. Understanding why requires knowing its anatomy.\n\nMy Socratic question: oesophageal varices and anorectal varices are both dilated veins caused by the same problem. Why does only one of them regularly kill people?\n\nThe answer is pressure and wall thickness. The oesophageal varices sit in the submucosa of the lower oesophagus, just beneath a thin mucosa, in a high-pressure zone where portal pressure is transmitted almost directly. Their walls are thin, and they are constantly exposed to the friction of swallowed food. The combination of high pressure, thin walls, and mechanical trauma makes them prone to rupture.\n\nAnorectal varices, by contrast, sit in a thicker submucosa, in a lower-pressure zone further from the liver, and are not repeatedly scraped by passing food. They can bleed, but usually less catastrophically.\n\nThe clinical consequence is that any patient with cirrhosis must be screened for oesophageal varices by endoscopy, and if found, treated prophylactically - usually with beta-blockers to lower portal pressure, or with band ligation of the veins.\n\nCrucial insight: the anatomy of the oesophageal varices - thin-walled, high-pressure, exposed to friction - is what makes them lethal. The same portal hypertension that causes mild anorectal varices can cause fatal haematemesis at the oesophagus. This is why the four portocaval anastomoses are not equally important in practice."
+   "q": "Why are gastro-oesophageal portosystemic collaterals clinically important?",
+   "body": "The gastro-oesophageal junction is the boundary between abdominal portal-drained gastric territory and thoracic systemic venous pathways. The left gastric vein communicates with veins of the distal oesophagus, with further connections through oesophageal tributaries toward azygos and hemiazygos pathways. Submucosal venous channels can enlarge when portal pressure is elevated, producing oesophageal varices. Gastric varices may also arise in different collateral configurations involving gastric veins. The anatomy explains why chronic hepatic disease can present with gastrointestinal bleeding without a primary mucosal ulcer.\n\nMy Socratic question: Why can an enlarged submucosal vein at the gastro-oesophageal junction bleed, and why is the severity not predicted just by naming the anatomical site?\n\nThe answer is the pressure inside a distended vessel and its wall properties influence wall tension and susceptibility to rupture. Variceal size, the pressure gradient, wall features and the broader clinical condition affect the risk. The vessel lies near a luminal surface, so bleeding can enter the gastrointestinal tract. Other portal-systemic collateral beds, including rectal varices, can also bleed significantly. It is inaccurate to claim all rectal varices are harmless or that simple mechanical rubbing from swallowed food explains most oesophageal ruptures.\n\nFrom a laboratory perspective, suspected gastrointestinal haemorrhage may be accompanied by changes in haemoglobin, haematocrit and haemodynamic status, but a single early sample may not fully reflect acute blood loss. Haematemesis is vomiting of blood; melaena describes dark stools resulting from digested blood, with other possible causes of dark stool. In a patient with cirrhosis, variceal bleeding becomes an important possibility, not a confirmed diagnosis without evaluation. Acute bleeding requires urgent medical assessment. Compare rectal varices with haemorrhoids: a rectal varix is a portal-systemic collateral associated with altered venous pressure; haemorrhoids are related to the normal anal vascular cushions and their symptomatic enlargement or prolapse. They are not interchangeable diagnoses. On the regional map, trace the left gastric vein to the portal system and oesophageal venous return to azygos system, then compare the superior rectal versus middle/inferior rectal pathways. The shared mechanism is communication between two drainage networks.\n\nCrucial insight: varices illustrate how regional venous anatomy responds to portal pressure. They are clinically important because they can bleed, not because every dilated venous site behaves identically."
   },
   {
    "q": "The gut has both an extrinsic nerve supply from the brain and its own enteric nervous system. Why does it need both?",
-   "body": "The gut is unusual among internal organs in having two separate nervous systems working together. An extrinsic system - sympathetic and parasympathetic nerves arriving from outside the gut - and an intrinsic system - the enteric nervous system embedded in the gut wall itself.\n\nMy Socratic question: if the enteric nervous system can run the gut on its own, why does the brain need to be connected to it at all?\n\nThe answer is modulation. The enteric nervous system handles moment-to-moment gut function - peristalsis, secretion, blood flow - without conscious input. But the gut also has to respond to the state of the whole body. When you are frightened, digestion should slow so blood can go to the muscles. When you have just eaten, digestion should speed up. The extrinsic nerves carry these whole-body signals.\n\nThe parasympathetic supply - mostly the vagus nerve for the foregut and midgut, and the pelvic splanchnic nerves for the hindgut - generally stimulates gut activity: it increases motility and secretion. The sympathetic supply - from the thoracic and upper lumbar spinal cord, via the coeliac and mesenteric ganglia - generally inhibits gut activity and constricts blood vessels. The two systems are usually in balance.\n\nCrucial insight: the extrinsic nerves are not the gut's operators - they are its supervisors. They tune the enteric nervous system's activity up or down based on the body's overall state. Cut the extrinsic nerves and the gut still digests food; cut the enteric nervous system and the gut stops working. That hierarchy explains why gut function survives even severe spinal cord injury."
+   "body": "Neural control of the gut combines intrinsic enteric circuits with extrinsic autonomic and sensory pathways. The enteric plexuses occupy the bowel wall: the myenteric plexus between circular and longitudinal muscle primarily coordinates motor patterns, and the submucosal plexus in the submucosa regulates secretion, mucosal functions and local flow. Enteric sensory neurons detect local chemical and mechanical stimuli; interneurons connect responses across adjacent segments. Extrinsic pathways reach these circuits and also target vessels and other end-organ structures. The central nervous system coordinates digestive activity with circumstances such as feeding, emotion and haemodynamic demand.\n\nMy Socratic question: Why can the gut organise a peristaltic reflex locally while still responding to brain and spinal cord signals?\n\nThe answer is the enteric network contains the components required for many short reflexes: local sensory input, integration and motor output. Extrinsic autonomic input modulates these networks and participates in longer reflexes. Parasympathetic fibres generally support motility and secretion through enteric pathways; sympathetic fibres generally inhibit digestive activity and constrict many splanchnic vessels. Responses vary by cell type, receptor and region. The gut would retain some intrinsic activity if extrinsic input were interrupted, but normal integrated function would change.\n\nParasympathetic vagal supply extends through foregut and midgut, with transition around the proximal two-thirds of transverse colon in the conventional map. Pelvic splanchnic nerves originate from S2–S4 and supply distal colonic/rectal territories via pelvic and hypogastric plexuses. Sympathetic pathways reach prevertebral ganglia and plexuses through thoracic and lumbar splanchnic nerves. A visceral afferent can travel alongside autonomic fibres but carries sensory information toward the CNS; do not describe it as a motor parasympathetic or sympathetic axon merely because it accompanies that route. Vagal afferents often participate in physiological reflexes, while many abdominal nociceptive afferents accompany sympathetic pathways. The rectum and distal pelvic regions have additional sensory arrangements. In the anal canal below the pectinate line, somatic sensory innervation and external sphincter motor supply are associated with pudendal pathways.\n\nCrucial insight: separate the direction of information: local enteric circuits regulate moment-to-moment function, extrinsic autonomic efferents modulate it, and visceral afferents report the internal state."
   },
   {
    "q": "Sympathetic nerves to the gut arise from the thoracic and lumbar cord, but the gut is in the abdomen. How does the signal get there?",
-   "body": "The sympathetic nerves to the abdominal organs do not travel directly from the spinal cord to their targets. They take a detour through a chain of ganglia, and the anatomy of that detour has clinical consequences.\n\nMy Socratic question: the sympathetic fibres leave the spinal cord in the thoracolumbar region, but the gut sits much lower. What route do they take?\n\nThe answer is the sympathetic chain and the splanchnic nerves. Preganglionic sympathetic fibres leave the spinal cord, enter the sympathetic chain running alongside the vertebral column, and either synapse there or pass through without synapsing. Those that pass through continue as the splanchnic nerves - greater, lesser, and least from the thorax, and lumbar splanchnic from the abdomen.\n\nThese splanchnic nerves then synapse in three great prevertebral ganglia: the coeliac ganglion (for the foregut), the superior mesenteric ganglion (for the midgut), and the inferior mesenteric ganglion (for the hindgut). From these ganglia, postganglionic fibres travel along the arteries to reach the gut.\n\nCrucial insight: the three prevertebral ganglia mirror the three arterial territories, so the sympathetic supply and the blood supply share the same map. This is also why a surgeon operating on the coeliac plexus can control pain from pancreatic cancer - the same ganglion carries both the sympathetic supply and the visceral pain fibres from the foregut."
+   "body": "Sympathetic preganglionic neurons supplying abdominal viscera arise from thoracolumbar spinal cord, broadly T5–L2 for many gut pathways. Their axons exit through anterior roots and reach sympathetic trunks through white rami communicantes. Many pass through the paravertebral chain without synapsing, forming splanchnic nerves that reach prevertebral ganglia near origins of abdominal visceral arteries. Thoracic greater splanchnic nerves commonly arise from sympathetic trunk levels around T5–T9, lesser around T10–T11, least near T12, with variation. Lumbar splanchnic nerves contribute to lower abdominal and pelvic plexuses. These are sympathetic splanchnic nerves; pelvic splanchnic nerves S2–S4 are parasympathetic and should not be confused with them.\n\nMy Socratic question: Why do sympathetic fibres travel through plexuses near the main abdominal arteries instead of reaching each bowel loop by a direct nerve from spinal cord?\n\nThe answer is the vessels provide stable branching routes through which postganglionic fibres can reach mobile viscera without requiring an entirely separate nerve map. Preganglionic sympathetic fibres generally synapse in prevertebral ganglia such as coeliac and superior or inferior mesenteric ganglia. Postganglionic fibres then travel along periarterial plexuses. The coeliac plexus includes connections conveying foregut-related autonomic and visceral sensory pathways; superior mesenteric and inferior mesenteric plexuses relate to the corresponding intestinal territories. The actual networks overlap and have communicating branches.\n\nTrace sympathetic fibres from cord to anterior root, spinal nerve, white ramus, sympathetic trunk, splanchnic nerve, prevertebral ganglion and periarterial plexus before entering the organ wall. Compare vagal pathways: many parasympathetic preganglionic fibres pass through extrinsic plexuses without using sympathetic ganglia as their principal synaptic site, synapsing in terminal or intramural networks. The adrenal medulla is a useful anatomical exception to the usual sympathetic two-neuron arrangement, but is not an enteric plexus. Vessel tone, sphincter behaviour and secretion respond differently to sympathetic signalling. The coeliac plexus is clinically relevant to transmission of pain from upper abdominal organs including pancreas; specialist pain interventions target that region under clinical supervision. The teaching point is its anatomical location near coeliac origin and the fibres it contains, not how to perform an intervention. Identify coeliac origin on Atlas, follow the periarterial routes and mentally add the nerve pathways beside them.\n\nCrucial insight: autonomic pathways use common neural crossroads and vascular routes. Know which fibres synapse, where they synapse, and which direction afferents travel."
   },
   {
    "q": "Visceral pain from the gut is felt in the midline and is hard to localise. Why is that different from pain from the skin?",
-   "body": "Pain from the skin is sharp, immediate, and easy to point to. Pain from the gut is dull, slow, and felt somewhere vague in the midline. Both are real pain, but they behave completely differently.\n\nMy Socratic question: why is the gut so poor at telling the brain exactly where it hurts?\n\nThe answer is the difference between somatic and visceral innervation. The skin has a dense, precise sensory supply - each small patch of skin is wired to a specific spinal segment, so the brain knows exactly where a signal came from. The gut has a sparse sensory supply, and the pain fibres travel back along the sympathetic nerves to the same spinal segments that supply the skin at the body's embryological origin.\n\nWhen those visceral signals arrive at the spinal cord, the brain cannot tell whether they came from the gut or from the skin at the same segment. The result is referred pain - pain felt in the skin, not in the organ itself.\n\nEach gut segment has its own referred pain pattern. Foregut pain (stomach, duodenum, pancreas, biliary tree) is felt in the epigastrium, around T6-T9. Midgut pain (small intestine, appendix, proximal colon) is felt around the umbilicus, at T10. Hindgut pain (distal colon, rectum) is felt in the suprapubic region, at L1-L2.\n\nCrucial insight: referred pain is not random - it follows the embryological segment. This is why appendicitis begins with periumbilical pain (midgut, T10) before localising to the right iliac fossa when the parietal peritoneum is irritated. It is why gallbladder pain is felt in the right shoulder tip (phrenic nerve, C3-C5). And it is why a heart attack can present as pain in the left arm. The referred pattern is the diagnostic clue."
+   "body": "Visceral pain arises from internal organs and their supporting tissues; stretch, ischaemia and inflammatory chemical signals are important stimuli. The sensory distribution is less spatially precise than somatic cutaneous pathways. Visceral afferent fibres enter spinal segments that also receive somatic input, and convergence within the nervous system helps explain referral. The perceived region may be distant from the affected tissue. Classical abdominal visceral referral is related to developmental territories: foregut tends toward epigastrium, midgut toward periumbilical region and hindgut toward lower midline/hypogastric region. These are ranges and tendencies; the exact segment numbers and reference patterns vary by organ and pathway.\n\nMy Socratic question: Why can early appendiceal inflammation be perceived near the umbilicus, even when the appendix lies near the right iliac region?\n\nThe answer is midgut visceral input, classically associated with thoracic segments near T10, converges with somatic sensory pathways associated with the umbilical region. The brain may assign the signal to its more familiar somatic territory. Once nearby parietal peritoneum becomes irritated, regional somatic fibres provide more sharply localised input. This is a change in the dominant afferent source, not a physical movement of the appendix from the midline to the right side.\n\nContrast this with central diaphragmatic peritoneal irritation: phrenic afferents enter C3–C5 and overlap with cervical segments supplying shoulder skin via supraclavicular nerves. The principle is the same, but the nerves and regions differ. Pelvic visceral afferents may follow different pathways, including those accompanying pelvic splanchnic nerves, depending on region and stimulus. The classic pelvic pain line is a useful anatomical teaching principle, not an absolute description of every signal. Local somatic innervation below the anal pectinate line explains why injury there can be sharply painful. In clinical reasoning, first identify whether a symptom is consistent with visceral referral or local somatic pain, then correlate it with other findings and appropriate investigation; a pain region alone cannot establish an arterial occlusion or appendicitis. On the map mark foregut, midgut, hindgut and their usual referral zones separately from their physical organ positions.\n\nCrucial insight: referred pain maps central sensory convergence, not the exact surface projection of the organ. Distinguish visceral afferents from somatic pathways and avoid diagnostic conclusions from the map alone."
   },
   {
-   "q": "The gut has extensive lymphatic drainage. Why does it need its own lymphatic system, separate from the rest of the body?",
-   "body": "The gut absorbs nutrients into the blood, but it also absorbs fats into a separate system - the lacteals of the gut's lymphatic drainage. This is one of the most distinctive features of gut anatomy.\n\nMy Socratic question: why would the body route fats through the lymphatics instead of directly through the blood like every other nutrient?\n\nThe answer is chemistry. Fats are insoluble in water, and blood is water-based. To travel in blood, fats must first be packaged into water-soluble carriers - lipoproteins. But the gut does not have the machinery to package fats before they leave the intestinal cell. Instead, the intestinal cell packages fats into large droplets called chylomicrons, which are too big to enter the blood capillaries of the villus. They enter the lacteals instead, and travel through the lymphatic system until they reach the thoracic duct, which empties them into the bloodstream at the left subclavian vein.\n\nThe lymphatic drainage of the gut follows the arterial territories. Foregut and midgut lymph drains into the coeliac and superior mesenteric lymph nodes respectively, then to the cisterna chyli at the level of L1-L2. Hindgut lymph drains into the inferior mesenteric nodes, then up to the same cisterna chyli. From there, all gut lymph ascends through the thoracic duct to the left venous angle.\n\nCrucial insight: the lymphatic route is why a fatty meal can make the blood plasma milky (lipaemia) hours later, and why damage to the thoracic duct can cause fat malabsorption. It also explains why cancer spreading from the gut goes to the liver (via portal blood) or to the lymph nodes (via lymphatics) - two different routes for two different cancer patterns."
+   "q": "How does intestinal lymphatic drainage transport dietary lipids and connect to systemic circulation?",
+   "body": "Intestinal lymphatic drainage begins at local lymphatic capillaries, including lacteals in small intestinal villi. Lacteals have specialised permeability for lipid-rich chylomicrons and connect to lymphatic channels in the bowel wall and mesentery. The intestine is not disconnected from the rest of the lymphatic system: regional pathways use nodes near bowel and mesenteric vessels before ultimately joining larger lymphatic trunks. This system transports fluid, macromolecules and immune cells and participates in surveillance of absorbed material and luminal antigens.\n\nMy Socratic question: Why does a long-chain triglyceride from a meal commonly reach systemic blood through lymph, whereas a glucose molecule can reach liver directly through portal blood?\n\nThe answer is triglyceride digestion generates fatty acids and monoacylglycerols; after entry into enterocytes, much long-chain lipid is re-esterified into triglyceride and packaged with phospholipids, cholesterol and apolipoproteins, especially apoB-48, into chylomicrons. These lipoprotein particles are released basolaterally and preferentially enter lacteals rather than ordinary mucosal blood capillaries. They then travel through mesenteric lymphatics to larger collecting channels and thoracic duct. Glucose and amino acids enter mucosal capillaries and portal blood. Many short- and medium-chain fatty acids can also enter portal blood more directly, so not every fat molecule travels in chylomicrons.\n\nRegional lymph nodes tend to follow the arteries: foregut-related lymph reaches groups including gastric, hepatic, splenic and coeliac nodes; small bowel and proximal colonic drainage reaches superior mesenteric groups; distal colonic drainage reaches inferior mesenteric groups, with additional pelvic pathways at distal rectum. Within small bowel, lymph travels from the bowel margin toward intermediate and central mesenteric nodes. Larger intestinal trunks commonly converge near the cisterna chyli, which is anatomically variable, and thoracic duct empties near the left venous angle at the internal jugular/subclavian junction. After entering blood, chylomicrons deliver triglyceride-derived fatty acids through lipoprotein lipase activity in peripheral tissues; their remnants are subsequently cleared by liver. A lipaemic specimen may contain abundant triglyceride-rich lipoproteins and interfere with some laboratory methods; appearance alone does not quantify lipid concentration or prove the source. This directly connects anatomical drainage to biochemistry and laboratory science.\n\nCrucial insight: enterocytes actively assemble chylomicrons; lacteals transport their large particles. Arterial territories guide regional lymph drainage, which rejoins systemic blood through larger lymphatic pathways."
   },
   {
-   "q": "If the gut's blood supply is so rich, why can a segment of bowel still die from ischaemia?",
-   "body": "The gut receives about twenty percent of the cardiac output at rest - one of the highest blood flows of any organ system. With such rich supply, it might seem that ischaemia should be impossible.\n\nMy Socratic question: if the gut is so well supplied with blood, how does a section of bowel ever die?\n\nThe answer is that the gut is vulnerable for two reasons - one anatomical, one physiological. Anatomically, the anastomoses between the three arterial territories are small and can only carry a limited amount of blood. If the superior mesenteric artery is suddenly blocked - as in an embolus from the heart, or a thrombus in a patient with atrial fibrillation - the midgut loses its blood supply faster than the small anastomoses can compensate. The result is acute mesenteric ischaemia, a surgical emergency with a mortality rate above fifty percent.\n\nPhysiologically, the gut's blood flow is not uniformly distributed. The mucosa, which is metabolically very active, receives most of the blood flow, while the muscle layers receive much less. When total gut blood flow falls - as in shock or heart failure - the body sacrifices the gut to preserve the brain and heart, and the mucosa is the first to suffer. This is why critically ill patients often develop mucosal ischaemia and bacterial translocation, even without a blocked artery.\n\nCrucial insight: the gut is a victim of its own physiology. The same rich blood supply that supports digestion makes the gut a low-priority organ in a whole-body crisis, and the same three-artery pattern that protects against slow blockages fails catastrophically when the blockage is sudden. Knowing the anatomy of the mesenteric vessels is what lets a clinician recognise and act on mesenteric ischaemia before the bowel is unsalvageable."
+   "q": "If blood supply is so rich, why can a segment of bowel still develop ischaemia?",
+   "body": "The splanchnic circulation receives substantial blood flow to support transport, epithelial renewal, secretion and metabolism. Its share of cardiac output varies with feeding, physiological state, and whether one measures the intestine alone or the broader hepatosplanchnic region. Blood reaches the bowel wall through mesenteric arterial branches, arcades and vasa recta, then enters smaller plexuses and capillary beds. Anatomical collateral networks connect several territories, notably pancreaticoduodenal arcades and marginal colonic artery. Their ability to preserve tissue depends on calibre, pressure, speed of obstruction, and the functional condition of the vessels. Some bowel regions have less dependable collateral connections than others.\n\nMy Socratic question: Why can an arterial obstruction, venous thrombosis or marked systemic hypotension cause intestinal injury even when the major arteries form an extensive network?\n\nThe answer is oxygen delivery depends on effective tissue perfusion, not just anatomical vessel count. An acute arterial embolus or thrombosis can abruptly reduce inflow. Mesenteric venous thrombosis can congest tissue and impair net capillary perfusion. Nonocclusive mesenteric ischaemia can occur in severe low-flow or vasoconstrictive states despite patent major arteries. Collateral routes may compensate more readily when narrowing progresses slowly and pathways have time to enlarge; sudden interruption may exceed their capacity.\n\nAt the colonic splenic flexure, SMA and IMA territories meet, traditionally called Griffith point; the rectosigmoid transition is another potentially vulnerable collateral region, often associated with Sudeck point. Their risk is variable, not a statement that these points always lack blood supply. Small bowel mucosa has high metabolic demands and can show early injury during hypoperfusion. Villus microcirculatory arrangement can make its tips especially vulnerable to oxygen deprivation. Barrier injury may permit inflammatory or microbial products to pass into underlying tissue and circulation. Chronic mesenteric arterial insufficiency and acute ischaemia have different time courses; acute severe abdominal pain with concern for ischaemia requires urgent evaluation, and no pain pattern can safely rule it out. For laboratory application, markers such as lactate can rise in tissue hypoperfusion but are neither site-specific nor sufficient alone to establish or exclude mesenteric ischaemia. In Atlas, follow SMA past the pancreatic region to its intestinal branches and determine what areas would lose arterial input if its branches were affected.\n\nCrucial insight: clinical ischaemia is explained by impaired effective perfusion and inadequate collateral compensation. Consider arterial inflow, venous drainage and systemic pressure separately."
   },
   {
    "q": "Consolidation — use the circulation map to predict the clinical pattern.",
-   "body": "Link the arterial territories to their venous return and autonomic pathways. The coeliac trunk, superior mesenteric artery and inferior mesenteric artery supply embryologically related regions; venous blood generally travels through the portal system to the liver. Anastomoses provide alternative routes but their effectiveness depends on the location and speed of vascular compromise. Visceral afferents may refer pain to broad midline regions, and parietal involvement can make it more localised. These are anatomical reasoning tools, not a diagnosis from pain location alone.\n\nMy Socratic question: why may a gradual narrowing of an intestinal artery be tolerated longer than a sudden obstruction of that same artery?\n\nThe answer is that the pre-existing collateral pathways may enlarge over time and redistribute flow in gradual disease, whereas acute interruption may exceed immediately available collateral capacity. The actual outcome depends on the site and adequacy of perfusion.\n\nCrucial insight: predict the affected territory, collateral routes and clinical effects together; anatomy explains risk but clinical diagnosis requires corroborating evidence."
+   "body": "Now consolidate all four networks on one map: arterial origin, venous return, autonomic pathways and lymphatic drainage. Start with proximal duodenum on the foregut side of the major papilla, distal duodenum and jejunum through midgut territory, and distal transverse colon onward as hindgut. Identify coeliac trunk supplying stomach and liver region, SMA supplying mobile small bowel and proximal colon, and IMA supplying distal colonic region. Overlay portal drainage via gastric, splenic, mesenteric and rectal tributaries, remembering that boundaries are not exact copies of arteries. Add prevertebral sympathetic plexuses near the arterial origins and vagal or pelvic parasympathetic routes. Finally add regional lymphatic nodes and the separate route by which chylomicrons reach systemic blood.\n\nMy Socratic question: How would you reason through a case in which gradual reduction of flow to part of the bowel is tolerated initially but sudden obstruction of the same region produces severe ischaemic injury?\n\nThe answer is look at the site of obstruction and the alternative routes. Gradual narrowing may permit enlargement of communicating arteries, so flow from adjacent territories partially compensates. Acute interruption may leave the same tissue dependent on insufficient existing collaterals. Venous patency and systemic pressure also determine whether oxygenated blood can reach the microcirculation. The arterial map gives the threatened territory; the collateral map indicates possible compensation; clinical findings and imaging establish actual disease.\n\nWork through a second pathway: a long-chain lipid reaches jejunal enterocyte, is assembled into a lipoprotein particle and passes through lacteal and thoracic duct into the left venous angle. In contrast, glucose reaches portal vein through mesenteric veins and passes through hepatic sinusoids before systemic return. If portal resistance increases, collateral routes at the gastro-oesophageal junction or abdominal wall may enlarge. A third pathway: visceral afferent input from a midgut organ may refer pain toward umbilical region, while somatic peritoneal irritation becomes more localisable. These are distinct routes that intersect in a region without becoming the same physiological system. Before leaving this lesson, open the existing Atlas illustration and trace each network with a different mental colour: artery from aorta toward organ, vein toward liver or systemic network, autonomic nerve toward enteric circuits or vessel, lymph toward nodes and duct. Then predict which information a symptom, blood specimen or imaging result can and cannot reveal.\n\nCrucial insight: anatomical mechanisms connect the four maps. Arteries deliver, veins return, nerves regulate and report, and lymphatics transport lipids and immune-related material. Reason from a specific structure to a consequence."
   }
  ],
  "theory": [
   {
-   "q": "Name the three arteries that supply the GI tract and the embryological segments each supplies.",
-   "a": "Coeliac trunk - foregut (oesophagus to the second part of the duodenum). Superior mesenteric artery - midgut (second part of the duodenum to the proximal two-thirds of the transverse colon). Inferior mesenteric artery - hindgut (distal one-third of the transverse colon to the upper anal canal). All three arise from the abdominal aorta."
+   "q": "Trace the coeliac trunk, SMA and IMA and relate their branches to embryological gut territories.",
+   "a": "Coeliac trunk near T12 supplies abdominal foregut, classically via left gastric, splenic and common hepatic branches. SMA near L1 supplies midgut from around major duodenal papilla to proximal two-thirds of transverse colon via inferior pancreaticoduodenal, small intestinal, ileocolic, right and middle colic arteries. IMA near L3 supplies distal colon and upper rectal territory via left colic, sigmoid and superior rectal arteries. Pelvic arteries supplement distal rectum/anal canal; oesophageal segments have additional sources. Pancreaticoduodenal arcades and colic collaterals link territories."
   },
   {
-   "q": "Describe the venous drainage of the GI tract, and name the vein that carries blood to the liver.",
-   "a": "Venous blood from the gut drains via the superior mesenteric vein (midgut), splenic vein (spleen and hindgut, via the inferior mesenteric vein), and gastric veins (foregut). These combine to form the portal vein, which enters the liver at the porta hepatis. The portal vein has no valves."
+   "q": "Describe formation and course of the portal vein and hepatic venous return.",
+   "a": "SMV and splenic vein usually unite behind pancreatic neck. IMV usually drains to splenic vein, with variable SMV or confluence entry. Gastric and other tributaries connect directly or indirectly. Portal vein runs posterior to artery and bile duct in hepatoduodenal ligament and divides at liver hilum. Blood passes through sinusoids and returns through hepatic veins into IVC. Lower oesophagus and distal anorectum have systemic connections, and much long-chain dietary lipid initially uses lymph."
   },
   {
-   "q": "What is the first-pass effect, and why does it matter?",
-   "a": "The first-pass effect is the metabolism of absorbed substances by the liver before they reach the systemic circulation. Because all gut venous blood passes through the portal vein to the liver, nutrients, drugs, and toxins are processed by the liver first. This is why some drugs must be given parenterally (to bypass the liver) and why the liver is described as the body's metabolic gatekeeper."
+   "q": "Explain first-pass metabolism and its anatomical basis.",
+   "a": "Many water-soluble absorbed compounds enter intestinal capillaries, drain via portal vein and reach hepatic sinusoids before systemic return. Intestinal wall and liver can metabolise orally absorbed drugs, reducing unchanged drug reaching systemic circulation depending on compound and pathway. The liver also processes nutrients. Chylomicrons from long-chain lipid initially enter intestinal lymph and systemic venous blood, and not all orally absorbed molecules undergo identical first-pass handling."
   },
   {
-   "q": "Define portal hypertension and list its main causes.",
-   "a": "Portal hypertension is raised pressure in the portal venous system, usually above 10-12 mmHg (normal is 5-10 mmHg). The most common cause is cirrhosis of the liver, which increases resistance to portal blood flow. Other causes include portal vein thrombosis, schistosomiasis, and right heart failure."
+   "q": "Define portal hypertension and explain how anatomical site of resistance affects portal flow.",
+   "a": "Portal hypertension is an abnormal rise in portal pressure arising from increased resistance, increased inflow or both. Prehepatic obstruction, intrahepatic disease such as cirrhosis and posthepatic outflow obstruction represent different mechanisms. Portal vein is normally largely valveless, permitting flow direction to respond to pressure gradients; absence of valves alone does not cause hypertension. Elevated gradients recruit pre-existing collaterals and may be associated with varices, enlarged spleen and ascites."
   },
   {
-   "q": "List the four clinically important portocaval anastomoses and the clinical sign associated with each.",
-   "a": "Lower oesophagus - oesophageal varices (may cause haematemesis). Umbilicus - caput medusae (dilated veins radiating from the navel). Rectum - anorectal varices (may cause rectal bleeding). Posterior abdominal wall - retroperitoneal varices (usually silent)."
+   "q": "Describe four classical portosystemic communications and their clinical relevance.",
+   "a": "Lower oesophagus: left gastric/portal tributaries communicate with systemic oesophageal veins toward azygos system. Paraumbilical region: paraumbilical portal tributaries communicate with superficial wall veins, potentially producing caput medusae. Anorectum: superior rectal portal drainage communicates with middle/inferior rectal systemic drainage and may produce rectal varices. Retroperitoneal regions: colic and other portal tributaries connect with systemic wall veins. These are examples, not an exhaustive list."
   },
   {
-   "q": "Why are oesophageal varices more dangerous than anorectal varices?",
-   "a": "Oesophageal varices sit in the submucosa of the lower oesophagus, in a high-pressure zone just above the liver, with thin walls and constant mechanical trauma from swallowed food. Anorectal varices sit in a thicker submucosa, in a lower-pressure zone further from the liver. Oesophageal varices are therefore much more likely to rupture and bleed catastrophically."
+   "q": "Explain gastro-oesophageal varices and distinguish rectal varices from haemorrhoids.",
+   "a": "Elevated portal pressure recruits gastro-oesophageal collateral channels between left gastric and systemic veins. Submucosal veins can enlarge, and pressure, radius, wall characteristics and clinical state influence rupture risk. Bleeding may be substantial; vomiting blood requires urgent assessment. Rectal varices are portal-systemic collateral enlargements and can also bleed; symptomatic haemorrhoids are related to anal vascular cushions and are not synonymous with rectal varices. Clinical findings alone cannot confirm the origin of bleeding."
   },
   {
-   "q": "Describe the extrinsic nerve supply of the GI tract, and state the general effect of each division.",
-   "a": "The parasympathetic supply (vagus nerve for the foregut and midgut; pelvic splanchnic nerves for the hindgut) generally stimulates gut activity - increasing motility and secretion. The sympathetic supply (from the thoracolumbar cord via the splanchnic nerves and prevertebral ganglia) generally inhibits gut activity and constricts blood vessels. The two divisions are normally in balance."
+   "q": "Describe the extrinsic and intrinsic innervation of the gut.",
+   "a": "Myenteric plexus between muscle layers primarily regulates motility; submucosal plexus regulates mucosal secretion and local flow. Enteric circuits integrate local sensory and motor responses. Vagus supplies foregut and midgut parasympathetically, pelvic splanchnic nerves S2–S4 supply hindgut regions. Sympathetic pathways through thoracic and lumbar splanchnic nerves/prevertebral plexuses generally inhibit motility and secretion and regulate vascular tone. Visceral afferent pathways carry sensory information centrally and are distinct from efferents."
   },
   {
-   "q": "Name the three prevertebral ganglia of the sympathetic supply, and state which gut segment each serves.",
-   "a": "The coeliac ganglion serves the foregut. The superior mesenteric ganglion serves the midgut. The inferior mesenteric ganglion serves the hindgut. From these ganglia, postganglionic fibres travel along the arteries to reach the gut."
+   "q": "Trace a sympathetic fibre from spinal cord to abdominal gut and compare parasympathetic pathways.",
+   "a": "Preganglionic sympathetic fibres arise in thoracolumbar spinal cord, travel via anterior roots and white rami to sympathetic trunk, and commonly pass through without synapse into thoracic/lumbar splanchnic nerves. They synapse in prevertebral ganglia near coeliac, superior mesenteric and inferior mesenteric arteries. Postganglionic fibres follow periarterial plexuses. Vagal/pelvic parasympathetic preganglionic fibres generally synapse in or near wall-associated terminal networks rather than these sympathetic ganglia."
   },
   {
-   "q": "Explain the mechanism of visceral referred pain.",
-   "a": "Visceral pain fibres travel back along sympathetic nerves to the same spinal segments that supply the skin at the body's embryological origin. Because the brain cannot distinguish visceral from somatic signals arriving at the same segment, the pain is felt in the skin at that segment - referred pain. Foregut pain is referred to the epigastrium (T6-T9), midgut pain to the umbilicus (T10), and hindgut pain to the suprapubic region (L1-L2)."
+   "q": "Explain visceral referred pain and distinguish it from local parietal pain.",
+   "a": "Visceral stretch, chemical injury or ischaemia activates afferents which can converge centrally with somatic inputs. Foregut pain often refers toward epigastrium, midgut around umbilicus and hindgut lower midline. Appendiceal visceral input near T10 may refer periumbilically, while later parietal irritation produces more local somatic pain. The pattern is variable and not diagnostic alone. Central diaphragm referral instead relates to phrenic C3–C5 and shoulder supraclavicular segment overlap."
   },
   {
-   "q": "Describe the lymphatic drainage of the GI tract, and explain why fats are absorbed into lymph rather than blood.",
-   "a": "Foregut and midgut lymph drains into the coeliac and superior mesenteric lymph nodes; hindgut lymph drains into the inferior mesenteric nodes. All drain into the cisterna chyli, then ascend through the thoracic duct to the left subclavian vein. Fats are absorbed into lacteals (gut lymphatics) rather than blood because they are packaged as chylomicrons, which are too large to enter blood capillaries, and the gut does not package fats into lipoproteins before they leave the intestinal cell."
+   "q": "Trace intestinal lymph and explain why long-chain dietary lipid initially uses this route.",
+   "a": "Enterocytes re-esterify many absorbed long-chain fatty acids and monoacylglycerols to triglycerides, assembling chylomicrons containing apoB-48. Large particles enter lacteals and mesenteric lymphatics rather than most ordinary mucosal blood capillaries. Lymph passes through regional nodes and intestinal trunks, often via cisterna chyli to thoracic duct and left venous angle. Coeliac/SMA/IMA regions guide nodal drainage with distal pelvic contributions. Many short/medium-chain fatty acids use direct portal routes, so lymph is not obligatory for every dietary lipid."
   }
  ],
  "videos": [
@@ -22976,7 +22976,7 @@ const T_AN2_NEUROVASC = {
  ],
  "mcqs": [
   {
-   "q": "The foregut is supplied by which artery?",
+   "q": "Which artery supplies the main abdominal foregut territory?",
    "o": [
     "Inferior mesenteric artery",
     "Superior mesenteric artery",
@@ -22984,7 +22984,7 @@ const T_AN2_NEUROVASC = {
     "Internal iliac artery"
    ],
    "a": 2,
-   "w": "The coeliac trunk supplies the foregut, from the oesophagus to the second part of the duodenum."
+   "w": "Coeliac supplies abdominal oesophagus, stomach, proximal duodenum and associated organs; thoracic oesophagus has additional arterial sources."
   },
   {
    "q": "The midgut is supplied by the:",
@@ -22995,7 +22995,7 @@ const T_AN2_NEUROVASC = {
     "Gastroduodenal artery"
    ],
    "a": 0,
-   "w": "The superior mesenteric artery supplies the midgut, from the second part of the duodenum to the proximal two-thirds of the transverse colon."
+   "w": "SMA supplies midgut from approximately the major duodenal papilla to proximal two-thirds of transverse colon, with overlap at transition zones."
   },
   {
    "q": "The hindgut is supplied by the:",
@@ -23006,7 +23006,7 @@ const T_AN2_NEUROVASC = {
     "Middle rectal artery only"
    ],
    "a": 2,
-   "w": "The inferior mesenteric artery supplies the hindgut, from the distal one-third of the transverse colon to the upper anal canal."
+   "w": "IMA supplies distal colon and upper rectal territory; pelvic arteries contribute to rectum and anal canal."
   },
   {
    "q": "The three-artery pattern of gut blood supply is best explained by:",
@@ -23031,7 +23031,7 @@ const T_AN2_NEUROVASC = {
    "w": "These boundary anastomoses give a backup supply, but may not fully compensate for a sudden arterial blockage."
   },
   {
-   "q": "Venous blood from the gut drains first into the:",
+   "q": "Most venous return from jejunal and ileal capillaries travels next toward which circulation?",
    "o": [
     "Systemic circulation directly",
     "Portal vein to the liver",
@@ -23039,7 +23039,7 @@ const T_AN2_NEUROVASC = {
     "Azygos vein"
    ],
    "a": 1,
-   "w": "All gut venous blood passes through the portal vein to the liver before reaching the systemic circulation."
+   "w": "SMV and other tributaries converge toward portal vein and liver. There are systemic drainage exceptions elsewhere and lymphatic lipid transport."
   },
   {
    "q": "The portal vein is formed by the union of the:",
@@ -23050,10 +23050,10 @@ const T_AN2_NEUROVASC = {
     "Gastric vein and oesophageal vein"
    ],
    "a": 1,
-   "w": "The portal vein forms from the union of the superior mesenteric vein and the splenic vein (which has already received the inferior mesenteric vein)."
+   "w": "The SMV and splenic vein generally join behind pancreatic neck. IMV drainage varies."
   },
   {
-   "q": "The functional reason gut venous blood passes through the liver first is:",
+   "q": "What functional consequence follows from hepatic portal drainage of many absorbed substances?",
    "o": [
     "To warm the blood",
     "First-pass metabolism of absorbed substances",
@@ -23061,10 +23061,10 @@ const T_AN2_NEUROVASC = {
     "To produce red blood cells"
    ],
    "a": 1,
-   "w": "The first-pass effect lets the liver process nutrients, drugs, toxins and bacteria from the gut before they reach the rest of the body."
+   "w": "Portal drainage brings many soluble nutrients and drugs to hepatic sinusoids before systemic return; gut-wall and hepatic drug metabolism can occur."
   },
   {
-   "q": "Blood passes through two capillary beds in series in the:",
+   "q": "Which circulation contains intestinal capillaries followed in series by liver sinusoids?",
    "o": [
     "Pulmonary circulation",
     "Hepatic portal system",
@@ -23072,7 +23072,7 @@ const T_AN2_NEUROVASC = {
     "Renal circulation"
    ],
    "a": 1,
-   "w": "The hepatic portal system is unique: gut capillaries drain into the portal vein, which splits again into liver sinusoids before returning to the heart."
+   "w": "Intestinal venous return flows through portal vein into hepatic sinusoids before systemic return."
   },
   {
    "q": "The portal vein enters the liver at the:",
@@ -23083,7 +23083,7 @@ const T_AN2_NEUROVASC = {
     "Gallbladder fossa"
    ],
    "a": 0,
-   "w": "The portal vein enters the liver at the porta hepatis, along with the hepatic artery proper and the bile ducts."
+   "w": "Portal vein enters at porta hepatis with hepatic arterial branches and hepatic duct structures nearby; hepatic veins exit separately into IVC."
   },
   {
    "q": "A key structural feature of the portal vein is that it:",
@@ -23094,10 +23094,10 @@ const T_AN2_NEUROVASC = {
     "Carries oxygenated blood"
    ],
    "a": 1,
-   "w": "The portal vein has no valves, so if pressure rises, blood can back up into portocaval anastomoses."
+   "w": "Main portal vein is normally valveless; flow direction depends on pressure gradient. Increased resistance or inflow, not valve absence alone, causes portal hypertension."
   },
   {
-   "q": "Portal hypertension is most commonly caused by:",
+   "q": "Which intrahepatic disease commonly causes portal hypertension?",
    "o": [
     "Cirrhosis of the liver",
     "Renal failure",
@@ -23105,7 +23105,7 @@ const T_AN2_NEUROVASC = {
     "Anaemia"
    ],
    "a": 0,
-   "w": "Cirrhosis increases resistance to portal blood flow, causing pressure to rise in the portal vein."
+   "w": "Cirrhosis increases resistance within the liver, although portal hypertension also has prehepatic and posthepatic causes."
   },
   {
    "q": "Caput medusae is a clinical sign of portal hypertension caused by dilated veins at the:",
@@ -23133,23 +23133,23 @@ const T_AN2_NEUROVASC = {
    "q": "The clinical significance of portocaval anastomoses is that:",
    "o": [
     "They are normally large and obvious",
-    "They become dilated and dangerous when portal pressure rises",
+    "They may enlarge and redirect flow when portal pressure rises",
     "They carry arterial blood only",
     "They drain into the renal vein"
    ],
    "a": 1,
-   "w": "These anastomoses are silent in health but dilate and can bleed when portal hypertension develops."
+   "w": "Recruited collaterals can decompress some portal flow but may become fragile or produce complications."
   },
   {
-   "q": "Oesophageal varices are more dangerous than anorectal varices mainly because:",
+   "q": "Which mechanism contributes to rupture risk of a dilated gastro-oesophageal varix?",
    "o": [
-    "They are closer to the heart",
-    "They are thin-walled, in a high-pressure zone, and exposed to friction from swallowed food",
-    "They drain arterial blood",
-    "They contain valves"
+    "Location close to the heart alone",
+    "Increased intravariceal pressure and wall tension in an enlarged submucosal channel",
+    "Arterial oxygen saturation alone",
+    "Contraction of skeletal muscle in the vein"
    ],
    "a": 1,
-   "w": "High portal pressure, thin submucosal walls and constant mechanical trauma from swallowed food make oesophageal varices prone to rupture."
+   "w": "Pressure, vessel geometry and wall properties contribute to bleeding risk; risk is not adequately explained by friction from food."
   },
   {
    "q": "A feared emergency caused by ruptured oesophageal varices is:",
@@ -23160,40 +23160,40 @@ const T_AN2_NEUROVASC = {
     "Pancreatitis"
    ],
    "a": 0,
-   "w": "Ruptured oesophageal varices cause catastrophic upper GI bleeding - massive haematemesis - and are a gastroenterology emergency."
+   "w": "Oesophageal varices can rupture and produce severe upper gastrointestinal bleeding; this is a medical emergency."
   },
   {
-   "q": "Anorectal varices are usually less catastrophic than oesophageal varices because they:",
+   "q": "Which statement correctly distinguishes rectal varices from ordinary haemorrhoids?",
    "o": [
-    "Are always thrombosed",
-    "Sit in thicker submucosa in a lower-pressure zone",
-    "Are not connected to the portal system",
-    "Carry arterial blood"
+    "Both are always harmless",
+    "Rectal varices are portal-systemic collaterals; haemorrhoids involve anal vascular cushions",
+    "Both arise exclusively from arterial aneurysms",
+    "Haemorrhoids always prove portal hypertension"
    ],
    "a": 1,
-   "w": "The thicker submucosa and lower pressure at the rectum make anorectal varices less prone to life-threatening rupture."
+   "w": "Rectal varices can cause severe bleeding; neither condition is defined by guaranteed safety or identical mechanism."
   },
   {
-   "q": "Management of known oesophageal varices in cirrhosis typically includes:",
+   "q": "Which portal tributary communicates with systemic oesophageal veins near the gastro-oesophageal junction?",
    "o": [
-    "Beta-blockers and band ligation",
-    "Warfarin therapy",
-    "Iron supplementation alone",
-    "Nephrectomy"
+    "Left gastric vein",
+    "Inferior vena cava directly",
+    "Femoral vein",
+    "External jugular vein"
    ],
    "a": 0,
-   "w": "Non-selective beta-blockers lower portal pressure, and endoscopic band ligation treats existing varices prophylactically."
+   "w": "Left gastric tributaries have connections with oesophageal veins draining toward azygos system."
   },
   {
-   "q": "The most likely reason a patient with cirrhosis presents with vomiting of fresh blood is:",
+   "q": "Which pair represents a portal-systemic venous communication at the rectum?",
    "o": [
-    "Peptic ulcer alone",
-    "Ruptured oesophageal varices",
-    "Mallory-Weiss tear from coughing only",
-    "Haemorrhoids"
+    "Superior rectal vein and inferior mesenteric vein",
+    "Superior rectal vein and middle rectal vein",
+    "Left gastric vein and splenic vein",
+    "Superior mesenteric vein and splenic vein"
    ],
    "a": 1,
-   "w": "In cirrhosis, portal hypertension leads to oesophageal varices, which may rupture and bleed massively."
+   "w": "The superior rectal vein drains via the inferior mesenteric vein toward portal circulation; the middle rectal vein drains into internal iliac pathways."
   },
   {
    "q": "The gut's intrinsic nervous system is called the:",
@@ -23229,26 +23229,26 @@ const T_AN2_NEUROVASC = {
    "w": "Extrinsic nerves are not the gut's operators; they tune the enteric nervous system up or down according to body-wide state."
   },
   {
-   "q": "Cutting the extrinsic nerves to a segment of gut would:",
+   "q": "If extrinsic neural input to the gut is interrupted, which function may persist?",
    "o": [
     "Stop all digestion instantly",
-    "Allow the gut to keep working via the enteric nervous system",
+    "Local reflex activity mediated by the enteric nervous system",
     "Cause immediate necrosis",
     "Have no effect on secretion"
    ],
    "a": 1,
-   "w": "The enteric nervous system can run the gut autonomously; extrinsic nerves only modulate it."
+   "w": "Intrinsic circuits can retain some local functions, but loss of extrinsic regulation alters normal integrated digestion."
   },
   {
-   "q": "The enteric nervous system is described as a 'second brain' because it:",
+   "q": "Why is the enteric nervous system often referred to as a second brain?",
    "o": [
     "Can think independently",
-    "Contains about 500 million neurons and can function autonomously",
+    "It contains integrated sensory, interneuronal and motor circuits capable of local reflexes",
     "Produces cerebrospinal fluid",
     "Controls voluntary movement"
    ],
    "a": 1,
-   "w": "With roughly 500 million neurons, the enteric nervous system can run digestion independently of the CNS."
+   "w": "The ENS can organise many local responses while remaining integrated with central and hormonal signals."
   },
   {
    "q": "Sympathetic preganglionic fibres reach the gut via the:",
@@ -23281,7 +23281,7 @@ const T_AN2_NEUROVASC = {
     "The enteric plexuses"
    ],
    "a": 0,
-   "w": "Coeliac, superior mesenteric and inferior mesenteric ganglia match the three arterial territories."
+   "w": "The named prevertebral ganglia/plexuses relate broadly to arterial territories but communicate and overlap."
   },
   {
    "q": "The parasympathetic supply to the foregut and midgut is mainly via the:",
@@ -23295,15 +23295,15 @@ const T_AN2_NEUROVASC = {
    "w": "The vagus nerve provides parasympathetic supply to the foregut and midgut; the hindgut is supplied by pelvic splanchnic nerves."
   },
   {
-   "q": "The coeliac plexus is clinically important because it:",
+   "q": "What is an important anatomical feature of the coeliac plexus?",
    "o": [
     "Contains no nerve fibres",
-    "Carries the sympathetic supply and visceral pain fibres of the foregut, making it a target for pain relief in pancreatic cancer",
+    "It contains autonomic pathways and visceral afferents associated with upper abdominal organs",
     "Only carries motor fibres",
     "Only carries parasympathetic fibres"
    ],
    "a": 1,
-   "w": "The coeliac plexus carries sympathetic and visceral pain fibres from the foregut; a coeliac plexus block can relieve pain from pancreatic cancer."
+   "w": "The plexus lies near coeliac arterial origin and contributes to upper abdominal autonomic and sensory pathways."
   },
   {
    "q": "Visceral pain from the gut is characteristically:",
@@ -23320,12 +23320,12 @@ const T_AN2_NEUROVASC = {
    "q": "Early appendicitis pain is felt around the umbilicus because:",
    "o": [
     "The appendix lies there",
-    "The appendix and umbilical skin share T10 innervation",
+    "Visceral afferents from the appendix converge near T10 with umbilical somatic pathways",
     "The appendix secretes a local anaesthetic",
     "Umbilical skin is more sensitive"
    ],
    "a": 1,
-   "w": "The midgut-derived appendix and the umbilical skin share T10 innervation, so early visceral pain is referred periumbilically."
+   "w": "Shared central segments explain referred pain; appendix and umbilical skin do not use an identical peripheral nerve."
   },
   {
    "q": "Foregut visceral pain is typically referred to the:",
@@ -23336,7 +23336,7 @@ const T_AN2_NEUROVASC = {
     "Suprapubic region"
    ],
    "a": 0,
-   "w": "Foregut visceral pain is referred to the epigastrium, corresponding to T6-T9."
+   "w": "Foregut visceral afferents commonly refer discomfort to the epigastrium; segmental patterns overlap and vary."
   },
   {
    "q": "Hindgut visceral pain is typically referred to the:",
@@ -23347,7 +23347,7 @@ const T_AN2_NEUROVASC = {
     "Left shoulder"
    ],
    "a": 2,
-   "w": "Hindgut visceral pain is referred to the suprapubic region, corresponding to L1-L2."
+   "w": "Hindgut visceral discomfort commonly refers to the lower abdominal region, with overlap. Somatic peritoneal irritation produces different localisation."
   },
   {
    "q": "Once inflammation reaches the parietal peritoneum, pain becomes:",
@@ -23358,10 +23358,10 @@ const T_AN2_NEUROVASC = {
     "Completely absent"
    ],
    "a": 1,
-   "w": "The parietal peritoneum has precise somatic innervation, so pain becomes sharp and localised to the exact site."
+   "w": "Parietal irritation activates regional somatic afferents and may provide more precise localisation; patterns vary."
   },
   {
-   "q": "Fats are absorbed into which structure in the intestinal villus?",
+   "q": "Which villus structure receives most dietary long-chain lipid packaged as chylomicrons?",
    "o": [
     "Blood capillaries",
     "Lacteals (lymphatic vessels)",
@@ -23369,18 +23369,18 @@ const T_AN2_NEUROVASC = {
     "Crypts of Lieberkuhn"
    ],
    "a": 1,
-   "w": "Fats are packaged as chylomicrons, too large for blood capillaries, and enter the lacteals instead."
+   "w": "Enterocytes assemble large chylomicrons, which preferentially enter lacteals. Not all dietary fatty acids take this route."
   },
   {
-   "q": "Fats are absorbed into lymph rather than blood because:",
+   "q": "What explains why most absorbed long-chain triglyceride-derived lipid initially travels via intestinal lymph?",
    "o": [
-    "Lymph is faster",
-    "Chylomicrons are too large to enter blood capillaries and the gut cannot package them as lipoproteins before absorption",
-    "Blood is too acidic",
-    "Lymph has more oxygen"
+    "Enterocytes cannot synthesise lipoproteins",
+    "Enterocytes assemble large chylomicrons that preferentially enter lacteals",
+    "All lipid molecules are dissolved directly into portal plasma",
+    "Lacteals supply arterial blood to enterocytes"
    ],
    "a": 1,
-   "w": "Chylomicrons are large droplets absorbed via lacteals; the gut lacks the machinery to package fats as lipoproteins before they leave the enterocyte."
+   "w": "Enterocytes re-esterify lipid and assemble apoB-48-containing chylomicrons. Their particle size favours lymphatic uptake; many shorter-chain fatty acids reach portal blood more directly."
   },
   {
    "q": "Foregut and midgut lymph drains into which lymph nodes?",
@@ -23394,40 +23394,40 @@ const T_AN2_NEUROVASC = {
    "w": "Foregut lymph drains to coeliac nodes; midgut lymph drains to superior mesenteric nodes."
   },
   {
-   "q": "All gut lymph eventually drains into the:",
+   "q": "Through which major lymphatic route does much abdominal intestinal lymph reach systemic blood?",
    "o": [
     "Inferior vena cava directly",
-    "Cisterna chyli, then thoracic duct to the left subclavian vein",
+    "Intestinal trunks, often cisterna chyli, thoracic duct and left venous angle",
     "Portal vein",
     "Right atrium directly"
    ],
    "a": 1,
-   "w": "Gut lymph drains via the cisterna chyli and thoracic duct into the left venous angle at the subclavian vein."
+   "w": "The cisterna chyli is variable; thoracic duct typically terminates near the junction of left internal jugular and subclavian veins."
   },
   {
-   "q": "A fatty meal causing milky plasma (lipaemia) reflects:",
+   "q": "Which lipoprotein carries absorbed long-chain dietary triglycerides from enterocytes?",
    "o": [
-    "Kidney failure",
-    "Chylomicrons entering the bloodstream via the thoracic duct",
-    "Liver disease only",
-    "Excess protein in the diet"
+    "Low-density lipoproteins",
+    "Chylomicrons",
+    "High-density lipoproteins",
+    "Very-low-density lipoproteins"
    ],
    "a": 1,
-   "w": "After a fatty meal, chylomicrons enter the blood via the thoracic duct, giving the plasma a milky appearance."
+   "w": "Chylomicrons transport intestinal lipid into lymph and then blood."
   },
   {
-   "q": "The gut receives roughly what fraction of resting cardiac output?",
+   "q": "Which arterial connection links coeliac and SMA territories around the pancreatic head?",
    "o": [
-    "About 5%",
-    "About 20%",
-    "About 50%",
-    "About 75%"
+    "Marginal artery of colon only",
+    "Pancreaticoduodenal arterial arcades",
+    "Inferior epigastric artery",
+    "Superior rectal artery"
    ],
    "a": 1,
-   "w": "The gut receives roughly 20% of resting cardiac output, one of the highest of any organ system."
+   "w": "Superior pancreaticoduodenal branches arise from coeliac-derived gastroduodenal artery; inferior pancreaticoduodenal branches arise from SMA."
   },
   {
-   "q": "Acute mesenteric ischaemia most commonly results from:",
+   "q": "Which arterial event can cause acute mesenteric ischaemia?",
    "o": [
     "A sudden embolus or thrombus blocking the superior mesenteric artery",
     "Eating too much fat",
@@ -23435,21 +23435,21 @@ const T_AN2_NEUROVASC = {
     "Long-term constipation"
    ],
    "a": 0,
-   "w": "An embolus (often from the heart) or a thrombus blocking the SMA can cause acute mesenteric ischaemia."
+   "w": "SMA embolus or thrombosis can acutely compromise intestinal inflow. Venous thrombosis and nonocclusive low-flow states are other mechanisms."
   },
   {
    "q": "Even with rich blood supply, the gut is vulnerable because:",
    "o": [
-    "Boundary anastomoses are small and cannot always compensate for a sudden arterial blockage",
+    "Collateral pathways may be insufficient to compensate for a sudden loss of perfusion",
     "Its vessels have many valves",
     "It lacks capillaries",
     "Blood flow is always steady"
    ],
    "a": 0,
-   "w": "The anastomoses between arterial territories are small; a sudden blockage may outstrip their capacity to compensate."
+   "w": "Collateral capacity varies with site, calibre, pressure and speed of interruption."
   },
   {
-   "q": "In shock or heart failure, the gut sacrifices blood flow to preserve the brain and heart, meaning which layer suffers first?",
+   "q": "Which layer of the intestinal wall is particularly vulnerable early in severe hypoperfusion?",
    "o": [
     "The serosa",
     "The mucosa",
@@ -23457,10 +23457,10 @@ const T_AN2_NEUROVASC = {
     "The adventitia"
    ],
    "a": 1,
-   "w": "The metabolically active mucosa is the first to suffer when gut blood flow falls, leading to mucosal ischaemia and bacterial translocation."
+   "w": "The metabolically active mucosa and villus tips may be vulnerable to reduced oxygen delivery; timing depends on circumstances."
   },
   {
-   "q": "Bacterial translocation in critically ill patients is most directly caused by:",
+   "q": "How can intestinal hypoperfusion promote bacterial or microbial-product translocation?",
    "o": [
     "Excess bile secretion",
     "Mucosal ischaemia weakening the gut barrier",
@@ -23468,18 +23468,18 @@ const T_AN2_NEUROVASC = {
     "Portal vein valves"
    ],
    "a": 1,
-   "w": "Mucosal ischaemia in critically ill patients weakens the gut barrier, allowing bacteria to translocate."
+   "w": "Ischaemic injury can impair epithelial barrier integrity, contributing to translocation; other mechanisms also matter."
   },
   {
-   "q": "The foregut, midgut and hindgut are demarcated at:",
+   "q": "Which landmarks approximate the foregut-midgut and midgut-hindgut transitions?",
    "o": [
     "The pylorus and ileocaecal valve",
-    "The second part of the duodenum and the distal one-third of the transverse colon",
+    "Major duodenal papilla region and junction of proximal two-thirds with distal one-third of transverse colon",
     "The oesophagus and rectum only",
     "The spleen and gallbladder"
    ],
    "a": 1,
-   "w": "The foregut/midgut boundary is at the second part of the duodenum; the midgut/hindgut boundary is at the distal one-third of the transverse colon."
+   "w": "The major papilla region is the conventional first transition; transverse colon fractions define the second, with arterial overlap."
   },
   {
    "q": "Parasympathetic supply to the hindgut is via the:",
@@ -23504,26 +23504,26 @@ const T_AN2_NEUROVASC = {
    "w": "Sympathetic stimulation generally inhibits gut motility and secretion and constricts gut blood vessels."
   },
   {
-   "q": "The portal triad entering the liver at the porta hepatis consists of:",
+   "q": "Which three principal structures form the gross portal triad within the free edge of the hepatoduodenal ligament?",
    "o": [
-    "Portal vein, hepatic artery proper, and bile duct",
+    "Portal vein, proper hepatic artery and common bile duct",
     "Hepatic vein, portal vein, and inferior vena cava",
     "Gastric artery, splenic vein, and cystic duct",
     "Aorta, inferior vena cava, and thoracic duct"
    ],
    "a": 0,
-   "w": "The portal triad is the portal vein, the hepatic artery proper, and the common bile duct."
+   "w": "The gross triad in this ligament is distinguished from branches and hepatic ducts at porta hepatis and small portal tracts in liver histology."
   },
   {
-   "q": "Which statement best summarises the functional arrangement of gut neurovasculature?",
+   "q": "Which statement most accurately connects intestinal neurovasculature and the embryological map?",
    "o": [
     "Arteries, veins, nerves and lymphatics each use unrelated routes",
-    "Arterial territories, venous portal drainage, sympathetic ganglia and visceral pain referral all share the same three embryological segments as their organising principle",
+    "Arterial territories provide a framework for regional lymph, autonomic plexus and pain patterns, with overlapping venous routes",
     "Only the arterial supply follows embryological segments",
     "Lymphatic drainage is independent of embryological origin"
    ],
    "a": 1,
-   "w": "Arteries, veins, sympathetic ganglia and visceral pain referral all organise around the foregut/midgut/hindgut embryological plan - the unifying theme of the whole topic."
+   "w": "Embryology guides the broad map, but venous return converges on portal circulation and all networks have variation and overlap."
   }
  ]
 };

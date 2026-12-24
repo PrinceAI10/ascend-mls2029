@@ -1,29 +1,30 @@
-# ASCEND Academic Excellence — Anatomy II Batch 1
-24 December 2026
+# ASCEND Academic Excellence — Anatomy II Batch 2
 
-Scope: two lessons only, The Abdomen & Abdominal Walls (an2:0), Peritoneum and Peritoneal Cavity (an2:1).
-The source was the deployed-audit snapshot, not the original KNUST lecture slides. The expansion follows the original topic order, existing note schema, and linked lesson/animation structure. Both lessons preserve the 10-section mechanism-first style with one answered Socratic prompt and one crucial insight per section, 10 extended theory answers and the existing 50-question banks. 37 MCQs or explanations were revised; original positional answer indices were retained. In particular, several older claims were replaced with defensible anatomical qualifications.
+## Chapter delivery
 
-| Lesson | Previous words | Expanded words | Socratic | Theory | MCQs |
-|---|---:|---:|---:|---:|---:|
-| Abdomen and Abdominal Walls | 2,613 | 3,822 | 10 | 10 | 50 |
-| Peritoneum and Peritoneal Cavity | 2,259 | 3,759 | 10 | 10 | 50 |
+- an2:2 Gastrointestinal Tract and Accessory Organs: 2,646 → 3,929 note words.
+- an2:3 Neurovasculature of the GI Tract: 2,679 → 3,965 note words.
+- 10 sequential mechanism-led sections, 10 Socratic prompts, 10 rewritten theory answers and 50 MCQs per lesson.
+- 59 existing MCQ items revised in total, including answer wording, explanations and/or distractors. Existing indexes preserved.
+- Batch 1 and all other entries stay unchanged.
 
-Counts include section headings and note bodies only; they exclude theory and MCQ banks. Total expanded note words: 7,581 (55.6% increase over the previous 4,872).
+## Academic scope
 
-## Academic improvements
-- Muscle names, fibre orientations, attachments and actual movements; rectus sheath at three levels, fasciae and umbilical remnants; neurovascular routes and dermatomes; region planes; inguinal canal, ring boundaries, hernia anatomy; posterior wall psoas major/minor, iliacus, quadratus lumborum and lumbar plexus.
-- Peritoneal layers and potential space, true mesenteric relationships, regional retroperitonealisation, omental bursa and epiploic foramen, omental contents, communicating compartments and posture-related fluid distribution, precise phrenic versus supraclavicular sensory pathways, adhesion mechanisms, reproductive reflections, capillary transport and osmotic ultrafiltration.
-- Avoided absolute claims about diaphragm level, guaranteed collateral flow, diagnostic certainty of deep-ring occlusion, position of the arcuate line, a single necessarily dependent fluid recess, and the idea that the phrenic nerve supplies shoulder skin.
-- Checked registry identity, all 231 existing topic keys, 229 other lessons unchanged, MCQ shape/index, no identical normalized stems within the two banks, unchanged current animation anchors, unchanged video entries and actual JS module import/syntax.
+Topic 3 connects alimentary canal organisation, gut histology, oesophageal junction, stomach, small intestine, colon, rectum and anal canal, liver, biliary tract, pancreas, spleen, enteric control, clinical anatomy and laboratory relevance. Topic 4 progresses from embryological arterial regions to arterial branches, portal venous drainage and hypertension, autonomic and sensory pathways, lymphatic absorption and perfusion. Both link anatomical structures to function and clinical consequences.
 
-## Selected verification sources
-- Abdominal wall: https://www.ncbi.nlm.nih.gov/books/NBK551649/
-- Rectus sheath: https://www.ncbi.nlm.nih.gov/books/NBK537153/
-- Posterior abdominal wall nerves: https://www.ncbi.nlm.nih.gov/books/NBK557605/
-- Psoas major: https://www.ncbi.nlm.nih.gov/books/NBK535418/
-- Peritoneum: https://www.ncbi.nlm.nih.gov/books/NBK534788/
-- Foramen of Winslow: https://www.ncbi.nlm.nih.gov/books/NBK482186/
-- Peritoneal spaces and fluid distribution: https://pmc.ncbi.nlm.nih.gov/articles/PMC5097766/
+Key accuracy repairs include enterocyte assembly of chylomicrons, the anatomical distinction between rectal varices and haemorrhoids, the gross portal triad versus structures at the porta hepatis, physiologically regulated junctions, variable portal drainage, and the distinction between liver's surface lobar anatomy and functional vascular territories.
 
-The rewrite is educational and mechanism-driven; clinical remarks are not procedure instructions or substitutes for supervised examination and local SOPs. No exact lecture slide-by-slide review or full clinical validation of all remaining MCQ answers was possible. No live authenticated browser or full project build was performed. Future batches should continue with Gastrointestinal Tract and Accessory Organs and Neurovasculature of the GI Tract, then remaining Anatomy II topics.
+## Selected verification references
+
+- StatPearls, Anatomy, Abdomen and Pelvis: Arteries: https://www.ncbi.nlm.nih.gov/books/NBK525959/
+- StatPearls, Anatomy, Abdomen and Pelvis: Stomach: https://www.ncbi.nlm.nih.gov/books/NBK482334/
+- StatPearls, Anatomy, Abdomen and Pelvis: Abdomen: https://www.ncbi.nlm.nih.gov/books/NBK553104/
+- The Gastrointestinal Circulation, Chapter 2: Anatomy: https://www.ncbi.nlm.nih.gov/books/NBK53099/
+- Endotext, The Role of Lipids and Lipoproteins in Atherosclerosis (intestinal lipid absorption and chylomicron assembly): https://www.ncbi.nlm.nih.gov/books/NBK343489/
+- Update on the management of gastrointestinal varices: https://pmc.ncbi.nlm.nih.gov/articles/PMC6347650/
+
+The expansion is based on ASCEND's existing chapter structure and external anatomy references. Original KNUST lecture slides for the two topics were not independently checked in this batch; lecture-specific coverage remains to be verified.
+
+## Technical validation
+
+Module parses and imports successfully; exact registry declaration and all 231 registry keys preserved. All 229 non-target entries are deeply equal to the Batch 1 source. Existing title, topic index, course ID and video metadata unchanged. Both animation anchors unchanged; 100 MCQs have unique stems within their respective lessons, 4 distinct options each, valid integer correct-answer indexes and explanations. The complete production React build and live deployment were not performed.
