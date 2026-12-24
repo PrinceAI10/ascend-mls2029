@@ -1,0 +1,118 @@
+﻿key,course,title,sections,socratic,insights,theory,mcqs,videos,words,minutes,keys,atlas,animation,vitro,muscle,animationAnchor
+ph2:0,Physiology II,Respiratory Physiology,10,10,10,10,50,3,4425,30,14/13/12/11,True,False,False,True,
+ph2:1,Physiology II,The Cardiovascular System,10,10,9,10,50,3,3980,30,13/12/13/12,True,True,False,False,5
+ph2:2,Physiology II,Lymphatic System,9,10,8,10,50,3,2948,30,11/14/12/13,True,False,False,False,
+ph2:3,Physiology II,Immune System,9,10,8,10,50,3,2783,30,12/15/11/12,True,True,False,False,1
+ph2:4,Physiology II,Renal Physiology (Kidney & Urine Formation),10,10,9,10,50,3,3389,30,16/14/10/10,True,True,False,False,4
+ph2:5,Physiology II,Renal Physiology (Acid-Base Balance),9,10,8,10,50,3,3966,30,13/12/13/12,True,False,False,False,
+ph2:6,Physiology II,The Digestive System,10,10,9,10,50,3,4191,30,13/14/11/12,True,False,False,False,
+ph2p:0,Physiology II Practicals,Blood Pressure Measurement,10,10,10,10,30,3,2563,21,8/8/7/7,False,True,True,False,6
+ph2p:1,Physiology II Practicals,Pulmonary/Lung Function Tests — Explanation,10,10,10,10,30,3,2418,19,8/8/7/7,False,True,True,False,0
+ph2p:2,Physiology II Practicals,Estimation of Packed Cell Volume (Haematocrit),10,10,10,10,30,3,2376,19,8/8/7/7,False,True,True,False,2
+ph2p:3,Physiology II Practicals,Pulmonary Activity of the Heart (Effect of Stroke Volume on Pump Activity),10,10,10,10,30,3,2463,20,8/8/7/7,False,True,True,False,1
+ph2p:4,Physiology II Practicals,Pulmonary Function Tests (Spirometry): Using the Vitalograph,10,10,10,10,30,3,2482,20,8/8/7/7,False,True,True,False,1
+ph2p:5,Physiology II Practicals,Urinalysis (Practical),10,10,10,10,30,3,2387,19,8/8/7/7,False,True,True,False,4
+ph2p:6,Physiology II Practicals,Blood Typing (Practical),10,10,10,10,30,3,2601,21,8/8/7/7,False,True,True,False,2
+micp:0,Microbiology I Practicals,Introduction to Microbiology — Practical Approach,10,10,9,10,50,3,4539,30,11/13/13/13,False,True,True,False,5
+micp:1,Microbiology I Practicals,Microbial Nutrition I — Practical Approach,10,10,9,10,50,3,4188,30,11/21/15/3,False,True,True,False,1
+micp:2,Microbiology I Practicals,Microbial Nutrition II — Practical Approach,10,10,9,10,50,3,4648,30,16/22/9/3,False,True,True,False,1
+micp:3,Microbiology I Practicals,Bacterial Genetics — Practical Approach,10,10,10,10,30,3,2465,20,8/8/7/7,False,True,True,False,3
+micp:4,Microbiology I Practicals,Gram Positive Cocci — Practical Approach,10,10,10,10,30,3,2213,18,8/8/7/7,False,True,True,False,1
+micp:5,Microbiology I Practicals,Gram Negative Cocci — Practical Approach,10,10,10,10,30,3,2205,18,8/8/7/7,False,True,True,False,4
+micp:6,Microbiology I Practicals,"Gram Positive Rods: Bacillus, Corynebacterium and Listeria — Practical Approach",10,10,10,10,30,3,2226,18,8/8/7/7,False,True,True,False,1
+micp:7,Microbiology I Practicals,Gram Positive Rods: Clostridium — Practical Approach,10,10,10,10,30,3,2228,18,8/8/7/7,False,True,True,False,3
+micp:8,Microbiology I Practicals,Enterobacteriaceae — Practical Approach,10,10,10,10,30,3,2216,18,8/8/7/7,False,True,True,False,1
+micp:9,Microbiology I Practicals,Pseudomonas Species — Practical Approach,10,10,10,10,30,3,2160,17,8/8/7/7,False,True,True,False,2
+micp:10,Microbiology I Practicals,Gram Negative Rods: Parvobacteria — Practical Approach,10,10,10,10,30,3,2231,18,8/8/7/7,False,True,True,False,1
+micp:11,Microbiology I Practicals,Mycobacterial Pathogenesis and Diagnosis — Practical Approach,10,10,10,10,30,3,2179,17,8/8/7/7,False,True,True,False,2
+hemp:0,Hematology I Practicals,Introduction to Haematology — Practical Approach,10,10,9,10,50,3,3935,30,14/10/13/13,False,True,True,False,1
+hemp:1,Hematology I Practicals,Haematopoiesis — Practical Approach,10,10,9,10,50,3,3716,30,13/13/11/13,False,True,True,False,1
+hemp:2,Hematology I Practicals,Erythropoiesis — Practical Approach,10,10,9,10,50,3,4164,30,14/12/12/12,False,True,True,False,1
+hemp:3,Hematology I Practicals,Leukopoiesis — Practical Approach,10,10,9,10,50,3,3686,30,13/12/14/11,False,True,True,False,1
+hemp:4,Hematology I Practicals,Thrombopoiesis — Practical Approach,10,10,9,10,50,3,3592,30,13/27/9/1,False,True,True,False,1
+hemp:5,Hematology I Practicals,"Blood Anticoagulants, Mechanism of Action and Effects on Blood Cells — Practical Approach",10,10,9,10,50,3,4359,30,10/34/6/0,False,True,True,False,2
+hemp:6,Hematology I Practicals,"Blood Sample Collection (Phlebotomy), Handling and Storage of Blood — Practical Approach",10,10,9,10,50,3,5037,30,11/31/7/1,False,True,True,False,3
+hemp:7,Hematology I Practicals,"Types of Haematological Stains, Principles of Staining and Staining Techniques — Practical Approach",10,10,10,10,30,3,2422,19,8/8/7/7,False,True,True,False,1
+hemp:8,Hematology I Practicals,Blood Smears/Films Preparation & Examination (Thick and Thin Blood Smears) — Practical Approach,10,10,10,10,30,3,2330,19,8/8/7/7,False,True,True,False,1
+hemp:9,Hematology I Practicals,Manual Estimation of Total Leukocyte Counts of Blood (Using Turk's Fluid) — Practical Approach,10,10,10,10,30,3,2332,19,8/8/7/7,False,True,True,False,1
+hemp:10,Hematology I Practicals,"Microscopy (Types, Uses and Care of Microscopes in Haematology) — Practical Approach",10,10,10,10,30,3,2346,19,8/8/7/7,False,True,True,False,3
+hemp:11,Hematology I Practicals,"Quality Assurance in Haematological Testing, Principles of Total Quality Management — Practical Approach",10,10,10,10,30,3,2331,19,8/8/7/7,False,True,True,False,2
+bc2p:0,Biochemistry II Practicals,Estimation of Plasma Glucose,9,10,8,10,50,3,3632,30,13/14/11/12,False,True,True,False,1
+bc2p:1,Biochemistry II Practicals,Sampling Techniques,9,10,8,10,50,3,3070,30,12/14/13/11,False,True,True,False,1
+bc2p:2,Biochemistry II Practicals,Order of Draw,9,10,8,10,50,3,2844,30,13/14/12/11,False,True,True,False,1
+bc2p:3,Biochemistry II Practicals,Phases of Analysis,10,10,9,10,50,3,3487,30,13/14/11/12,False,True,True,False,1
+bc2p:4,Biochemistry II Practicals,Spectrophotometry,10,10,9,10,50,3,4230,30,13/15/14/8,False,True,True,False,2
+bc2p:5,Biochemistry II Practicals,Dilution of Solutions,9,10,8,10,50,3,4809,30,14/11/13/12,False,True,True,False,2
+pat:0,General Pathology,Introduction to General Pathology,9,10,8,10,50,3,2800,30,12/14/12/12,False,True,False,False,0
+pat:1,General Pathology,"Cellular Adaptation, Cell Injury and Cell Death",9,10,8,10,50,3,3728,30,12/14/13/11,True,False,False,False,
+pat:2,General Pathology,Haemodynamic Disorders,11,10,10,10,50,3,3662,30,14/13/12/11,True,True,False,False,5
+pat:3,General Pathology,"Cell Cycle, Control and Applications",10,10,9,10,50,3,3292,30,14/13/13/10,True,False,False,False,
+pat:4,General Pathology,Acute Inflammation,10,11,11,10,55,3,4236,30,16/13/15/11,True,False,False,False,
+pat:5,General Pathology,Chemical Mediators of Inflammation,10,10,9,10,50,3,2933,30,14/13/11/12,False,True,False,False,1
+pat:6,General Pathology,Wound Healing — Tissue Repair/Regeneration,10,10,9,10,50,3,3607,30,13/13/12/12,True,False,False,False,
+pat:7,General Pathology,Chronic Inflammation,9,10,8,10,50,3,3303,30,13/14/11/12,True,False,False,False,
+pat:8,General Pathology,Acquired Immune Response,11,10,10,10,50,3,4653,30,12/14/13/11,True,False,False,False,
+pat:9,General Pathology,Cell Cycle and Neoplasia,10,10,9,10,50,3,3433,30,13/14/13/10,True,False,False,False,
+mic:0,Microbiology I,Introduction to Microbiology,10,10,9,10,50,3,4882,30,12/16/11/11,False,True,False,False,6
+mic:1,Microbiology I,Microbial Nutrition I,10,10,9,10,50,3,4106,30,13/11/15/11,False,True,False,False,2
+mic:2,Microbiology I,Microbial Nutrition II,10,10,9,10,50,3,4578,30,11/11/14/14,False,True,False,False,1
+mic:3,Microbiology I,Bacterial Genetics,9,10,8,10,50,3,4355,30,12/14/15/9,False,True,False,False,3
+mic:4,Microbiology I,Gram Positive Cocci,10,10,9,10,50,3,4272,30,11/14/14/11,False,True,False,False,1
+mic:5,Microbiology I,Gram Negative Cocci,10,10,9,10,50,3,4220,30,12/11/15/12,False,True,False,False,1
+mic:6,Microbiology I,"Gram Positive Rods: Bacillus, Corynebacterium and Listeria",10,10,9,10,50,3,4254,30,12/12/16/10,False,True,False,False,1
+mic:7,Microbiology I,Gram Positive Rods: Clostridium,10,10,9,10,50,3,4657,30,14/11/13/12,False,True,False,False,1
+mic:8,Microbiology I,Enterobacteriaceae,9,10,8,10,50,3,4281,30,13/12/12/13,False,True,False,False,1
+mic:9,Microbiology I,Pseudomonas Species,9,10,8,10,50,3,3940,30,14/13/11/12,False,True,False,False,4
+mic:10,Microbiology I,Gram Negative Rods: Parvobacteria,10,10,9,10,50,3,4567,30,14/12/11/13,False,True,False,False,1
+mic:11,Microbiology I,Mycobacterial Pathogenesis and Diagnosis,10,10,10,10,50,3,3821,30,14/12/13/11,False,True,False,False,1
+bc2:0,Biochemistry II,Lipid Metabolism,10,10,9,10,50,3,4950,30,13/12/14/11,False,True,False,False,3
+bc2:1,Biochemistry II,"Lipid Metabolism, Synthesis and De Novo Synthesis of Fatty Acids",10,10,9,10,50,3,4779,30,13/11/14/12,False,True,False,False,2
+bc2:2,Biochemistry II,"Bile Salts, Lipoprotein and Cholesterol Biosynthesis I (bile salts, bile pigments, bile acid, gall bladder secretion regulation, cholelithiasis)",10,10,9,10,50,3,4681,30,13/13/11/13,False,True,False,False,2
+bc2:3,Biochemistry II,"Bile Salts, Lipoprotein and Cholesterol Biosynthesis II (cholesterol biosynthesis, disorders of cholesterol biosynthesis)",10,10,9,10,50,3,4814,30,12/12/13/13,False,True,False,False,1
+bc2:4,Biochemistry II,Lipid Transport,10,10,9,10,50,3,5314,30,12/14/11/13,False,True,False,False,2
+bc2:5,Biochemistry II,Amino Acid Synthesis,10,10,9,10,50,3,5231,30,12/16/11/11,False,True,False,False,4
+bc2:6,Biochemistry II,Nitrogen and Amino Acid Metabolism,10,10,9,10,50,3,5221,30,12/13/12/13,False,True,False,False,3
+bc2:7,Biochemistry II,Fate of the Carbon Skeleton (Amino Acids),10,10,9,10,50,3,5237,30,12/16/13/9,False,True,False,False,1
+bc2:8,Biochemistry II,Transport of Ammonia,10,10,9,10,50,3,5207,30,12/14/14/10,False,True,False,False,4
+bc2:9,Biochemistry II,Catabolism of Sulfur-Containing Amino Acids,10,10,10,10,50,3,4622,30,12/13/15/10,False,True,False,False,1
+bc2:10,Biochemistry II,Free Radicals and Reactive Oxygen Species,10,10,9,10,50,3,5246,30,11/14/13/12,False,True,False,False,2
+bc2:11,Biochemistry II,Structural Proteins,10,10,9,10,50,3,5312,30,14/13/11/12,False,True,False,False,1
+bc2:12,Biochemistry II,Biosynthesis of Haem & Bilirubin,10,10,9,10,50,3,5510,30,12/16/12/10,False,True,False,False,5
+bc2:13,Biochemistry II,Haemoglobinopathies / Oxygen Carriers,10,10,9,10,50,3,5514,30,12/14/10/14,False,True,False,False,3
+bc2:14,Biochemistry II,"Applications of Molecular Techniques in Food Industry, Agriculture and Genetic Engineering",11,10,10,10,50,3,5553,30,13/11/16/10,False,True,False,False,1
+bc2:15,Biochemistry II,Biochemical Basis of Inheritable Diseases,10,10,9,10,50,3,4817,30,12/11/15/12,False,True,False,False,6
+hem:0,Hematology I,Introduction to Haematology,10,10,9,10,50,3,3274,30,11/25/12/2,False,True,False,False,1
+hem:1,Hematology I,Haematopoiesis,10,10,9,10,50,3,4002,30,8/31/11/0,True,False,False,False,
+hem:2,Hematology I,Erythropoiesis,10,10,9,10,50,3,3386,30,10/34/6/0,False,True,False,False,2
+hem:3,Hematology I,Leukopoiesis,10,10,9,10,50,3,3277,30,12/36/2/0,False,True,False,False,1
+hem:4,Hematology I,Thrombopoiesis,10,10,9,10,50,3,3676,30,10/30/10/0,False,True,False,False,4
+hem:5,Hematology I,"Blood Anticoagulants, Mechanism of Action and Effects on Blood Cells",10,10,9,10,50,3,4096,30,13/12/13/12,True,False,False,False,
+hem:6,Hematology I,"Blood Sample Collection (Phlebotomy), Handling and Storage of Blood",10,10,9,10,50,3,5008,30,12/16/12/10,False,True,False,False,3
+hem:7,Hematology I,"Types of Haematological Stains, Principles of Staining and Staining Techniques",10,10,9,10,50,3,4691,30,12/11/14/13,False,True,False,False,1
+hem:8,Hematology I,Blood Smears/Films Preparation & Examination (Thick and Thin Blood Smears),10,10,10,10,50,3,4566,30,13/12/12/13,False,True,False,False,3
+hem:9,Hematology I,Manual Estimation of Total Leukocyte Counts of Blood (Using Turk's Fluid),10,10,9,10,50,3,4509,30,12/13/12/13,False,True,False,False,1
+hem:10,Hematology I,"Microscopy (Types, Uses and Care of Microscopes in Haematology)",11,10,10,10,50,3,5438,30,12/13/12/13,False,True,False,False,2
+hem:11,Hematology I,"Quality Assurance in Haematological Testing, Principles of Total Quality Management",10,10,9,10,50,3,4784,30,12/13/11/14,False,True,False,False,1
+pha:0,Pharmacology I,Principles of Drug Action: General Introduction,10,10,10,10,50,3,3565,30,13/25/11/1,False,True,False,False,5
+pha:1,Pharmacology I,Principles of Drug Action: Targets of Drug Action,10,10,10,10,50,3,3340,30,19/24/6/1,True,False,False,False,
+pha:2,Pharmacology I,Principles of Drug Action: How Drugs Act — Signal Transduction,10,11,11,10,50,3,3889,30,26/17/5/2,True,False,False,False,
+pha:3,Pharmacology I,Principles of Drug Action: Quantitative Drug-Receptor Interactions,10,10,10,10,50,3,3891,30,16/30/3/1,True,False,False,False,
+pha:4,Pharmacology I,General/Introductory Pharmacology: Pharmacokinetics,10,10,10,10,50,3,4354,30,10/31/4/5,True,False,False,False,
+pha:5,Pharmacology I,Adrenergic Pharmacology,10,10,10,10,50,3,4386,30,13/23/12/2,True,False,False,False,
+pha:6,Pharmacology I,Cholinergic Pharmacology,11,11,11,10,50,3,4847,30,12/31/5/2,True,False,False,False,
+an2:0,Anatomy II,The Abdomen & Abdominal Walls,10,10,10,10,50,3,2613,32,4/40/6/0,False,True,False,True,1
+an2:1,Anatomy II,Peritoneum and Peritoneal Cavity,10,10,10,10,50,3,2259,32,7/42/1/0,False,True,False,False,1
+an2:2,Anatomy II,Gastrointestinal Tract and Accessory Organs,10,10,10,10,50,3,2646,28,14/30/5/1,False,True,False,False,6
+an2:3,Anatomy II,Neurovasculature of the GI Tract,10,10,10,10,50,3,2679,28,12/34/3/1,False,True,False,False,1
+an2:4,Anatomy II,Reproductive System,10,10,10,10,50,3,2521,30,9/38/2/1,False,True,False,False,3
+an2:5,Anatomy II,Pelvis and Perineum,10,10,10,10,50,3,2684,30,12/37/0/1,False,True,False,False,2
+an2:6,Anatomy II,Thorax,10,10,10,10,50,3,3597,30,13/31/5/1,False,True,False,True,1
+an2:7,Anatomy II,Circulatory System,10,10,10,10,50,3,3603,30,16/27/6/1,False,True,False,False,2
+an2:8,Anatomy II,Cardiovascular System,10,10,10,10,50,3,3747,30,17/27/5/1,True,True,False,False,1
+an2:9,Anatomy II,Respiratory System,10,10,10,10,50,3,3612,30,8/23/13/6,False,True,False,True,2
+an2:10,Anatomy II,Digestive System,10,10,10,10,50,3,3404,30,13/24/10/3,False,True,False,False,1
+an2:11,Anatomy II,Urinary System,10,10,10,10,50,3,2891,26,9/17/17/7,False,True,False,False,2
+an2:12,Anatomy II,Microscopic Anatomy — Histology of the Cardiovascular System,10,10,10,10,50,3,2823,26,8/34/7/1,False,True,False,False,1
+an2:13,Anatomy II,Microscopic Anatomy — Histology of the Respiratory System,10,10,10,10,50,3,2670,24,17/16/16/1,False,True,False,False,1
+an2:14,Anatomy II,Microscopic Anatomy — Histology of the GI Tract,10,10,10,10,50,3,3941,30,14/17/16/3,False,True,False,False,3
+an2:15,Anatomy II,Microscopic Anatomy — Histology of the Urinary System,10,10,10,10,50,3,3943,30,11/29/10/0,False,True,False,False,2

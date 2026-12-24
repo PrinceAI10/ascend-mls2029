@@ -1,0 +1,1116 @@
+{
+  "changed": [
+    "ph2p:0",
+    "ph2p:1",
+    "ph2p:2",
+    "ph2p:3",
+    "ph2p:4",
+    "ph2p:5",
+    "ph2p:6",
+    "an2:1",
+    "an2:11",
+    "an2:13",
+    "an2:2",
+    "an2:3",
+    "an2:5",
+    "an2:4",
+    "an2:12",
+    "hem:0",
+    "hem:1",
+    "hem:2",
+    "hem:3",
+    "hem:4",
+    "hem:5",
+    "hem:6",
+    "hem:7",
+    "hem:8",
+    "hem:9",
+    "hem:10",
+    "hem:11",
+    "bc2:0",
+    "bc2:1",
+    "bc2:2",
+    "bc2:3",
+    "bc2:4",
+    "bc2:5",
+    "bc2:6",
+    "bc2:7",
+    "bc2:8",
+    "bc2:9",
+    "bc2:10",
+    "bc2:11",
+    "bc2:12",
+    "bc2:13",
+    "bc2:15",
+    "mic:0",
+    "mic:1",
+    "mic:2",
+    "mic:3",
+    "mic:4",
+    "mic:5",
+    "mic:6",
+    "mic:7",
+    "mic:8",
+    "mic:9",
+    "mic:10",
+    "mic:11",
+    "pat:0",
+    "pat:1",
+    "pat:2",
+    "pat:3",
+    "pat:4",
+    "pat:5",
+    "pat:6",
+    "pat:7",
+    "pat:9",
+    "ph2:1",
+    "ph2:2",
+    "ph2:3",
+    "ph2:4",
+    "ph2:5",
+    "ph2:6",
+    "bc2p:0",
+    "bc2p:1",
+    "bc2p:2",
+    "bc2p:3",
+    "bc2p:4",
+    "bc2p:5",
+    "hemp:0",
+    "hemp:1",
+    "hemp:2",
+    "hemp:3",
+    "hemp:4",
+    "hemp:5",
+    "hemp:6",
+    "micp:0",
+    "micp:1",
+    "micp:2"
+  ],
+  "log": [
+    {
+      "key": "ph2:1",
+      "kind": "standalone stem",
+      "detail": "ph2:1#46"
+    },
+    {
+      "key": "ph2:2",
+      "kind": "standalone stem",
+      "detail": "ph2:2#46"
+    },
+    {
+      "key": "ph2:3",
+      "kind": "standalone stem",
+      "detail": "ph2:3#46"
+    },
+    {
+      "key": "ph2:3",
+      "kind": "standalone stem",
+      "detail": "ph2:3#49"
+    },
+    {
+      "key": "ph2:4",
+      "kind": "standalone stem",
+      "detail": "ph2:4#46"
+    },
+    {
+      "key": "ph2:5",
+      "kind": "standalone stem",
+      "detail": "ph2:5#46"
+    },
+    {
+      "key": "ph2:6",
+      "kind": "standalone stem",
+      "detail": "ph2:6#46"
+    },
+    {
+      "key": "hemp:0",
+      "kind": "standalone stem",
+      "detail": "hemp:0#46"
+    },
+    {
+      "key": "hemp:1",
+      "kind": "standalone stem",
+      "detail": "hemp:1#46"
+    },
+    {
+      "key": "hemp:2",
+      "kind": "standalone stem",
+      "detail": "hemp:2#46"
+    },
+    {
+      "key": "hemp:2",
+      "kind": "standalone stem",
+      "detail": "hemp:2#47"
+    },
+    {
+      "key": "hemp:2",
+      "kind": "standalone stem",
+      "detail": "hemp:2#48"
+    },
+    {
+      "key": "hemp:2",
+      "kind": "standalone stem",
+      "detail": "hemp:2#49"
+    },
+    {
+      "key": "hemp:2",
+      "kind": "standalone stem",
+      "detail": "hemp:2#50"
+    },
+    {
+      "key": "hemp:3",
+      "kind": "standalone stem",
+      "detail": "hemp:3#46"
+    },
+    {
+      "key": "hemp:3",
+      "kind": "standalone stem",
+      "detail": "hemp:3#47"
+    },
+    {
+      "key": "hemp:3",
+      "kind": "standalone stem",
+      "detail": "hemp:3#49"
+    },
+    {
+      "key": "hemp:6",
+      "kind": "standalone stem",
+      "detail": "hemp:6#46"
+    },
+    {
+      "key": "hemp:6",
+      "kind": "standalone stem",
+      "detail": "hemp:6#47"
+    },
+    {
+      "key": "hemp:6",
+      "kind": "standalone stem",
+      "detail": "hemp:6#48"
+    },
+    {
+      "key": "hemp:6",
+      "kind": "standalone stem",
+      "detail": "hemp:6#49"
+    },
+    {
+      "key": "hemp:6",
+      "kind": "standalone stem",
+      "detail": "hemp:6#50"
+    },
+    {
+      "key": "bc2p:0",
+      "kind": "standalone stem",
+      "detail": "bc2p:0#46"
+    },
+    {
+      "key": "bc2p:0",
+      "kind": "standalone stem",
+      "detail": "bc2p:0#47"
+    },
+    {
+      "key": "bc2p:0",
+      "kind": "standalone stem",
+      "detail": "bc2p:0#48"
+    },
+    {
+      "key": "bc2p:1",
+      "kind": "standalone stem",
+      "detail": "bc2p:1#46"
+    },
+    {
+      "key": "bc2p:2",
+      "kind": "standalone stem",
+      "detail": "bc2p:2#46"
+    },
+    {
+      "key": "bc2p:3",
+      "kind": "standalone stem",
+      "detail": "bc2p:3#46"
+    },
+    {
+      "key": "bc2p:4",
+      "kind": "standalone stem",
+      "detail": "bc2p:4#46"
+    },
+    {
+      "key": "bc2p:5",
+      "kind": "standalone stem",
+      "detail": "bc2p:5#46"
+    },
+    {
+      "key": "pat:0",
+      "kind": "standalone stem",
+      "detail": "pat:0#46"
+    },
+    {
+      "key": "pat:0",
+      "kind": "standalone stem",
+      "detail": "pat:0#47"
+    },
+    {
+      "key": "pat:2",
+      "kind": "standalone stem",
+      "detail": "pat:2#46"
+    },
+    {
+      "key": "pat:3",
+      "kind": "standalone stem",
+      "detail": "pat:3#46"
+    },
+    {
+      "key": "pat:3",
+      "kind": "standalone stem",
+      "detail": "pat:3#50"
+    },
+    {
+      "key": "pat:4",
+      "kind": "standalone stem",
+      "detail": "pat:4#46"
+    },
+    {
+      "key": "pat:5",
+      "kind": "standalone stem",
+      "detail": "pat:5#46"
+    },
+    {
+      "key": "pat:6",
+      "kind": "standalone stem",
+      "detail": "pat:6#46"
+    },
+    {
+      "key": "pat:7",
+      "kind": "standalone stem",
+      "detail": "pat:7#46"
+    },
+    {
+      "key": "pat:9",
+      "kind": "standalone stem",
+      "detail": "pat:9#46"
+    },
+    {
+      "key": "mic:0",
+      "kind": "standalone stem",
+      "detail": "mic:0#46"
+    },
+    {
+      "key": "mic:1",
+      "kind": "standalone stem",
+      "detail": "mic:1#46"
+    },
+    {
+      "key": "mic:1",
+      "kind": "standalone stem",
+      "detail": "mic:1#47"
+    },
+    {
+      "key": "mic:2",
+      "kind": "standalone stem",
+      "detail": "mic:2#46"
+    },
+    {
+      "key": "mic:3",
+      "kind": "standalone stem",
+      "detail": "mic:3#46"
+    },
+    {
+      "key": "mic:4",
+      "kind": "standalone stem",
+      "detail": "mic:4#46"
+    },
+    {
+      "key": "mic:4",
+      "kind": "standalone stem",
+      "detail": "mic:4#47"
+    },
+    {
+      "key": "mic:5",
+      "kind": "standalone stem",
+      "detail": "mic:5#46"
+    },
+    {
+      "key": "mic:6",
+      "kind": "standalone stem",
+      "detail": "mic:6#46"
+    },
+    {
+      "key": "mic:7",
+      "kind": "standalone stem",
+      "detail": "mic:7#46"
+    },
+    {
+      "key": "mic:8",
+      "kind": "standalone stem",
+      "detail": "mic:8#46"
+    },
+    {
+      "key": "mic:8",
+      "kind": "standalone stem",
+      "detail": "mic:8#47"
+    },
+    {
+      "key": "mic:8",
+      "kind": "standalone stem",
+      "detail": "mic:8#49"
+    },
+    {
+      "key": "mic:9",
+      "kind": "standalone stem",
+      "detail": "mic:9#46"
+    },
+    {
+      "key": "mic:9",
+      "kind": "standalone stem",
+      "detail": "mic:9#47"
+    },
+    {
+      "key": "mic:10",
+      "kind": "standalone stem",
+      "detail": "mic:10#46"
+    },
+    {
+      "key": "mic:10",
+      "kind": "standalone stem",
+      "detail": "mic:10#47"
+    },
+    {
+      "key": "mic:11",
+      "kind": "standalone stem",
+      "detail": "mic:11#46"
+    },
+    {
+      "key": "mic:11",
+      "kind": "standalone stem",
+      "detail": "mic:11#47"
+    },
+    {
+      "key": "bc2:0",
+      "kind": "standalone stem",
+      "detail": "bc2:0#46"
+    },
+    {
+      "key": "bc2:1",
+      "kind": "standalone stem",
+      "detail": "bc2:1#46"
+    },
+    {
+      "key": "bc2:2",
+      "kind": "standalone stem",
+      "detail": "bc2:2#46"
+    },
+    {
+      "key": "bc2:2",
+      "kind": "standalone stem",
+      "detail": "bc2:2#49"
+    },
+    {
+      "key": "bc2:3",
+      "kind": "standalone stem",
+      "detail": "bc2:3#46"
+    },
+    {
+      "key": "bc2:4",
+      "kind": "standalone stem",
+      "detail": "bc2:4#46"
+    },
+    {
+      "key": "bc2:5",
+      "kind": "standalone stem",
+      "detail": "bc2:5#46"
+    },
+    {
+      "key": "bc2:6",
+      "kind": "standalone stem",
+      "detail": "bc2:6#46"
+    },
+    {
+      "key": "bc2:7",
+      "kind": "standalone stem",
+      "detail": "bc2:7#46"
+    },
+    {
+      "key": "bc2:8",
+      "kind": "standalone stem",
+      "detail": "bc2:8#46"
+    },
+    {
+      "key": "bc2:9",
+      "kind": "standalone stem",
+      "detail": "bc2:9#46"
+    },
+    {
+      "key": "bc2:9",
+      "kind": "standalone stem",
+      "detail": "bc2:9#47"
+    },
+    {
+      "key": "bc2:10",
+      "kind": "standalone stem",
+      "detail": "bc2:10#46"
+    },
+    {
+      "key": "bc2:11",
+      "kind": "standalone stem",
+      "detail": "bc2:11#46"
+    },
+    {
+      "key": "bc2:12",
+      "kind": "standalone stem",
+      "detail": "bc2:12#46"
+    },
+    {
+      "key": "bc2:13",
+      "kind": "standalone stem",
+      "detail": "bc2:13#46"
+    },
+    {
+      "key": "bc2:15",
+      "kind": "standalone stem",
+      "detail": "bc2:15#46"
+    },
+    {
+      "key": "bc2:15",
+      "kind": "standalone stem",
+      "detail": "bc2:15#47"
+    },
+    {
+      "key": "hem:6",
+      "kind": "standalone stem",
+      "detail": "hem:6#46"
+    },
+    {
+      "key": "hem:7",
+      "kind": "standalone stem",
+      "detail": "hem:7#46"
+    },
+    {
+      "key": "hem:8",
+      "kind": "standalone stem",
+      "detail": "hem:8#46"
+    },
+    {
+      "key": "hem:8",
+      "kind": "standalone stem",
+      "detail": "hem:8#49"
+    },
+    {
+      "key": "hem:8",
+      "kind": "standalone stem",
+      "detail": "hem:8#50"
+    },
+    {
+      "key": "hem:9",
+      "kind": "standalone stem",
+      "detail": "hem:9#46"
+    },
+    {
+      "key": "hem:10",
+      "kind": "standalone stem",
+      "detail": "hem:10#46"
+    },
+    {
+      "key": "hem:10",
+      "kind": "standalone stem",
+      "detail": "hem:10#47"
+    },
+    {
+      "key": "hem:11",
+      "kind": "standalone stem",
+      "detail": "hem:11#46"
+    },
+    {
+      "key": "ph2p:0",
+      "kind": "video search link",
+      "detail": "Blood pressure measurement and Korotkoff sounds"
+    },
+    {
+      "key": "ph2p:0",
+      "kind": "video search link",
+      "detail": "Cardiac output peripheral resistance and baroreceptor reflex"
+    },
+    {
+      "key": "ph2p:0",
+      "kind": "video search link",
+      "detail": "Blood pressure measurement sources of error"
+    },
+    {
+      "key": "ph2p:1",
+      "kind": "video search link",
+      "detail": "Mechanics of pulmonary ventilation"
+    },
+    {
+      "key": "ph2p:1",
+      "kind": "video search link",
+      "detail": "Lung volumes capacities and spirometry"
+    },
+    {
+      "key": "ph2p:1",
+      "kind": "video search link",
+      "detail": "Obstructive restrictive and mixed pulmonary function tests"
+    },
+    {
+      "key": "ph2p:2",
+      "kind": "video search link",
+      "detail": "Microhematocrit packed cell volume principle"
+    },
+    {
+      "key": "ph2p:2",
+      "kind": "video search link",
+      "detail": "Haematocrit calculation MCV and MCHC"
+    },
+    {
+      "key": "ph2p:2",
+      "kind": "video search link",
+      "detail": "Anemia polycythemia and hematocrit interpretation"
+    },
+    {
+      "key": "ph2p:3",
+      "kind": "video search link",
+      "detail": "Cardiac cycle filling and ejection pressure volume loop"
+    },
+    {
+      "key": "ph2p:3",
+      "kind": "video search link",
+      "detail": "Stroke volume preload afterload contractility"
+    },
+    {
+      "key": "ph2p:3",
+      "kind": "video search link",
+      "detail": "Cardiac output Frank Starling mechanism calculation"
+    },
+    {
+      "key": "ph2p:4",
+      "kind": "video search link",
+      "detail": "Vitalograph forced spirometry technique"
+    },
+    {
+      "key": "ph2p:4",
+      "kind": "video search link",
+      "detail": "Spirometry acceptability repeatability spirogram"
+    },
+    {
+      "key": "ph2p:4",
+      "kind": "video search link",
+      "detail": "Interpret spirometry flow volume loops reference values"
+    },
+    {
+      "key": "ph2p:5",
+      "kind": "video search link",
+      "detail": "Urinalysis physical chemical microscopic examination"
+    },
+    {
+      "key": "ph2p:5",
+      "kind": "video search link",
+      "detail": "Urine dipstick interpretation glucose protein blood nitrites"
+    },
+    {
+      "key": "ph2p:5",
+      "kind": "video search link",
+      "detail": "Urine sediment microscopy cells casts crystals"
+    },
+    {
+      "key": "ph2p:6",
+      "kind": "video search link",
+      "detail": "ABO blood group system and RhD genetics"
+    },
+    {
+      "key": "ph2p:6",
+      "kind": "video search link",
+      "detail": "Blood grouping forward reverse agglutination practical"
+    },
+    {
+      "key": "ph2p:6",
+      "kind": "video search link",
+      "detail": "Transfusion compatibility and hemolytic disease of the newborn"
+    },
+    {
+      "key": "micp:2",
+      "kind": "display title",
+      "detail": "Microbial Nutrition, Cultivation and Growth II — Practical Approach -> Microbial Nutrition II — Practical Approach"
+    },
+    {
+      "key": "pat:0",
+      "kind": "display title",
+      "detail": "Introduction to Pathology -> Introduction to General Pathology"
+    },
+    {
+      "key": "mic:1",
+      "kind": "display title",
+      "detail": "Microbial Nutrition, Cultivation and Growth I -> Microbial Nutrition I"
+    },
+    {
+      "key": "mic:2",
+      "kind": "display title",
+      "detail": "Microbial Nutrition, Cultivation and Growth II -> Microbial Nutrition II"
+    },
+    {
+      "key": "an2:1",
+      "kind": "display title",
+      "detail": "The Peritoneum & Peritoneal Cavity -> Peritoneum and Peritoneal Cavity"
+    },
+    {
+      "key": "an2:2",
+      "kind": "video search link",
+      "detail": "The Digestive System"
+    },
+    {
+      "key": "an2:2",
+      "kind": "video search link",
+      "detail": "Stomach Anatomy and Function"
+    },
+    {
+      "key": "an2:2",
+      "kind": "video search link",
+      "detail": "Liver, Gallbladder, and Pancreas — Anatomy and Function"
+    },
+    {
+      "key": "an2:3",
+      "kind": "video search link",
+      "detail": "Blood Supply to the Gut"
+    },
+    {
+      "key": "an2:3",
+      "kind": "video search link",
+      "detail": "Portal Venous System and Portocaval Anastomoses"
+    },
+    {
+      "key": "an2:3",
+      "kind": "video search link",
+      "detail": "Enteric Nervous System and Referred Pain"
+    },
+    {
+      "key": "an2:4",
+      "kind": "video search link",
+      "detail": "Male Reproductive System"
+    },
+    {
+      "key": "an2:4",
+      "kind": "video search link",
+      "detail": "Female Reproductive System"
+    },
+    {
+      "key": "an2:4",
+      "kind": "video search link",
+      "detail": "Reproductive Embryology and Fetal Circulation"
+    },
+    {
+      "key": "an2:5",
+      "kind": "video search link",
+      "detail": "Anatomy of the Pelvis"
+    },
+    {
+      "key": "an2:5",
+      "kind": "video search link",
+      "detail": "Pelvic Floor Muscles and Perineum"
+    },
+    {
+      "key": "an2:5",
+      "kind": "video search link",
+      "detail": "Pelvic Autonomic Nervous System"
+    },
+    {
+      "key": "an2:11",
+      "kind": "video search link",
+      "detail": "The Urinary System: From Your Kidneys to Your Toilet"
+    },
+    {
+      "key": "an2:11",
+      "kind": "video search link",
+      "detail": "The Kidney and Nephron"
+    },
+    {
+      "key": "an2:11",
+      "kind": "video search link",
+      "detail": "The Urinary System"
+    },
+    {
+      "key": "an2:12",
+      "kind": "video search link",
+      "detail": "Histology of Blood Vessels"
+    },
+    {
+      "key": "an2:12",
+      "kind": "video search link",
+      "detail": "Atherosclerosis"
+    },
+    {
+      "key": "an2:12",
+      "kind": "video search link",
+      "detail": "Capillary Types and Function"
+    },
+    {
+      "key": "an2:13",
+      "kind": "video search link",
+      "detail": "Histology of the Respiratory System"
+    },
+    {
+      "key": "an2:13",
+      "kind": "video search link",
+      "detail": "Lung Histology — Alveoli and Blood-Air Barrier"
+    },
+    {
+      "key": "an2:13",
+      "kind": "video search link",
+      "detail": "Respiratory Histology and Surfactant"
+    },
+    {
+      "key": "mic:11",
+      "kind": "clinical correction",
+      "detail": "WHO 2026 RR/MDR/pre-XDR/XDR definitions, limitations of NAAT and AFB, removed outdated universal treatment regimen in case"
+    },
+    {
+      "key": "bc2:9",
+      "kind": "clinical correction",
+      "detail": "CBS vs remethylation biochemical pattern and case; removed misleading lens direction"
+    },
+    {
+      "key": "ph2:3",
+      "kind": "clinical correction",
+      "detail": "explicit CD4 criterion for AIDS teaching case"
+    },
+    {
+      "key": "hem:8",
+      "kind": "clinical correction",
+      "detail": "platelet-clump reporting and non-universal field factors; aligned with rewritten practical"
+    },
+    {
+      "key": "hemp:3",
+      "kind": "clinical clarification",
+      "detail": "acute-leukaemia lineage requires validated specialist classification"
+    },
+    {
+      "key": "mic:10",
+      "kind": "clinical clarification",
+      "detail": "Hib species identification is separate from capsular typing; precise capsule name"
+    },
+    {
+      "key": "an2:3",
+      "kind": "added reasoning section",
+      "detail": "Tenth question and answer on collateral circulation"
+    },
+    {
+      "key": "ph2:1",
+      "kind": "Socratic format",
+      "detail": "Existing answered consolidation case question(s) explicitly labelled: 1"
+    },
+    {
+      "key": "ph2:2",
+      "kind": "Socratic format",
+      "detail": "Existing answered consolidation case question(s) explicitly labelled: 2"
+    },
+    {
+      "key": "ph2:3",
+      "kind": "Socratic format",
+      "detail": "Existing answered consolidation case question(s) explicitly labelled: 2"
+    },
+    {
+      "key": "ph2:4",
+      "kind": "Socratic format",
+      "detail": "Existing answered consolidation case question(s) explicitly labelled: 1"
+    },
+    {
+      "key": "ph2:5",
+      "kind": "Socratic format",
+      "detail": "Existing answered consolidation case question(s) explicitly labelled: 2"
+    },
+    {
+      "key": "ph2:6",
+      "kind": "Socratic format",
+      "detail": "Existing answered consolidation case question(s) explicitly labelled: 1"
+    },
+    {
+      "key": "micp:0",
+      "kind": "Socratic format",
+      "detail": "Existing answered consolidation case question(s) explicitly labelled: 1"
+    },
+    {
+      "key": "micp:1",
+      "kind": "Socratic format",
+      "detail": "Existing answered consolidation case question(s) explicitly labelled: 1"
+    },
+    {
+      "key": "micp:2",
+      "kind": "Socratic format",
+      "detail": "Existing answered consolidation case question(s) explicitly labelled: 1"
+    },
+    {
+      "key": "hemp:0",
+      "kind": "Socratic format",
+      "detail": "Existing answered consolidation case question(s) explicitly labelled: 1"
+    },
+    {
+      "key": "hemp:1",
+      "kind": "Socratic format",
+      "detail": "Existing answered consolidation case question(s) explicitly labelled: 1"
+    },
+    {
+      "key": "hemp:2",
+      "kind": "Socratic format",
+      "detail": "Existing answered consolidation case question(s) explicitly labelled: 1"
+    },
+    {
+      "key": "hemp:3",
+      "kind": "Socratic format",
+      "detail": "Existing answered consolidation case question(s) explicitly labelled: 1"
+    },
+    {
+      "key": "hemp:4",
+      "kind": "Socratic format",
+      "detail": "Existing answered consolidation case question(s) explicitly labelled: 1"
+    },
+    {
+      "key": "hemp:5",
+      "kind": "Socratic format",
+      "detail": "Existing answered consolidation case question(s) explicitly labelled: 1"
+    },
+    {
+      "key": "hemp:6",
+      "kind": "Socratic format",
+      "detail": "Existing answered consolidation case question(s) explicitly labelled: 1"
+    },
+    {
+      "key": "bc2p:0",
+      "kind": "Socratic format",
+      "detail": "Existing answered consolidation case question(s) explicitly labelled: 2"
+    },
+    {
+      "key": "bc2p:1",
+      "kind": "Socratic format",
+      "detail": "Existing answered consolidation case question(s) explicitly labelled: 2"
+    },
+    {
+      "key": "bc2p:2",
+      "kind": "Socratic format",
+      "detail": "Existing answered consolidation case question(s) explicitly labelled: 2"
+    },
+    {
+      "key": "bc2p:3",
+      "kind": "Socratic format",
+      "detail": "Existing answered consolidation case question(s) explicitly labelled: 1"
+    },
+    {
+      "key": "bc2p:4",
+      "kind": "Socratic format",
+      "detail": "Existing answered consolidation case question(s) explicitly labelled: 1"
+    },
+    {
+      "key": "bc2p:5",
+      "kind": "Socratic format",
+      "detail": "Existing answered consolidation case question(s) explicitly labelled: 2"
+    },
+    {
+      "key": "pat:0",
+      "kind": "Socratic format",
+      "detail": "Existing answered consolidation case question(s) explicitly labelled: 2"
+    },
+    {
+      "key": "pat:1",
+      "kind": "Socratic format",
+      "detail": "Existing answered consolidation case question(s) explicitly labelled: 2"
+    },
+    {
+      "key": "pat:3",
+      "kind": "Socratic format",
+      "detail": "Existing answered consolidation case question(s) explicitly labelled: 1"
+    },
+    {
+      "key": "pat:5",
+      "kind": "Socratic format",
+      "detail": "Existing answered consolidation case question(s) explicitly labelled: 1"
+    },
+    {
+      "key": "pat:6",
+      "kind": "Socratic format",
+      "detail": "Existing answered consolidation case question(s) explicitly labelled: 1"
+    },
+    {
+      "key": "pat:7",
+      "kind": "Socratic format",
+      "detail": "Existing answered consolidation case question(s) explicitly labelled: 2"
+    },
+    {
+      "key": "pat:9",
+      "kind": "Socratic format",
+      "detail": "Existing answered consolidation case question(s) explicitly labelled: 1"
+    },
+    {
+      "key": "mic:0",
+      "kind": "Socratic format",
+      "detail": "Existing answered consolidation case question(s) explicitly labelled: 1"
+    },
+    {
+      "key": "mic:1",
+      "kind": "Socratic format",
+      "detail": "Existing answered consolidation case question(s) explicitly labelled: 1"
+    },
+    {
+      "key": "mic:2",
+      "kind": "Socratic format",
+      "detail": "Existing answered consolidation case question(s) explicitly labelled: 1"
+    },
+    {
+      "key": "mic:3",
+      "kind": "Socratic format",
+      "detail": "Existing answered consolidation case question(s) explicitly labelled: 2"
+    },
+    {
+      "key": "mic:4",
+      "kind": "Socratic format",
+      "detail": "Existing answered consolidation case question(s) explicitly labelled: 1"
+    },
+    {
+      "key": "mic:5",
+      "kind": "Socratic format",
+      "detail": "Existing answered consolidation case question(s) explicitly labelled: 1"
+    },
+    {
+      "key": "mic:6",
+      "kind": "Socratic format",
+      "detail": "Existing answered consolidation case question(s) explicitly labelled: 1"
+    },
+    {
+      "key": "mic:7",
+      "kind": "Socratic format",
+      "detail": "Existing answered consolidation case question(s) explicitly labelled: 1"
+    },
+    {
+      "key": "mic:8",
+      "kind": "Socratic format",
+      "detail": "Existing answered consolidation case question(s) explicitly labelled: 2"
+    },
+    {
+      "key": "mic:9",
+      "kind": "Socratic format",
+      "detail": "Existing answered consolidation case question(s) explicitly labelled: 2"
+    },
+    {
+      "key": "mic:10",
+      "kind": "Socratic format",
+      "detail": "Existing answered consolidation case question(s) explicitly labelled: 1"
+    },
+    {
+      "key": "bc2:0",
+      "kind": "Socratic format",
+      "detail": "Existing answered consolidation case question(s) explicitly labelled: 1"
+    },
+    {
+      "key": "bc2:1",
+      "kind": "Socratic format",
+      "detail": "Existing answered consolidation case question(s) explicitly labelled: 1"
+    },
+    {
+      "key": "bc2:2",
+      "kind": "Socratic format",
+      "detail": "Existing answered consolidation case question(s) explicitly labelled: 1"
+    },
+    {
+      "key": "bc2:3",
+      "kind": "Socratic format",
+      "detail": "Existing answered consolidation case question(s) explicitly labelled: 1"
+    },
+    {
+      "key": "bc2:4",
+      "kind": "Socratic format",
+      "detail": "Existing answered consolidation case question(s) explicitly labelled: 1"
+    },
+    {
+      "key": "bc2:5",
+      "kind": "Socratic format",
+      "detail": "Existing answered consolidation case question(s) explicitly labelled: 1"
+    },
+    {
+      "key": "bc2:6",
+      "kind": "Socratic format",
+      "detail": "Existing answered consolidation case question(s) explicitly labelled: 1"
+    },
+    {
+      "key": "bc2:7",
+      "kind": "Socratic format",
+      "detail": "Existing answered consolidation case question(s) explicitly labelled: 1"
+    },
+    {
+      "key": "bc2:8",
+      "kind": "Socratic format",
+      "detail": "Existing answered consolidation case question(s) explicitly labelled: 1"
+    },
+    {
+      "key": "bc2:10",
+      "kind": "Socratic format",
+      "detail": "Existing answered consolidation case question(s) explicitly labelled: 1"
+    },
+    {
+      "key": "bc2:11",
+      "kind": "Socratic format",
+      "detail": "Existing answered consolidation case question(s) explicitly labelled: 1"
+    },
+    {
+      "key": "bc2:12",
+      "kind": "Socratic format",
+      "detail": "Existing answered consolidation case question(s) explicitly labelled: 1"
+    },
+    {
+      "key": "bc2:13",
+      "kind": "Socratic format",
+      "detail": "Existing answered consolidation case question(s) explicitly labelled: 1"
+    },
+    {
+      "key": "bc2:15",
+      "kind": "Socratic format",
+      "detail": "Existing answered consolidation case question(s) explicitly labelled: 1"
+    },
+    {
+      "key": "hem:0",
+      "kind": "Socratic format",
+      "detail": "Existing answered consolidation case question(s) explicitly labelled: 1"
+    },
+    {
+      "key": "hem:1",
+      "kind": "Socratic format",
+      "detail": "Existing answered consolidation case question(s) explicitly labelled: 1"
+    },
+    {
+      "key": "hem:2",
+      "kind": "Socratic format",
+      "detail": "Existing answered consolidation case question(s) explicitly labelled: 1"
+    },
+    {
+      "key": "hem:3",
+      "kind": "Socratic format",
+      "detail": "Existing answered consolidation case question(s) explicitly labelled: 1"
+    },
+    {
+      "key": "hem:4",
+      "kind": "Socratic format",
+      "detail": "Existing answered consolidation case question(s) explicitly labelled: 2"
+    },
+    {
+      "key": "hem:5",
+      "kind": "Socratic format",
+      "detail": "Existing answered consolidation case question(s) explicitly labelled: 1"
+    },
+    {
+      "key": "hem:6",
+      "kind": "Socratic format",
+      "detail": "Existing answered consolidation case question(s) explicitly labelled: 1"
+    },
+    {
+      "key": "hem:7",
+      "kind": "Socratic format",
+      "detail": "Existing answered consolidation case question(s) explicitly labelled: 1"
+    },
+    {
+      "key": "hem:9",
+      "kind": "Socratic format",
+      "detail": "Existing answered consolidation case question(s) explicitly labelled: 1"
+    },
+    {
+      "key": "hem:11",
+      "kind": "Socratic format",
+      "detail": "Existing answered consolidation case question(s) explicitly labelled: 1"
+    },
+    {
+      "key": "hem:8",
+      "kind": "clinical clarification",
+      "detail": "Removed residual claims that microscopy universally overrides automated testing; clarified monolayer review."
+    }
+  ]
+}

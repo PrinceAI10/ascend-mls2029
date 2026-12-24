@@ -1,0 +1,919 @@
+[
+  {
+    "key": "ph2:0",
+    "atlas": true,
+    "animation": false,
+    "vitro": false,
+    "muscle": true
+  },
+  {
+    "key": "ph2:1",
+    "atlas": true,
+    "animation": true,
+    "vitro": false,
+    "muscle": false,
+    "animationAnchor": 5
+  },
+  {
+    "key": "ph2:2",
+    "atlas": true,
+    "animation": false,
+    "vitro": false,
+    "muscle": false
+  },
+  {
+    "key": "ph2:3",
+    "atlas": true,
+    "animation": true,
+    "vitro": false,
+    "muscle": false,
+    "animationAnchor": 1
+  },
+  {
+    "key": "ph2:4",
+    "atlas": true,
+    "animation": true,
+    "vitro": false,
+    "muscle": false,
+    "animationAnchor": 4
+  },
+  {
+    "key": "ph2:5",
+    "atlas": true,
+    "animation": false,
+    "vitro": false,
+    "muscle": false
+  },
+  {
+    "key": "ph2:6",
+    "atlas": true,
+    "animation": false,
+    "vitro": false,
+    "muscle": false
+  },
+  {
+    "key": "ph2p:0",
+    "atlas": false,
+    "animation": true,
+    "vitro": true,
+    "muscle": false,
+    "animationAnchor": 6
+  },
+  {
+    "key": "ph2p:1",
+    "atlas": false,
+    "animation": true,
+    "vitro": true,
+    "muscle": false,
+    "animationAnchor": 0
+  },
+  {
+    "key": "ph2p:2",
+    "atlas": false,
+    "animation": true,
+    "vitro": true,
+    "muscle": false,
+    "animationAnchor": 2
+  },
+  {
+    "key": "ph2p:3",
+    "atlas": false,
+    "animation": true,
+    "vitro": true,
+    "muscle": false,
+    "animationAnchor": 1
+  },
+  {
+    "key": "ph2p:4",
+    "atlas": false,
+    "animation": true,
+    "vitro": true,
+    "muscle": false,
+    "animationAnchor": 1
+  },
+  {
+    "key": "ph2p:5",
+    "atlas": false,
+    "animation": true,
+    "vitro": true,
+    "muscle": false,
+    "animationAnchor": 4
+  },
+  {
+    "key": "ph2p:6",
+    "atlas": false,
+    "animation": true,
+    "vitro": true,
+    "muscle": false,
+    "animationAnchor": 2
+  },
+  {
+    "key": "micp:0",
+    "atlas": false,
+    "animation": true,
+    "vitro": true,
+    "muscle": false,
+    "animationAnchor": 5
+  },
+  {
+    "key": "micp:1",
+    "atlas": false,
+    "animation": true,
+    "vitro": true,
+    "muscle": false,
+    "animationAnchor": 1
+  },
+  {
+    "key": "micp:2",
+    "atlas": false,
+    "animation": true,
+    "vitro": true,
+    "muscle": false,
+    "animationAnchor": 1
+  },
+  {
+    "key": "micp:3",
+    "atlas": false,
+    "animation": true,
+    "vitro": true,
+    "muscle": false,
+    "animationAnchor": 3
+  },
+  {
+    "key": "micp:4",
+    "atlas": false,
+    "animation": true,
+    "vitro": true,
+    "muscle": false,
+    "animationAnchor": 1
+  },
+  {
+    "key": "micp:5",
+    "atlas": false,
+    "animation": true,
+    "vitro": true,
+    "muscle": false,
+    "animationAnchor": 4
+  },
+  {
+    "key": "micp:6",
+    "atlas": false,
+    "animation": true,
+    "vitro": true,
+    "muscle": false,
+    "animationAnchor": 1
+  },
+  {
+    "key": "micp:7",
+    "atlas": false,
+    "animation": true,
+    "vitro": true,
+    "muscle": false,
+    "animationAnchor": 3
+  },
+  {
+    "key": "micp:8",
+    "atlas": false,
+    "animation": true,
+    "vitro": true,
+    "muscle": false,
+    "animationAnchor": 1
+  },
+  {
+    "key": "micp:9",
+    "atlas": false,
+    "animation": true,
+    "vitro": true,
+    "muscle": false,
+    "animationAnchor": 2
+  },
+  {
+    "key": "micp:10",
+    "atlas": false,
+    "animation": true,
+    "vitro": true,
+    "muscle": false,
+    "animationAnchor": 1
+  },
+  {
+    "key": "micp:11",
+    "atlas": false,
+    "animation": true,
+    "vitro": true,
+    "muscle": false,
+    "animationAnchor": 2
+  },
+  {
+    "key": "hemp:0",
+    "atlas": false,
+    "animation": true,
+    "vitro": true,
+    "muscle": false,
+    "animationAnchor": 1
+  },
+  {
+    "key": "hemp:1",
+    "atlas": false,
+    "animation": true,
+    "vitro": true,
+    "muscle": false,
+    "animationAnchor": 1
+  },
+  {
+    "key": "hemp:2",
+    "atlas": false,
+    "animation": true,
+    "vitro": true,
+    "muscle": false,
+    "animationAnchor": 1
+  },
+  {
+    "key": "hemp:3",
+    "atlas": false,
+    "animation": true,
+    "vitro": true,
+    "muscle": false,
+    "animationAnchor": 1
+  },
+  {
+    "key": "hemp:4",
+    "atlas": false,
+    "animation": true,
+    "vitro": true,
+    "muscle": false,
+    "animationAnchor": 1
+  },
+  {
+    "key": "hemp:5",
+    "atlas": false,
+    "animation": true,
+    "vitro": true,
+    "muscle": false,
+    "animationAnchor": 2
+  },
+  {
+    "key": "hemp:6",
+    "atlas": false,
+    "animation": true,
+    "vitro": true,
+    "muscle": false,
+    "animationAnchor": 3
+  },
+  {
+    "key": "hemp:7",
+    "atlas": false,
+    "animation": true,
+    "vitro": true,
+    "muscle": false,
+    "animationAnchor": 1
+  },
+  {
+    "key": "hemp:8",
+    "atlas": false,
+    "animation": true,
+    "vitro": true,
+    "muscle": false,
+    "animationAnchor": 1
+  },
+  {
+    "key": "hemp:9",
+    "atlas": false,
+    "animation": true,
+    "vitro": true,
+    "muscle": false,
+    "animationAnchor": 1
+  },
+  {
+    "key": "hemp:10",
+    "atlas": false,
+    "animation": true,
+    "vitro": true,
+    "muscle": false,
+    "animationAnchor": 3
+  },
+  {
+    "key": "hemp:11",
+    "atlas": false,
+    "animation": true,
+    "vitro": true,
+    "muscle": false,
+    "animationAnchor": 2
+  },
+  {
+    "key": "bc2p:0",
+    "atlas": false,
+    "animation": true,
+    "vitro": true,
+    "muscle": false,
+    "animationAnchor": 1
+  },
+  {
+    "key": "bc2p:1",
+    "atlas": false,
+    "animation": true,
+    "vitro": true,
+    "muscle": false,
+    "animationAnchor": 1
+  },
+  {
+    "key": "bc2p:2",
+    "atlas": false,
+    "animation": true,
+    "vitro": true,
+    "muscle": false,
+    "animationAnchor": 1
+  },
+  {
+    "key": "bc2p:3",
+    "atlas": false,
+    "animation": true,
+    "vitro": true,
+    "muscle": false,
+    "animationAnchor": 1
+  },
+  {
+    "key": "bc2p:4",
+    "atlas": false,
+    "animation": true,
+    "vitro": true,
+    "muscle": false,
+    "animationAnchor": 2
+  },
+  {
+    "key": "bc2p:5",
+    "atlas": false,
+    "animation": true,
+    "vitro": true,
+    "muscle": false,
+    "animationAnchor": 2
+  },
+  {
+    "key": "pat:0",
+    "atlas": false,
+    "animation": true,
+    "vitro": false,
+    "muscle": false,
+    "animationAnchor": 0
+  },
+  {
+    "key": "pat:1",
+    "atlas": true,
+    "animation": false,
+    "vitro": false,
+    "muscle": false
+  },
+  {
+    "key": "pat:2",
+    "atlas": true,
+    "animation": true,
+    "vitro": false,
+    "muscle": false,
+    "animationAnchor": 5
+  },
+  {
+    "key": "pat:3",
+    "atlas": true,
+    "animation": false,
+    "vitro": false,
+    "muscle": false
+  },
+  {
+    "key": "pat:4",
+    "atlas": true,
+    "animation": false,
+    "vitro": false,
+    "muscle": false
+  },
+  {
+    "key": "pat:5",
+    "atlas": false,
+    "animation": true,
+    "vitro": false,
+    "muscle": false,
+    "animationAnchor": 1
+  },
+  {
+    "key": "pat:6",
+    "atlas": true,
+    "animation": false,
+    "vitro": false,
+    "muscle": false
+  },
+  {
+    "key": "pat:7",
+    "atlas": true,
+    "animation": false,
+    "vitro": false,
+    "muscle": false
+  },
+  {
+    "key": "pat:8",
+    "atlas": true,
+    "animation": false,
+    "vitro": false,
+    "muscle": false
+  },
+  {
+    "key": "pat:9",
+    "atlas": true,
+    "animation": false,
+    "vitro": false,
+    "muscle": false
+  },
+  {
+    "key": "mic:0",
+    "atlas": false,
+    "animation": true,
+    "vitro": false,
+    "muscle": false,
+    "animationAnchor": 6
+  },
+  {
+    "key": "mic:1",
+    "atlas": false,
+    "animation": true,
+    "vitro": false,
+    "muscle": false,
+    "animationAnchor": 2
+  },
+  {
+    "key": "mic:2",
+    "atlas": false,
+    "animation": true,
+    "vitro": false,
+    "muscle": false,
+    "animationAnchor": 1
+  },
+  {
+    "key": "mic:3",
+    "atlas": false,
+    "animation": true,
+    "vitro": false,
+    "muscle": false,
+    "animationAnchor": 3
+  },
+  {
+    "key": "mic:4",
+    "atlas": false,
+    "animation": true,
+    "vitro": false,
+    "muscle": false,
+    "animationAnchor": 1
+  },
+  {
+    "key": "mic:5",
+    "atlas": false,
+    "animation": true,
+    "vitro": false,
+    "muscle": false,
+    "animationAnchor": 1
+  },
+  {
+    "key": "mic:6",
+    "atlas": false,
+    "animation": true,
+    "vitro": false,
+    "muscle": false,
+    "animationAnchor": 1
+  },
+  {
+    "key": "mic:7",
+    "atlas": false,
+    "animation": true,
+    "vitro": false,
+    "muscle": false,
+    "animationAnchor": 1
+  },
+  {
+    "key": "mic:8",
+    "atlas": false,
+    "animation": true,
+    "vitro": false,
+    "muscle": false,
+    "animationAnchor": 1
+  },
+  {
+    "key": "mic:9",
+    "atlas": false,
+    "animation": true,
+    "vitro": false,
+    "muscle": false,
+    "animationAnchor": 4
+  },
+  {
+    "key": "mic:10",
+    "atlas": false,
+    "animation": true,
+    "vitro": false,
+    "muscle": false,
+    "animationAnchor": 1
+  },
+  {
+    "key": "mic:11",
+    "atlas": false,
+    "animation": true,
+    "vitro": false,
+    "muscle": false,
+    "animationAnchor": 1
+  },
+  {
+    "key": "bc2:0",
+    "atlas": false,
+    "animation": true,
+    "vitro": false,
+    "muscle": false,
+    "animationAnchor": 3
+  },
+  {
+    "key": "bc2:1",
+    "atlas": false,
+    "animation": true,
+    "vitro": false,
+    "muscle": false,
+    "animationAnchor": 2
+  },
+  {
+    "key": "bc2:2",
+    "atlas": false,
+    "animation": true,
+    "vitro": false,
+    "muscle": false,
+    "animationAnchor": 2
+  },
+  {
+    "key": "bc2:3",
+    "atlas": false,
+    "animation": true,
+    "vitro": false,
+    "muscle": false,
+    "animationAnchor": 1
+  },
+  {
+    "key": "bc2:4",
+    "atlas": false,
+    "animation": true,
+    "vitro": false,
+    "muscle": false,
+    "animationAnchor": 2
+  },
+  {
+    "key": "bc2:5",
+    "atlas": false,
+    "animation": true,
+    "vitro": false,
+    "muscle": false,
+    "animationAnchor": 4
+  },
+  {
+    "key": "bc2:6",
+    "atlas": false,
+    "animation": true,
+    "vitro": false,
+    "muscle": false,
+    "animationAnchor": 3
+  },
+  {
+    "key": "bc2:7",
+    "atlas": false,
+    "animation": true,
+    "vitro": false,
+    "muscle": false,
+    "animationAnchor": 1
+  },
+  {
+    "key": "bc2:8",
+    "atlas": false,
+    "animation": true,
+    "vitro": false,
+    "muscle": false,
+    "animationAnchor": 4
+  },
+  {
+    "key": "bc2:9",
+    "atlas": false,
+    "animation": true,
+    "vitro": false,
+    "muscle": false,
+    "animationAnchor": 1
+  },
+  {
+    "key": "bc2:10",
+    "atlas": false,
+    "animation": true,
+    "vitro": false,
+    "muscle": false,
+    "animationAnchor": 2
+  },
+  {
+    "key": "bc2:11",
+    "atlas": false,
+    "animation": true,
+    "vitro": false,
+    "muscle": false,
+    "animationAnchor": 1
+  },
+  {
+    "key": "bc2:12",
+    "atlas": false,
+    "animation": true,
+    "vitro": false,
+    "muscle": false,
+    "animationAnchor": 5
+  },
+  {
+    "key": "bc2:13",
+    "atlas": false,
+    "animation": true,
+    "vitro": false,
+    "muscle": false,
+    "animationAnchor": 3
+  },
+  {
+    "key": "bc2:14",
+    "atlas": false,
+    "animation": true,
+    "vitro": false,
+    "muscle": false,
+    "animationAnchor": 1
+  },
+  {
+    "key": "bc2:15",
+    "atlas": false,
+    "animation": true,
+    "vitro": false,
+    "muscle": false,
+    "animationAnchor": 6
+  },
+  {
+    "key": "hem:0",
+    "atlas": false,
+    "animation": true,
+    "vitro": false,
+    "muscle": false,
+    "animationAnchor": 1
+  },
+  {
+    "key": "hem:1",
+    "atlas": true,
+    "animation": false,
+    "vitro": false,
+    "muscle": false
+  },
+  {
+    "key": "hem:2",
+    "atlas": false,
+    "animation": true,
+    "vitro": false,
+    "muscle": false,
+    "animationAnchor": 2
+  },
+  {
+    "key": "hem:3",
+    "atlas": false,
+    "animation": true,
+    "vitro": false,
+    "muscle": false,
+    "animationAnchor": 1
+  },
+  {
+    "key": "hem:4",
+    "atlas": false,
+    "animation": true,
+    "vitro": false,
+    "muscle": false,
+    "animationAnchor": 4
+  },
+  {
+    "key": "hem:5",
+    "atlas": true,
+    "animation": false,
+    "vitro": false,
+    "muscle": false
+  },
+  {
+    "key": "hem:6",
+    "atlas": false,
+    "animation": true,
+    "vitro": false,
+    "muscle": false,
+    "animationAnchor": 3
+  },
+  {
+    "key": "hem:7",
+    "atlas": false,
+    "animation": true,
+    "vitro": false,
+    "muscle": false,
+    "animationAnchor": 1
+  },
+  {
+    "key": "hem:8",
+    "atlas": false,
+    "animation": true,
+    "vitro": false,
+    "muscle": false,
+    "animationAnchor": 3
+  },
+  {
+    "key": "hem:9",
+    "atlas": false,
+    "animation": true,
+    "vitro": false,
+    "muscle": false,
+    "animationAnchor": 1
+  },
+  {
+    "key": "hem:10",
+    "atlas": false,
+    "animation": true,
+    "vitro": false,
+    "muscle": false,
+    "animationAnchor": 2
+  },
+  {
+    "key": "hem:11",
+    "atlas": false,
+    "animation": true,
+    "vitro": false,
+    "muscle": false,
+    "animationAnchor": 1
+  },
+  {
+    "key": "pha:0",
+    "atlas": false,
+    "animation": true,
+    "vitro": false,
+    "muscle": false,
+    "animationAnchor": 5
+  },
+  {
+    "key": "pha:1",
+    "atlas": true,
+    "animation": false,
+    "vitro": false,
+    "muscle": false
+  },
+  {
+    "key": "pha:2",
+    "atlas": true,
+    "animation": false,
+    "vitro": false,
+    "muscle": false
+  },
+  {
+    "key": "pha:3",
+    "atlas": true,
+    "animation": false,
+    "vitro": false,
+    "muscle": false
+  },
+  {
+    "key": "pha:4",
+    "atlas": true,
+    "animation": false,
+    "vitro": false,
+    "muscle": false
+  },
+  {
+    "key": "pha:5",
+    "atlas": true,
+    "animation": false,
+    "vitro": false,
+    "muscle": false
+  },
+  {
+    "key": "pha:6",
+    "atlas": true,
+    "animation": false,
+    "vitro": false,
+    "muscle": false
+  },
+  {
+    "key": "an2:0",
+    "atlas": false,
+    "animation": true,
+    "vitro": false,
+    "muscle": true,
+    "animationAnchor": 1
+  },
+  {
+    "key": "an2:1",
+    "atlas": false,
+    "animation": true,
+    "vitro": false,
+    "muscle": false,
+    "animationAnchor": 1
+  },
+  {
+    "key": "an2:2",
+    "atlas": false,
+    "animation": true,
+    "vitro": false,
+    "muscle": false,
+    "animationAnchor": 6
+  },
+  {
+    "key": "an2:3",
+    "atlas": false,
+    "animation": true,
+    "vitro": false,
+    "muscle": false,
+    "animationAnchor": 1
+  },
+  {
+    "key": "an2:4",
+    "atlas": false,
+    "animation": true,
+    "vitro": false,
+    "muscle": false,
+    "animationAnchor": 3
+  },
+  {
+    "key": "an2:5",
+    "atlas": false,
+    "animation": true,
+    "vitro": false,
+    "muscle": false,
+    "animationAnchor": 2
+  },
+  {
+    "key": "an2:6",
+    "atlas": false,
+    "animation": true,
+    "vitro": false,
+    "muscle": true,
+    "animationAnchor": 1
+  },
+  {
+    "key": "an2:7",
+    "atlas": false,
+    "animation": true,
+    "vitro": false,
+    "muscle": false,
+    "animationAnchor": 2
+  },
+  {
+    "key": "an2:8",
+    "atlas": true,
+    "animation": true,
+    "vitro": false,
+    "muscle": false,
+    "animationAnchor": 1
+  },
+  {
+    "key": "an2:9",
+    "atlas": false,
+    "animation": true,
+    "vitro": false,
+    "muscle": true,
+    "animationAnchor": 2
+  },
+  {
+    "key": "an2:10",
+    "atlas": false,
+    "animation": true,
+    "vitro": false,
+    "muscle": false,
+    "animationAnchor": 1
+  },
+  {
+    "key": "an2:11",
+    "atlas": false,
+    "animation": true,
+    "vitro": false,
+    "muscle": false,
+    "animationAnchor": 2
+  },
+  {
+    "key": "an2:12",
+    "atlas": false,
+    "animation": true,
+    "vitro": false,
+    "muscle": false,
+    "animationAnchor": 1
+  },
+  {
+    "key": "an2:13",
+    "atlas": false,
+    "animation": true,
+    "vitro": false,
+    "muscle": false,
+    "animationAnchor": 1
+  },
+  {
+    "key": "an2:14",
+    "atlas": false,
+    "animation": true,
+    "vitro": false,
+    "muscle": false,
+    "animationAnchor": 3
+  },
+  {
+    "key": "an2:15",
+    "atlas": false,
+    "animation": true,
+    "vitro": false,
+    "muscle": false,
+    "animationAnchor": 2
+  }
+]

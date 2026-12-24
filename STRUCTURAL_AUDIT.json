@@ -1,0 +1,2598 @@
+{
+  "totalRegistry": 231,
+  "expectedAll": 318,
+  "missingAll": [
+    "bc1:3",
+    "bc1:4",
+    "bc1:5",
+    "bc1:6",
+    "bc1:7",
+    "bc1:8",
+    "bc1:9",
+    "bc1:10",
+    "bph:0",
+    "bph:1",
+    "bph:2",
+    "bph:3",
+    "bph:4",
+    "bph:5",
+    "bph:6",
+    "bph:7",
+    "cm1:0",
+    "cm1:1",
+    "cm1:2",
+    "cm1:3",
+    "cm1:4",
+    "cm1:5",
+    "alg:0",
+    "alg:1",
+    "alg:2",
+    "alg:3",
+    "alg:4",
+    "alg:5",
+    "alg:6",
+    "alg:7",
+    "alg:8",
+    "alg:9",
+    "alg:10",
+    "alg:11",
+    "mgn:0",
+    "mgn:1",
+    "mgn:2",
+    "mgn:3",
+    "mgn:4",
+    "mgn:5",
+    "mgn:6",
+    "mgn:7",
+    "mgn:8",
+    "mgn:9",
+    "mgn:10",
+    "mgn:11",
+    "stm:0",
+    "stm:1",
+    "stm:2",
+    "stm:3",
+    "stm:4",
+    "stm:5",
+    "stm:6",
+    "stm:7",
+    "stm:8",
+    "stm:9",
+    "stm:10",
+    "stm:11",
+    "stm:12",
+    "stm:13",
+    "cap:0",
+    "cap:1",
+    "cap:2",
+    "cap:3",
+    "cap:4",
+    "cap:5",
+    "cap:6",
+    "cap:7",
+    "cap:8",
+    "cap:9",
+    "cap:10",
+    "cap:11",
+    "cap:12",
+    "csf:0",
+    "csf:1",
+    "csf:2",
+    "csf:3",
+    "csf:4",
+    "csf:5",
+    "csf:6",
+    "csf:7",
+    "csf:8",
+    "csf:9",
+    "csf:10",
+    "csf:11",
+    "csf:12",
+    "csf:13"
+  ],
+  "extraAll": [],
+  "courses": 11,
+  "topics": 117,
+  "questions": 5435,
+  "rows": [
+    {
+      "key": "ph2:0",
+      "course": "Physiology II",
+      "title": "Respiratory Physiology",
+      "sections": 10,
+      "socratic": 10,
+      "insights": 10,
+      "theory": 10,
+      "mcqs": 50,
+      "videos": 3,
+      "words": 4425,
+      "minutes": 30,
+      "keys": "14/13/12/11"
+    },
+    {
+      "key": "ph2:1",
+      "course": "Physiology II",
+      "title": "The Cardiovascular System",
+      "sections": 10,
+      "socratic": 10,
+      "insights": 9,
+      "theory": 10,
+      "mcqs": 50,
+      "videos": 3,
+      "words": 3980,
+      "minutes": 30,
+      "keys": "13/12/13/12"
+    },
+    {
+      "key": "ph2:2",
+      "course": "Physiology II",
+      "title": "Lymphatic System",
+      "sections": 9,
+      "socratic": 10,
+      "insights": 8,
+      "theory": 10,
+      "mcqs": 50,
+      "videos": 3,
+      "words": 2948,
+      "minutes": 30,
+      "keys": "11/14/12/13"
+    },
+    {
+      "key": "ph2:3",
+      "course": "Physiology II",
+      "title": "Immune System",
+      "sections": 9,
+      "socratic": 10,
+      "insights": 8,
+      "theory": 10,
+      "mcqs": 50,
+      "videos": 3,
+      "words": 2783,
+      "minutes": 30,
+      "keys": "12/15/11/12"
+    },
+    {
+      "key": "ph2:4",
+      "course": "Physiology II",
+      "title": "Renal Physiology (Kidney & Urine Formation)",
+      "sections": 10,
+      "socratic": 10,
+      "insights": 9,
+      "theory": 10,
+      "mcqs": 50,
+      "videos": 3,
+      "words": 3389,
+      "minutes": 30,
+      "keys": "16/14/10/10"
+    },
+    {
+      "key": "ph2:5",
+      "course": "Physiology II",
+      "title": "Renal Physiology (Acid-Base Balance)",
+      "sections": 9,
+      "socratic": 10,
+      "insights": 8,
+      "theory": 10,
+      "mcqs": 50,
+      "videos": 3,
+      "words": 3966,
+      "minutes": 30,
+      "keys": "13/12/13/12"
+    },
+    {
+      "key": "ph2:6",
+      "course": "Physiology II",
+      "title": "The Digestive System",
+      "sections": 10,
+      "socratic": 10,
+      "insights": 9,
+      "theory": 10,
+      "mcqs": 50,
+      "videos": 3,
+      "words": 4191,
+      "minutes": 30,
+      "keys": "13/14/11/12"
+    },
+    {
+      "key": "ph2p:0",
+      "course": "Physiology II Practicals",
+      "title": "Blood Pressure Measurement",
+      "sections": 10,
+      "socratic": 10,
+      "insights": 10,
+      "theory": 10,
+      "mcqs": 30,
+      "videos": 3,
+      "words": 2563,
+      "minutes": 21,
+      "keys": "8/8/7/7"
+    },
+    {
+      "key": "ph2p:1",
+      "course": "Physiology II Practicals",
+      "title": "Pulmonary/Lung Function Tests — Explanation",
+      "sections": 10,
+      "socratic": 10,
+      "insights": 10,
+      "theory": 10,
+      "mcqs": 30,
+      "videos": 3,
+      "words": 2418,
+      "minutes": 19,
+      "keys": "8/8/7/7"
+    },
+    {
+      "key": "ph2p:2",
+      "course": "Physiology II Practicals",
+      "title": "Estimation of Packed Cell Volume (Haematocrit)",
+      "sections": 10,
+      "socratic": 10,
+      "insights": 10,
+      "theory": 10,
+      "mcqs": 30,
+      "videos": 3,
+      "words": 2376,
+      "minutes": 19,
+      "keys": "8/8/7/7"
+    },
+    {
+      "key": "ph2p:3",
+      "course": "Physiology II Practicals",
+      "title": "Pulmonary Activity of the Heart (Effect of Stroke Volume on Pump Activity)",
+      "sections": 10,
+      "socratic": 10,
+      "insights": 10,
+      "theory": 10,
+      "mcqs": 30,
+      "videos": 3,
+      "words": 2463,
+      "minutes": 20,
+      "keys": "8/8/7/7"
+    },
+    {
+      "key": "ph2p:4",
+      "course": "Physiology II Practicals",
+      "title": "Pulmonary Function Tests (Spirometry): Using the Vitalograph",
+      "sections": 10,
+      "socratic": 10,
+      "insights": 10,
+      "theory": 10,
+      "mcqs": 30,
+      "videos": 3,
+      "words": 2482,
+      "minutes": 20,
+      "keys": "8/8/7/7"
+    },
+    {
+      "key": "ph2p:5",
+      "course": "Physiology II Practicals",
+      "title": "Urinalysis (Practical)",
+      "sections": 10,
+      "socratic": 10,
+      "insights": 10,
+      "theory": 10,
+      "mcqs": 30,
+      "videos": 3,
+      "words": 2387,
+      "minutes": 19,
+      "keys": "8/8/7/7"
+    },
+    {
+      "key": "ph2p:6",
+      "course": "Physiology II Practicals",
+      "title": "Blood Typing (Practical)",
+      "sections": 10,
+      "socratic": 10,
+      "insights": 10,
+      "theory": 10,
+      "mcqs": 30,
+      "videos": 3,
+      "words": 2601,
+      "minutes": 21,
+      "keys": "8/8/7/7"
+    },
+    {
+      "key": "micp:0",
+      "course": "Microbiology I Practicals",
+      "title": "Introduction to Microbiology — Practical Approach",
+      "sections": 10,
+      "socratic": 10,
+      "insights": 9,
+      "theory": 10,
+      "mcqs": 50,
+      "videos": 3,
+      "words": 4539,
+      "minutes": 30,
+      "keys": "11/13/13/13"
+    },
+    {
+      "key": "micp:1",
+      "course": "Microbiology I Practicals",
+      "title": "Microbial Nutrition I — Practical Approach",
+      "sections": 10,
+      "socratic": 10,
+      "insights": 9,
+      "theory": 10,
+      "mcqs": 50,
+      "videos": 3,
+      "words": 4188,
+      "minutes": 30,
+      "keys": "11/21/15/3"
+    },
+    {
+      "key": "micp:2",
+      "course": "Microbiology I Practicals",
+      "title": "Microbial Nutrition II — Practical Approach",
+      "sections": 10,
+      "socratic": 10,
+      "insights": 9,
+      "theory": 10,
+      "mcqs": 50,
+      "videos": 3,
+      "words": 4648,
+      "minutes": 30,
+      "keys": "16/22/9/3"
+    },
+    {
+      "key": "micp:3",
+      "course": "Microbiology I Practicals",
+      "title": "Bacterial Genetics — Practical Approach",
+      "sections": 10,
+      "socratic": 10,
+      "insights": 10,
+      "theory": 10,
+      "mcqs": 30,
+      "videos": 3,
+      "words": 2465,
+      "minutes": 20,
+      "keys": "8/8/7/7"
+    },
+    {
+      "key": "micp:4",
+      "course": "Microbiology I Practicals",
+      "title": "Gram Positive Cocci — Practical Approach",
+      "sections": 10,
+      "socratic": 10,
+      "insights": 10,
+      "theory": 10,
+      "mcqs": 30,
+      "videos": 3,
+      "words": 2213,
+      "minutes": 18,
+      "keys": "8/8/7/7"
+    },
+    {
+      "key": "micp:5",
+      "course": "Microbiology I Practicals",
+      "title": "Gram Negative Cocci — Practical Approach",
+      "sections": 10,
+      "socratic": 10,
+      "insights": 10,
+      "theory": 10,
+      "mcqs": 30,
+      "videos": 3,
+      "words": 2205,
+      "minutes": 18,
+      "keys": "8/8/7/7"
+    },
+    {
+      "key": "micp:6",
+      "course": "Microbiology I Practicals",
+      "title": "Gram Positive Rods: Bacillus, Corynebacterium and Listeria — Practical Approach",
+      "sections": 10,
+      "socratic": 10,
+      "insights": 10,
+      "theory": 10,
+      "mcqs": 30,
+      "videos": 3,
+      "words": 2226,
+      "minutes": 18,
+      "keys": "8/8/7/7"
+    },
+    {
+      "key": "micp:7",
+      "course": "Microbiology I Practicals",
+      "title": "Gram Positive Rods: Clostridium — Practical Approach",
+      "sections": 10,
+      "socratic": 10,
+      "insights": 10,
+      "theory": 10,
+      "mcqs": 30,
+      "videos": 3,
+      "words": 2228,
+      "minutes": 18,
+      "keys": "8/8/7/7"
+    },
+    {
+      "key": "micp:8",
+      "course": "Microbiology I Practicals",
+      "title": "Enterobacteriaceae — Practical Approach",
+      "sections": 10,
+      "socratic": 10,
+      "insights": 10,
+      "theory": 10,
+      "mcqs": 30,
+      "videos": 3,
+      "words": 2216,
+      "minutes": 18,
+      "keys": "8/8/7/7"
+    },
+    {
+      "key": "micp:9",
+      "course": "Microbiology I Practicals",
+      "title": "Pseudomonas Species — Practical Approach",
+      "sections": 10,
+      "socratic": 10,
+      "insights": 10,
+      "theory": 10,
+      "mcqs": 30,
+      "videos": 3,
+      "words": 2160,
+      "minutes": 17,
+      "keys": "8/8/7/7"
+    },
+    {
+      "key": "micp:10",
+      "course": "Microbiology I Practicals",
+      "title": "Gram Negative Rods: Parvobacteria — Practical Approach",
+      "sections": 10,
+      "socratic": 10,
+      "insights": 10,
+      "theory": 10,
+      "mcqs": 30,
+      "videos": 3,
+      "words": 2231,
+      "minutes": 18,
+      "keys": "8/8/7/7"
+    },
+    {
+      "key": "micp:11",
+      "course": "Microbiology I Practicals",
+      "title": "Mycobacterial Pathogenesis and Diagnosis — Practical Approach",
+      "sections": 10,
+      "socratic": 10,
+      "insights": 10,
+      "theory": 10,
+      "mcqs": 30,
+      "videos": 3,
+      "words": 2179,
+      "minutes": 17,
+      "keys": "8/8/7/7"
+    },
+    {
+      "key": "hemp:0",
+      "course": "Hematology I Practicals",
+      "title": "Introduction to Haematology — Practical Approach",
+      "sections": 10,
+      "socratic": 10,
+      "insights": 9,
+      "theory": 10,
+      "mcqs": 50,
+      "videos": 3,
+      "words": 3935,
+      "minutes": 30,
+      "keys": "14/10/13/13"
+    },
+    {
+      "key": "hemp:1",
+      "course": "Hematology I Practicals",
+      "title": "Haematopoiesis — Practical Approach",
+      "sections": 10,
+      "socratic": 10,
+      "insights": 9,
+      "theory": 10,
+      "mcqs": 50,
+      "videos": 3,
+      "words": 3716,
+      "minutes": 30,
+      "keys": "13/13/11/13"
+    },
+    {
+      "key": "hemp:2",
+      "course": "Hematology I Practicals",
+      "title": "Erythropoiesis — Practical Approach",
+      "sections": 10,
+      "socratic": 10,
+      "insights": 9,
+      "theory": 10,
+      "mcqs": 50,
+      "videos": 3,
+      "words": 4164,
+      "minutes": 30,
+      "keys": "14/12/12/12"
+    },
+    {
+      "key": "hemp:3",
+      "course": "Hematology I Practicals",
+      "title": "Leukopoiesis — Practical Approach",
+      "sections": 10,
+      "socratic": 10,
+      "insights": 9,
+      "theory": 10,
+      "mcqs": 50,
+      "videos": 3,
+      "words": 3686,
+      "minutes": 30,
+      "keys": "13/12/14/11"
+    },
+    {
+      "key": "hemp:4",
+      "course": "Hematology I Practicals",
+      "title": "Thrombopoiesis — Practical Approach",
+      "sections": 10,
+      "socratic": 10,
+      "insights": 9,
+      "theory": 10,
+      "mcqs": 50,
+      "videos": 3,
+      "words": 3592,
+      "minutes": 30,
+      "keys": "13/27/9/1"
+    },
+    {
+      "key": "hemp:5",
+      "course": "Hematology I Practicals",
+      "title": "Blood Anticoagulants, Mechanism of Action and Effects on Blood Cells — Practical Approach",
+      "sections": 10,
+      "socratic": 10,
+      "insights": 9,
+      "theory": 10,
+      "mcqs": 50,
+      "videos": 3,
+      "words": 4359,
+      "minutes": 30,
+      "keys": "10/34/6/0"
+    },
+    {
+      "key": "hemp:6",
+      "course": "Hematology I Practicals",
+      "title": "Blood Sample Collection (Phlebotomy), Handling and Storage of Blood — Practical Approach",
+      "sections": 10,
+      "socratic": 10,
+      "insights": 9,
+      "theory": 10,
+      "mcqs": 50,
+      "videos": 3,
+      "words": 5037,
+      "minutes": 30,
+      "keys": "11/31/7/1"
+    },
+    {
+      "key": "hemp:7",
+      "course": "Hematology I Practicals",
+      "title": "Types of Haematological Stains, Principles of Staining and Staining Techniques — Practical Approach",
+      "sections": 10,
+      "socratic": 10,
+      "insights": 10,
+      "theory": 10,
+      "mcqs": 30,
+      "videos": 3,
+      "words": 2422,
+      "minutes": 19,
+      "keys": "8/8/7/7"
+    },
+    {
+      "key": "hemp:8",
+      "course": "Hematology I Practicals",
+      "title": "Blood Smears/Films Preparation & Examination (Thick and Thin Blood Smears) — Practical Approach",
+      "sections": 10,
+      "socratic": 10,
+      "insights": 10,
+      "theory": 10,
+      "mcqs": 30,
+      "videos": 3,
+      "words": 2330,
+      "minutes": 19,
+      "keys": "8/8/7/7"
+    },
+    {
+      "key": "hemp:9",
+      "course": "Hematology I Practicals",
+      "title": "Manual Estimation of Total Leukocyte Counts of Blood (Using Turk's Fluid) — Practical Approach",
+      "sections": 10,
+      "socratic": 10,
+      "insights": 10,
+      "theory": 10,
+      "mcqs": 30,
+      "videos": 3,
+      "words": 2332,
+      "minutes": 19,
+      "keys": "8/8/7/7"
+    },
+    {
+      "key": "hemp:10",
+      "course": "Hematology I Practicals",
+      "title": "Microscopy (Types, Uses and Care of Microscopes in Haematology) — Practical Approach",
+      "sections": 10,
+      "socratic": 10,
+      "insights": 10,
+      "theory": 10,
+      "mcqs": 30,
+      "videos": 3,
+      "words": 2346,
+      "minutes": 19,
+      "keys": "8/8/7/7"
+    },
+    {
+      "key": "hemp:11",
+      "course": "Hematology I Practicals",
+      "title": "Quality Assurance in Haematological Testing, Principles of Total Quality Management — Practical Approach",
+      "sections": 10,
+      "socratic": 10,
+      "insights": 10,
+      "theory": 10,
+      "mcqs": 30,
+      "videos": 3,
+      "words": 2331,
+      "minutes": 19,
+      "keys": "8/8/7/7"
+    },
+    {
+      "key": "bc2p:0",
+      "course": "Biochemistry II Practicals",
+      "title": "Estimation of Plasma Glucose",
+      "sections": 9,
+      "socratic": 10,
+      "insights": 8,
+      "theory": 10,
+      "mcqs": 50,
+      "videos": 3,
+      "words": 3632,
+      "minutes": 30,
+      "keys": "13/14/11/12"
+    },
+    {
+      "key": "bc2p:1",
+      "course": "Biochemistry II Practicals",
+      "title": "Sampling Techniques",
+      "sections": 9,
+      "socratic": 10,
+      "insights": 8,
+      "theory": 10,
+      "mcqs": 50,
+      "videos": 3,
+      "words": 3070,
+      "minutes": 30,
+      "keys": "12/14/13/11"
+    },
+    {
+      "key": "bc2p:2",
+      "course": "Biochemistry II Practicals",
+      "title": "Order of Draw",
+      "sections": 9,
+      "socratic": 10,
+      "insights": 8,
+      "theory": 10,
+      "mcqs": 50,
+      "videos": 3,
+      "words": 2844,
+      "minutes": 30,
+      "keys": "13/14/12/11"
+    },
+    {
+      "key": "bc2p:3",
+      "course": "Biochemistry II Practicals",
+      "title": "Phases of Analysis",
+      "sections": 10,
+      "socratic": 10,
+      "insights": 9,
+      "theory": 10,
+      "mcqs": 50,
+      "videos": 3,
+      "words": 3487,
+      "minutes": 30,
+      "keys": "13/14/11/12"
+    },
+    {
+      "key": "bc2p:4",
+      "course": "Biochemistry II Practicals",
+      "title": "Spectrophotometry",
+      "sections": 10,
+      "socratic": 10,
+      "insights": 9,
+      "theory": 10,
+      "mcqs": 50,
+      "videos": 3,
+      "words": 4230,
+      "minutes": 30,
+      "keys": "13/15/14/8"
+    },
+    {
+      "key": "bc2p:5",
+      "course": "Biochemistry II Practicals",
+      "title": "Dilution of Solutions",
+      "sections": 9,
+      "socratic": 10,
+      "insights": 8,
+      "theory": 10,
+      "mcqs": 50,
+      "videos": 3,
+      "words": 4809,
+      "minutes": 30,
+      "keys": "14/11/13/12"
+    },
+    {
+      "key": "pat:0",
+      "course": "General Pathology",
+      "title": "Introduction to General Pathology",
+      "sections": 9,
+      "socratic": 10,
+      "insights": 8,
+      "theory": 10,
+      "mcqs": 50,
+      "videos": 3,
+      "words": 2800,
+      "minutes": 30,
+      "keys": "12/14/12/12"
+    },
+    {
+      "key": "pat:1",
+      "course": "General Pathology",
+      "title": "Cellular Adaptation, Cell Injury and Cell Death",
+      "sections": 9,
+      "socratic": 10,
+      "insights": 8,
+      "theory": 10,
+      "mcqs": 50,
+      "videos": 3,
+      "words": 3728,
+      "minutes": 30,
+      "keys": "12/14/13/11"
+    },
+    {
+      "key": "pat:2",
+      "course": "General Pathology",
+      "title": "Haemodynamic Disorders",
+      "sections": 11,
+      "socratic": 10,
+      "insights": 10,
+      "theory": 10,
+      "mcqs": 50,
+      "videos": 3,
+      "words": 3662,
+      "minutes": 30,
+      "keys": "14/13/12/11"
+    },
+    {
+      "key": "pat:3",
+      "course": "General Pathology",
+      "title": "Cell Cycle, Control and Applications",
+      "sections": 10,
+      "socratic": 10,
+      "insights": 9,
+      "theory": 10,
+      "mcqs": 50,
+      "videos": 3,
+      "words": 3292,
+      "minutes": 30,
+      "keys": "14/13/13/10"
+    },
+    {
+      "key": "pat:4",
+      "course": "General Pathology",
+      "title": "Acute Inflammation",
+      "sections": 10,
+      "socratic": 11,
+      "insights": 11,
+      "theory": 10,
+      "mcqs": 55,
+      "videos": 3,
+      "words": 4236,
+      "minutes": 30,
+      "keys": "16/13/15/11"
+    },
+    {
+      "key": "pat:5",
+      "course": "General Pathology",
+      "title": "Chemical Mediators of Inflammation",
+      "sections": 10,
+      "socratic": 10,
+      "insights": 9,
+      "theory": 10,
+      "mcqs": 50,
+      "videos": 3,
+      "words": 2933,
+      "minutes": 30,
+      "keys": "14/13/11/12"
+    },
+    {
+      "key": "pat:6",
+      "course": "General Pathology",
+      "title": "Wound Healing — Tissue Repair/Regeneration",
+      "sections": 10,
+      "socratic": 10,
+      "insights": 9,
+      "theory": 10,
+      "mcqs": 50,
+      "videos": 3,
+      "words": 3607,
+      "minutes": 30,
+      "keys": "13/13/12/12"
+    },
+    {
+      "key": "pat:7",
+      "course": "General Pathology",
+      "title": "Chronic Inflammation",
+      "sections": 9,
+      "socratic": 10,
+      "insights": 8,
+      "theory": 10,
+      "mcqs": 50,
+      "videos": 3,
+      "words": 3303,
+      "minutes": 30,
+      "keys": "13/14/11/12"
+    },
+    {
+      "key": "pat:8",
+      "course": "General Pathology",
+      "title": "Acquired Immune Response",
+      "sections": 11,
+      "socratic": 10,
+      "insights": 10,
+      "theory": 10,
+      "mcqs": 50,
+      "videos": 3,
+      "words": 4653,
+      "minutes": 30,
+      "keys": "12/14/13/11"
+    },
+    {
+      "key": "pat:9",
+      "course": "General Pathology",
+      "title": "Cell Cycle and Neoplasia",
+      "sections": 10,
+      "socratic": 10,
+      "insights": 9,
+      "theory": 10,
+      "mcqs": 50,
+      "videos": 3,
+      "words": 3433,
+      "minutes": 30,
+      "keys": "13/14/13/10"
+    },
+    {
+      "key": "mic:0",
+      "course": "Microbiology I",
+      "title": "Introduction to Microbiology",
+      "sections": 10,
+      "socratic": 10,
+      "insights": 9,
+      "theory": 10,
+      "mcqs": 50,
+      "videos": 3,
+      "words": 4882,
+      "minutes": 30,
+      "keys": "12/16/11/11"
+    },
+    {
+      "key": "mic:1",
+      "course": "Microbiology I",
+      "title": "Microbial Nutrition I",
+      "sections": 10,
+      "socratic": 10,
+      "insights": 9,
+      "theory": 10,
+      "mcqs": 50,
+      "videos": 3,
+      "words": 4106,
+      "minutes": 30,
+      "keys": "13/11/15/11"
+    },
+    {
+      "key": "mic:2",
+      "course": "Microbiology I",
+      "title": "Microbial Nutrition II",
+      "sections": 10,
+      "socratic": 10,
+      "insights": 9,
+      "theory": 10,
+      "mcqs": 50,
+      "videos": 3,
+      "words": 4578,
+      "minutes": 30,
+      "keys": "11/11/14/14"
+    },
+    {
+      "key": "mic:3",
+      "course": "Microbiology I",
+      "title": "Bacterial Genetics",
+      "sections": 9,
+      "socratic": 10,
+      "insights": 8,
+      "theory": 10,
+      "mcqs": 50,
+      "videos": 3,
+      "words": 4355,
+      "minutes": 30,
+      "keys": "12/14/15/9"
+    },
+    {
+      "key": "mic:4",
+      "course": "Microbiology I",
+      "title": "Gram Positive Cocci",
+      "sections": 10,
+      "socratic": 10,
+      "insights": 9,
+      "theory": 10,
+      "mcqs": 50,
+      "videos": 3,
+      "words": 4272,
+      "minutes": 30,
+      "keys": "11/14/14/11"
+    },
+    {
+      "key": "mic:5",
+      "course": "Microbiology I",
+      "title": "Gram Negative Cocci",
+      "sections": 10,
+      "socratic": 10,
+      "insights": 9,
+      "theory": 10,
+      "mcqs": 50,
+      "videos": 3,
+      "words": 4220,
+      "minutes": 30,
+      "keys": "12/11/15/12"
+    },
+    {
+      "key": "mic:6",
+      "course": "Microbiology I",
+      "title": "Gram Positive Rods: Bacillus, Corynebacterium and Listeria",
+      "sections": 10,
+      "socratic": 10,
+      "insights": 9,
+      "theory": 10,
+      "mcqs": 50,
+      "videos": 3,
+      "words": 4254,
+      "minutes": 30,
+      "keys": "12/12/16/10"
+    },
+    {
+      "key": "mic:7",
+      "course": "Microbiology I",
+      "title": "Gram Positive Rods: Clostridium",
+      "sections": 10,
+      "socratic": 10,
+      "insights": 9,
+      "theory": 10,
+      "mcqs": 50,
+      "videos": 3,
+      "words": 4657,
+      "minutes": 30,
+      "keys": "14/11/13/12"
+    },
+    {
+      "key": "mic:8",
+      "course": "Microbiology I",
+      "title": "Enterobacteriaceae",
+      "sections": 9,
+      "socratic": 10,
+      "insights": 8,
+      "theory": 10,
+      "mcqs": 50,
+      "videos": 3,
+      "words": 4281,
+      "minutes": 30,
+      "keys": "13/12/12/13"
+    },
+    {
+      "key": "mic:9",
+      "course": "Microbiology I",
+      "title": "Pseudomonas Species",
+      "sections": 9,
+      "socratic": 10,
+      "insights": 8,
+      "theory": 10,
+      "mcqs": 50,
+      "videos": 3,
+      "words": 3940,
+      "minutes": 30,
+      "keys": "14/13/11/12"
+    },
+    {
+      "key": "mic:10",
+      "course": "Microbiology I",
+      "title": "Gram Negative Rods: Parvobacteria",
+      "sections": 10,
+      "socratic": 10,
+      "insights": 9,
+      "theory": 10,
+      "mcqs": 50,
+      "videos": 3,
+      "words": 4567,
+      "minutes": 30,
+      "keys": "14/12/11/13"
+    },
+    {
+      "key": "mic:11",
+      "course": "Microbiology I",
+      "title": "Mycobacterial Pathogenesis and Diagnosis",
+      "sections": 10,
+      "socratic": 10,
+      "insights": 10,
+      "theory": 10,
+      "mcqs": 50,
+      "videos": 3,
+      "words": 3821,
+      "minutes": 30,
+      "keys": "14/12/13/11"
+    },
+    {
+      "key": "bc2:0",
+      "course": "Biochemistry II",
+      "title": "Lipid Metabolism",
+      "sections": 10,
+      "socratic": 10,
+      "insights": 9,
+      "theory": 10,
+      "mcqs": 50,
+      "videos": 3,
+      "words": 4950,
+      "minutes": 30,
+      "keys": "13/12/14/11"
+    },
+    {
+      "key": "bc2:1",
+      "course": "Biochemistry II",
+      "title": "Lipid Metabolism, Synthesis and De Novo Synthesis of Fatty Acids",
+      "sections": 10,
+      "socratic": 10,
+      "insights": 9,
+      "theory": 10,
+      "mcqs": 50,
+      "videos": 3,
+      "words": 4779,
+      "minutes": 30,
+      "keys": "13/11/14/12"
+    },
+    {
+      "key": "bc2:2",
+      "course": "Biochemistry II",
+      "title": "Bile Salts, Lipoprotein and Cholesterol Biosynthesis I (bile salts, bile pigments, bile acid, gall bladder secretion regulation, cholelithiasis)",
+      "sections": 10,
+      "socratic": 10,
+      "insights": 9,
+      "theory": 10,
+      "mcqs": 50,
+      "videos": 3,
+      "words": 4681,
+      "minutes": 30,
+      "keys": "13/13/11/13"
+    },
+    {
+      "key": "bc2:3",
+      "course": "Biochemistry II",
+      "title": "Bile Salts, Lipoprotein and Cholesterol Biosynthesis II (cholesterol biosynthesis, disorders of cholesterol biosynthesis)",
+      "sections": 10,
+      "socratic": 10,
+      "insights": 9,
+      "theory": 10,
+      "mcqs": 50,
+      "videos": 3,
+      "words": 4814,
+      "minutes": 30,
+      "keys": "12/12/13/13"
+    },
+    {
+      "key": "bc2:4",
+      "course": "Biochemistry II",
+      "title": "Lipid Transport",
+      "sections": 10,
+      "socratic": 10,
+      "insights": 9,
+      "theory": 10,
+      "mcqs": 50,
+      "videos": 3,
+      "words": 5314,
+      "minutes": 30,
+      "keys": "12/14/11/13"
+    },
+    {
+      "key": "bc2:5",
+      "course": "Biochemistry II",
+      "title": "Amino Acid Synthesis",
+      "sections": 10,
+      "socratic": 10,
+      "insights": 9,
+      "theory": 10,
+      "mcqs": 50,
+      "videos": 3,
+      "words": 5231,
+      "minutes": 30,
+      "keys": "12/16/11/11"
+    },
+    {
+      "key": "bc2:6",
+      "course": "Biochemistry II",
+      "title": "Nitrogen and Amino Acid Metabolism",
+      "sections": 10,
+      "socratic": 10,
+      "insights": 9,
+      "theory": 10,
+      "mcqs": 50,
+      "videos": 3,
+      "words": 5221,
+      "minutes": 30,
+      "keys": "12/13/12/13"
+    },
+    {
+      "key": "bc2:7",
+      "course": "Biochemistry II",
+      "title": "Fate of the Carbon Skeleton (Amino Acids)",
+      "sections": 10,
+      "socratic": 10,
+      "insights": 9,
+      "theory": 10,
+      "mcqs": 50,
+      "videos": 3,
+      "words": 5237,
+      "minutes": 30,
+      "keys": "12/16/13/9"
+    },
+    {
+      "key": "bc2:8",
+      "course": "Biochemistry II",
+      "title": "Transport of Ammonia",
+      "sections": 10,
+      "socratic": 10,
+      "insights": 9,
+      "theory": 10,
+      "mcqs": 50,
+      "videos": 3,
+      "words": 5207,
+      "minutes": 30,
+      "keys": "12/14/14/10"
+    },
+    {
+      "key": "bc2:9",
+      "course": "Biochemistry II",
+      "title": "Catabolism of Sulfur-Containing Amino Acids",
+      "sections": 10,
+      "socratic": 10,
+      "insights": 10,
+      "theory": 10,
+      "mcqs": 50,
+      "videos": 3,
+      "words": 4622,
+      "minutes": 30,
+      "keys": "12/13/15/10"
+    },
+    {
+      "key": "bc2:10",
+      "course": "Biochemistry II",
+      "title": "Free Radicals and Reactive Oxygen Species",
+      "sections": 10,
+      "socratic": 10,
+      "insights": 9,
+      "theory": 10,
+      "mcqs": 50,
+      "videos": 3,
+      "words": 5246,
+      "minutes": 30,
+      "keys": "11/14/13/12"
+    },
+    {
+      "key": "bc2:11",
+      "course": "Biochemistry II",
+      "title": "Structural Proteins",
+      "sections": 10,
+      "socratic": 10,
+      "insights": 9,
+      "theory": 10,
+      "mcqs": 50,
+      "videos": 3,
+      "words": 5312,
+      "minutes": 30,
+      "keys": "14/13/11/12"
+    },
+    {
+      "key": "bc2:12",
+      "course": "Biochemistry II",
+      "title": "Biosynthesis of Haem & Bilirubin",
+      "sections": 10,
+      "socratic": 10,
+      "insights": 9,
+      "theory": 10,
+      "mcqs": 50,
+      "videos": 3,
+      "words": 5510,
+      "minutes": 30,
+      "keys": "12/16/12/10"
+    },
+    {
+      "key": "bc2:13",
+      "course": "Biochemistry II",
+      "title": "Haemoglobinopathies / Oxygen Carriers",
+      "sections": 10,
+      "socratic": 10,
+      "insights": 9,
+      "theory": 10,
+      "mcqs": 50,
+      "videos": 3,
+      "words": 5514,
+      "minutes": 30,
+      "keys": "12/14/10/14"
+    },
+    {
+      "key": "bc2:14",
+      "course": "Biochemistry II",
+      "title": "Applications of Molecular Techniques in Food Industry, Agriculture and Genetic Engineering",
+      "sections": 11,
+      "socratic": 10,
+      "insights": 10,
+      "theory": 10,
+      "mcqs": 50,
+      "videos": 3,
+      "words": 5553,
+      "minutes": 30,
+      "keys": "13/11/16/10"
+    },
+    {
+      "key": "bc2:15",
+      "course": "Biochemistry II",
+      "title": "Biochemical Basis of Inheritable Diseases",
+      "sections": 10,
+      "socratic": 10,
+      "insights": 9,
+      "theory": 10,
+      "mcqs": 50,
+      "videos": 3,
+      "words": 4817,
+      "minutes": 30,
+      "keys": "12/11/15/12"
+    },
+    {
+      "key": "hem:0",
+      "course": "Hematology I",
+      "title": "Introduction to Haematology",
+      "sections": 10,
+      "socratic": 10,
+      "insights": 9,
+      "theory": 10,
+      "mcqs": 50,
+      "videos": 3,
+      "words": 3274,
+      "minutes": 30,
+      "keys": "11/25/12/2"
+    },
+    {
+      "key": "hem:1",
+      "course": "Hematology I",
+      "title": "Haematopoiesis",
+      "sections": 10,
+      "socratic": 10,
+      "insights": 9,
+      "theory": 10,
+      "mcqs": 50,
+      "videos": 3,
+      "words": 4002,
+      "minutes": 30,
+      "keys": "8/31/11/0"
+    },
+    {
+      "key": "hem:2",
+      "course": "Hematology I",
+      "title": "Erythropoiesis",
+      "sections": 10,
+      "socratic": 10,
+      "insights": 9,
+      "theory": 10,
+      "mcqs": 50,
+      "videos": 3,
+      "words": 3386,
+      "minutes": 30,
+      "keys": "10/34/6/0"
+    },
+    {
+      "key": "hem:3",
+      "course": "Hematology I",
+      "title": "Leukopoiesis",
+      "sections": 10,
+      "socratic": 10,
+      "insights": 9,
+      "theory": 10,
+      "mcqs": 50,
+      "videos": 3,
+      "words": 3277,
+      "minutes": 30,
+      "keys": "12/36/2/0"
+    },
+    {
+      "key": "hem:4",
+      "course": "Hematology I",
+      "title": "Thrombopoiesis",
+      "sections": 10,
+      "socratic": 10,
+      "insights": 9,
+      "theory": 10,
+      "mcqs": 50,
+      "videos": 3,
+      "words": 3676,
+      "minutes": 30,
+      "keys": "10/30/10/0"
+    },
+    {
+      "key": "hem:5",
+      "course": "Hematology I",
+      "title": "Blood Anticoagulants, Mechanism of Action and Effects on Blood Cells",
+      "sections": 10,
+      "socratic": 10,
+      "insights": 9,
+      "theory": 10,
+      "mcqs": 50,
+      "videos": 3,
+      "words": 4096,
+      "minutes": 30,
+      "keys": "13/12/13/12"
+    },
+    {
+      "key": "hem:6",
+      "course": "Hematology I",
+      "title": "Blood Sample Collection (Phlebotomy), Handling and Storage of Blood",
+      "sections": 10,
+      "socratic": 10,
+      "insights": 9,
+      "theory": 10,
+      "mcqs": 50,
+      "videos": 3,
+      "words": 5008,
+      "minutes": 30,
+      "keys": "12/16/12/10"
+    },
+    {
+      "key": "hem:7",
+      "course": "Hematology I",
+      "title": "Types of Haematological Stains, Principles of Staining and Staining Techniques",
+      "sections": 10,
+      "socratic": 10,
+      "insights": 9,
+      "theory": 10,
+      "mcqs": 50,
+      "videos": 3,
+      "words": 4691,
+      "minutes": 30,
+      "keys": "12/11/14/13"
+    },
+    {
+      "key": "hem:8",
+      "course": "Hematology I",
+      "title": "Blood Smears/Films Preparation & Examination (Thick and Thin Blood Smears)",
+      "sections": 10,
+      "socratic": 10,
+      "insights": 10,
+      "theory": 10,
+      "mcqs": 50,
+      "videos": 3,
+      "words": 4566,
+      "minutes": 30,
+      "keys": "13/12/12/13"
+    },
+    {
+      "key": "hem:9",
+      "course": "Hematology I",
+      "title": "Manual Estimation of Total Leukocyte Counts of Blood (Using Turk's Fluid)",
+      "sections": 10,
+      "socratic": 10,
+      "insights": 9,
+      "theory": 10,
+      "mcqs": 50,
+      "videos": 3,
+      "words": 4509,
+      "minutes": 30,
+      "keys": "12/13/12/13"
+    },
+    {
+      "key": "hem:10",
+      "course": "Hematology I",
+      "title": "Microscopy (Types, Uses and Care of Microscopes in Haematology)",
+      "sections": 11,
+      "socratic": 10,
+      "insights": 10,
+      "theory": 10,
+      "mcqs": 50,
+      "videos": 3,
+      "words": 5438,
+      "minutes": 30,
+      "keys": "12/13/12/13"
+    },
+    {
+      "key": "hem:11",
+      "course": "Hematology I",
+      "title": "Quality Assurance in Haematological Testing, Principles of Total Quality Management",
+      "sections": 10,
+      "socratic": 10,
+      "insights": 9,
+      "theory": 10,
+      "mcqs": 50,
+      "videos": 3,
+      "words": 4784,
+      "minutes": 30,
+      "keys": "12/13/11/14"
+    },
+    {
+      "key": "pha:0",
+      "course": "Pharmacology I",
+      "title": "Principles of Drug Action: General Introduction",
+      "sections": 10,
+      "socratic": 10,
+      "insights": 10,
+      "theory": 10,
+      "mcqs": 50,
+      "videos": 3,
+      "words": 3565,
+      "minutes": 30,
+      "keys": "13/25/11/1"
+    },
+    {
+      "key": "pha:1",
+      "course": "Pharmacology I",
+      "title": "Principles of Drug Action: Targets of Drug Action",
+      "sections": 10,
+      "socratic": 10,
+      "insights": 10,
+      "theory": 10,
+      "mcqs": 50,
+      "videos": 3,
+      "words": 3340,
+      "minutes": 30,
+      "keys": "19/24/6/1"
+    },
+    {
+      "key": "pha:2",
+      "course": "Pharmacology I",
+      "title": "Principles of Drug Action: How Drugs Act — Signal Transduction",
+      "sections": 10,
+      "socratic": 11,
+      "insights": 11,
+      "theory": 10,
+      "mcqs": 50,
+      "videos": 3,
+      "words": 3889,
+      "minutes": 30,
+      "keys": "26/17/5/2"
+    },
+    {
+      "key": "pha:3",
+      "course": "Pharmacology I",
+      "title": "Principles of Drug Action: Quantitative Drug-Receptor Interactions",
+      "sections": 10,
+      "socratic": 10,
+      "insights": 10,
+      "theory": 10,
+      "mcqs": 50,
+      "videos": 3,
+      "words": 3891,
+      "minutes": 30,
+      "keys": "16/30/3/1"
+    },
+    {
+      "key": "pha:4",
+      "course": "Pharmacology I",
+      "title": "General/Introductory Pharmacology: Pharmacokinetics",
+      "sections": 10,
+      "socratic": 10,
+      "insights": 10,
+      "theory": 10,
+      "mcqs": 50,
+      "videos": 3,
+      "words": 4354,
+      "minutes": 30,
+      "keys": "10/31/4/5"
+    },
+    {
+      "key": "pha:5",
+      "course": "Pharmacology I",
+      "title": "Adrenergic Pharmacology",
+      "sections": 10,
+      "socratic": 10,
+      "insights": 10,
+      "theory": 10,
+      "mcqs": 50,
+      "videos": 3,
+      "words": 4386,
+      "minutes": 30,
+      "keys": "13/23/12/2"
+    },
+    {
+      "key": "pha:6",
+      "course": "Pharmacology I",
+      "title": "Cholinergic Pharmacology",
+      "sections": 11,
+      "socratic": 11,
+      "insights": 11,
+      "theory": 10,
+      "mcqs": 50,
+      "videos": 3,
+      "words": 4847,
+      "minutes": 30,
+      "keys": "12/31/5/2"
+    },
+    {
+      "key": "an2:0",
+      "course": "Anatomy II",
+      "title": "The Abdomen & Abdominal Walls",
+      "sections": 10,
+      "socratic": 10,
+      "insights": 10,
+      "theory": 10,
+      "mcqs": 50,
+      "videos": 3,
+      "words": 2613,
+      "minutes": 32,
+      "keys": "4/40/6/0"
+    },
+    {
+      "key": "an2:1",
+      "course": "Anatomy II",
+      "title": "Peritoneum and Peritoneal Cavity",
+      "sections": 10,
+      "socratic": 10,
+      "insights": 10,
+      "theory": 10,
+      "mcqs": 50,
+      "videos": 3,
+      "words": 2259,
+      "minutes": 32,
+      "keys": "7/42/1/0"
+    },
+    {
+      "key": "an2:2",
+      "course": "Anatomy II",
+      "title": "Gastrointestinal Tract and Accessory Organs",
+      "sections": 10,
+      "socratic": 10,
+      "insights": 10,
+      "theory": 10,
+      "mcqs": 50,
+      "videos": 3,
+      "words": 2646,
+      "minutes": 28,
+      "keys": "14/30/5/1"
+    },
+    {
+      "key": "an2:3",
+      "course": "Anatomy II",
+      "title": "Neurovasculature of the GI Tract",
+      "sections": 10,
+      "socratic": 10,
+      "insights": 10,
+      "theory": 10,
+      "mcqs": 50,
+      "videos": 3,
+      "words": 2679,
+      "minutes": 28,
+      "keys": "12/34/3/1"
+    },
+    {
+      "key": "an2:4",
+      "course": "Anatomy II",
+      "title": "Reproductive System",
+      "sections": 10,
+      "socratic": 10,
+      "insights": 10,
+      "theory": 10,
+      "mcqs": 50,
+      "videos": 3,
+      "words": 2521,
+      "minutes": 30,
+      "keys": "9/38/2/1"
+    },
+    {
+      "key": "an2:5",
+      "course": "Anatomy II",
+      "title": "Pelvis and Perineum",
+      "sections": 10,
+      "socratic": 10,
+      "insights": 10,
+      "theory": 10,
+      "mcqs": 50,
+      "videos": 3,
+      "words": 2684,
+      "minutes": 30,
+      "keys": "12/37/0/1"
+    },
+    {
+      "key": "an2:6",
+      "course": "Anatomy II",
+      "title": "Thorax",
+      "sections": 10,
+      "socratic": 10,
+      "insights": 10,
+      "theory": 10,
+      "mcqs": 50,
+      "videos": 3,
+      "words": 3597,
+      "minutes": 30,
+      "keys": "13/31/5/1"
+    },
+    {
+      "key": "an2:7",
+      "course": "Anatomy II",
+      "title": "Circulatory System",
+      "sections": 10,
+      "socratic": 10,
+      "insights": 10,
+      "theory": 10,
+      "mcqs": 50,
+      "videos": 3,
+      "words": 3603,
+      "minutes": 30,
+      "keys": "16/27/6/1"
+    },
+    {
+      "key": "an2:8",
+      "course": "Anatomy II",
+      "title": "Cardiovascular System",
+      "sections": 10,
+      "socratic": 10,
+      "insights": 10,
+      "theory": 10,
+      "mcqs": 50,
+      "videos": 3,
+      "words": 3747,
+      "minutes": 30,
+      "keys": "17/27/5/1"
+    },
+    {
+      "key": "an2:9",
+      "course": "Anatomy II",
+      "title": "Respiratory System",
+      "sections": 10,
+      "socratic": 10,
+      "insights": 10,
+      "theory": 10,
+      "mcqs": 50,
+      "videos": 3,
+      "words": 3612,
+      "minutes": 30,
+      "keys": "8/23/13/6"
+    },
+    {
+      "key": "an2:10",
+      "course": "Anatomy II",
+      "title": "Digestive System",
+      "sections": 10,
+      "socratic": 10,
+      "insights": 10,
+      "theory": 10,
+      "mcqs": 50,
+      "videos": 3,
+      "words": 3404,
+      "minutes": 30,
+      "keys": "13/24/10/3"
+    },
+    {
+      "key": "an2:11",
+      "course": "Anatomy II",
+      "title": "Urinary System",
+      "sections": 10,
+      "socratic": 10,
+      "insights": 10,
+      "theory": 10,
+      "mcqs": 50,
+      "videos": 3,
+      "words": 2891,
+      "minutes": 26,
+      "keys": "9/17/17/7"
+    },
+    {
+      "key": "an2:12",
+      "course": "Anatomy II",
+      "title": "Microscopic Anatomy — Histology of the Cardiovascular System",
+      "sections": 10,
+      "socratic": 10,
+      "insights": 10,
+      "theory": 10,
+      "mcqs": 50,
+      "videos": 3,
+      "words": 2823,
+      "minutes": 26,
+      "keys": "8/34/7/1"
+    },
+    {
+      "key": "an2:13",
+      "course": "Anatomy II",
+      "title": "Microscopic Anatomy — Histology of the Respiratory System",
+      "sections": 10,
+      "socratic": 10,
+      "insights": 10,
+      "theory": 10,
+      "mcqs": 50,
+      "videos": 3,
+      "words": 2670,
+      "minutes": 24,
+      "keys": "17/16/16/1"
+    },
+    {
+      "key": "an2:14",
+      "course": "Anatomy II",
+      "title": "Microscopic Anatomy — Histology of the GI Tract",
+      "sections": 10,
+      "socratic": 10,
+      "insights": 10,
+      "theory": 10,
+      "mcqs": 50,
+      "videos": 3,
+      "words": 3941,
+      "minutes": 30,
+      "keys": "14/17/16/3"
+    },
+    {
+      "key": "an2:15",
+      "course": "Anatomy II",
+      "title": "Microscopic Anatomy — Histology of the Urinary System",
+      "sections": 10,
+      "socratic": 10,
+      "insights": 10,
+      "theory": 10,
+      "mcqs": 50,
+      "videos": 3,
+      "words": 3943,
+      "minutes": 30,
+      "keys": "11/29/10/0"
+    }
+  ],
+  "issues": [
+    {
+      "key": "micp:1",
+      "kind": "skewed keys",
+      "detail": [
+        11,
+        21,
+        15,
+        3
+      ]
+    },
+    {
+      "key": "micp:2",
+      "kind": "skewed keys",
+      "detail": [
+        16,
+        22,
+        9,
+        3
+      ]
+    },
+    {
+      "key": "hemp:4",
+      "kind": "skewed keys",
+      "detail": [
+        13,
+        27,
+        9,
+        1
+      ]
+    },
+    {
+      "key": "hemp:5",
+      "kind": "skewed keys",
+      "detail": [
+        10,
+        34,
+        6,
+        0
+      ]
+    },
+    {
+      "key": "hemp:6",
+      "kind": "skewed keys",
+      "detail": [
+        11,
+        31,
+        7,
+        1
+      ]
+    },
+    {
+      "key": "hem:0",
+      "kind": "skewed keys",
+      "detail": [
+        11,
+        25,
+        12,
+        2
+      ]
+    },
+    {
+      "key": "hem:1",
+      "kind": "skewed keys",
+      "detail": [
+        8,
+        31,
+        11,
+        0
+      ]
+    },
+    {
+      "key": "hem:2",
+      "kind": "skewed keys",
+      "detail": [
+        10,
+        34,
+        6,
+        0
+      ]
+    },
+    {
+      "key": "hem:3",
+      "kind": "skewed keys",
+      "detail": [
+        12,
+        36,
+        2,
+        0
+      ]
+    },
+    {
+      "key": "hem:4",
+      "kind": "skewed keys",
+      "detail": [
+        10,
+        30,
+        10,
+        0
+      ]
+    },
+    {
+      "key": "pha:0",
+      "kind": "skewed keys",
+      "detail": [
+        13,
+        25,
+        11,
+        1
+      ]
+    },
+    {
+      "key": "pha:1",
+      "kind": "skewed keys",
+      "detail": [
+        19,
+        24,
+        6,
+        1
+      ]
+    },
+    {
+      "key": "pha:2",
+      "kind": "skewed keys",
+      "detail": [
+        26,
+        17,
+        5,
+        2
+      ]
+    },
+    {
+      "key": "pha:3",
+      "kind": "skewed keys",
+      "detail": [
+        16,
+        30,
+        3,
+        1
+      ]
+    },
+    {
+      "key": "pha:4",
+      "kind": "skewed keys",
+      "detail": [
+        10,
+        31,
+        4,
+        5
+      ]
+    },
+    {
+      "key": "pha:5",
+      "kind": "skewed keys",
+      "detail": [
+        13,
+        23,
+        12,
+        2
+      ]
+    },
+    {
+      "key": "pha:6",
+      "kind": "skewed keys",
+      "detail": [
+        12,
+        31,
+        5,
+        2
+      ]
+    },
+    {
+      "key": "an2:0",
+      "kind": "skewed keys",
+      "detail": [
+        4,
+        40,
+        6,
+        0
+      ]
+    },
+    {
+      "key": "an2:1",
+      "kind": "skewed keys",
+      "detail": [
+        7,
+        42,
+        1,
+        0
+      ]
+    },
+    {
+      "key": "an2:2",
+      "kind": "skewed keys",
+      "detail": [
+        14,
+        30,
+        5,
+        1
+      ]
+    },
+    {
+      "key": "an2:3",
+      "kind": "skewed keys",
+      "detail": [
+        12,
+        34,
+        3,
+        1
+      ]
+    },
+    {
+      "key": "an2:4",
+      "kind": "skewed keys",
+      "detail": [
+        9,
+        38,
+        2,
+        1
+      ]
+    },
+    {
+      "key": "an2:5",
+      "kind": "skewed keys",
+      "detail": [
+        12,
+        37,
+        0,
+        1
+      ]
+    },
+    {
+      "key": "an2:6",
+      "kind": "skewed keys",
+      "detail": [
+        13,
+        31,
+        5,
+        1
+      ]
+    },
+    {
+      "key": "an2:7",
+      "kind": "skewed keys",
+      "detail": [
+        16,
+        27,
+        6,
+        1
+      ]
+    },
+    {
+      "key": "an2:8",
+      "kind": "skewed keys",
+      "detail": [
+        17,
+        27,
+        5,
+        1
+      ]
+    },
+    {
+      "key": "an2:9",
+      "kind": "skewed keys",
+      "detail": [
+        8,
+        23,
+        13,
+        6
+      ]
+    },
+    {
+      "key": "an2:10",
+      "kind": "skewed keys",
+      "detail": [
+        13,
+        24,
+        10,
+        3
+      ]
+    },
+    {
+      "key": "an2:12",
+      "kind": "skewed keys",
+      "detail": [
+        8,
+        34,
+        7,
+        1
+      ]
+    },
+    {
+      "key": "an2:15",
+      "kind": "skewed keys",
+      "detail": [
+        11,
+        29,
+        10,
+        0
+      ]
+    }
+  ],
+  "repeated": [
+    {
+      "q": "the enzyme that catalyses the reaction of carbon dioxide with water is",
+      "ids": [
+        "ph2:0#45",
+        "bc2:13#27"
+      ]
+    },
+    {
+      "q": "humoral immunity is mediated by",
+      "ids": [
+        "ph2:3#14",
+        "pat:8#6"
+      ]
+    },
+    {
+      "q": "cell mediated immunity is mediated by",
+      "ids": [
+        "ph2:3#15",
+        "pat:8#7"
+      ]
+    },
+    {
+      "q": "b cells mature in the",
+      "ids": [
+        "ph2:3#16",
+        "pat:8#11"
+      ]
+    },
+    {
+      "q": "t cells mature in the",
+      "ids": [
+        "ph2:3#17",
+        "pat:8#12"
+      ]
+    },
+    {
+      "q": "antibodies are produced by",
+      "ids": [
+        "ph2:3#18",
+        "pat:8#8"
+      ]
+    },
+    {
+      "q": "mhc molecules are also called",
+      "ids": [
+        "ph2:3#22",
+        "pat:8#26"
+      ]
+    },
+    {
+      "q": "mhc class i molecules present antigens to",
+      "ids": [
+        "ph2:3#24",
+        "pat:8#28"
+      ]
+    },
+    {
+      "q": "mhc class ii molecules are expressed on",
+      "ids": [
+        "ph2:3#25",
+        "pat:8#29"
+      ]
+    },
+    {
+      "q": "primary immunodeficiencies are",
+      "ids": [
+        "ph2:3#32",
+        "pat:8#36"
+      ]
+    },
+    {
+      "q": "acquired immunodeficiency syndrome is caused by",
+      "ids": [
+        "ph2:3#34",
+        "pat:8#40"
+      ]
+    },
+    {
+      "q": "the functional unit of the kidney is the",
+      "ids": [
+        "ph2:4#7",
+        "an2:11#2",
+        "an2:15#1"
+      ]
+    },
+    {
+      "q": "ammonium is produced in the proximal convoluted tubule from",
+      "ids": [
+        "ph2:4#39",
+        "ph2:5#19"
+      ]
+    },
+    {
+      "q": "bile is produced by the",
+      "ids": [
+        "ph2:6#36",
+        "an2:2#17",
+        "an2:10#36"
+      ]
+    },
+    {
+      "q": "beta haemolysis is",
+      "ids": [
+        "micp:4#15",
+        "mic:4#21"
+      ]
+    },
+    {
+      "q": "the microscope revealed that blood is",
+      "ids": [
+        "hemp:0#10",
+        "hem:0#15"
+      ]
+    },
+    {
+      "q": "the rh blood group system was discovered in",
+      "ids": [
+        "hemp:0#19",
+        "hem:0#19"
+      ]
+    },
+    {
+      "q": "heparin was originally discovered in",
+      "ids": [
+        "hemp:0#22",
+        "hem:0#22"
+      ]
+    },
+    {
+      "q": "the normal platelet count is",
+      "ids": [
+        "hemp:4#2",
+        "hem:4#10"
+      ]
+    },
+    {
+      "q": "thrombopoietin is produced mainly by the",
+      "ids": [
+        "hemp:4#21",
+        "hem:4#22"
+      ]
+    },
+    {
+      "q": "an edta sample sent for a calcium measurement is",
+      "ids": [
+        "hemp:5#34",
+        "hem:5#43"
+      ]
+    },
+    {
+      "q": "a vein that can be felt but not seen is",
+      "ids": [
+        "hemp:6#23",
+        "hem:6#23"
+      ]
+    },
+    {
+      "q": "the tourniquet should be left on for no longer than about",
+      "ids": [
+        "hemp:6#24",
+        "hem:6#24"
+      ]
+    },
+    {
+      "q": "the order of draw exists to prevent",
+      "ids": [
+        "hemp:6#26",
+        "hem:6#26"
+      ]
+    },
+    {
+      "q": "when venous collection is needed in an infant the preferred equipment is",
+      "ids": [
+        "hemp:6#42",
+        "hem:6#42"
+      ]
+    },
+    {
+      "q": "pre analytical errors account for up to",
+      "ids": [
+        "bc2p:1#1",
+        "bc2p:3#2"
+      ]
+    },
+    {
+      "q": "the preferred vein for venipuncture is the",
+      "ids": [
+        "bc2p:1#13",
+        "hem:6#21"
+      ]
+    },
+    {
+      "q": "p53 is also called the",
+      "ids": [
+        "pat:3#25",
+        "pat:9#15"
+      ]
+    },
+    {
+      "q": "arachidonic acid is released from the cell membrane by the enzyme",
+      "ids": [
+        "pat:4#21",
+        "pat:5#26"
+      ]
+    },
+    {
+      "q": "the cyclooxygenase pathway produces prostaglandins and",
+      "ids": [
+        "pat:4#22",
+        "pat:5#27"
+      ]
+    },
+    {
+      "q": "the lipoxygenase pathway produces leukotrienes and",
+      "ids": [
+        "pat:4#23",
+        "pat:5#29"
+      ]
+    },
+    {
+      "q": "aspirin and other nsaids inhibit",
+      "ids": [
+        "pat:4#25",
+        "pat:5#5"
+      ]
+    },
+    {
+      "q": "fever is caused by pyrogens which reset the",
+      "ids": [
+        "pat:4#36",
+        "pat:7#24"
+      ]
+    },
+    {
+      "q": "chronic granulomatous disease is caused by a defect in",
+      "ids": [
+        "pat:4#41",
+        "pat:8#39"
+      ]
+    },
+    {
+      "q": "identification is important because it",
+      "ids": [
+        "mic:1#50",
+        "mic:4#50",
+        "mic:8#50"
+      ]
+    },
+    {
+      "q": "the capsule protects the organism from",
+      "ids": [
+        "mic:4#49",
+        "mic:5#13"
+      ]
+    },
+    {
+      "q": "molecular tests such as pcr are particularly useful when culture is",
+      "ids": [
+        "mic:5#45",
+        "mic:7#30"
+      ]
+    },
+    {
+      "q": "lipoprotein lipase is activated by",
+      "ids": [
+        "bc2:0#33",
+        "bc2:4#14"
+      ]
+    },
+    {
+      "q": "the brown colour of stool comes from",
+      "ids": [
+        "bc2:2#30",
+        "bc2:12#30"
+      ]
+    },
+    {
+      "q": "statins lower cholesterol by inhibiting",
+      "ids": [
+        "bc2:3#14",
+        "pha:1#22"
+      ]
+    },
+    {
+      "q": "familial hypercholesterolaemia is caused by a defect in",
+      "ids": [
+        "bc2:3#42",
+        "bc2:4#32"
+      ]
+    },
+    {
+      "q": "the cells that take up oxidised ldl and become foam cells are",
+      "ids": [
+        "bc2:4#38",
+        "bc2:10#33"
+      ]
+    },
+    {
+      "q": "oxidative deamination of glutamate produces alpha ketoglutarate and",
+      "ids": [
+        "bc2:5#27",
+        "bc2:6#14"
+      ]
+    },
+    {
+      "q": "glucogenic amino acids can be converted to",
+      "ids": [
+        "bc2:5#31",
+        "bc2:7#2"
+      ]
+    },
+    {
+      "q": "ketogenic amino acids can be converted to",
+      "ids": [
+        "bc2:5#32",
+        "bc2:7#3"
+      ]
+    },
+    {
+      "q": "serotonin is synthesised from",
+      "ids": [
+        "bc2:5#36",
+        "bc2:7#31"
+      ]
+    },
+    {
+      "q": "maple syrup urine disease is caused by a deficiency of",
+      "ids": [
+        "bc2:5#42",
+        "bc2:7#16"
+      ]
+    },
+    {
+      "q": "the urea cycle uses how many enzymes",
+      "ids": [
+        "bc2:6#17",
+        "bc2:8#32"
+      ]
+    },
+    {
+      "q": "the elevated ammonia is caused by",
+      "ids": [
+        "bc2:6#47",
+        "bc2:8#47"
+      ]
+    },
+    {
+      "q": "emergency treatment includes",
+      "ids": [
+        "bc2:6#50",
+        "bc2:7#50"
+      ]
+    },
+    {
+      "q": "the treatment includes",
+      "ids": [
+        "bc2:9#50",
+        "bc2:11#49"
+      ]
+    },
+    {
+      "q": "haemoglobin is a complex of how many globin chains",
+      "ids": [
+        "bc2:12#21",
+        "bc2:13#6"
+      ]
+    },
+    {
+      "q": "the four globin chains of haemoglobin are",
+      "ids": [
+        "bc2:12#22",
+        "bc2:13#7"
+      ]
+    },
+    {
+      "q": "the oxygen binding curve of haemoglobin is",
+      "ids": [
+        "bc2:12#24",
+        "bc2:13#9"
+      ]
+    },
+    {
+      "q": "the sickle cell haemoglobin polymerises under conditions of",
+      "ids": [
+        "bc2:12#33",
+        "bc2:13#18"
+      ]
+    },
+    {
+      "q": "the thalassaemias are caused by",
+      "ids": [
+        "bc2:12#34",
+        "bc2:13#21"
+      ]
+    },
+    {
+      "q": "in beta thalassaemia the reduced chain is",
+      "ids": [
+        "bc2:12#35",
+        "bc2:13#22"
+      ]
+    },
+    {
+      "q": "myoglobin is found in the",
+      "ids": [
+        "bc2:12#41",
+        "bc2:13#31"
+      ]
+    },
+    {
+      "q": "myoglobin is a monomer with how many haem groups",
+      "ids": [
+        "bc2:12#42",
+        "bc2:13#32"
+      ]
+    },
+    {
+      "q": "the oxygen binding curve of myoglobin is",
+      "ids": [
+        "bc2:12#43",
+        "bc2:13#33"
+      ]
+    },
+    {
+      "q": "the release of myoglobin from damaged muscle is called",
+      "ids": [
+        "bc2:12#45",
+        "bc2:13#35"
+      ]
+    },
+    {
+      "q": "the four components of pharmacokinetics remembered by adme are",
+      "ids": [
+        "pha:0#6",
+        "pha:4#2"
+      ]
+    },
+    {
+      "q": "a receptor is best described as",
+      "ids": [
+        "pha:0#26",
+        "pha:1#6"
+      ]
+    },
+    {
+      "q": "affinity refers to",
+      "ids": [
+        "pha:0#33",
+        "pha:1#31"
+      ]
+    },
+    {
+      "q": "therapeutic index ti is calculated as",
+      "ids": [
+        "pha:0#41",
+        "pha:3#36"
+      ]
+    },
+    {
+      "q": "a high therapeutic index means",
+      "ids": [
+        "pha:0#42",
+        "pha:3#37"
+      ]
+    },
+    {
+      "q": "downregulation is best described as",
+      "ids": [
+        "pha:2#39",
+        "pha:3#44"
+      ]
+    },
+    {
+      "q": "myasthenia gravis is caused by",
+      "ids": [
+        "pha:2#44",
+        "pha:6#41"
+      ]
+    },
+    {
+      "q": "the key takeaway from this topic is",
+      "ids": [
+        "pha:3#50",
+        "pha:4#50"
+      ]
+    },
+    {
+      "q": "the main neurotransmitter of the parasympathetic nervous system is",
+      "ids": [
+        "pha:5#3",
+        "pha:6#2"
+      ]
+    },
+    {
+      "q": "the three levels of folding in the small intestine are",
+      "ids": [
+        "an2:2#4",
+        "an2:10#22",
+        "an2:14#17"
+      ]
+    },
+    {
+      "q": "which part of the small intestine receives bile and pancreatic juice",
+      "ids": [
+        "an2:2#8",
+        "an2:10#24"
+      ]
+    },
+    {
+      "q": "continuous capillaries are found in",
+      "ids": [
+        "an2:8#17",
+        "an2:12#13"
+      ]
+    },
+    {
+      "q": "fenestrated capillaries are found in",
+      "ids": [
+        "an2:8#18",
+        "an2:12#14"
+      ]
+    },
+    {
+      "q": "sinusoidal capillaries are found in",
+      "ids": [
+        "an2:8#19",
+        "an2:12#15"
+      ]
+    },
+    {
+      "q": "venous valves are formed from",
+      "ids": [
+        "an2:8#21",
+        "an2:12#17"
+      ]
+    },
+    {
+      "q": "the approximate thickness of the blood air barrier is",
+      "ids": [
+        "an2:9#27",
+        "an2:13#13"
+      ]
+    },
+    {
+      "q": "type ii pneumocytes are primarily responsible for",
+      "ids": [
+        "an2:9#29",
+        "an2:13#9"
+      ]
+    },
+    {
+      "q": "the oesophagus is lined by which type of epithelium",
+      "ids": [
+        "an2:10#13",
+        "an2:14#6"
+      ]
+    }
+  ]
+}
