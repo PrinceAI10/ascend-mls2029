@@ -1,38 +1,70 @@
-# ASCEND Academic Excellence — Anatomy II Batch 3
+# ASCEND Academic Excellence — Final Batches 4 and 5
 
-## Delivered
-| Registry | Topic | Previous note words | Expanded note words |
-|---|---|---:|---:|
-| an2:4 | Reproductive System | 2521 | 4521 |
-| an2:5 | Pelvis and Perineum | 2684 | 4674 |
-| | Total | 5205 | 9195 |
+| Registry | Topic | Original note words | Revised note words | Revised MCQs |
+|---|---|---:|---:|---:|
+| an2:6 | Thorax | 3597 | 4399 | 26 |
+| an2:7 | Circulatory System | 3603 | 4370 | 27 |
+| an2:8 | Cardiovascular System | 3747 | 4531 | 31 |
+| an2:9 | Respiratory System | 3612 | 4562 | 28 |
+| | Total | 14559 | 17862 | 112 |
 
-20 continuous sections with 20 Socratic prompts and insights, 20 expanded theory answers (2,100 answer words), and 100 new single-best-answer MCQs with rationale. Each topic has 13 correct answers in position A, 13 in B, 12 in C and 12 in D before existing runtime shuffling. Answer indexes were deliberately recalculated against their new options because both question banks were replaced in full. Older active quiz attempts should not be retained against the new question sets.
+All four lessons have 10 continuous Socratic learning sections, 10 expanded
+theory answers and 50 single-best-answer MCQs with rationale. Across 200
+MCQs, 112 were substantively revised; the other 88 retained sound source
+questions. All answer positions were rebalanced (13 A, 13 B, 12 C, 12 D per
+lesson) and validated after shuffling. Existing runtime ordering is unchanged.
 
-## Coverage and accuracy
-Reproductive System: testis and male ductal route, glands, descent, coverings and lymphatics; prostatic zones and urethra; uterine tubes, uterus, vagina, vulva, ovarian follicular architecture, vascular and lymphatic routes; pregnancy and fetal shunts, endocrine cycles, labour, pelvic support, embryological homologies, laboratory and clinical relationships.
+## Coverage
+- Thorax: landmarks, articulations, rib mechanics, thoracoappendicular
+  muscle actions, intercostal layers and bundles, diaphragm, mediastinum,
+  breast architecture and lymphatic drainage.
+- Circulatory system: heart position and chamber architecture, valves,
+  cardiac wall, coronary vessels, conduction, pulmonary and systemic
+  circulation, portal circulation, fetal circulation and laboratory links.
+- Cardiovascular system: vessel wall histology, resistance, flow, arterial
+  pressure, venous return, regional regulation, microvascular filtration,
+  lymphatic return and vascular pathology.
+- Respiratory system: airways, laryngeal protection, lobes and segments,
+  pleura, alveolar cells, blood–air barrier, ventilation, lung volumes,
+  spirometry, pulmonary and bronchial circulation and disease mechanisms.
 
-Pelvis and Perineum: pelvic girdle and bony pelvis, joints, landmarks, inlet and outlet, pelvic wall and diaphragm, levator subdivisions and action, perineal membrane and spaces, external sphincters, pudendal route, visceral relationships, pelvic autonomic control, arterial branches and lymph pathways, development and injury mechanisms, integrated practical identification.
+## Key corrections
+The heart's anatomical base is primarily posterior and left atrial; AV
+valves close because of pressure gradients rather than active papillary
+muscle closure; coronary drainage and dominance vary. Most continuous
+capillary beds in steady state return net filtered fluid through lymphatic
+drainage rather than obligatory sustained venous-end reabsorption. Low FVC
+with a preserved FEV1/FVC ratio does not alone confirm restriction; low TLC
+is required. Added care with approximate landmarks, intercostal anatomy,
+breast lymphatic variation and pleural pressure.
 
-Corrections include transition-zone BPH versus peripheral-zone carcinoma, human functional progesterone withdrawal at labour, oocyte meiotic stage, the distinction between testicular and scrotal lymph drainage, strict girdle versus bony pelvis terminology, nerve to levator ani versus pudendal pathways, and the distinction between sacral sympathetic splanchnics and pelvic parasympathetic splanchnics. Avoided fixed universal cycle or pelvic dimensions and overclaims about childbirth injury or fertility.
+## Selected academic reference checks
+- https://www.ncbi.nlm.nih.gov/sites/books/NBK557710/
+- https://www.ncbi.nlm.nih.gov/books/NBK538321/
+- https://www.ncbi.nlm.nih.gov/sites/books/NBK519558/
+- https://www.ncbi.nlm.nih.gov/books/NBK539819/
+- https://www.ncbi.nlm.nih.gov/books/NBK547666/
+- https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy
+- https://openstax.org/books/anatomy-and-physiology-2e/pages/19-3-cardiac-cycle
+- https://openstax.org/books/anatomy-and-physiology-2e/pages/20-1-structure-and-function-of-blood-vessels
+- https://openstax.org/books/anatomy-and-physiology-2e/pages/20-2-blood-flow-blood-pressure-and-resistance
+- https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways
+- https://pubmed.ncbi.nlm.nih.gov/20200043/ (revised Starling principle)
+- https://openstax.org/books/anatomy-and-physiology-2e/pages/22-1-organs-and-structures-of-the-respiratory-system
+- https://openstax.org/books/anatomy-and-physiology-2e/pages/22-2-the-lungs
+- https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing
+- https://publications.ersnet.org/lookup/doi/10.1183/13993003.01499-2021 (ERS/ATS lung function interpretation)
 
-Female reproductive anatomy is covered in the notes and existing reference plates; the existing male regional 3D meshes are not represented as female anatomy. The separate selection-colour update affects model highlights only.
+Original KNUST lecture files were not independently verified in this batch.
+The lessons use existing ASCEND coverage and selected external reference
+checks. These are educational notes, not clinical or procedural guidance.
 
-## Selected check references
-- Endotext, Benign Prostate Disorders: https://www.ncbi.nlm.nih.gov/books/NBK279008/
-- StatPearls, Anatomy, Abdomen and Pelvis: Testes: https://www.ncbi.nlm.nih.gov/books/NBK470201/
-- StatPearls, Anatomy, Abdomen and Pelvis: Fallopian Tube: https://www.ncbi.nlm.nih.gov/books/NBK547660/
-- StatPearls, Anatomy, Abdomen and Pelvis: Uterine Arteries: https://www.ncbi.nlm.nih.gov/books/NBK482267/
-- StatPearls, Physiology, Menstrual Cycle: https://www.ncbi.nlm.nih.gov/books/NBK500020/
-- StatPearls, Physiology, Fetal Circulation: https://www.ncbi.nlm.nih.gov/books/NBK539710/
-- Is human labor at term an inflammatory condition?: https://pmc.ncbi.nlm.nih.gov/articles/PMC10060716/
-- StatPearls, Anatomy, Abdomen and Pelvis: Pelvis: https://www.ncbi.nlm.nih.gov/books/NBK482258/
-- StatPearls, Anatomy, Abdomen and Pelvis: Levator Ani Muscle: https://www.ncbi.nlm.nih.gov/books/NBK556078/
-- StatPearls, Anatomy, Abdomen and Pelvis: Superficial Perineal Space: https://www.ncbi.nlm.nih.gov/books/NBK542289/
-- StatPearls, Anatomy, Abdomen and Pelvis: Deep Perineal Space: https://www.ncbi.nlm.nih.gov/books/NBK538272/
-- StatPearls, Anatomy, Abdomen and Pelvis: Internal Iliac Arteries: https://www.ncbi.nlm.nih.gov/books/NBK537311/
-
-Content follows the existing ASCEND topic order and uses anatomy reference checks. Original KNUST lecture files for these two topics were not independently verified in this batch. This is academic teaching material, not a diagnostic or procedural guide.
-
-## Technical validation
-Exact registry text and all 231 keys preserved; all 229 unrelated entries deeply equal to Batch 2. Titles, indexes, course IDs and videos unchanged; note/assessment counts validated; no duplicate MCQ stems within chapters; four distinct options and correct answer mapped to authored answer for all 100. Both topic animation anchors retained at original indexes (uterine implantation and pelvic diaphragm). JavaScript parses and imports. Full React production build and live deployment were not performed here.
+## Technical verification
+All 231 registry IDs and registry text are unchanged. Reversing the four
+modified declarations recovers Batch 3 byte-for-byte; 227 unrelated entries
+are deeply equal. Metadata and videos unchanged. No missing answer indexes,
+duplicate stems within a chapter or duplicate options. All 40 Socratic
+markers, 40 theory entries and 200 MCQs pass structural validation. Each
+existing inline topic animation retains its original anchor. JavaScript
+parses and imports. A full React production build and live deployment
+were not performed here.

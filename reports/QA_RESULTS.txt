@@ -1,25 +1,64 @@
 [
   {
-    "key": "an2:5",
-    "title": "Pelvis and Perineum",
-    "before": 2684,
-    "after": 4674,
+    "key": "an2:6",
+    "title": "Thorax",
+    "before": 3597,
+    "after": 4399,
     "socratic": 10,
     "theory": 10,
     "mcqs": 50,
-    "editedMcqs": 50
+    "revisedQuestions": 26,
+    "animation": {
+      "title": "Thoracic cage expansion",
+      "oldAnchor": 1,
+      "newAnchor": 1
+    }
   },
   {
-    "key": "an2:4",
-    "title": "Reproductive System",
-    "before": 2521,
-    "after": 4521,
+    "key": "an2:7",
+    "title": "Circulatory System",
+    "before": 3603,
+    "after": 4370,
     "socratic": 10,
     "theory": 10,
     "mcqs": 50,
-    "editedMcqs": 50
+    "revisedQuestions": 27,
+    "animation": {
+      "title": "Blood route through heart chambers and valves",
+      "oldAnchor": 2,
+      "newAnchor": 2
+    }
+  },
+  {
+    "key": "an2:8",
+    "title": "Cardiovascular System",
+    "before": 3747,
+    "after": 4531,
+    "socratic": 10,
+    "theory": 10,
+    "mcqs": 50,
+    "revisedQuestions": 31,
+    "animation": {
+      "title": "Arteries to capillaries to veins",
+      "oldAnchor": 1,
+      "newAnchor": 1
+    }
+  },
+  {
+    "key": "an2:9",
+    "title": "Respiratory System",
+    "before": 3612,
+    "after": 4562,
+    "socratic": 10,
+    "theory": 10,
+    "mcqs": 50,
+    "revisedQuestions": 28,
+    "animation": {
+      "title": "Airway branching and gas exchange",
+      "oldAnchor": 2,
+      "newAnchor": 2
+    }
   }
 ]
-PASS exact registry, 229 unchanged topics, all 231 keys and two updated lesson structures.
-PASS 100 authored correct answers, balanced source indexes (13/13/12/12 each), 20 theory answers, same animation anchors.
-PASS JavaScript syntax
+PASS registry unchanged, 227 unchanged declarations, 200 answer mappings, 40 expanded theory answers.
+PASS JavaScript syntax check
