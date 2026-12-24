@@ -1,50 +1,46 @@
-ASCEND — MICROBIOLOGY I PRACTICALS
-Level 200 Semester 1 — Topics 4–12 (24 December 2026)
+ASCEND — HAEMATOLOGY I PRACTICALS
+Level 200 Semester 1 | Topics 8–12 | 24 December 2026
 
-Full replacement
-1. Back up your current project.
-2. Extract this ZIP and replace src/contentData.js with the supplied file.
-   This version includes the seven previous Physiology II Practicals updates.
-   If you changed any content since then, use the targeted method below instead.
-3. Leave App.js, all other source files, database and configuration untouched.
-4. Run npm run build. Open all nine practical notes and sample their MCQs
-   before deploying your build.
+OPTION A: Replace the full file
+1. Back up or commit the current source.
+2. Extract this ZIP; replace only src/contentData.js with the supplied file.
+   This base already includes the prior 7 Physiology II and 9 Microbiology I
+   practical rewrites. If there have been independent content edits since the
+   Microbiology I Practicals release, use Option B rather than overwrite them.
+3. Leave App.js, auth, XP, labs, database, registry and configuration unchanged.
+4. Run npm run build. Open all five practical topics, sample the assessment
+   and video links, then deploy if successful.
 
-Targeted find and replace
-1. Open src/contentData.js and find: const T_L200_MICP_3 = {
-2. Select all nine consecutive topic declarations through T_L200_MICP_11,
-   including the final closing }; of T_L200_MICP_11. Stop before the following
-   declaration (T_L200_HEMP_7 in the checked base file).
-3. Replace that selected region with the entire MICP_REPLACEMENT.js.txt.
-   Do not append the declarations or modify the registry.
+OPTION B: Targeted find-and-replace
+1. Open current src/contentData.js. Find const T_L200_HEMP_7 = {
+2. Select the five consecutive declarations from T_L200_HEMP_7 through the
+   closing }; of T_L200_HEMP_11 inclusive. Do not select the next declaration.
+3. Replace precisely this region with the contents of HEMP_REPLACEMENT.js.txt.
+   Do not append new declarations or add duplicate registry entries.
 4. Run npm run build.
 
-Registry entries already exist:
- "micp:3": T_L200_MICP_3,
- "micp:4": T_L200_MICP_4,
- "micp:5": T_L200_MICP_5,
- "micp:6": T_L200_MICP_6,
- "micp:7": T_L200_MICP_7,
- "micp:8": T_L200_MICP_8,
- "micp:9": T_L200_MICP_9,
- "micp:10": T_L200_MICP_10,
- "micp:11": T_L200_MICP_11,
+Existing registry (verified, already present):
+ "hemp:7": T_L200_HEMP_7,
+ "hemp:8": T_L200_HEMP_8,
+ "hemp:9": T_L200_HEMP_9,
+ "hemp:10": T_L200_HEMP_10,
+ "hemp:11": T_L200_HEMP_11,
 
-No SQL, API or package changes. The separate Microbiology I theory topics,
-first three Microbiology I Practicals, and all unrelated topics are unchanged.
-No application feature updates are included.
+No SQL or dependency changes. Separate haem theory entries hem:7–hem:11 and
+all unrelated notes unchanged. Existing diagrams/visual lab connections and
+other app functions have not been edited.
 
-QA: checked original and modified modules: 231 registry entries, exactly nine
-changed objects/declarations; replacing those declarations with the originals
-reproduces the base source byte-for-byte. Each lesson has 10 narrative steps,
-10 Socratic prompts/answers, 10 crucial insights, 10 theory Q&As, 30 MCQs with
-rationales, four distinct options, balanced keys and three YouTube search
-suggestions. All 270 stems are distinct. Syntax check and real ES-module import
-passed. No full React production build or authenticated live test performed.
-The video links are topic searches, not individually vetted videos.
+QA: JavaScript syntax and actual ES-module import passed; 231 registry
+entries preserved and App.js title/index agreement verified. Exactly five
+declarations changed; restoring them reproduces the base source byte-for-byte.
+Each lesson has 10 sequential steps, 10 Socratic questions and answers, 10
+crucial insights, 10 theory questions with answers, 30 distinct MCQs with
+four unique options and explained balanced keys, and three YouTube topic
+search links. All 150 stems are distinct. Full React production build and
+live authenticated browser test were not performed here.
 
-Academic scope: existing Microbiology I theory notes and the first three
-practical topics were used for structure and coverage. Full practical lecture
-slides and local SOPs were not supplied for these nine topics. Exercises use
-prepared microscopy, simulated records and safe diagnostic interpretation,
-with specialist referral for hazardous organisms. See references file.
+Academic scope: expansion based on the corresponding ASCEND Haematology I
+theory entries and existing long practical lessons. Separate practical
+lecture slides and local laboratory SOPs were not supplied. Procedures are
+educational, supervised, and must use local validated protocols. Video links
+are search suggestions, not individually vetted clips.

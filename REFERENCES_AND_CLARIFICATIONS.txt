@@ -1,42 +1,46 @@
-ASCEND — Microbiology I Practicals academic notes
+ASCEND — Haematology I Practicals
+Academic source and scope
 
-Primary course source: existing ASCEND Microbiology I theory CONTENT entries
-mic:3–mic:11, matched to the existing micp:3–micp:11 practical entries.
-Style template: existing longer practical lessons (micp:0–micp:2).
-New narrative and assessments were authored for these specific practicals.
-The actual separate lecture slides and local standard operating procedures
-were not supplied; this is an expansion of the existing curriculum rather
-than an exact transcription of the practical handouts.
+Existing ASCEND Haematology I theory notes hem:7 through hem:11 form the
+course foundation, alongside existing detailed practical notes hemp:0–hemp:6.
+New practical prose and assessments follow the existing ASCEND structure.
+The original separate lecture slides and institutional SOPs were not supplied;
+course-specific reagent formulations, incubation times, acceptance thresholds
+and reporting standards must be verified with the lecturer/local SOP.
 
-Clinical distinctions verified using public guidance:
-CDC, Laboratory Testing for Methicillin-resistant Staphylococcus aureus:
-https://www.cdc.gov/mrsa/php/laboratories/
-CDC, Clinical Testing and Diagnosis for C. diff Infection:
-https://www.cdc.gov/c-diff/hcp/diagnosis-testing/
-CDC, Laboratory Risks for Brucellosis:
-https://www.cdc.gov/brucellosis/hcp/laboratory-risks/
-CDC, Laboratory Testing for Pertussis:
-https://www.cdc.gov/pertussis/php/laboratories/
-CDC, Clinical Overview of Haemophilus influenzae Disease:
-https://www.cdc.gov/hi-disease/hcp/clinicians/index.html
-CDC, Clinical and Laboratory Diagnosis for Tuberculosis:
-https://www.cdc.gov/tb/hcp/testing-diagnosis/clinical-and-laboratory-diagnosis.html
-WHO, XDR-TB definitions (12 November 2026):
-https://www.who.int/news-room/questions-and-answers/item/tuberculosis-extensively-drug-resistant-tuberculosis-%28XDR-TB%29
-WHO, Global Tuberculosis Report 2026, drug-resistant treatment categories:
-https://www.who.int/teams/global-programme-on-tuberculosis-and-lung-health/tb-reports/global-tuberculosis-report-2026/tb-diagnosis-and-treatment/2-4-drug-resistant-tb-treatment
+External checks:
+CDC DPDx blood specimen processing:
+https://www.cdc.gov/dpdx/diagnosticprocedures/blood/specimenproc.html
+CDC DPDx malaria microscopy:
+https://www.cdc.gov/dpdx/malaria/
+CDC DPDx blood smear microscopic examination:
+https://www.cdc.gov/dpdx/diagnosticprocedures/blood/microexam.html
+CDC DPDx malaria staining bench aid:
+https://www.cdc.gov/dpdx/resources/pdf/benchAids/malaria/malaria_staining_benchaid.pdf
+Nikon MicroscopyU, Resolution:
+https://www.microscopyu.com/microscopy-basics/resolution
+WHO Laboratory Quality Management System handbook:
+https://iris.who.int/handle/10665/44665
 
-Key clarifications:
-- Conventional biochemical results and colony appearances are not alone
-  confirmation of pathogen species, transmission, disease or susceptibility.
-- Enterobacteriaceae is not identical to the larger Enterobacterales order.
-- The historical grouping parvobacteria does not define a single modern family.
-- C. difficile detection and clinical C. difficile infection are distinct.
-- Acid-fast positivity does not by itself establish MTB-complex identity.
-- Current WHO pre-XDR/XDR definitions use rifampicin, fluoroquinolone and
-  bedaquiline/linezolid resistance as applicable, not the older injectable
-  drug-based XDR definition.
-- Hazardous-pathogen teaching cases are formulated around prepared images,
-  simulated records, control interpretation and appropriate escalation.
-- No unsupervised clinical diagnostic or treatment protocols are intended.
-- The three video links per lesson launch topic searches, not selected videos.
+Technical clarifications:
+- Romanowsky dye affinity varies with substrate and pH; pH, formulation and
+  stain timings are method-specific. Malaria Giemsa and ordinary routine
+  films need not use the same buffer pH.
+- A conventional malaria thick film is normally unfixed to allow RBC lysis;
+  a thin film preserves morphology. Results depend on validated examination,
+  counting and reporting criteria. A negative limited exam is not universal
+  exclusion of malaria.
+- A film estimate is not automatically more accurate than an analyser.
+  Investigate discrepancies and validate microscope-specific field factors.
+- The haemocytometer general equation is N×DF/V. For four 1 mm² corners
+  at 0.1 mm depth and DF20, multiplier is 50 cells/µL per cell counted.
+  Sum dual-grid counts with 0.8 µL volume, or use their mean with 0.4 µL.
+  NRBC correction applies only if the original count includes NRBCs.
+  Reference intervals and duplicate acceptance criteria are local.
+- The Rayleigh approximation is idealised and actual microscopy resolution
+  depends on optical alignment, condenser, specimen and contrast.
+- IQC acceptance rules are method- and laboratory-specific; classic 1_2s
+  is generally a warning in a multirule scheme, not a universal rejection.
+  EQA complements IQC. Do not repeat controls merely until they pass.
+- Teaching examples use fictional values and are not clinical advice.
+- All video links open topic searches and are not individually vetted videos.

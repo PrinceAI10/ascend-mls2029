@@ -1,0 +1,2214 @@
+const T_L200_HEMP_7 = {
+ "courseId": "hemp",
+ "topicIndex": 7,
+ "title": "Types of Haematological Stains, Principles of Staining and Staining Techniques — Practical Approach",
+ "minutes": 19,
+ "note": [
+  {
+   "q": "From an invisible cell to a diagnostic image.",
+   "body": "Begin with two slides made from the same well-mixed blood sample. Slide A is air-dried but unstained; Slide B has been stained with an appropriate Romanowsky stain. Look at the slides first at low power, then examine a representative monolayer using the proper objective. On A, most structures have little contrast. On B, erythrocytes have a pink to salmon appearance, nuclei are purple, and the granules and cytoplasm of leukocytes have distinguishable colours. Platelets can now be recognised by their small size, pale cytoplasm and purple granules. The cells themselves have not multiplied or changed lineage; the preparation has made their chemical differences visible.\n\nThe aim of haematological staining is not merely decoration. A good stain preserves sufficient morphology and creates a reproducible distribution of colours so that the worker can recognise cell type, nuclear maturity and granule pattern. This is why the quality of the stain influences the validity of a differential count. A grain of stain precipitate can be mistaken for a platelet or inclusion. A washed-out nucleus can disguise chromatin detail. Keep the two teaching slides side by side: what you learn is the difference between being able to see an object and being able to identify it reliably.\n\nMy Socratic question: Could an analyst confidently classify all leukocytes from an unstained dried film just because the objective magnifies it a thousand times?\n\nThe answer is: No. Magnification enlarges whatever contrast is present; chemical staining creates the contrast needed for classification.\n\nCrucial insight: The stain reveals chemically different structures, while the microscope resolves them. Both must work."
+  },
+  {
+   "q": "The charge of the dye predicts its destination.",
+   "body": "Look at a prepared neutrophil. Its segmented nucleus contains nucleic acid and negatively charged phosphate groups, whereas much of its cytoplasm and haemoglobin-containing neighbouring red cells contains proteins with ionisable groups. Basic dyes such as the azure components of a Romanowsky stain carry a positively charged coloured ion; they are attracted to acidic, negatively charged molecular sites. Acidic dyes such as eosin Y carry a negatively charged coloured ion and bind suitable positively charged protein groups. The net charge of an individual target varies with its chemical environment and pH. Do not interpret the words acidic and basic as a simple statement that the whole nucleus or cytoplasm is an acid or an alkali.\n\nOn a properly stained control film, compare a lymphocyte nucleus, erythrocyte cytoplasm and eosinophil granules. The lymphocyte chromatin is dark purple, erythrocytes pink, and eosinophil granules orange-red. The eosinophil got its name from its affinity for eosin. Basophil granules have a different chemical composition and colour affinity. Thus the colour observed is evidence of staining chemistry, helping the observer connect morphology with the biological composition of the cell.\n\nMy Socratic question: Why does the nucleus bind a basic dye even though the term basic may suggest it should bind a basic structure?\n\nThe answer is: The coloured ion of the basic dye is positive and binds negatively charged acidic sites such as nucleic-acid phosphates.\n\nCrucial insight: Acidic targets attract cationic dyes; suitable basic protein sites attract anionic dyes."
+  },
+  {
+   "q": "Romanowsky effect: one mixture, multiple cellular colours.",
+   "body": "The Romanowsky family combines eosin and oxidised methylene blue derivatives, especially azure B. Together they create characteristic purple nuclear chromatin and other useful contrasts not reproduced by either dye alone. The interaction of azure and eosin with cellular substrates produces this effect. It is not simply a matter of every part of the cell turning either pure blue or pure red. Many structures exhibit different shades because their chemistry, local dye association and relative dye affinity differ.\n\nExamine a known normal stained control. Erythrocytes should be pink with a visible central pallor in a suitable area; neutrophils have purple segmented nuclei and fine pale lilac granules; eosinophils have prominent orange-red granules; basophils have coarse dark blue-purple granules that can partly obscure the nucleus. Lymphocytes show densely stained chromatin and a narrow or variable rim of blue cytoplasm. Monocytes usually have folded nuclei, less condensed chromatin and grey-blue cytoplasm. These features are interpreted together, not as single-colour identification rules. In a poorly stained film, do not force a cell into a lineage merely because one granule appears to have the expected colour.\n\nMy Socratic question: Why is a purple nucleus more useful than a uniformly blue cell?\n\nThe answer is: The combined contrast allows the scientist to assess nuclear chromatin separately from cytoplasm and granules.\n\nCrucial insight: The Romanowsky effect provides a recognisable multi-colour pattern; morphology and staining quality together support identification."
+  },
+  {
+   "q": "Select Leishman, Giemsa, Field or a specialised stain for the question.",
+   "body": "Leishman's stain contains Romanowsky dyes in a methanolic formulation; the solvent may fix an air-dried thin film as part of the approved method. It is widely used for routine peripheral-blood morphology. Giemsa stain is especially useful for blood parasites and for a range of cellular preparations, with separate fixation of thin films where required. Field's stain is a rapid two-solution Romanowsky approach often associated with malaria thick-film work. Wright and Wright-Giemsa are additional Romanowsky formulations. Their names identify methods, not interchangeable bottles: formulations, dilution, timing and buffer conditions vary.\n\nOther diagnostic questions need different chemistry. New methylene blue or brilliant cresyl blue can demonstrate residual ribosomal RNA in reticulocytes in a supravital preparation. A reticulocyte is not recognised simply by counting every ordinary purple granule on a fixed Romanowsky film. Cytochemical tests such as myeloperoxidase demonstrate enzyme-associated reactions, and selected iron stains demonstrate iron deposits in suitable specimens. These illustrate how the target dictates the method. In the teaching laboratory compare reference images of the same cell lineage stained by different methods, then name the biological target each preparation displays.\n\nMy Socratic question: Why should a supravital reticulocyte stain not be substituted by an ordinary Leishman stain if the requested test is a formal reticulocyte count?\n\nThe answer is: The supravital method demonstrates residual RNA as a recognisable reticular or granular network using its validated criteria; routine polychromasia is only a related morphological clue.\n\nCrucial insight: Select the stain according to the structure or reaction you intend to demonstrate."
+  },
+  {
+   "q": "Reagent preparation and acceptance before patient work.",
+   "body": "A stain can look dark and concentrated in its bottle while performing badly on the slide. Its effectiveness depends on formulation, solvent, dye stability, preparation and storage conditions. Commercial validated stock stain and stain prepared locally have their own instructions. The maturation requirements of a locally prepared Romanowsky formulation must not be imposed automatically on a ready-to-use commercial stain. In a supervised bench exercise, examine the label, lot, expiry, preparation date, container and storage history before choosing the reagent. Use an appropriate buffer, reliable measuring equipment and the required water quality.\n\nA clear acceptance procedure compares a new lot or prepared reagent with acceptable established material on known samples or control slides. Examine intensity of nuclear staining, erythrocyte colour, cytoplasmic contrast, granule detail and cleanliness of background. Record the lot and outcome. Do not treat filtration as a way to revive a degraded or expired stain: filtration may remove particulate matter where permitted but cannot restore lost chemical performance. Methanol-containing reagents are flammable and toxic; use the approved handling, ventilation, PPE and disposal procedures and never use mouth pipetting.\n\nMy Socratic question: If a bottle passes a visual inspection, why is a control film still needed?\n\nThe answer is: Appearance cannot demonstrate the ability to produce the correct cell-specific colours and detail.\n\nCrucial insight: Reagent acceptance is a performance check, not a judgement based on bottle colour."
+  },
+  {
+   "q": "Buffer pH: predict the direction of a staining error.",
+   "body": "Romanowsky colour balance depends partly on ionisation of dyes and cellular targets. Many routine blood-film methods use a buffer near pH 6.8, whereas a common Giemsa malaria protocol uses pH 7.2. These are method-specific examples, not one universal pH for every haematological stain. Use the pH specified for the actual reagent system and test. If the routine buffer becomes too alkaline relative to the validated target, the preparation commonly becomes excessively blue; if too acidic, it commonly becomes excessively red. Stain time, concentration and washing also affect appearance.\n\nImagine a control in which red cells are grey-blue and leukocyte nuclei excessively dark. Compare it with a correctly stained reference and check the recorded buffer pH, stain age and timing. If the entire film has a shifted colour balance, a systemic staining problem is more probable than a biological abnormality affecting every cell. In a second control the red cells appear glaringly red while nuclear detail is faint; investigate an acidic bias or other method error. Do not adjust the pH by guessing from colour alone. Verify it through the approved measurement process and repeat the control after correction.\n\nMy Socratic question: Why might the same blood appear excessively blue in one staining batch but normal in another?\n\nThe answer is: A difference in staining conditions such as buffer pH can shift dye binding without changing the patient's cells.\n\nCrucial insight: Check the reagent system before interpreting a global colour abnormality as disease."
+  },
+  {
+   "q": "Follow the thin-film staining workflow.",
+   "body": "Start with an identifiable, clean and properly prepared air-dried thin film. When fixation is required, use the approved fixative or the methanolic first stage of the validated stain. Fixation stabilises cellular material and helps preserve its relationship to the slide during aqueous steps. Allow the prescribed stain and buffer contact according to the local protocol. Wash or rinse as specified, let the slide dry in the correct manner and examine the control and sample. Record the reagent lot, method, relevant timing and outcome. A clock and a well-labelled staining station are therefore as important to reproducibility as the microscope.\n\nA routine thin film differs from a conventional malaria thick film. The latter is normally not methanol-fixed because red-cell lysis during staining concentrates the parasite-containing material. Thick-film drying must be complete before staining according to the approved protocol; premature detachment loses material. Fixing every slide by habit would defeat the purpose of the thick preparation. Conversely, failing to fix a thin film when required may compromise morphology. Distinguish these preparation types before any reagent touches the slide. Treat all human blood as potentially infectious and use supervised standard precautions even when the film is dry.\n\nMy Socratic question: Why is fixation useful for a thin film but generally avoided in the malaria thick film?\n\nThe answer is: Thin-film fixation preserves individual cells; conventional thick-film preparation relies on erythrocyte lysis, which fixation can impede.\n\nCrucial insight: The workflow differs because the diagnostic purpose differs."
+  },
+  {
+   "q": "Troubleshoot the picture rather than memorise artefacts.",
+   "body": "A control film has numerous irregular purple specks scattered between the blood cells. Compare their distribution and focus with true platelets. Stain precipitate may be irregular, appear across unrelated areas and be accompanied by a dirty background. Possible causes include precipitated reagent, drying of stain on the slide, inappropriate washing or poor slide cleanliness. A clean film with reproducible intracellular inclusions raises a different question. Do not declare a parasite or platelet abnormality merely because a purple speck is visible.\n\nIn a second film, red cells have crenated margins mainly in one area. Delay, drying, film thickness or specimen conditions can create artefactual shape changes. Compare representative regions, sample age and the quality of fixation. A pale film may reflect insufficient staining, excessive differentiation or reagent failure; a very dark film can reflect over-staining or thickness. Compare a control and a repeat preparation. A failed stain quality check requires corrective action before clinical interpretation. Report preparation limitation if a suitable repeat cannot be obtained according to the approved process.\n\nMy Socratic question: When purple specks cover both cells and empty slide areas, why might they not be inclusions?\n\nThe answer is: True inclusions lie within cells; diffuse irregular background particles suggest precipitate or contamination.\n\nCrucial insight: Artefact often has a distribution pattern that differs from genuine cell biology."
+  },
+  {
+   "q": "Storage, safety and documentation preserve today's quality.",
+   "body": "A routine stain result must be reproducible next week. Store stock and working formulations according to manufacturer's instructions or the validated SOP, protect them from inappropriate light, evaporation and contamination, and label working solutions with preparation and expiry information. Different formulations have different stability; some working solutions are intended for fresh preparation. Keep appropriate labelled containers closed when not in use. Inspect a stored control slide for fading or deposits and protect retained slides using the local archiving conditions. A changed stored slide may not be equivalent to the original microscopy observation.\n\nFor a student practical, construct a record including slide ID, film type, stain and lot, buffer pH if applicable, controls, observations and any repeat. A correctly stained normal control does not guarantee an individual specimen was properly collected or spread. If the control is good but one particular sample film is poor, investigate the individual film and sample. If both fail, investigate shared preparation or analytical conditions. This logical separation prevents blame from being assigned before evidence is available.\n\nMy Socratic question: What would you investigate if every slide in a batch changes colour but the previous batch was acceptable?\n\nThe answer is: Shared factors such as stain lot, buffer, timing, washing or storage, before attributing the shift to patient biology.\n\nCrucial insight: Quality belongs to the complete staining process, not the reagent alone."
+  },
+  {
+   "q": "Consolidation and your final test.",
+   "body": "You can now move from molecular chemistry to the actual image. When presented with a stained image, first identify the type of preparation and the test question. Examine a representative area and verify expected control colours. Then interpret nuclear detail, cytoplasmic shade, granules, erythrocyte morphology and platelets together. If the image is defective, establish whether the issue is with the slide, the stain, the sample or the optics before giving a clinical conclusion. That is how a staining practical becomes a diagnostic skill.\n\nMy Socratic question: Why is a good stain not defined simply by producing a colourful film?\n\nThe answer is that colours must correspond reproducibly to the intended biological structures, with adequate preservation and contrast for identification.\n\nCrucial insight: Charge predicts binding; the method selects the target; QC establishes whether the result is interpretable.\n\nNow your final test. (1) A routine control looks uniformly too blue. Which variable should be investigated alongside timing and concentration? (2) A malaria thick film is inadvertently fixed. Why is that a problem? (3) Purple specks occur in empty background and on RBCs. What could they be? My answers: (1) Buffer pH relative to the validated target. (2) Fixation may prevent the desired erythrocyte lysis. (3) Stain precipitate; examine controls and repeat as indicated."
+  }
+ ],
+ "theory": [
+  {
+   "q": "Explain the objectives of staining a peripheral blood film.",
+   "a": "To preserve interpretable cellular morphology and create reproducible contrast for nuclei, cytoplasm, granules, erythrocytes and platelets so that identification and morphological assessment are reliable."
+  },
+  {
+   "q": "Contrast acidic and basic dyes with examples.",
+   "a": "Acidic dyes such as eosin Y are anionic and colour compatible protein targets pink-red. Basic dyes such as azure B are cationic and bind acidic sites, including nucleic acids, producing blue-purple colours."
+  },
+  {
+   "q": "Describe the Romanowsky principle and expected appearance of normal cells.",
+   "a": "Azure dyes and eosin interact with cellular targets to give characteristic nuclear purple, RBC pink, cytoplasmic blue-grey and lineage-dependent granule colours. Interpret cell morphology and stain quality together."
+  },
+  {
+   "q": "Compare Leishman, Giemsa, Field and a supravital reticulocyte stain.",
+   "a": "Leishman is a common routine Romanowsky thin-film stain; Giemsa supports morphology and parasite assessment; Field is a rapid Romanowsky approach; supravital stains display reticulocyte residual RNA. Follow method-specific procedures."
+  },
+  {
+   "q": "Outline the checks before introducing a new stain lot.",
+   "a": "Verify identity, lot, expiry, preparation and storage, follow validated reagent instructions, stain controls, compare cell colours and detail with acceptance criteria, document results and reject an unsuitable lot."
+  },
+  {
+   "q": "Explain the role of pH and expected effects of acid and alkaline bias.",
+   "a": "Buffer stabilises ionisation and therefore relative dye affinity. Excess alkalinity often causes blue bias, excess acidity red bias. Verify the method-specific pH and consider timing, concentration and washing as well."
+  },
+  {
+   "q": "Outline the routine thin-film workflow and the thick-film fixation exception.",
+   "a": "Identify and air-dry the thin film, fix as specified, apply validated stain/buffer, rinse, dry and inspect QC. Conventional malaria thick films are dried thoroughly and not methanol- or heat-fixed, enabling RBC lysis."
+  },
+  {
+   "q": "Give four common staining artefacts and their investigations.",
+   "a": "Excess blue or red bias: verify pH and conditions; precipitate: examine reagent, rinse and cleanliness; weak detail: check fixation/timing/reagent; crenation or distortion: assess drying, specimen age and film region."
+  },
+  {
+   "q": "Describe reagent and stained-slide records and storage.",
+   "a": "Follow validated stability and storage instructions, label stock and working materials, archive slides appropriately, record sample and reagent identity, control outcomes, deviations and corrective actions."
+  },
+  {
+   "q": "Describe a complete staining quality assessment.",
+   "a": "Verify film identity/type, suitable reagent and buffer, method conditions, control colours, clean background, cellular detail and documented corrective action before interpretation."
+  }
+ ],
+ "videos": [
+  {
+   "channel": "YouTube search",
+   "title": "Romanowsky staining principles Leishman Giemsa and Wright",
+   "note": "Compare dye chemistry and expected cells.",
+   "url": "https://www.youtube.com/results?search_query=Romanowsky+staining+principles+Leishman+Giemsa+and+Wright"
+  },
+  {
+   "channel": "YouTube search",
+   "title": "Peripheral blood smear staining artifacts and troubleshooting",
+   "note": "Use control images to diagnose staining problems.",
+   "url": "https://www.youtube.com/results?search_query=Peripheral+blood+smear+staining+artifacts+and+troubleshooting"
+  },
+  {
+   "channel": "YouTube search",
+   "title": "Reticulocyte supravital staining and blood film morphology",
+   "note": "Link stain selection to target structures.",
+   "url": "https://www.youtube.com/results?search_query=Reticulocyte+supravital+staining+and+blood+film+morphology"
+  }
+ ],
+ "mcqs": [
+  {
+   "q": "Why are dried unstained cells difficult to classify?",
+   "o": [
+    "Absence of cells",
+    "Low contrast among structures",
+    "Lack of all cellular proteins",
+    "Failure of all objectives"
+   ],
+   "a": 1,
+   "w": "Staining gives discriminating contrast."
+  },
+  {
+   "q": "What is the coloured ion of a basic dye?",
+   "o": [
+    "Cation",
+    "Neutron",
+    "Anion",
+    "Uncharged gas"
+   ],
+   "a": 0,
+   "w": "Basic dyes have positively charged coloured ions."
+  },
+  {
+   "q": "Which target attracts an azure dye strongly?",
+   "o": [
+    "Air pockets",
+    "Glass cover alone",
+    "Nucleic-acid phosphate sites",
+    "Neutral oil alone"
+   ],
+   "a": 2,
+   "w": "Acidic nucleic acid sites bind cationic dyes."
+  },
+  {
+   "q": "What is the conventional acidic Romanowsky dye?",
+   "o": [
+    "Azure B",
+    "Eosin Y",
+    "Crystal violet alone",
+    "Methylene blue"
+   ],
+   "a": 1,
+   "w": "Eosin is anionic."
+  },
+  {
+   "q": "What creates the Romanowsky colour effect?",
+   "o": [
+    "Objective rotation",
+    "Azure and eosin interactions with cells",
+    "Water alone",
+    "Methanol alone"
+   ],
+   "a": 1,
+   "w": "Combined dyes produce characteristic contrast."
+  },
+  {
+   "q": "Which normal erythrocyte colour is expected?",
+   "o": [
+    "Pink to salmon",
+    "Black throughout",
+    "Bright green",
+    "Deep blue nucleus throughout"
+   ],
+   "a": 0,
+   "w": "Haemoglobin-containing RBCs bind eosin."
+  },
+  {
+   "q": "Which granules characteristically appear orange-red?",
+   "o": [
+    "Platelet granules",
+    "Lymphocyte chromatin",
+    "Basophil granules",
+    "Eosinophil granules"
+   ],
+   "a": 3,
+   "w": "Eosinophil granules bind acidic dye."
+  },
+  {
+   "q": "Which structure typically appears purple and segmented in a neutrophil?",
+   "o": [
+    "Central pallor",
+    "Entire plasma",
+    "Spreader edge",
+    "Nucleus"
+   ],
+   "a": 3,
+   "w": "Chromatin shows the characteristic purple."
+  },
+  {
+   "q": "Which stain commonly supports routine thin-film morphology?",
+   "o": [
+    "Gram crystal violet alone",
+    "Leishman",
+    "India ink",
+    "Ziehl-Neelsen only"
+   ],
+   "a": 1,
+   "w": "Leishman is a Romanowsky stain."
+  },
+  {
+   "q": "Which stain is important for malaria blood films?",
+   "o": [
+    "India ink alone",
+    "Alcian blue alone",
+    "Giemsa",
+    "Sudan alone"
+   ],
+   "a": 2,
+   "w": "Giemsa demonstrates parasite morphology."
+  },
+  {
+   "q": "What describes Field's stain?",
+   "o": [
+    "Counting chamber solution",
+    "Unstained wet mount",
+    "Rapid Romanowsky method",
+    "Immersion medium"
+   ],
+   "a": 2,
+   "w": "Field's is commonly used in rapid blood film staining."
+  },
+  {
+   "q": "Which preparation demonstrates reticulocyte RNA?",
+   "o": [
+    "Gram stain",
+    "Supravital new methylene blue",
+    "Water mount alone",
+    "Routine eosin alone"
+   ],
+   "a": 1,
+   "w": "Supravital methods display residual RNA."
+  },
+  {
+   "q": "Which step may be provided by methanolic Leishman stain?",
+   "o": [
+    "DNA sequencing",
+    "Cell counting",
+    "Fixation",
+    "Platelet aggregation testing"
+   ],
+   "a": 2,
+   "w": "Methanol can fix thin films in validated methods."
+  },
+  {
+   "q": "Why check a stain lot on controls?",
+   "o": [
+    "Verify actual cellular colour performance",
+    "Increase sample volume",
+    "Replace all patient identification",
+    "Measure patient Hb directly"
+   ],
+   "a": 0,
+   "w": "Performance cannot be inferred from bottle appearance."
+  },
+  {
+   "q": "What does a buffer control?",
+   "o": [
+    "Microscope magnification",
+    "Patient age",
+    "pH",
+    "Cell count directly"
+   ],
+   "a": 2,
+   "w": "pH influences dye and substrate ionisation."
+  },
+  {
+   "q": "What often causes excessive blue colour in routine Romanowsky staining?",
+   "o": [
+    "Low platelet count alone",
+    "Reduced microscope magnification",
+    "Acid bias only",
+    "Alkaline buffer bias"
+   ],
+   "a": 3,
+   "w": "Alkalinity can increase the blue staining bias."
+  },
+  {
+   "q": "What often causes an excessively red film?",
+   "o": [
+    "Acidic buffer bias",
+    "High numerical aperture",
+    "A new slide label",
+    "A verified alkaline bias only"
+   ],
+   "a": 0,
+   "w": "Acidity changes relative dye binding."
+  },
+  {
+   "q": "Which pH interpretation is correct?",
+   "o": [
+    "Use method-specific validated pH",
+    "Use 6.8 universally",
+    "pH never matters",
+    "Use 7.2 universally"
+   ],
+   "a": 0,
+   "w": "Routine and malaria protocols may differ."
+  },
+  {
+   "q": "Why is a thin film fixed where specified?",
+   "o": [
+    "Preserve morphology during aqueous stages",
+    "Replace stain",
+    "Increase leukocyte production",
+    "Lyse all red cells deliberately"
+   ],
+   "a": 0,
+   "w": "Fixation stabilises cellular material."
+  },
+  {
+   "q": "Which film normally remains unfixed for erythrocyte lysis?",
+   "o": [
+    "Every cytochemical slide",
+    "Malaria thick film",
+    "Routine thin film requiring fixation",
+    "All control films"
+   ],
+   "a": 1,
+   "w": "Thick-film concentration relies on red-cell lysis."
+  },
+  {
+   "q": "What can inadequate drying of a thick film cause?",
+   "o": [
+    "Guaranteed better parasite morphology",
+    "Higher blood volume in patient",
+    "Detachment during staining",
+    "Increased Hb"
+   ],
+   "a": 2,
+   "w": "Material can wash off."
+  },
+  {
+   "q": "What suggests stain precipitate?",
+   "o": [
+    "Irregular specks across empty background",
+    "Every neutrophil has a nucleus",
+    "Pink RBC cytoplasm",
+    "A clean monolayer"
+   ],
+   "a": 0,
+   "w": "Precipitate can mimic cells or inclusions."
+  },
+  {
+   "q": "What can an excessively thick area cause?",
+   "o": [
+    "Guaranteed good differential",
+    "Unchanged optical path in all cells",
+    "Perfect monolayer",
+    "Poor colour and morphology assessment"
+   ],
+   "a": 3,
+   "w": "Overlap obscures detail."
+  },
+  {
+   "q": "What should be done when a staining control fails?",
+   "o": [
+    "Diagnose patient disease from control",
+    "Investigate and repeat after correction",
+    "Ignore the control",
+    "Release all morphology unchanged"
+   ],
+   "a": 1,
+   "w": "A failed control challenges interpretability."
+  },
+  {
+   "q": "What does a normal control not guarantee?",
+   "o": [
+    "Correct collection of every patient sample",
+    "A tested reagent condition",
+    "Expected control colour",
+    "A record of control result"
+   ],
+   "a": 0,
+   "w": "Preanalytical problems may remain."
+  },
+  {
+   "q": "Why record lot and preparation date?",
+   "o": [
+    "Change dye chemistry directly",
+    "Increase RBC count",
+    "Traceability",
+    "Calculate MCV"
+   ],
+   "a": 2,
+   "w": "Records help investigate faults."
+  },
+  {
+   "q": "What is appropriate for working stain storage?",
+   "o": [
+    "Reuse expired reagent regardless of control",
+    "Leave all bottles uncapped",
+    "Estimate expiry from colour alone",
+    "Follow formulation-specific validated stability"
+   ],
+   "a": 3,
+   "w": "Different preparations have different stability."
+  },
+  {
+   "q": "Which hazard is relevant to methanolic reagents?",
+   "o": [
+    "Radioactivity in every bottle",
+    "Guaranteed sterility",
+    "No chemical hazard",
+    "Flammability and toxicity"
+   ],
+   "a": 3,
+   "w": "Follow chemical safety procedures."
+  },
+  {
+   "q": "A patient's film alone is poor while control is acceptable. What should be checked?",
+   "o": [
+    "Ignore the film quality",
+    "Individual sample and film preparation",
+    "Change the patient identity",
+    "Assume all control slides failed"
+   ],
+   "a": 1,
+   "w": "Individual factors may differ from the batch."
+  },
+  {
+   "q": "Which evidence best supports a reliable differential stain?",
+   "o": [
+    "A colourful bottle",
+    "No documentation",
+    "High magnification alone",
+    "Expected control colours and crisp representative morphology"
+   ],
+   "a": 3,
+   "w": "Method performance and film quality support interpretation."
+  }
+ ]
+};
+
+const T_L200_HEMP_8 = {
+ "courseId": "hemp",
+ "topicIndex": 8,
+ "title": "Blood Smears/Films Preparation & Examination (Thick and Thin Blood Smears) — Practical Approach",
+ "minutes": 19,
+ "note": [
+  {
+   "q": "The analyser's numbers have a biological picture behind them.",
+   "body": "Imagine two CBC reports with the same haemoglobin and mean cell volume. In the first patient, the red cells are uniformly small; in the second, a mixture of very small and large cells creates a similar average. Numbers alone may obscure differences in the actual populations. A peripheral film permits the observer to assess size variation, shapes, inclusions, leukocyte maturity, platelet morphology and cell arrangement. It also helps investigate analyser flags, such as platelet aggregates or suspected abnormal white cells. The purpose is to complement automated measurements, not to assume microscopy always overrides them.\n\nAt the teaching bench, select a known normal control film and an abnormal prepared film with their associated fictional CBC reports. Compare the same representative film region in each. Correlate the microscopic appearance with the MCV, RDW, cell counts and flags. Some disorders produce suggestive patterns, but the film rarely establishes the complete aetiology on its own. A scientist must know how to prepare an acceptable film before relying on morphology: poor spreading, ageing and staining may create defects that resemble disease. Follow supervised bloodborne-pathogen precautions throughout the practical.\n\nMy Socratic question: Why might a normal MCV occur in a patient whose film contains both microcytes and macrocytes?\n\nThe answer is: MCV is a mean; small and large cells can balance each other numerically while variation remains visible.\n\nCrucial insight: A mean describes the distribution's centre, not its shape. Film morphology adds evidence."
+  },
+  {
+   "q": "Prepare a wedge film by controlling the physics.",
+   "body": "A routine wedge film begins with a clean labelled slide and a suitable fresh, well-mixed blood sample, commonly EDTA blood. Place an appropriate small drop near one end. Bring the smooth edge of a spreader slide to the drop at approximately 30–45 degrees, allowing blood to spread along the contact edge. Maintain an even movement as the spreader advances, creating a progressively thinner layer. Use local approved technique and appropriate sample handling. The preparation should end in a smooth feathered margin before the end of the slide. Air-dry and stain according to the validated thin-film protocol.\n\nThe drop volume, spreader edge and angle, blood viscosity and movement all influence film shape. A greater angle generally creates a shorter thicker film; a lower angle produces a longer thinner film, other variables held constant. A high-haematocrit sample tends to spread poorly and may need a lower angle or suitable smaller drop; a low-haematocrit sample may need a steeper angle or suitable adjustment of drop size. Change one variable at a time on supervised practice samples and compare the outcomes. The goal is not a fixed angle for every blood sample but a reproducible usable monolayer.\n\nMy Socratic question: Why does the same spreader angle not necessarily produce identical films for anaemic and polycythaemic specimens?\n\nThe answer is: Their cell concentration and viscosity differ, affecting flow and final thickness.\n\nCrucial insight: The wedge method creates a thickness gradient whose quality depends on both technique and the specimen."
+  },
+  {
+   "q": "Compare wedge, coverslip and spun-film preparations.",
+   "body": "The wedge is a routine option because it needs ordinary slides and produces a predictable gradient. Its limitation is uneven cell distribution. Larger leukocytes may be displaced toward the feathered edge and lateral margins, while thick areas conceal cell shapes. A coverslip technique uses separately prepared thin layers between suitable coverslips, and spun or centrifugal film systems spread blood mechanically; these methods can improve distribution under validated conditions. They are not necessarily superior in every situation because preparation, equipment, breakage risk and method-specific interpretation matter.\n\nCompare three reference images labelled wedge, coverslip and spun. At low power sketch where the RBCs overlap and where individual cells are visible. Look for lateral clustering, smoothness and a suitable examination region. A spun preparation should not be created by improvising centrifuge fixtures. The learning objective is to appreciate that how blood is distributed determines whether one selected region is representative. When differential and platelet estimation are performed, follow the laboratory's validated scanning method and avoid biased selection of attractive fields.\n\nMy Socratic question: Why could counting only the very end of a wedge film bias the leukocyte differential?\n\nThe answer is: Larger leukocytes may preferentially collect at margins and the feathered edge.\n\nCrucial insight: The way a film spreads creates sampling bias, so choose a representative counting pattern."
+  },
+  {
+   "q": "Judge film quality before classifying any cell.",
+   "body": "Inspect the entire dry stained film at low power. A suitable wedge film has a smooth body, a gradual transition from thick to thin and a feathered edge. There should be an area just behind the margin where RBCs are individually recognisable, near one another without excessive overlap, retaining their usual appearance. The farthest tip is not usually the best place to assess RBC shape: cells there can be stretched and distorted. The very thick head is also poor for morphology because cells overlap. This intermediate monolayer is the working area.\n\nCommon defects can be recognised macroscopically. A blunt, short thick smear suggests inappropriate spreading conditions; a very long thin film may have an unsuitable angle or drop for the specimen. Holes can occur with dirty or greasy slides, scratches with a damaged spreader, and streaks with poor movement or debris. Delayed preparation can alter leukocyte or erythrocyte appearance. If the specimen is clotted, its reported cellular concentrations may be unreliable; follow rejection or recollection criteria instead of attempting to rescue an invalid CBC. Check the control stain quality and specimen history alongside the film.\n\nMy Socratic question: Why should RBC morphology not be graded using only the extreme feathered tip?\n\nThe answer is: Mechanical distortion and unusual cell distribution can create shapes that are not representative of circulating erythrocytes.\n\nCrucial insight: First decide whether the area is valid, then interpret morphology."
+  },
+  {
+   "q": "Scan systematically and calculate a differential.",
+   "body": "Start the examination at low magnification to orient yourself, assess film and stain, and look for aggregates or abnormal cells along the margins and feathered edge. Move to the appropriate field for detailed evaluation. Under a suitable high-power or oil-immersion objective, classify leukocytes using a systematic battlement or serpentine pattern in the representative region rather than moving randomly. In a standard teaching exercise count 100 leukocytes and keep a tally for neutrophils, lymphocytes, monocytes, eosinophils, basophils and any other cells requiring review. Follow the approved differential count size and reporting criteria, particularly when the WBC count is low or abnormalities are present.\n\nFor a simulated count of 60 neutrophils, 30 lymphocytes, 7 monocytes, 2 eosinophils and 1 basophil, the relative values are 60%, 30%, 7%, 2% and 1%. If the total WBC is 8.0 × 10⁹/L, the absolute neutrophil count is 0.60 × 8.0 = 4.8 × 10⁹/L. Percentages can be misleading: 80% neutrophils in a total count of 2.0 gives 1.6 × 10⁹/L, whereas 40% in a total count of 15.0 gives 6.0 × 10⁹/L.\n\nMy Socratic question: Can a higher neutrophil percentage mean a lower absolute neutrophil concentration?\n\nThe answer is: Yes. The absolute count depends on both the relative percentage and total WBC concentration.\n\nCrucial insight: Differential percentage is composition; absolute count is concentration."
+  },
+  {
+   "q": "Platelets, WBC estimates and analyser flags.",
+   "body": "A film may support a semiquantitative or validated numerical estimate of white cells and platelets. An average number of cells per defined field can be related to concentration only using a factor established for the microscope, film preparation and local method. The field diameter and objective alter the viewed area; there is no universally reliable multiplier for every bench. Therefore a numerical estimate must identify its method and limitations. In a teaching example with a locally established platelet factor of 15 × 10⁹/L per oil field, an average of 12 platelets per field yields an estimated 180 × 10⁹/L. That illustrative factor is not a universal reporting rule.\n\nNow compare a fictional analyser platelet count of 35 × 10⁹/L with a film showing several platelet clumps at the feathered margin. Clumping can cause falsely low automated results. It can also make a manual numerical estimate unreliable. Flag the discrepancy, check specimen integrity, and follow the approved confirmation or alternative collection pathway; do not report a guessed platelet count. Large platelets, fragmented erythrocytes and other particles may create method-dependent interference, so review the actual evidence before selecting a result.\n\nMy Socratic question: Why might a platelet count be falsely low when clumps are present?\n\nThe answer is: The analyser may count a clump incorrectly or not recognise its constituent platelets as individual platelets.\n\nCrucial insight: The film can explain a numerical discrepancy, but it does not automatically provide an accurate replacement number."
+  },
+  {
+   "q": "Read the erythrocytes as a population.",
+   "body": "Begin in the valid monolayer and compare RBCs with one another. Anisocytosis means variation in size; poikilocytosis means variation in shape. Microcytes and macrocytes describe size, while hypochromia reflects increased central pallor under appropriate film conditions. The usual normal RBC is a biconcave disc with a central pallor. Target cells have a central haemoglobinised area surrounded by pallor and an outer rim; spherocytes appear round and dense with reduced or absent central pallor; schistocytes are fragmented red cells. Sickle cells, elliptocytes, tear-drop forms and rouleaux can be recognised as characteristic patterns when present in valid fields.\n\nA morphology pattern may suggest several possible mechanisms. Microcytosis and hypochromia can be associated with iron deficiency or thalassaemic disorders, among other causes. Polychromasia may suggest increased young red cells but does not replace a validated reticulocyte count. Rouleaux is coin-stack arrangement, unlike irregular red-cell agglutination. Compare film appearances to the CBC and history and use defined morphology grading and escalation rules. Significant suspected fragmented cells or blasts should receive prompt appropriate review rather than speculative diagnostic labels.\n\nMy Socratic question: Why is a target cell not by itself a diagnosis of thalassaemia?\n\nThe answer is: The morphology may occur in multiple clinical conditions; other laboratory and clinical evidence is required.\n\nCrucial insight: Describe the morphology accurately before interpreting its possible cause."
+  },
+  {
+   "q": "Thick and thin films answer different malaria questions.",
+   "body": "A conventional malaria thick film concentrates a greater volume of blood in a small examined area. The preparation is dried thoroughly and left unfixed so that RBCs are lysed during the validated staining process. Parasites and leukocytes remain visible in the resulting preparation; identification of parasite morphology is often less clear because intact erythrocyte context is lost. Thin films are fixed where specified and preserve cellular shape and parasite localisation. Consequently, thick films are particularly useful for detecting low-density parasitaemia, while thin films support species identification and percentage parasitaemia.\n\nInterpret a prepared case: on a suitable thin film 18 infected RBCs are counted among 1,000 erythrocytes examined. Percentage parasitaemia is 18/1,000 × 100 = 1.8%. In a thick-film teaching example, 80 parasites are counted against 200 WBCs and an actual total WBC count of 6,000/µL is available. Estimated parasite density is 80/200 × 6,000 = 2,400 parasites/µL. Follow national programme and local validated counting and reporting rules; species, stages, counting units and whether an assumed or measured WBC count was used must be clear. A limited negative examination does not universally exclude malaria. Suspected disease is a clinical issue requiring timely appropriate testing.\n\nMy Socratic question: Why do we use an unfixed thick film for detection and a thin film for species identification?\n\nThe answer is: Thick-film RBC lysis concentrates parasites, while thin-film preservation provides the erythrocyte and parasite morphological context.\n\nCrucial insight: Detection sensitivity and detailed morphology are related but different objectives."
+  },
+  {
+   "q": "Recognise interferences and decide what can be reported.",
+   "body": "Consider three fictional specimens. A lipaemic sample shows hazy background and has potentially affected photometric Hb results. A cold-agglutinin sample shows clusters of red cells, with analyser flags and discordant indices. A sample stored too long shows degenerative leukocyte changes. The abnormalities differ: one involves plasma turbidity, one antibody-related cell aggregation, and one preanalytical ageing. The same corrective response is not appropriate for every sample.\n\nUse the validated laboratory pathway for investigating an interference, which may include alternative measurement, approved temperature handling or a fresh sample. Do not independently heat, modify or dilute clinical specimens without an authorised method. Record the original and verified results and explain any limitation. If the film has a poor monolayer, repeat the preparation when possible; if the sample itself is unsuitable, obtain an appropriate specimen under clinical instruction. A report should state the significant actual morphological findings rather than merely \"abnormal slide\". Promptly communicate urgent findings according to laboratory policy.\n\nMy Socratic question: Why must a cold-agglutinin interference be distinguished from true macrocytosis?\n\nThe answer is: Agglutinated RBCs may be measured as larger particles and produce misleading indices; review the film and validated correction pathway.\n\nCrucial insight: Interference can alter the measurement without reflecting the true in-vivo cell population."
+  },
+  {
+   "q": "Consolidation and your final test.",
+   "body": "Return to the two CBC reports from the start. An analyser supplies quantitative evidence and the film reveals the morphology behind it. Construct a report from three components: specimen and film adequacy; objective RBC, WBC and platelet findings; and correlation with the CBC, flags and required follow-up. If a malaria investigation is requested, report the method, parasite finding and relevant validated quantification separately. All practical exercises use approved supervised preparations and reference images.\n\nMy Socratic question: If a film is technically poor, why is the most scientifically responsible response sometimes to repeat it rather than interpret it?\n\nThe answer is that the appearance may be dominated by artefacts and sampling bias rather than the circulating cells.\n\nCrucial insight: A valid image, representative sampling and correct quantitative interpretation are the foundations of film examination.\n\nNow your final test. (1) A differential shows 45% lymphocytes and total WBC 4.0 × 10⁹/L. Find the absolute lymphocyte count. (2) Platelet clumps are seen at the edge and the analyser flags a low count. What next? (3) Ten infected RBCs are found among 500 counted. Calculate percentage parasitaemia. My answers: (1) 1.8 × 10⁹/L. (2) Investigate and verify according to policy; do not assume the number is true or guess a replacement. (3) 2%."
+  }
+ ],
+ "theory": [
+  {
+   "q": "Give the diagnostic uses of peripheral blood films.",
+   "a": "Assess RBC, WBC and platelet morphology, perform an appropriate differential, identify abnormal/immature cells, investigate analyser flags and artefacts, and correlate with quantitative results."
+  },
+  {
+   "q": "Describe the wedge technique and three variables affecting thickness.",
+   "a": "Use a labelled clean slide, suitable mixed blood drop, smooth spreader and controlled angle/movement; dry and stain appropriately. Drop volume, angle, viscosity, movement and edge condition influence thickness."
+  },
+  {
+   "q": "Compare the three thin-film methods.",
+   "a": "Wedge creates a thickness gradient and is convenient; a coverslip method can produce more uniform thin layers but requires careful handling; spun preparation uses validated equipment to control distribution. Select appropriate methods for the question."
+  },
+  {
+   "q": "State the features of a suitable blood film and common defects.",
+   "a": "Smooth thickness gradient, feathered edge, clean background, crisp staining and representative monolayer; investigate thick or short films, holes, streaks, overlap, distorted cells and delayed preparation."
+  },
+  {
+   "q": "Explain manual differential counting and absolute counts.",
+   "a": "Scan representative fields systematically, distinguish cell classes, tally the validated number, report percentage = class count/total counted × 100, and calculate absolute concentration = total WBC × class proportion."
+  },
+  {
+   "q": "Discuss the use and limitations of blood-film cell estimates.",
+   "a": "Representative fields and validated local conversion methods allow estimates; distribution, optics and clumping limit accuracy. Check flags and specimen quality, resolve discrepancies with the approved procedure and document limitations."
+  },
+  {
+   "q": "Distinguish anisocytosis, poikilocytosis, hypochromia and polychromasia.",
+   "a": "Anisocytosis is variable size; poikilocytosis variable shape; hypochromia increased central pallor; polychromasia blue-grey young-cell appearance. Correlate with CBC, reticulocyte measurements and clinical evidence."
+  },
+  {
+   "q": "Compare thick and thin malaria preparations and parasite calculations.",
+   "a": "Thick film concentrates blood elements with RBC lysis; thin film preserves morphology. Thin percentage = infected RBCs/total RBCs × 100; thick density = parasites counted/WBCs counted × WBC concentration, using validated rules."
+  },
+  {
+   "q": "Describe common specimen interferences and reporting actions.",
+   "a": "Lipaemia may affect optical measurements, cold agglutination alters cell distribution and indices, and delay can distort morphology. Investigate via validated pathways, document findings and limitations, and communicate significant abnormalities."
+  },
+  {
+   "q": "Outline the complete practical blood-film reporting process.",
+   "a": "Verify specimen, prepare and stain suitable films, assess quality at low power, examine representative fields, classify cells and calculate validated counts, correlate with CBC and communicate limitations/significant findings."
+  }
+ ],
+ "videos": [
+  {
+   "channel": "YouTube search",
+   "title": "Wedge blood smear preparation and examination region",
+   "note": "Understand thickness and monolayer selection.",
+   "url": "https://www.youtube.com/results?search_query=Wedge+blood+smear+preparation+and+examination+region"
+  },
+  {
+   "channel": "YouTube search",
+   "title": "Peripheral blood film white cell differential and red cell morphology",
+   "note": "Correlate actual morphology with CBC.",
+   "url": "https://www.youtube.com/results?search_query=Peripheral+blood+film+white+cell+differential+and+red+cell+morphology"
+  },
+  {
+   "channel": "YouTube search",
+   "title": "Malaria thick and thin blood film interpretation and parasite calculation",
+   "note": "Compare detection and quantification.",
+   "url": "https://www.youtube.com/results?search_query=Malaria+thick+and+thin+blood+film+interpretation+and+parasite+calculation"
+  }
+ ],
+ "mcqs": [
+  {
+   "q": "What does a film add to a CBC?",
+   "o": [
+    "A patient's blood pressure",
+    "Serum sodium directly",
+    "Exact DNA sequence",
+    "Individual cell morphology and arrangement"
+   ],
+   "a": 3,
+   "w": "The film reveals structures not represented by averages."
+  },
+  {
+   "q": "Which method creates a progressively thinning film?",
+   "o": [
+    "Wedge technique",
+    "Dipstick testing",
+    "Centrifuge PCV only",
+    "Chamber dilution"
+   ],
+   "a": 0,
+   "w": "An angled spreader creates a gradient."
+  },
+  {
+   "q": "Which spreader angle is a common starting range?",
+   "o": [
+    "30–45 degrees",
+    "90 degrees always",
+    "180 degrees",
+    "0 degrees fixed"
+   ],
+   "a": 0,
+   "w": "The appropriate angle is adapted to the specimen."
+  },
+  {
+   "q": "What happens with a steeper angle other factors equal?",
+   "o": [
+    "Always longer thinner film",
+    "Shorter thicker film",
+    "No film change",
+    "All cells lyse"
+   ],
+   "a": 1,
+   "w": "An increased angle generally increases thickness."
+  },
+  {
+   "q": "Which adjustment may help a high-haematocrit sample?",
+   "o": [
+    "Lower spreader angle",
+    "Report without film",
+    "Always make angle steeper",
+    "Add unvalidated water"
+   ],
+   "a": 0,
+   "w": "Higher viscosity can require adjusted spreading."
+  },
+  {
+   "q": "What can a greasy slide produce?",
+   "o": [
+    "Uniform cell distribution",
+    "Greater leukopoiesis",
+    "Holes and uneven spreading",
+    "Higher patient Hb"
+   ],
+   "a": 2,
+   "w": "Poor wetting disrupts the film."
+  },
+  {
+   "q": "Which region is preferred for RBC morphology?",
+   "o": [
+    "Empty glass",
+    "Extreme stretched tip only",
+    "Overlapping thick head",
+    "Suitable monolayer just behind feathered edge"
+   ],
+   "a": 3,
+   "w": "Representative cells should be individually recognisable."
+  },
+  {
+   "q": "Why scan margins first at low power?",
+   "o": [
+    "Detect distribution problems and clumps",
+    "Identify DNA mutations",
+    "Replace all high-power work",
+    "Count exact Hb"
+   ],
+   "a": 0,
+   "w": "Orientation reveals important edge findings."
+  },
+  {
+   "q": "Which method can use validated equipment to distribute blood centrifugally?",
+   "o": [
+    "Wedge alone",
+    "Spun film",
+    "Supravital reticulocyte count only",
+    "Turk dilution"
+   ],
+   "a": 1,
+   "w": "Spun films require appropriate equipment."
+  },
+  {
+   "q": "What prevents biased differential field selection?",
+   "o": [
+    "Choose only attractive fields",
+    "Systematic scanning pattern",
+    "Use thick head only",
+    "Count only edge"
+   ],
+   "a": 1,
+   "w": "Representative scanning reduces sampling bias."
+  },
+  {
+   "q": "What does a 100-cell differential count of 64 neutrophils mean?",
+   "o": [
+    "0.64%",
+    "6.4%",
+    "64% neutrophils",
+    "64 × 10⁹/L automatically"
+   ],
+   "a": 2,
+   "w": "The denominator is 100."
+  },
+  {
+   "q": "Total WBC 5.0 × 10⁹/L, neutrophils 60%. Absolute neutrophils?",
+   "o": [
+    "0.3 × 10⁹/L",
+    "30 × 10⁹/L",
+    "3.0 × 10⁹/L",
+    "60 × 10⁹/L"
+   ],
+   "a": 2,
+   "w": "Multiply by 0.60."
+  },
+  {
+   "q": "WBC 12 × 10⁹/L, lymphocytes 25%. Absolute lymphocytes?",
+   "o": [
+    "3.0 × 10⁹/L",
+    "4.8 × 10⁹/L",
+    "25 × 10⁹/L",
+    "0.25 × 10⁹/L"
+   ],
+   "a": 0,
+   "w": "Multiply 12 by 0.25."
+  },
+  {
+   "q": "Why can differential percentage mislead?",
+   "o": [
+    "It depends on relative cell populations",
+    "It measures protein",
+    "It is identical to absolute concentration",
+    "It cannot be calculated"
+   ],
+   "a": 0,
+   "w": "Absolute count also needs total WBC."
+  },
+  {
+   "q": "Average platelets 10/field, local validated factor 15 × 10⁹/L per field. Estimate?",
+   "o": [
+    "150 × 10⁹/L",
+    "250 × 10⁹/L",
+    "15 × 10⁹/L",
+    "1.5 × 10⁹/L"
+   ],
+   "a": 0,
+   "w": "10 multiplied by 15."
+  },
+  {
+   "q": "What may platelet clumping cause in an analyser?",
+   "o": [
+    "Higher MCV in all cases",
+    "Falsely low platelet count",
+    "Guaranteed true thrombocytosis",
+    "No interference possible"
+   ],
+   "a": 1,
+   "w": "Clumps may not be counted as individual platelets."
+  },
+  {
+   "q": "What is anisocytosis?",
+   "o": [
+    "Platelet clumping",
+    "Variation in RBC shape",
+    "Increased WBC count",
+    "Variation in RBC size"
+   ],
+   "a": 3,
+   "w": "Aniso refers to unequal size."
+  },
+  {
+   "q": "What is poikilocytosis?",
+   "o": [
+    "Reticulocyte percentage",
+    "Variation in RBC shape",
+    "Reduced platelets",
+    "Uniform RBC size"
+   ],
+   "a": 1,
+   "w": "Poikilo describes shape variation."
+  },
+  {
+   "q": "Which morphology has reduced or absent central pallor in dense round cells?",
+   "o": [
+    "Spherocytes",
+    "Target cells",
+    "Neutrophils",
+    "Rouleaux"
+   ],
+   "a": 0,
+   "w": "Spherical RBCs lack usual central pallor."
+  },
+  {
+   "q": "What are schistocytes?",
+   "o": [
+    "Mature monocytes",
+    "Platelet aggregates",
+    "Parasite gametocytes universally",
+    "RBC fragments"
+   ],
+   "a": 3,
+   "w": "Fragmentation changes red-cell shape."
+  },
+  {
+   "q": "What is rouleaux?",
+   "o": [
+    "Stain precipitate only",
+    "Coin-stack RBC arrangement",
+    "Irregular leukocyte nuclear lobes",
+    "RBC nucleus"
+   ],
+   "a": 1,
+   "w": "Rouleaux describes linear stacks."
+  },
+  {
+   "q": "Which film favours detection of low-density malaria parasites?",
+   "o": [
+    "Routine unstained thin film alone",
+    "Unstained coverslip only",
+    "Thick film",
+    "Clotted CBC tube"
+   ],
+   "a": 2,
+   "w": "Thick films concentrate blood elements."
+  },
+  {
+   "q": "Which film preserves erythrocyte context for malaria species assessment?",
+   "o": [
+    "Counting chamber",
+    "Plasma smear",
+    "Unfixed lysed thick film",
+    "Thin film"
+   ],
+   "a": 3,
+   "w": "Thin film preserves morphology."
+  },
+  {
+   "q": "Twenty infected RBCs in 2,000 counted. Parasitaemia?",
+   "o": [
+    "0.1%",
+    "10%",
+    "20%",
+    "1%"
+   ],
+   "a": 3,
+   "w": "20/2000 × 100 is 1."
+  },
+  {
+   "q": "Fifty parasites per 200 WBCs, total WBC 8,000/µL. Density?",
+   "o": [
+    "8,200 parasites/µL",
+    "50 parasites/µL",
+    "2,000 parasites/µL",
+    "400 parasites/µL"
+   ],
+   "a": 2,
+   "w": "50/200 × 8000."
+  },
+  {
+   "q": "Why is conventional thick film not methanol-fixed?",
+   "o": [
+    "Increase platelet clumping",
+    "Allow RBC lysis",
+    "Keep RBC intact for MCV",
+    "Make Gram stain"
+   ],
+   "a": 1,
+   "w": "Fixation can prevent the intended lysis."
+  },
+  {
+   "q": "What may delay in film preparation cause?",
+   "o": [
+    "Changes patient identity",
+    "Degenerative morphological changes",
+    "All counts become higher",
+    "Guaranteed improvement in resolution"
+   ],
+   "a": 1,
+   "w": "Time can alter blood cell morphology."
+  },
+  {
+   "q": "What may cold agglutination distort?",
+   "o": [
+    "Only objective focal length",
+    "All parasite species equally",
+    "RBC count and indices",
+    "Slide label"
+   ],
+   "a": 2,
+   "w": "RBC clusters interfere with individual measurements."
+  },
+  {
+   "q": "What is appropriate when an analyser and a film disagree?",
+   "o": [
+    "Ignore both without review",
+    "Always trust film automatically",
+    "Average unrelated results",
+    "Investigate the discrepancy using validated methods"
+   ],
+   "a": 3,
+   "w": "Neither method is inherently error-free."
+  },
+  {
+   "q": "What should a reliable morphology report include?",
+   "o": [
+    "An unsupported diagnosis alone",
+    "Only slide colour",
+    "Actual findings and method limitations",
+    "An invented count"
+   ],
+   "a": 2,
+   "w": "Report objective observations and relevant caveats."
+  }
+ ]
+};
+
+const T_L200_HEMP_9 = {
+ "courseId": "hemp",
+ "topicIndex": 9,
+ "title": "Manual Estimation of Total Leukocyte Counts of Blood (Using Turk's Fluid) — Practical Approach",
+ "minutes": 19,
+ "note": [
+  {
+   "q": "Count concentration, not just the cells that you see.",
+   "body": "A patient has a CBC with a total leukocyte count and a differential percentage. The total white cell count expresses how many leukocytes are present in a known volume of blood, while the differential describes their relative types. Automated instruments usually provide more precise counts than manual chambers, but a haemocytometer remains an important educational and sometimes alternative method. It demonstrates how a quantitative result depends on a known dilution, a defined volume and an actual enumeration. It also provides an alternative investigation in selected cases under local laboratory policy.\n\nImagine a drop of diluted blood in a transparent ruled chamber. If you count 120 cells, you cannot yet say that the patient's WBC is 120 per microlitre. You do not know how much blood those cells represent until you know the dilution and volume. The objective of the practical is to reconstruct the original concentration from these quantities. Before starting, verify the sample identity and adequacy, validated diluent, chamber design, pipette and local acceptance procedure. Use supervised standard bloodborne-pathogen precautions, suitable protective equipment and mechanical pipetting. The arithmetic is valid only when the physical measurement is credible.\n\nMy Socratic question: Why can two students count different numbers yet calculate the same WBC concentration?\n\nThe answer is: They may have counted different defined volumes or used different valid dilutions; concentration normalises both.\n\nCrucial insight: Counting is enumeration; concentration requires enumeration divided by volume and corrected for dilution."
+  },
+  {
+   "q": "Turk's fluid separates the structures we need to count.",
+   "body": "Blood contains millions of erythrocytes per microlitre but only thousands of leukocytes. In whole blood the abundant erythrocytes interfere with recognition and counting of the much rarer nucleated white cells. Classical Turk's fluid contains dilute acetic acid and a nuclear dye, commonly gentian violet or another suitable violet/blue dye depending on formulation. The acid lyses erythrocytes and the dye makes leukocyte nuclei easier to recognise. The method does not require intact living leukocytes; the count rests on adequately identifiable nuclear structures in the specified preparation.\n\nCompare reference images before and after treatment. In the untreated preparation, RBCs dominate; in the diluted teaching image the stained leukocyte nuclei can be identified against a clearer background. Other nucleated elements, especially nucleated erythrocytes, may remain countable and could cause an erroneously high uncorrected count. Debris or precipitate can also mislead. The choice of diluent is therefore a selective interference-removal step, not a complete distinction between all cell lineages. Use approved prepared diluent and verify its identity and condition; do not improvise reagent formulations or infer its performance from colour alone.\n\nMy Socratic question: Why does Turk's fluid remove the red-cell interference but not necessarily every non-leukocyte nucleus?\n\nThe answer is: Mature human erythrocytes lack nuclei, while nucleated red cells may leave a countable nucleus after lysis.\n\nCrucial insight: Turk's fluid makes nuclei visible; it does not prove that every visible nucleus belongs to a leukocyte."
+  },
+  {
+   "q": "Derive dilution from volume, not from a memorised label.",
+   "body": "A common teaching dilution is 1:20, meaning one volume of whole blood in twenty total volumes of mixture. For example, 20 µL blood plus 380 µL Turk's fluid produces 400 µL total. DF = final volume / blood volume = 400/20 = 20. Another valid illustration is 50 µL blood plus 950 µL diluent, giving 1,000/50 = 20. Use the actual dilution specified in the approved procedure, not a guessed ratio. The notation 1:20 must not be confused with one part blood plus twenty parts diluent, which would give a final dilution factor of 21.\n\nThink of 20 µL containing all the original cells in that aliquot. Adding a cell-free diluent spreads them throughout 400 µL, so the concentration becomes one-twentieth of the original. After measurement, multiplying the diluted concentration by twenty reverses that effect mathematically. Verify the pipette range, calibration status, appropriate tip and complete delivery. Use a well-mixed non-clotted sample and mix the diluted preparation as specified. Incomplete delivery, residual blood in a tip or incorrect volume changes the true dilution factor. Record actual volumes rather than assuming every preparation is 1:20.\n\nMy Socratic question: What is the dilution factor if 25 µL blood is mixed with 475 µL diluent?\n\nThe answer is: Total volume is 500 µL; 500/25 = 20.\n\nCrucial insight: The denominator is the original blood volume and the numerator is the total mixture volume."
+  },
+  {
+   "q": "The improved Neubauer chamber measures volume.",
+   "body": "Inspect a diagram of the improved Neubauer haemocytometer. Each grid has nine large squares, each measuring 1 mm by 1 mm. A specified chamber coverslip rests on raised supports, establishing a nominal depth of 0.1 mm. The volume above a single large square is therefore 1 mm² × 0.1 mm = 0.1 mm³. One cubic millimetre equals one microlitre. For a conventional WBC count using the four large corner squares on one side, counted area = 4 mm² and volume = 0.4 mm³ = 0.4 µL. The inner subdivisions guide systematic counting but do not change the total volume represented by the four large squares.\n\nIf both ruled chamber grids are used and all four corners on both sides are counted, area = 8 mm² and total volume = 0.8 µL. You can either add the two counts then use 0.8 µL, or average the one-side counts then use 0.4 µL; do not add counts while retaining the smaller denominator. Verify the actual chamber geometry rather than applying Neubauer assumptions to every chamber type. A damaged or unsuitable coverslip changes the effective counting depth and invalidates the geometric assumption.\n\nMy Socratic question: Why does a counting chamber need a specific coverslip rather than any ordinary thin cover glass?\n\nThe answer is: The correct cover and chamber support geometry establish the calibrated depth required for volume calculation.\n\nCrucial insight: Volume = counted area × calibrated depth. Counting more area means changing the denominator."
+  },
+  {
+   "q": "Loading and systematic counting.",
+   "body": "Before charging the chamber, examine its cleanliness and integrity and seat the specified coverslip correctly. Mix the dilution according to the approved method. Introduce the suspension into the designated chamber edge to fill by capillary action without overflow, underfill, large bubbles or cross-flow between ruled areas. Allow cells to settle for the authorised period while preventing evaporation. A visibly defective loading should be repeated rather than counted. Locate the grid at low power, then use suitable magnification and illumination to recognise stained nuclei. A good distribution is essential for representative counting.\n\nAdopt a consistent boundary convention: for example count cells touching the top and left lines and exclude those touching the bottom and right. The reverse convention also works if applied consistently as specified. Imagine a nucleus centred on a line between two adjacent squares. If counted on both, the total is falsely increased; if excluded on both, falsely reduced. Move across every subdivision in a systematic sequence and record the four corner counts separately. Compare the two chamber sides according to local replicate acceptance criteria. Do not delete inconvenient counts or force agreement by selectively omitting fields.\n\nMy Socratic question: Why do boundary rules matter even when only a few cells lie exactly on a line?\n\nThe answer is: Repeated inclusion or exclusion biases the count systematically, especially when totals are small.\n\nCrucial insight: Consistent boundaries, valid filling and representative distribution make the counted volume trustworthy."
+  },
+  {
+   "q": "Convert observed nuclei into a reported WBC.",
+   "body": "Use the general equation: WBC concentration in cells/µL = N × DF / V, where N is number counted, DF the dilution factor and V the counted diluted volume in µL. For a 1:20 dilution and four corner squares, V = 0.4 µL, so the multiplier is 20/0.4 = 50. If N = 136, the result is 6,800 cells/µL. Since one litre contains one million microlitres, 6,800 cells/µL is 6.8 × 10⁹/L. The familiar shortcut N × 50 belongs only to these specific assumptions.\n\nExample 2: two chamber sides give 118 and 122 cells in four corner squares of each. Combined N = 240 and combined V = 0.8 µL. With DF = 20 the concentration is 240 × 20 / 0.8 = 6,000 cells/µL = 6.0 × 10⁹/L, subject to replicate acceptance. Example 3: N = 180 with 1:10 dilution and four corners gives 180 × 10 / 0.4 = 4,500 cells/µL. The shortcut would give the wrong value if used here. Show your dilution, counted area, depth and units on the worksheet so the supervisor can reconstruct the calculation.\n\nMy Socratic question: Why is it dangerous to memorise N × 50 without the volume and dilution?\n\nThe answer is: It is correct only when DF = 20 and V = 0.4 µL; other valid methods require different factors.\n\nCrucial insight: Keep the general formula first; derive a shortcut only after checking the geometry and dilution."
+  },
+  {
+   "q": "Test replicate agreement and recognise counting uncertainty.",
+   "body": "In the first fictional count, side A gives 116 and side B gives 120. Their mean is 118 and the absolute difference is 4. Express the difference as a percentage of the mean: 4/118 ×100 = 3.39%. In the second count, sides give 75 and 125, mean 100 and difference 50%, raising concern for uneven mixing, loading, evaporation or counting inconsistency. A laboratory must apply its own validated replicate acceptance criteria, which may depend on the count. There is no single fixed percentage applicable to all manual counts.\n\nRandom counting variation becomes proportionally larger when the number of counted events is small. The approximate Poisson relative standard uncertainty solely from counting N independent events is 1/√N: at N = 25 it is about 20%; at N = 100 about 10%; at N = 400 about 5%. Additional error sources such as pipetting and chamber geometry are not included. This explains why low counts may require a validated adjustment of counted volume or dilution and why automated methods often have better precision. Record both side counts before judging agreement, not merely the final average.\n\nMy Socratic question: Why does counting more events in a valid bigger volume generally improve relative counting precision?\n\nThe answer is: Random event-count variation becomes smaller relative to the total as N rises.\n\nCrucial insight: Replicate agreement checks reproducibility; low counts naturally carry greater relative uncertainty."
+  },
+  {
+   "q": "Correct for nucleated red cells only when appropriate.",
+   "body": "Nucleated erythrocytes (NRBCs) may be found in certain neonatal and pathological blood pictures. In a manual method where their nuclei survive and are included among counted nucleated cells, the apparent WBC concentration may be overestimated. Review a valid differential film to determine the number of NRBCs observed per 100 leukocytes. If the uncorrected count includes NRBCs, the corrected WBC is uncorrected nucleated-cell count ×100/(100 + NRBCs per 100 WBCs). This is a mathematical partition, not a treatment of the blood specimen.\n\nFor example, apparent count = 15.0 ×10⁹/L and 25 NRBCs per 100 leukocytes. Corrected count = 15.0 ×100/125 = 12.0 ×10⁹/L. If the analyser has already identified and excluded NRBCs, applying the correction again gives a falsely low result. Do not correct blindly because NRBCs are mentioned on a film. Establish whether the numeric method included them and whether the differential evidence is representative. Record the uncorrected result, NRBC observation, calculation and final verified report according to the laboratory policy.\n\nMy Socratic question: Why is the denominator 100 + the number of NRBCs rather than simply 100?\n\nThe answer is: Each group of 100 true leukocytes was accompanied by that many extra nucleated erythrocytes in the original nucleated-cell count.\n\nCrucial insight: Correct a demonstrated interference once; do not correct an already corrected analyser result."
+  },
+  {
+   "q": "Investigate errors and connect the number to the clinical question.",
+   "body": "The result can be wrong even if the arithmetic is perfect. A clotted specimen can trap cells, inadequate mixing may make the aliquot unrepresentative, incorrect dilution may change concentration, and poor chamber filling may alter distribution or effective volume. Debris may be counted incorrectly. If a count appears unusually low, investigate the sample suitability and dilution, chamber and boundary rules; if it appears unusually high, consider excessive blood volume, under-dilution, NRBCs, debris and genuine disease. Direction alone does not establish the fault.\n\nAs an illustrative adult interval, many laboratories use approximately 4–11 ×10⁹/L, but actual reference intervals depend on population, age, pregnancy and validated local criteria. A raised count is called leukocytosis; reduced count is leukopenia. Neither is a specific diagnosis. The differential and absolute cell concentrations, clinical history and other results matter. For discrepant automated and manual counts check method flags, sample, control status, counts and any interference. Do not choose the result simply because it is nearest the expected range. Escalate significant or unresolved findings under policy.\n\nMy Socratic question: Why cannot leukocytosis be equated with bacterial infection in every patient?\n\nThe answer is: Many infectious, inflammatory, physiological, medication-related and haematological conditions can raise WBC; clinical and differential evidence are needed.\n\nCrucial insight: A reliable numerical measurement is the beginning of clinical interpretation, not its conclusion."
+  },
+  {
+   "q": "Consolidation and your final test.",
+   "body": "Set up the worksheet in order: patient or teaching ID, dilution volumes and DF, chamber type and depth, squares and counted volume, individual and total counts, duplicate acceptance, formula and units, NRBC correction where indicated, and result review. For simulated data, all these quantities can be practised without a clinical specimen. A result is credible when another trained worker can trace the observations through to the final value.\n\nMy Socratic question: What is the one measurement principle that makes every haemocytometer calculation understandable?\n\nThe answer is concentration equals count divided by known volume, corrected back to the original specimen through the dilution factor.\n\nCrucial insight: Derive the multiplier; record both chamber sides; verify quality before reporting.\n\nNow your final test. (1) 98 cells in four corners with DF 20: calculate WBC. (2) Both sides: 100 and 108 in four corners each, DF 20: calculate using the combined volume. (3) Uncorrected 13.2 ×10⁹/L with 10 NRBCs/100 WBCs: calculate if correction is warranted. My answers: (1) 4.9 ×10⁹/L. (2) 208 ×20/0.8 = 5,200/µL = 5.2 ×10⁹/L, if replicate criteria pass. (3) 12.0 ×10⁹/L."
+  }
+ ],
+ "theory": [
+  {
+   "q": "Explain the principle and value of the manual WBC count.",
+   "a": "Dilute a suitable specimen with the validated diluent, enumerate leukocyte nuclei in a chamber of known volume and correct for dilution. It teaches concentration measurement and can support selected validated investigations."
+  },
+  {
+   "q": "Describe the composition, function and limitations of Turk's fluid.",
+   "a": "Dilute acetic acid lyses erythrocytes and a nuclear dye improves contrast for leukocyte nuclei. Nucleated RBCs and debris can interfere; use validated reagent and review specimen morphology."
+  },
+  {
+   "q": "Calculate and explain a 1:20 whole-blood dilution.",
+   "a": "20 µL blood + 380 µL diluent = 400 µL; DF = 400/20 = 20. Concentration in original sample is diluted concentration ×20."
+  },
+  {
+   "q": "Derive the four-corner WBC counting volume.",
+   "a": "Each large square is 1 mm²; four have area 4 mm². Multiplying by 0.1 mm depth gives 0.4 mm³, numerically 0.4 µL."
+  },
+  {
+   "q": "Outline the loading and counting procedure and boundary rule.",
+   "a": "Verify chamber and cover, mix dilution, fill correctly, settle per SOP, locate grid, count selected squares systematically with inclusion on two adjacent borders and exclusion on opposite borders, record and assess replicate agreement."
+  },
+  {
+   "q": "Calculate WBC for 152 nuclei in four corners after 1:20 dilution.",
+   "a": "Volume = 0.4 µL. 152 ×20/0.4 = 7,600/µL = 7.6 × 10⁹/L, assuming valid count and no correction required."
+  },
+  {
+   "q": "Calculate percentage difference between replicate counts of 84 and 96 and interpret.",
+   "a": "Mean 90, absolute difference 12; relative difference 12/90 ×100 = 13.3%. Compare with validated criteria; investigate and repeat if unacceptable."
+  },
+  {
+   "q": "An uncorrected count is 18 ×10⁹/L and 20 NRBCs/100 WBCs. Calculate corrected WBC.",
+   "a": "18 ×100/(100+20) = 15 ×10⁹/L, if the initial count includes NRBCs."
+  },
+  {
+   "q": "Describe four sources of error and the approach to an unexplained manual/automated discrepancy.",
+   "a": "Check sample/clots/mixing, measured dilution, clean and properly loaded chamber, counting rules, NRBCs and calculations. Review analyser QC/flags, repeat as approved, resolve or document limitation and communicate results."
+  },
+  {
+   "q": "Describe a complete traceable WBC count worksheet.",
+   "a": "Document specimen, method, dilution and chamber geometry, raw counts, replicate criteria and calculation, units, relevant correction and review, deviations and any follow-up."
+  }
+ ],
+ "videos": [
+  {
+   "channel": "YouTube search",
+   "title": "Turk fluid manual white blood cell counting Neubauer chamber",
+   "note": "Learn dilution and chamber geometry.",
+   "url": "https://www.youtube.com/results?search_query=Turk+fluid+manual+white+blood+cell+counting+Neubauer+chamber"
+  },
+  {
+   "channel": "YouTube search",
+   "title": "Hemocytometer white blood cell count worked calculations",
+   "note": "Practise concentrations and units.",
+   "url": "https://www.youtube.com/results?search_query=Hemocytometer+white+blood+cell+count+worked+calculations"
+  },
+  {
+   "channel": "YouTube search",
+   "title": "Nucleated red blood cell correction and manual count quality control",
+   "note": "Interpret interference and repeat agreement.",
+   "url": "https://www.youtube.com/results?search_query=Nucleated+red+blood+cell+correction+and+manual+count+quality+control"
+  }
+ ],
+ "mcqs": [
+  {
+   "q": "What does total leukocyte count measure?",
+   "o": [
+    "Percentage neutrophils alone",
+    "Leukocyte concentration",
+    "Hb mass per RBC",
+    "Platelet shape"
+   ],
+   "a": 1,
+   "w": "It is a concentration."
+  },
+  {
+   "q": "Which component of Turk's fluid lyses erythrocytes?",
+   "o": [
+    "Immersion oil",
+    "Sodium fluoride alone",
+    "Dilute acetic acid",
+    "Eosin alone"
+   ],
+   "a": 2,
+   "w": "Acid removes red-cell interference."
+  },
+  {
+   "q": "Why is nuclear dye included?",
+   "o": [
+    "Fix chamber depth",
+    "Measure Hb directly",
+    "Enhance visibility of nuclei",
+    "Generate leukocytes"
+   ],
+   "a": 2,
+   "w": "Dye aids enumeration."
+  },
+  {
+   "q": "Which element may survive as a countable nucleus?",
+   "o": [
+    "Mature erythrocyte nucleus",
+    "Plasma albumin",
+    "Sodium ion",
+    "Nucleated erythrocyte"
+   ],
+   "a": 3,
+   "w": "NRBC nuclei can interfere."
+  },
+  {
+   "q": "Twenty microlitres blood plus 380 diluent gives DF?",
+   "o": [
+    "0.05",
+    "20",
+    "19",
+    "21"
+   ],
+   "a": 1,
+   "w": "400/20=20."
+  },
+  {
+   "q": "One volume blood plus 20 volumes diluent gives DF?",
+   "o": [
+    "20",
+    "1",
+    "19",
+    "21"
+   ],
+   "a": 3,
+   "w": "Total is 21 volumes."
+  },
+  {
+   "q": "50 µL blood +450 µL diluent gives DF?",
+   "o": [
+    "20",
+    "50",
+    "9",
+    "10"
+   ],
+   "a": 3,
+   "w": "500/50=10."
+  },
+  {
+   "q": "What is the area of one large Neubauer square?",
+   "o": [
+    "1 cm²",
+    "1 mm²",
+    "0.1 mm²",
+    "4 mm²"
+   ],
+   "a": 1,
+   "w": "It measures 1 mm by 1 mm."
+  },
+  {
+   "q": "What is the standard improved Neubauer depth under correct coverslip?",
+   "o": [
+    "1 mm",
+    "10 mm",
+    "0.1 mm",
+    "0.01 mm"
+   ],
+   "a": 2,
+   "w": "Calibrated depth establishes volume."
+  },
+  {
+   "q": "Volume above four large corners?",
+   "o": [
+    "4 µL",
+    "0.04 µL",
+    "40 µL",
+    "0.4 µL"
+   ],
+   "a": 3,
+   "w": "4 mm² ×0.1 mm."
+  },
+  {
+   "q": "Volume above eight large squares across two grids?",
+   "o": [
+    "0.8 µL",
+    "8 µL",
+    "0.08 µL",
+    "0.4 µL"
+   ],
+   "a": 0,
+   "w": "8 ×0.1."
+  },
+  {
+   "q": "What is equivalent to 1 mm³?",
+   "o": [
+    "1 µL",
+    "1 mL",
+    "1 nL",
+    "1 L"
+   ],
+   "a": 0,
+   "w": "Unit conversion is exact."
+  },
+  {
+   "q": "Why count top and left boundaries but not bottom and right?",
+   "o": [
+    "Prevent duplicate counts",
+    "Increase chamber depth",
+    "Identify eosinophils",
+    "Change dilution factor"
+   ],
+   "a": 0,
+   "w": "Consistent boundary convention prevents bias."
+  },
+  {
+   "q": "What should be done with a chamber containing a large bubble?",
+   "o": [
+    "Count through bubble anyway",
+    "Multiply result by 2 blindly",
+    "Use only empty fields",
+    "Repeat valid loading"
+   ],
+   "a": 3,
+   "w": "The filled volume is unreliable."
+  },
+  {
+   "q": "Which formula is general for cells/µL?",
+   "o": [
+    "N × V / DF",
+    "N × DF / V",
+    "N + DF + V",
+    "N / DF / V"
+   ],
+   "a": 1,
+   "w": "Correct count by dilution and volume."
+  },
+  {
+   "q": "N=110, DF20, V0.4 µL. WBC?",
+   "o": [
+    "55 ×10⁹/L",
+    "5.5 ×10⁹/L",
+    "0.55 ×10⁹/L",
+    "2.2 ×10⁹/L"
+   ],
+   "a": 1,
+   "w": "110×20/0.4=5500/µL."
+  },
+  {
+   "q": "N=200, DF20, four corners. WBC?",
+   "o": [
+    "10 ×10⁹/L",
+    "100 ×10⁹/L",
+    "2 ×10⁹/L",
+    "40 ×10⁹/L"
+   ],
+   "a": 0,
+   "w": "200×50=10000/µL."
+  },
+  {
+   "q": "N=160, DF10, V0.4. WBC?",
+   "o": [
+    "40 ×10⁹/L",
+    "8.0 ×10⁹/L",
+    "1.6 ×10⁹/L",
+    "4.0 ×10⁹/L"
+   ],
+   "a": 3,
+   "w": "160×10/0.4=4000."
+  },
+  {
+   "q": "Both sides 140 and 144, each V0.4, DF20. WBC?",
+   "o": [
+    "2.84 ×10⁹/L",
+    "14.2 ×10⁹/L",
+    "7.1 ×10⁹/L",
+    "3.55 ×10⁹/L"
+   ],
+   "a": 2,
+   "w": "284×20/0.8=7100."
+  },
+  {
+   "q": "How is 9,200 cells/µL expressed in SI?",
+   "o": [
+    "9.2 ×10⁹/L",
+    "92 ×10⁹/L",
+    "920 ×10⁹/L",
+    "0.92 ×10⁹/L"
+   ],
+   "a": 0,
+   "w": "Divide per-µL number by 1000 for ×10⁹/L."
+  },
+  {
+   "q": "What does a major replicate disagreement require?",
+   "o": [
+    "Report the lower one",
+    "Investigation under acceptance criteria",
+    "Omit the larger count",
+    "Automatically average any two"
+   ],
+   "a": 1,
+   "w": "Disagreement may indicate invalid sampling."
+  },
+  {
+   "q": "Counts 90 and 110. Difference as percent of mean?",
+   "o": [
+    "50%",
+    "20%",
+    "10%",
+    "2%"
+   ],
+   "a": 1,
+   "w": "Mean100, difference20."
+  },
+  {
+   "q": "Which count has greatest relative counting uncertainty?",
+   "o": [
+    "100 events",
+    "400 events",
+    "25 events",
+    "900 events"
+   ],
+   "a": 2,
+   "w": "Relative counting noise is approximately 1/√N."
+  },
+  {
+   "q": "Uncorrected WBC 12 with 20 NRBC/100 WBC. Corrected?",
+   "o": [
+    "10 ×10⁹/L",
+    "12 ×10⁹/L",
+    "2.4 ×10⁹/L",
+    "14.4 ×10⁹/L"
+   ],
+   "a": 0,
+   "w": "12×100/120."
+  },
+  {
+   "q": "Uncorrected 22 with 10 NRBC/100 WBC. Corrected?",
+   "o": [
+    "24.2 ×10⁹/L",
+    "20 ×10⁹/L",
+    "12 ×10⁹/L",
+    "2.2 ×10⁹/L"
+   ],
+   "a": 1,
+   "w": "22×100/110."
+  },
+  {
+   "q": "When should NRBC correction not be repeated?",
+   "o": [
+    "When stain is violet",
+    "When all counts are low",
+    "When analyser already excludes NRBCs",
+    "When DF is 20"
+   ],
+   "a": 2,
+   "w": "Double correction creates low bias."
+  },
+  {
+   "q": "Which defect can trap cellular elements and invalidate counts?",
+   "o": [
+    "Traceable pipette",
+    "Correct coverslip",
+    "Clotted sample",
+    "Correct mixing"
+   ],
+   "a": 2,
+   "w": "Clots make aliquots unrepresentative."
+  },
+  {
+   "q": "What does leukopenia mean?",
+   "o": [
+    "Low WBC concentration relative to interval",
+    "High RBC count",
+    "Low platelet count",
+    "High Hb"
+   ],
+   "a": 0,
+   "w": "It refers to white cell concentration."
+  },
+  {
+   "q": "Why not diagnose bacterial infection solely from leukocytosis?",
+   "o": [
+    "Counts never matter",
+    "All bacteria lower WBC",
+    "WBC is platelet number",
+    "Many conditions can raise WBC"
+   ],
+   "a": 3,
+   "w": "WBC is nonspecific."
+  },
+  {
+   "q": "What makes a manual result traceable?",
+   "o": [
+    "Raw counts, geometry, dilution, calculation and QC",
+    "Undocumented rounded count",
+    "A guessed multiplier",
+    "A final number without units"
+   ],
+   "a": 0,
+   "w": "The measurement can be reconstructed."
+  }
+ ]
+};
+
+const T_L200_HEMP_10 = {
+ "courseId": "hemp",
+ "topicIndex": 10,
+ "title": "Microscopy (Types, Uses and Care of Microscopes in Haematology) — Practical Approach",
+ "minutes": 19,
+ "note": [
+  {
+   "q": "A microscope converts small structures into usable evidence.",
+   "body": "A red blood cell is approximately 7–8 µm in diameter and a platelet only a few micrometres. An unaided eye cannot distinguish their individual morphology. A microscope gives the observer an enlarged image, but enlargement alone is inadequate. The details must be separately resolved and must have enough contrast to be recognised. In the practical, compare a labelled normal blood film at low and high power; first recognise the arrangement of cells and then the details of a neutrophil nucleus, fine granules and platelet structure. Ask what information becomes available with each optical change.\n\nThe early microscopes described in theory enabled observations of cells and microorganisms, associated with pioneers including Hooke and van Leeuwenhoek. Improvements in achromatic lenses, illumination, mechanical focusing and objective design transformed microscopy into a reproducible laboratory instrument. The historical lesson is that increasing magnification was not sufficient: reducing image distortion and increasing resolution were equally important. A student needs to know the light path and the purpose of each control, rather than moving knobs randomly in search of a clearer image. Good optics cannot repair a bad specimen or incorrect stain.\n\nMy Socratic question: If an image of a cell is enlarged digitally but two neighbouring granules remain merged, has the resolution improved?\n\nThe answer is: No. The image is larger, but the underlying detail has not been separated.\n\nCrucial insight: Magnification, resolution and contrast are three distinct requirements for usable microscopic evidence."
+  },
+  {
+   "q": "Follow the light through the compound microscope.",
+   "body": "Trace the physical path: the illuminator supplies light; the condenser focuses and shapes the illumination reaching the slide; the specimen modifies transmitted light; the objective gathers light and forms a magnified image; the eyepiece provides further magnification for observation. The objective is close to the specimen and strongly determines resolution. The revolving nosepiece selects an objective, the mechanical stage positions the slide, and the focus controls adjust the relative position of stage and optical assembly. A stable base and arm support the instrument.\n\nThe conventional nominal magnification of a compound system is ocular magnification × objective magnification. With 10× eyepieces, the 4× objective gives 40×, 10× gives 100×, 40× gives 400×, and 100× gives 1,000×. These totals assume the stated optical configuration without extra magnifying elements. An objective marked 100×/1.25 Oil identifies its nominal magnification and numerical aperture for the designated immersion medium. The stage controls move the specimen; they do not focus the image. Coarse focus makes large positional changes and fine focus makes small adjustments. At high power use the safe focusing procedure specified for the instrument.\n\nMy Socratic question: A 10× ocular and 40× objective are selected. What is the total magnification, and does that alone establish resolution?\n\nThe answer is: 400×. No, resolution depends on wavelength, numerical aperture and the optical system.\n\nCrucial insight: Objectives determine much of the optical detail; the ocular enlarges the image delivered to it."
+  },
+  {
+   "q": "Resolution, wavelength and numerical aperture.",
+   "body": "Two tiny details can be distinguished when the optical system resolves them as separate. A common Rayleigh approximation for lateral resolution of a diffraction-limited objective is d ≈ 0.61λ/NA, where λ is wavelength and NA numerical aperture. Smaller d indicates better resolution. Numerical aperture is n sin θ, where n is the refractive index of the immersion medium and θ the half-angle of the collected light cone. These are idealised relationships; real performance also depends on illumination, aberrations, specimen contrast and imaging configuration.\n\nFor a teaching calculation use λ = 550 nm. An objective with NA 0.65 gives d ≈ 0.61×550/0.65 ≈ 516 nm. With NA 1.25 the ideal d ≈ 268 nm. The latter can distinguish finer details, assuming suitable conditions. Conventional visible-light microscopy commonly achieves resolution on the order of a few tenths of a micrometre in favourable conditions, not the ability to resolve individual DNA molecules. Increasing ocular power alone after the objective's detail is exhausted gives empty magnification. In a prepared film, evaluate the sharpness of nuclear chromatin rather than deciding that the largest picture must contain the most information.\n\nMy Socratic question: If NA increases while wavelength stays constant, what happens to the minimum resolvable separation?\n\nThe answer is: It decreases according to the approximation, improving optical resolving capacity.\n\nCrucial insight: Smaller resolvable distance means better resolution. Bigger image size does not necessarily mean more detail."
+  },
+  {
+   "q": "Oil immersion preserves the objective's designed collection of light.",
+   "body": "Light leaving glass and travelling into air changes direction because the refractive indices differ. At large angles some rays fail to enter the objective, reducing the amount of useful light gathered. A designated oil-immersion objective is designed to operate with immersion oil whose refractive index is close to glass. The continuous optical path permits collection of a wider cone of rays and allows the designed high numerical aperture to be realised. This is why oil is not simply a magnifying liquid.\n\nCompare a 40× dry objective with a 100× oil objective using the same correctly prepared teaching film. Locate the monolayer first with a lower objective. When the designated oil objective is required, apply the compatible oil to the appropriate slide region under the instrument's instructions and bring only the immersion-design objective into contact with it. Use fine focus at high power; avoid driving the lens into the slide. Do not rotate a dry objective into an oil-covered region. Some objectives use water or other media and are labelled accordingly. After examination, clean the immersion objective and any oil-contaminated areas as instructed using approved optical materials.\n\nMy Socratic question: Why can oil accidentally applied to a dry objective reduce rather than improve its performance?\n\nThe answer is: That objective is designed for air; oil changes its optical conditions and may contaminate or damage it.\n\nCrucial insight: Use the specified immersion medium only with the objective designed for it."
+  },
+  {
+   "q": "Set up illumination and recognise aberrations.",
+   "body": "The condenser directs light towards the specimen. Its aperture diaphragm adjusts the effective illumination cone and therefore influences contrast, resolution and depth of field; the field diaphragm, when present in a Köhler illumination system, limits the illuminated field. The lamp intensity control sets brightness without substituting for proper aperture alignment. Closing the condenser aperture too far may produce high-looking contrast but sacrifice resolution, while an excessively open aperture can reduce contrast in some preparations. Establish illumination using the microscope's approved setup procedure and specimen.\n\nNot every blur is a focus fault. Chromatic aberration occurs when different wavelengths focus differently, causing colour fringes. Spherical aberration occurs when rays entering different lens zones focus at different positions; field curvature means the image surface is not perfectly flat, so centre and edge may not be simultaneously sharp. Achromatic, apochromatic and plan objective designs correct aspects of these faults to different degrees. If a properly prepared control film also has poor image quality, verify illumination, correct objective selection, appropriate immersion and cleanliness before considering service. Do not dismantle an objective or attempt internal alignment yourself.\n\nMy Socratic question: Why does completely closing the aperture diaphragm not always produce a more diagnostic image?\n\nThe answer is: It reduces the illumination cone and may sacrifice useful resolution even if contrast appears increased.\n\nCrucial insight: Proper illumination balances optical detail and contrast; lens imperfections are a separate source of image defects."
+  },
+  {
+   "q": "Select the microscope according to what must be seen.",
+   "body": "Bright-field microscopy forms contrast mainly through transmitted-light absorption and is the routine method for stained haematological films. Phase contrast converts phase shifts in transparent material into visible intensity differences, making some unstained structures easier to see; it is useful in selected platelet or chamber methods. Dark-field microscopy highlights light scattered by specimens against a dark background using specialised illumination. Fluorescence microscopy detects light emitted by fluorophores after excitation and can demonstrate specifically labelled cellular structures or targets. Fluorescence requires correct filters, controls and interpretation; brightness is not automatically a specific positive result.\n\nElectron microscopy uses electron beams rather than visible light and can resolve ultrastructural features at far smaller scales. Transmission electron microscopy displays internal ultrastructure in suitably prepared sections, while scanning electron microscopy emphasises surface organisation. These are specialised methods, not routine differential counting tools. Digital imaging systems record images and may classify cellular morphology under validated conditions, but expert review and quality assurance remain important. In the practical, match the question—stained peripheral morphology, transparent cell count, labelled structure or ultrastructure—to an appropriate optical modality.\n\nMy Socratic question: Why is fluorescence microscopy not automatically the best way to examine a routine Romanowsky film?\n\nThe answer is: Romanowsky morphology is based on visible transmitted-light dye contrast, not necessarily fluorescence targets.\n\nCrucial insight: The appropriate microscope is the one that converts the relevant specimen property into reliable contrast."
+  },
+  {
+   "q": "Organise the examination from broad view to fine detail.",
+   "body": "Begin with slide identification, the microscope on a stable bench, suitable illumination and a low-power objective selected. Orient the film and identify the thick body, margins and feathered edge. Assess quality, distribution and aggregates. Select the representative region just behind the feathered margin, not an arbitrary extreme edge. Increase magnification as necessary; use a dry objective for appropriate intermediate observation and designated oil immersion for detailed morphology. Use stage controls to move systematically through the selected area and fine focus to resolve details.\n\nA differential count requires a representative pattern, because cells are unevenly distributed. Move in a consistent battlement or serpentine path rather than jumping to unusually interesting fields. Distinguish primary nuclear features, such as segmented or round chromatin patterns, from cytoplasmic staining and granules. For a counting chamber choose magnification appropriate to grid and cell recognition; oil is not required for every counting application. If a cell is uncertain, mark its location where the system allows, seek verified review and follow reporting policy. Avoid interpreting degraded film cells as definite abnormalities.\n\nMy Socratic question: Why not start directly with the 100× objective?\n\nThe answer is: The small field and short working distance make orientation difficult and increase risk of slide/objective contact.\n\nCrucial insight: Low power answers where and whether; high power answers what and in what detail."
+  },
+  {
+   "q": "Diagnose optical faults using a control slide.",
+   "body": "Suppose all fields look blurred even with fine focus. Begin with the simplest reversible checks: is the proper objective fully clicked into its position, is the correct slide face oriented, is the expected medium used, are optical surfaces clean, and is illumination appropriately set? A previously verified teaching slide helps distinguish a specimen fault from an instrument fault. If dust rotates when the ocular is rotated, suspect an ocular-associated particle; if a mark moves with the slide, it may be on the specimen. Compare a different objective where appropriate. Persistent faults require authorised service rather than disassembly.\n\nA dim image may arise from insufficient light, mispositioned condenser, inappropriate diaphragm setting or an obstructed optical path. Uneven illumination can arise from alignment or contamination. Colour fringes may indicate aberration or optical incompatibility. Mechanical drift can reflect stage or focus faults. Record what was observed, which control was used, what checks were performed and whether the instrument was withdrawn from use. If morphology cannot be assessed reliably, do not issue a confident report simply because a cell appears faintly visible.\n\nMy Socratic question: How can examining a known-good slide help determine the source of a blurry patient film?\n\nThe answer is: If both are poor, an optical/setup fault is more likely; if only the patient film is poor, specimen preparation is more likely.\n\nCrucial insight: Use comparison to localise the defect before choosing a corrective action."
+  },
+  {
+   "q": "Maintenance, calibration and ergonomics.",
+   "body": "Carry a microscope using its designated support points, commonly one hand on the arm and one beneath the base, keeping it upright and stable. Keep slides and hands clean, operate controls gently and avoid contact between objective and slide. Remove immersion oil promptly with manufacturer-approved lens tissue and cleaning solution. Do not use ordinary facial tissue, abrasive cloth, or arbitrary solvents on optical surfaces. Do not touch lens faces with fingers or force a rotating nosepiece or mechanical stage.\n\nAt the end of the session, remove the slide, return the instrument to its designated low-power or storage setting, switch off illumination as instructed, secure the cable and use an appropriate dust cover once cool. Keep the instrument in a suitable dry environment and document scheduled maintenance. For numerical field-based methods, verify field size or calibration when optics change; a new eyepiece or objective can invalidate a previous field multiplier. Use comfortable seating, correctly set interpupillary distance and appropriate eyepiece adjustment to minimise fatigue. A tired observer can miss cells even with a perfectly maintained microscope. Record instrument identity and checks for traceability.\n\nMy Socratic question: Why can changing an eyepiece affect a field-based platelet estimate?\n\nThe answer is: The viewed field area may change, so the local calibrated relation between cells per field and concentration may no longer apply.\n\nCrucial insight: Instrument maintenance preserves optical performance; calibration protects quantitative interpretation."
+  },
+  {
+   "q": "Consolidation and your final test.",
+   "body": "Start from the question rather than from the objective: what feature must you see? For a stained blood film, select bright field, assess the preparation at low power, and follow a representative route at suitable higher power. If the image becomes unclear, examine illumination, focus, medium and a quality-control slide before blaming the specimen. For each numeric observation, record the method and calibration when relevant. These steps make microscopy reproducible and prevent an instrument fault from becoming a laboratory reporting error.\n\nMy Socratic question: Why can a smaller but sharper image be more useful than a larger blurred one?\n\nThe answer is that resolution preserves separate features, whereas magnification simply enlarges the information already present.\n\nCrucial insight: Choose the right contrast mode, maximise useful resolution, control illumination, examine systematically and care for the instrument.\n\nNow your final test. (1) 10× ocular and 100× objective: magnification? (2) λ=550 nm and NA=1.25: approximate resolution? (3) A known-good slide and patient slide both blur at oil power. What checks come first? My answers: (1) 1,000×. (2) 268 nm or 0.268 µm. (3) Check correct objective and compatible oil, illumination, focus and optical cleanliness, then refer persistent faults."
+  }
+ ],
+ "theory": [
+  {
+   "q": "Define the three optical requirements for microscopy.",
+   "a": "Magnification enlarges an image, resolution distinguishes closely spaced points and contrast makes differences in intensity or colour detectable. All contribute to imaging detail."
+  },
+  {
+   "q": "Explain the compound microscope light path and total magnification.",
+   "a": "Source through condenser and specimen into objective, through optical tube to ocular/observer. Total nominal magnification is objective × eyepiece; stage and focus controls position and focus the specimen."
+  },
+  {
+   "q": "Explain and calculate approximate resolution at λ=500 nm and NA=1.25.",
+   "a": "Using d≈0.61λ/NA, d≈0.61×500/1.25=244 nm (0.244 µm), an ideal approximation. Higher NA and shorter wavelength favour resolution."
+  },
+  {
+   "q": "Explain how oil immersion improves achievable resolving power and state two precautions.",
+   "a": "Oil reduces refractive mismatch and permits high-NA collection. Use only compatible oil/objective, focus carefully at high power and clean promptly with approved optical materials."
+  },
+  {
+   "q": "Distinguish condenser, aperture diaphragm, field diaphragm and three aberrations.",
+   "a": "Condenser directs illumination, aperture diaphragm controls cone, field diaphragm controls area. Chromatic aberration is wavelength-dependent focus; spherical aberration is ray-zone focus difference; field curvature affects centre-to-edge focus."
+  },
+  {
+   "q": "Compare bright-field, phase contrast, dark-field, fluorescence and electron microscopy.",
+   "a": "Bright-field uses transmitted-light contrast; phase converts phase differences; dark-field highlights scattered light; fluorescence detects labelled emission; electron methods reveal specialised ultrastructure."
+  },
+  {
+   "q": "Outline a safe and systematic microscope examination of a blood film.",
+   "a": "Verify identity and illumination, orient at low power, evaluate whole film and margins, select monolayer, move to suitable high/oil objective, focus safely, scan systematically and record findings."
+  },
+  {
+   "q": "List common microscopy faults and the diagnostic checks.",
+   "a": "Blur: focus/objective/immersion/cleanliness and control film; dimness: source/condenser/aperture; uneven field: alignment or dirt; mechanical drift: stage/focus service. Document and refer unresolved faults."
+  },
+  {
+   "q": "Describe daily microscope care and maintenance responsibilities.",
+   "a": "Carry safely, clean optics with approved materials, use designated media, store correctly, document performance and scheduled service, verify calibration/field factors after optical changes and refer faults."
+  },
+  {
+   "q": "Explain the link between microscopy quality and reliable reporting.",
+   "a": "Valid specimen, correct contrast method, resolved detail, reproducible scanning, instrument performance and traceable calibration support morphology or counting results; record limitations and withhold unreliable interpretations."
+  }
+ ],
+ "videos": [
+  {
+   "channel": "YouTube search",
+   "title": "Compound microscope parts numerical aperture and resolution",
+   "note": "Connect optical controls to image quality.",
+   "url": "https://www.youtube.com/results?search_query=Compound+microscope+parts+numerical+aperture+and+resolution"
+  },
+  {
+   "channel": "YouTube search",
+   "title": "Blood film examination oil immersion microscopy",
+   "note": "Practise orientation and representative scanning.",
+   "url": "https://www.youtube.com/results?search_query=Blood+film+examination+oil+immersion+microscopy"
+  },
+  {
+   "channel": "YouTube search",
+   "title": "Microscope care illumination and troubleshooting",
+   "note": "Learn diagnostic checks and maintenance.",
+   "url": "https://www.youtube.com/results?search_query=Microscope+care+illumination+and+troubleshooting"
+  }
+ ],
+ "mcqs": [
+  {
+   "q": "What does magnification describe?",
+   "o": [
+    "Minimum resolvable distance",
+    "Cell viability",
+    "Light wavelength alone",
+    "Image enlargement"
+   ],
+   "a": 3,
+   "w": "It enlarges the image."
+  },
+  {
+   "q": "What does resolution describe?",
+   "o": [
+    "Red cell concentration",
+    "Total film length",
+    "Ability to distinguish nearby points",
+    "Objective colour"
+   ],
+   "a": 2,
+   "w": "Resolved points remain separate."
+  },
+  {
+   "q": "What is empty magnification?",
+   "o": [
+    "A wider field",
+    "Proper staining",
+    "Enlargement without new resolved detail",
+    "High NA improvement"
+   ],
+   "a": 2,
+   "w": "Increasing apparent size cannot recover missing information."
+  },
+  {
+   "q": "What does a 10× ocular with 4× objective provide?",
+   "o": [
+    "14×",
+    "400×",
+    "4×",
+    "40×"
+   ],
+   "a": 3,
+   "w": "Multiply magnifications."
+  },
+  {
+   "q": "10× ocular and 40× objective gives what?",
+   "o": [
+    "4000×",
+    "400×",
+    "50×",
+    "40×"
+   ],
+   "a": 1,
+   "w": "The compound magnification is the product."
+  },
+  {
+   "q": "10× ocular and 100× objective gives what?",
+   "o": [
+    "1000×",
+    "10,000×",
+    "100×",
+    "110×"
+   ],
+   "a": 0,
+   "w": "Product is 1000."
+  },
+  {
+   "q": "Which component closest to specimen gathers image-forming rays?",
+   "o": [
+    "Arm",
+    "Base",
+    "Ocular",
+    "Objective"
+   ],
+   "a": 3,
+   "w": "Objective forms the primary magnified image."
+  },
+  {
+   "q": "Which component directs illumination toward specimen?",
+   "o": [
+    "Stage clip",
+    "Nosepiece",
+    "Ocular",
+    "Condenser"
+   ],
+   "a": 3,
+   "w": "Condenser shapes illumination."
+  },
+  {
+   "q": "Which component selects objective lenses?",
+   "o": [
+    "Field diaphragm",
+    "Revolving nosepiece",
+    "Base",
+    "Lamp cord"
+   ],
+   "a": 1,
+   "w": "Nosepiece rotates objectives into position."
+  },
+  {
+   "q": "Which relationship defines numerical aperture?",
+   "o": [
+    "n/λ",
+    "λ×magnification",
+    "θ/n always",
+    "n sin θ"
+   ],
+   "a": 3,
+   "w": "NA depends on medium index and collection angle."
+  },
+  {
+   "q": "At fixed wavelength, increasing NA does what to minimum resolvable separation?",
+   "o": [
+    "Increases it",
+    "Always leaves it unchanged",
+    "Decreases it",
+    "Makes it infinite"
+   ],
+   "a": 2,
+   "w": "d is inversely proportional to NA."
+  },
+  {
+   "q": "At λ=550 nm and NA=1.25, approximate Rayleigh d?",
+   "o": [
+    "687 nm",
+    "268 nm",
+    "0.268 nm",
+    "5500 nm"
+   ],
+   "a": 1,
+   "w": "0.61×550/1.25."
+  },
+  {
+   "q": "At λ=500 nm and NA=0.5, d approximately?",
+   "o": [
+    "305 nm",
+    "610 nm",
+    "250 nm",
+    "61 nm"
+   ],
+   "a": 1,
+   "w": "0.61×500/0.5."
+  },
+  {
+   "q": "Why use suitable immersion oil?",
+   "o": [
+    "Reduce refractive mismatch and permit high NA",
+    "Double ocular power",
+    "Fix the film",
+    "Stain the cells"
+   ],
+   "a": 0,
+   "w": "Optical continuity allows broader ray collection."
+  },
+  {
+   "q": "What should be avoided with oil-covered film?",
+   "o": [
+    "Using designated oil objective",
+    "Moving a dry objective into oil",
+    "Safe fine focus",
+    "Cleaning after use"
+   ],
+   "a": 1,
+   "w": "Dry optics can be contaminated."
+  },
+  {
+   "q": "Which control changes illumination cone?",
+   "o": [
+    "Condenser aperture diaphragm",
+    "Nosepiece only",
+    "Stage movement dial",
+    "Base"
+   ],
+   "a": 0,
+   "w": "Aperture influences NA/contrast of illumination."
+  },
+  {
+   "q": "What does a field diaphragm control?",
+   "o": [
+    "Slide identity",
+    "Illuminated area",
+    "Blood film pH",
+    "Cell concentration"
+   ],
+   "a": 1,
+   "w": "It limits illumination field."
+  },
+  {
+   "q": "What may excessive aperture closure cause?",
+   "o": [
+    "Loss of resolution",
+    "Automatic oil immersion",
+    "Unlimited detail",
+    "Perfect image in all cases"
+   ],
+   "a": 0,
+   "w": "Reduced cone can restrict resolution."
+  },
+  {
+   "q": "What causes chromatic aberration?",
+   "o": [
+    "Blood clotting",
+    "Different wavelengths focus differently",
+    "Correct immersion",
+    "Stage sliding"
+   ],
+   "a": 1,
+   "w": "Wavelength-dependent refraction causes fringes."
+  },
+  {
+   "q": "What describes field curvature?",
+   "o": [
+    "Centre and edges focus on different curved surface",
+    "All wavelengths exact focus",
+    "Chamber overfill",
+    "Cell nuclear folding"
+   ],
+   "a": 0,
+   "w": "Plan objectives help correct flatness."
+  },
+  {
+   "q": "Which microscope is routine for stained films?",
+   "o": [
+    "Bright-field",
+    "Scanning electron alone",
+    "Fluorescence always",
+    "Dark-field always"
+   ],
+   "a": 0,
+   "w": "Stain provides visible absorption contrast."
+  },
+  {
+   "q": "What does phase contrast convert?",
+   "o": [
+    "Light into platelets",
+    "Haemoglobin into DNA",
+    "All dyes into fluorophores",
+    "Phase shifts into intensity differences"
+   ],
+   "a": 3,
+   "w": "It improves contrast of transparent structures."
+  },
+  {
+   "q": "What defines dark-field appearance?",
+   "o": [
+    "Electron images",
+    "Always white background",
+    "Scattered light against dark background",
+    "Purple nuclei universally"
+   ],
+   "a": 2,
+   "w": "Scattered light forms the visible image."
+  },
+  {
+   "q": "What signal is detected in fluorescence microscopy?",
+   "o": [
+    "Sound waves",
+    "RBC count alone",
+    "Fluorophore emission",
+    "Blood pressure"
+   ],
+   "a": 2,
+   "w": "Excitation produces emission."
+  },
+  {
+   "q": "Which method is associated with internal ultrastructure in thin sections?",
+   "o": [
+    "Transmission electron microscopy",
+    "Routine 10× bright-field",
+    "Fluorescent counting only",
+    "Wedge technique"
+   ],
+   "a": 0,
+   "w": "TEM visualises internal ultrastructure."
+  },
+  {
+   "q": "Why start with low power?",
+   "o": [
+    "Locate region and assess film distribution",
+    "Prevent all staining errors",
+    "Produce highest resolution immediately",
+    "Replace differential count"
+   ],
+   "a": 0,
+   "w": "Wider field permits orientation."
+  },
+  {
+   "q": "Which focus is preferred for small high-power adjustments?",
+   "o": [
+    "Nosepiece removal",
+    "Force coarse focus",
+    "Fine focus",
+    "Stage lateral movement"
+   ],
+   "a": 2,
+   "w": "Small movements reduce collision risk."
+  },
+  {
+   "q": "If a particle moves with the slide, what is likely?",
+   "o": [
+    "Defective calendar",
+    "Broken lamp",
+    "Always ocular dust",
+    "Specimen/slide-associated material"
+   ],
+   "a": 3,
+   "w": "Movement localises the observed object."
+  },
+  {
+   "q": "What is appropriate for objective cleaning?",
+   "o": [
+    "Leaving oil indefinitely",
+    "Facial tissue and arbitrary solvents",
+    "Manufacturer-approved lens tissue/solution",
+    "Scraping with metal"
+   ],
+   "a": 2,
+   "w": "Approved materials protect optics."
+  },
+  {
+   "q": "Why revalidate field multiplier after optical changes?",
+   "o": [
+    "All cells double in size",
+    "Viewed field area may differ",
+    "Stain pH changes",
+    "Patient WBC automatically changes"
+   ],
+   "a": 1,
+   "w": "Quantitative field estimates depend on optical geometry."
+  }
+ ]
+};
+
+const T_L200_HEMP_11 = {
+ "courseId": "hemp",
+ "topicIndex": 11,
+ "title": "Quality Assurance in Haematological Testing, Principles of Total Quality Management — Practical Approach",
+ "minutes": 19,
+ "note": [
+  {
+   "q": "The laboratory product is a reliable result, not merely a number.",
+   "body": "Imagine a correctly calibrated analyser reporting haemoglobin of 8.0 g/dL in a fictional sample. Its internal controls pass and repeat measurements agree. However, the specimen label belongs to another patient. The number may accurately describe the blood in the tube, but it is unsafe for the named patient. In a second case, the correct patient has an important result that is not transmitted until long after the clinician needs it. The analytical phase may be technically satisfactory, yet the complete testing process has failed.\n\nQuality assurance is the planned and systematic framework that gives confidence that requirements are met throughout the testing cycle. Quality control (QC) concentrates on detecting and monitoring performance, particularly during testing. Quality management is broader: it includes governance, staff, equipment, process control, records, customer needs and improvement. Total quality management (TQM) makes quality a responsibility of the whole organisation and aims for continuing improvement rather than relying on final inspection. In this practical use fictional laboratory records, not identifiable patient data, to trace the entire process. The exercise starts with the question: could the right measurement still result in the wrong clinical action?\n\nMy Socratic question: Why does a passed internal control not make a mislabeled patient sample acceptable?\n\nThe answer is: The control assesses aspects of analytical performance, not whether the specimen belongs to the correct person.\n\nCrucial insight: Quality is achieved across the entire testing pathway, not just within the analyser."
+  },
+  {
+   "q": "Map pre-examination, examination and post-examination phases.",
+   "body": "Draw the journey of a lab request: clinical test selection, patient identification, collection, labelling, transport, receipt and suitability assessment. These activities are part of the pre-examination or preanalytical phase. The examination phase includes approved method execution, instrument condition, calibration, reagent checks, internal QC and analysis. The post-examination phase includes technical review, authorisation, reporting, result communication, correction when necessary and appropriate storage of records and specimens. An error anywhere can affect clinical use.\n\nIn a fictional EDTA specimen, small clots are found at accession. This is a preanalytical nonconformity because the material is unsuitable for reliable cellular measurement. If the analyser fails QC, the problem lies primarily in the analytical phase. If a verified result goes to the wrong ward or a critical notification is not documented, the problem is postanalytical. The boundaries help classify and investigate events, though real incidents may involve more than one phase. The practical objective is to detect the earliest control point at which an error can be prevented. Use documented rejection criteria and communicate necessary recollection; do not simply alter sample labels or hide errors.\n\nMy Socratic question: In which phase does an incorrect patient label belong, and why can the analytical system fail to detect it?\n\nThe answer is: Preanalytical; analytical instruments measure material presented to them rather than independently authenticating patient identity.\n\nCrucial insight: Map the process to locate the control, not to assign blame."
+  },
+  {
+   "q": "Accuracy, precision, bias and calculated quality measures.",
+   "body": "Accuracy describes closeness to the intended or accepted reference value; trueness relates to closeness of the mean to a reference value, and precision to the agreement between repeat results. In practice, a method can be precise but biased. Suppose a control has a target of 12.0 g/dL and repeats of 13.0, 13.0 and 13.1. These are closely grouped, but the mean is about 13.03, systematically high relative to target. A sequence of 10.0, 12.0 and 14.0 has a mean of 12.0 but poor repeatability. A single apparently correct result cannot distinguish these patterns.\n\nCoefficient of variation expresses SD relative to the mean: CV% = SD/mean ×100. With mean Hb 12.0 g/dL and SD 0.24 g/dL, CV is 2%. Percentage bias relative to a suitable reference value is (observed mean − reference)/reference ×100. If the observed mean is 12.6 and target 12.0, bias is +5%. Assess the result against validated analytical requirements and the reference uncertainty, not an invented acceptable CV. Calibration establishes the measurement relation; QC monitors performance and should not be used as a substitute for proper calibration. Both analytical quality and clinically meaningful reporting matter.\n\nMy Socratic question: If all repeats cluster tightly above the correct target, is the system accurate because it is precise?\n\nThe answer is: No. The tight cluster indicates precision but the systematic difference indicates positive bias.\n\nCrucial insight: Random variation and systematic bias are distinct; quality requires appropriate control of both."
+  },
+  {
+   "q": "Internal quality control and Levey–Jennings charts.",
+   "body": "Choose control materials that represent the relevant measuring ranges and follow the established frequency and acceptance procedure. A control lot has assigned or locally verified target values and SDs. Plot successive measurements on a Levey–Jennings chart: time/run on the horizontal axis, result on the vertical axis, with mean and SD lines. A stable system shows an expected distribution about the target, while a series drifting gradually upward may indicate a trend and a sustained abrupt change a shift. Reagent lot changes, calibration, instrument instability and handling are possibilities requiring investigation.\n\nIn a fictional normal Hb control with mean 12.0 g/dL and SD 0.2, ±1 SD spans 11.8–12.2; ±2 SD 11.6–12.4; ±3 SD 11.4–12.6. A result 12.5 is +2.5 SD, and a result 12.7 is +3.5 SD. In a classic Westgard multirule illustration, 1_2s is often a warning rule, whereas 1_3s is a rejection rule when that scheme is implemented. Neither every control outside 2 SD nor every control inside 2 SD can be judged without the complete configured rules and sequence. Follow the actual validated quality-control plan.\n\nMy Socratic question: Why might several points technically within limits still signal a problem?\n\nThe answer is: A sustained shift or trend can indicate emerging systematic error even when individual values appear acceptable.\n\nCrucial insight: A chart is a pattern over time, not a collection of unrelated pass/fail dots."
+  },
+  {
+   "q": "Control failure: stop, investigate, correct, verify.",
+   "body": "A fictional platelet control that normally clusters around its target suddenly exceeds a rejection limit. The correct response is to hold affected patient-result release and investigate according to the approved SOP. Check control identity, expiry, storage, preparation, mixing and lot; examine instrument status, maintenance logs, reagent lot and calibration history. Review the pattern across other control levels and related parameters. Repeat only when the procedure permits and after an evidence-based check; repeated testing until a number happens to fall into range is not evidence that the underlying fault is resolved.\n\nOnce the cause is corrected, demonstrate acceptable performance using the required controls and other checks. Determine which earlier patient samples may have been affected since the last accepted control, review or repeat them as indicated, and communicate corrected reports appropriately. Document the original failure, investigation, action, responsible personnel and evidence of successful resolution. A single acceptable new point may not suffice if the approved recovery criteria require several levels or further verification. The process protects patients from measurement errors that might otherwise be hidden by an apparently reassuring final control.\n\nMy Socratic question: Why is repeatedly running a failed control until it passes unsafe?\n\nThe answer is: Random variation can yield a passing value even when the underlying analytical fault persists.\n\nCrucial insight: An acceptable post-correction control must follow a defensible investigation and approved recovery criteria."
+  },
+  {
+   "q": "External assessment and the meaning of comparison.",
+   "body": "Internal control monitors day-to-day performance; external quality assessment (EQA) or proficiency testing permits comparison with an external reference or peer group. An EQA provider sends samples or other assessment material for analysis and evaluates the submitted results against assigned targets or appropriate comparison criteria. They should be handled through the usual authorised workflow and reported honestly, not treated differently to obtain a favourable score. EQA supplements internal control; a successful EQA event cannot guarantee that tomorrow's patient run is acceptable.\n\nConsider an illustrative EQA sample with assigned WBC 8.0 ×10⁹/L. A laboratory reports 8.8 ×10⁹/L, percentage difference +10%. If the scheme provides a standard deviation for proficiency assessment of 0.4 ×10⁹/L, z = (8.8−8.0)/0.4 = +2.0. The score must be interpreted according to that scheme's criteria, which may vary and account for method differences or uncertainty. A persistent difference invites investigation of calibration, traceability, reagent performance, method or peer-group comparisons. One EQA failure is an opportunity to improve the service, not a reason to fabricate results or skip participation.\n\nMy Socratic question: Why can a laboratory pass its daily QC and still show an EQA bias?\n\nThe answer is: Internal controls may not reveal all method-specific bias or comparison differences; external assessment adds independent evidence.\n\nCrucial insight: IQC monitors ongoing stability; EQA assesses external comparability. Neither replaces the other."
+  },
+  {
+   "q": "Documents, records, inventory and personnel are quality controls too.",
+   "body": "A standard operating procedure describes how a task is to be performed, who is responsible and what criteria govern its outcome. A record is evidence of what actually happened: sample receipt, control values, lot numbers, equipment maintenance, incident reports and result authorisation. An approved SOP must have version control, effective date, review and authorised access; obsolete copies should be removed from points of use under the document-control process. A record must be accurate, traceable, securely stored and corrected with an audit trail rather than silently overwritten.\n\nThe QMS also includes staff competency, equipment selection and maintenance, reagent purchasing and inventory, sample management, information confidentiality, safety, assessment and user service. Staff competency is demonstrated for particular tasks through appropriate assessment, not inferred merely from qualifications. Calibration and maintenance records help verify instrument readiness; lot and expiry records help trace reagent problems. Medical-laboratory accreditation frameworks such as ISO 15189 and institutional procedures guide quality and competence. Formal OECD GLP terminology is principally associated with regulated non-clinical safety studies; routine clinical laboratories follow their applicable medical-lab quality framework, rather than claiming that all formal GLP requirements are interchangeable.\n\nMy Socratic question: What is the difference between an SOP saying “check the control before release” and the logged control result?\n\nThe answer is: The SOP specifies the intended process; the log records evidence that the actual check occurred.\n\nCrucial insight: Documents instruct; records demonstrate; competency assessments establish who can reliably perform the work."
+  },
+  {
+   "q": "Incident investigation, CAPA and root cause.",
+   "body": "A simulated report is sent to the wrong clinical location because two similar patient names appeared in a queue. Correct the immediate situation by following the approved notification and amended-report process and assess any patient risk. This correction addresses the event. Root-cause analysis asks why the system allowed it to occur: perhaps identification criteria were unclear, the interface emphasised names instead of unique identifiers, or the verification workflow lacked safeguards. A fishbone diagram can group contributing factors such as people, equipment, methods, environment, materials and information; the five-whys approach can investigate underlying causes without assuming blame.\n\nCorrective action addresses the cause of an identified problem to prevent recurrence; risk-based preventive action addresses potential problems before they occur. In the fictional case, strengthen identifier verification and system checks, train staff, assign responsibility and a review date, and measure whether the change reduces repeat incidents. Document the evidence and verify effectiveness rather than closing the record just because the meeting is over. Include near misses: an error caught before release still reveals vulnerability. Respect confidentiality and report incidents through the approved system.\n\nMy Socratic question: Why is correcting a wrong report different from corrective action?\n\nThe answer is: Correction repairs the immediate error; corrective action changes the cause or system so similar errors are less likely to recur.\n\nCrucial insight: Learn from the event rather than hiding it; verify that the corrective action actually works."
+  },
+  {
+   "q": "Quality indicators, audit and continual improvement.",
+   "body": "A laboratory needs measurable evidence that its processes are improving. A quality indicator is a defined measure with denominator, time period, target and data owner. For example, 18 rejected EDTA specimens among 600 received during a month gives a rejection rate 18/600 ×100 = 3%. If the following month has 9 rejections among 600, rate is 1.5%, an absolute decrease of 1.5 percentage points and a relative decrease of 50%. Compare under similar conditions and inspect causes rather than interpreting every numerical change as proof of improved clinical outcomes.\n\nTurnaround time (TAT) must have clearly defined start and end events, such as receipt to authorised report. Track urgent-result communication, EQA performance, QC failures and amended-report rates where relevant. An internal audit compares practice with documented requirements and seeks evidence; it is not merely a person inspecting the bench. Management review considers indicators, audits, resources, risk and feedback. Use Plan–Do–Check–Act: plan an intervention, implement it at appropriate scale, check the outcome against the indicator, then standardise or revise the intervention. Patient safety, timeliness and reliable results are the ultimate purpose.\n\nMy Socratic question: Why is comparing two months of specimen rejection counts without denominators misleading?\n\nThe answer is: Different specimen volumes can produce different counts even when the underlying rejection rate is unchanged.\n\nCrucial insight: Define a rate and context, then measure whether the change improves the process."
+  },
+  {
+   "q": "Consolidation and your final test.",
+   "body": "Construct a quality dashboard for a fictional haematology bench with preanalytical rejection rate, analytical control performance, EQA feedback, turnaround time and result correction rate. Link each indicator to a responsible role and appropriate follow-up. Then examine a case where the platelet control fails and a result has already been issued. Identify affected work, report the incident, investigate causes, correct and verify before subsequent release, assess previous reports and communicate amendments. This exercise integrates numerical methods with professional responsibility.\n\nMy Socratic question: What distinguishes a mature quality system from a laboratory that simply works hard?\n\nThe answer is a mature system defines requirements, measures performance, detects problems, responds systematically and verifies improvement across the testing pathway.\n\nCrucial insight: The final product is reliable, timely and traceable information for the correct patient.\n\nNow your final test. (1) Control mean 10, SD 0.25, observed 10.75: how many SD above mean? (2) 15 rejected specimens of 500: rate? (3) A precise system repeatedly reports 5% higher than reference. What error dominates? My answers: (1) +3 SD; apply configured rules. (2) 3%. (3) Systematic positive bias; investigate calibration and method."
+  }
+ ],
+ "theory": [
+  {
+   "q": "Distinguish QC, QA, QMS and TQM.",
+   "a": "QC monitors performance against criteria; QA encompasses planned actions supporting reliable results; QMS organises all quality processes; TQM promotes organisation-wide quality and continual improvement with user needs in view."
+  },
+  {
+   "q": "Classify three phases and provide a haematology error example for each.",
+   "a": "Preanalytical covers collection, identity and transport (wrong tube/clot); analytical covers measurement and QC (reagent failure); postanalytical covers verification and reporting (delayed critical communication)."
+  },
+  {
+   "q": "Calculate CV for mean 10.0, SD 0.2 and percentage bias for mean 10.5, target 10.0.",
+   "a": "CV =0.2/10.0×100=2%; bias=(10.5−10.0)/10.0×100=+5%. Evaluate each against method-specific criteria."
+  },
+  {
+   "q": "Explain a Levey–Jennings chart and calculate the ±2 SD limits for mean 8.0, SD 0.3.",
+   "a": "Plot control results relative to mean and SD bands over time. Limits 8.0±0.6 = 7.4–8.6. Interpret with approved QC rules and investigate abnormal patterns."
+  },
+  {
+   "q": "Describe the response to rejected internal QC.",
+   "a": "Hold affected results, identify and investigate control/instrument/reagent/method issues, correct the cause, verify recovery with required controls, assess earlier results and document all actions and notifications."
+  },
+  {
+   "q": "Compare IQC and EQA and calculate z for observed 5.4, target 5.0, proficiency SD 0.2.",
+   "a": "IQC checks ongoing local performance; EQA compares external assignment/peer results. z=(5.4−5.0)/0.2=+2.0; interpret according to provider criteria and investigate as needed."
+  },
+  {
+   "q": "Discuss four supporting QMS elements beyond analytical QC.",
+   "a": "Controlled documents/records, personnel training/competency, equipment calibration/maintenance, reagent inventory and traceability, safe sample management, information confidentiality and assessment all underpin quality."
+  },
+  {
+   "q": "Distinguish correction, root-cause analysis and corrective/preventive action.",
+   "a": "Correction resolves immediate nonconformity; root-cause analysis identifies driving factors; corrective action addresses cause to prevent recurrence; preventive/risk-based action reduces potential errors. Evaluate effectiveness."
+  },
+  {
+   "q": "Calculate rejection rate for 12 of 480 specimens and describe PDCA.",
+   "a": "12/480×100=2.5%. Plan an evidence-based change, Do implement it, Check against defined measures, Act to standardise success or revise."
+  },
+  {
+   "q": "Outline an integrated quality assurance system for a haematology laboratory.",
+   "a": "Control all three phases, verify methods/equipment/reagents and staff competency, monitor IQC/EQA/indicators, manage documents and records, investigate incidents, ensure safe reporting and confidentiality, and use audit and PDCA to verify continual improvement."
+  }
+ ],
+ "videos": [
+  {
+   "channel": "YouTube search",
+   "title": "Laboratory quality management system and total quality management",
+   "note": "Connect quality system essentials to clinical testing.",
+   "url": "https://www.youtube.com/results?search_query=Laboratory+quality+management+system+and+total+quality+management"
+  },
+  {
+   "channel": "YouTube search",
+   "title": "Levey Jennings chart Westgard rules precision and bias",
+   "note": "Practise control interpretation and calculations.",
+   "url": "https://www.youtube.com/results?search_query=Levey+Jennings+chart+Westgard+rules+precision+and+bias"
+  },
+  {
+   "channel": "YouTube search",
+   "title": "External quality assessment CAPA and laboratory audit",
+   "note": "Understand external comparison and continual improvement.",
+   "url": "https://www.youtube.com/results?search_query=External+quality+assessment+CAPA+and+laboratory+audit"
+  }
+ ],
+ "mcqs": [
+  {
+   "q": "Which activity is analytical quality control?",
+   "o": [
+    "Collecting patient history alone",
+    "Changing patient identifiers",
+    "Running and reviewing control material",
+    "Printing all results blindly"
+   ],
+   "a": 2,
+   "w": "QC monitors analytical performance."
+  },
+  {
+   "q": "What does QA encompass?",
+   "o": [
+    "Planned actions throughout testing to ensure requirements",
+    "Only external controls",
+    "Only final reporting",
+    "Only instrument cleaning"
+   ],
+   "a": 0,
+   "w": "Quality assurance spans the testing pathway."
+  },
+  {
+   "q": "What is TQM's main emphasis?",
+   "o": [
+    "Organisation-wide continual quality improvement",
+    "Quality belongs only to manager",
+    "Inspect only the final product",
+    "Remove all documentation"
+   ],
+   "a": 0,
+   "w": "TQM involves the entire organisation."
+  },
+  {
+   "q": "Which is a preanalytical error?",
+   "o": [
+    "Incorrect published reference interval only",
+    "Failed analytical QC only",
+    "Clotted EDTA specimen",
+    "Delayed report after authorisation"
+   ],
+   "a": 2,
+   "w": "Specimen quality precedes testing."
+  },
+  {
+   "q": "Which is an analytical error?",
+   "o": [
+    "Patient mislabeled before collection",
+    "Report sent to wrong ward",
+    "Failure to notify critical result",
+    "Unrecognised calibration bias"
+   ],
+   "a": 3,
+   "w": "Calibration affects measurement."
+  },
+  {
+   "q": "Which is a postanalytical failure?",
+   "o": [
+    "Critical result not communicated",
+    "Missing blood draw label",
+    "Wrong collection tube",
+    "Expired reagent used"
+   ],
+   "a": 0,
+   "w": "Communication follows measurement."
+  },
+  {
+   "q": "What is precision?",
+   "o": [
+    "Correct patient identity only",
+    "Agreement among repeated results",
+    "Time to collect specimen",
+    "Distance from target alone"
+   ],
+   "a": 1,
+   "w": "Precision reflects repeatability."
+  },
+  {
+   "q": "A mean consistently above a reference value indicates what?",
+   "o": [
+    "Perfect trueness",
+    "Negative bias",
+    "Zero analytical error",
+    "Positive bias"
+   ],
+   "a": 3,
+   "w": "Direction of systematic deviation is positive."
+  },
+  {
+   "q": "Mean Hb 12.0, SD 0.3. CV?",
+   "o": [
+    "4%",
+    "2.5%",
+    "25%",
+    "0.25%"
+   ],
+   "a": 1,
+   "w": "0.3/12 ×100."
+  },
+  {
+   "q": "Observed mean 9.5, target 10.0. Bias?",
+   "o": [
+    "−5%",
+    "+5%",
+    "−0.5%",
+    "+50%"
+   ],
+   "a": 0,
+   "w": "(9.5−10)/10×100."
+  },
+  {
+   "q": "Which statement distinguishes calibration from QC?",
+   "o": [
+    "They are identical",
+    "Calibration establishes measurement relation; QC monitors performance",
+    "Calibration replaces all controls",
+    "QC corrects patient labels"
+   ],
+   "a": 1,
+   "w": "They serve complementary functions."
+  },
+  {
+   "q": "What is plotted on a Levey–Jennings chart?",
+   "o": [
+    "Control values over runs relative to mean and SD",
+    "Film spreader angle",
+    "Only reagent price",
+    "Patient bed numbers"
+   ],
+   "a": 0,
+   "w": "Time-series control plots reveal patterns."
+  },
+  {
+   "q": "Mean 15, SD 0.5. Upper +2 SD?",
+   "o": [
+    "14.0",
+    "15.5",
+    "17.0",
+    "16.0"
+   ],
+   "a": 3,
+   "w": "15+1=16."
+  },
+  {
+   "q": "Mean 6, SD 0.2, result 6.6. How many SD?",
+   "o": [
+    "−3",
+    "+2",
+    "+3",
+    "+0.6"
+   ],
+   "a": 2,
+   "w": "0.6/0.2=3."
+  },
+  {
+   "q": "What is a control trend?",
+   "o": [
+    "Progressive change over consecutive runs",
+    "Exact zero bias forever",
+    "One duplicated patient ID",
+    "Missing reagent name only"
+   ],
+   "a": 0,
+   "w": "A consistent direction may signal drift."
+  },
+  {
+   "q": "In a classic configured Westgard scheme, 1_2s normally denotes what?",
+   "o": [
+    "No information",
+    "Automatic rejection in every possible QC plan",
+    "A warning rule",
+    "Universal diagnosis"
+   ],
+   "a": 2,
+   "w": "Classic multirule use treats it as a warning."
+  },
+  {
+   "q": "What is the appropriate response to a rejection-rule violation?",
+   "o": [
+    "Delete failed value",
+    "Release all samples without review",
+    "Repeat until chance pass",
+    "Hold affected releases and investigate"
+   ],
+   "a": 3,
+   "w": "Protect patient reports while resolving error."
+  },
+  {
+   "q": "Which assessment independently compares lab results with external expectations?",
+   "o": [
+    "Film spreading practice only",
+    "Name verification",
+    "Daily temperature log alone",
+    "EQA"
+   ],
+   "a": 3,
+   "w": "EQA assesses external performance."
+  },
+  {
+   "q": "EQA assigned 10, observed 11, proficiency SD 0.5. z?",
+   "o": [
+    "−2",
+    "+0.5",
+    "+2",
+    "+11"
+   ],
+   "a": 2,
+   "w": "Difference1 divided by0.5."
+  },
+  {
+   "q": "What is an SOP?",
+   "o": [
+    "Instrument reagent only",
+    "Evidence of one completed run",
+    "Patient diagnosis",
+    "Approved instruction defining a process"
+   ],
+   "a": 3,
+   "w": "An SOP tells staff how to perform work."
+  },
+  {
+   "q": "What is a quality record?",
+   "o": [
+    "A new assay name",
+    "Evidence of completed activities and results",
+    "An obsolete blank form only",
+    "An unwritten intention"
+   ],
+   "a": 1,
+   "w": "Records support traceability."
+  },
+  {
+   "q": "Why control document versions?",
+   "o": [
+    "Make all reports anonymous to clinical team",
+    "Hide errors",
+    "Avoid obsolete procedures at point of use",
+    "Remove training"
+   ],
+   "a": 2,
+   "w": "Current approved procedures must be accessible."
+  },
+  {
+   "q": "What demonstrates task-specific staff competency?",
+   "o": [
+    "Appropriate performance assessment",
+    "Seniority only",
+    "Qualification alone always",
+    "Attendance at one meeting"
+   ],
+   "a": 0,
+   "w": "Competency evaluates actual ability."
+  },
+  {
+   "q": "Which accreditation framework is specific to medical laboratory quality and competence?",
+   "o": [
+    "ISO 15189",
+    "An arbitrary lab nickname",
+    "Gram-stain scale",
+    "A patient ID format"
+   ],
+   "a": 0,
+   "w": "ISO 15189 addresses medical laboratories."
+  },
+  {
+   "q": "What is a correction?",
+   "o": [
+    "Deletion of all records",
+    "Action addressing immediate nonconformity",
+    "Suppression of evidence",
+    "Always root cause removal"
+   ],
+   "a": 1,
+   "w": "Correction addresses the present defect."
+  },
+  {
+   "q": "What is corrective action?",
+   "o": [
+    "Repeat unrelated assay",
+    "Action addressing cause to prevent recurrence",
+    "Ignore near miss",
+    "Simply alter a number"
+   ],
+   "a": 1,
+   "w": "System change reduces recurrence."
+  },
+  {
+   "q": "What should be done with a near miss?",
+   "o": [
+    "Ignore because no harm occurred",
+    "Record and assess according to policy",
+    "Invent a patient outcome",
+    "Remove all traceability"
+   ],
+   "a": 1,
+   "w": "Near misses reveal system vulnerabilities."
+  },
+  {
+   "q": "Forty rejected of 1000 received. Rate?",
+   "o": [
+    "25%",
+    "4%",
+    "0.4%",
+    "40%"
+   ],
+   "a": 1,
+   "w": "40/1000×100."
+  },
+  {
+   "q": "Which expands PDCA correctly?",
+   "o": [
+    "Patient Data Control Archive",
+    "Plot Diagnose Calibrate Approve",
+    "Prepare Dilute Count Assume",
+    "Plan Do Check Act"
+   ],
+   "a": 3,
+   "w": "PDCA is a continual-improvement cycle."
+  },
+  {
+   "q": "What defines a meaningful TAT indicator?",
+   "o": [
+    "Only number of reports",
+    "Number of staff alone",
+    "Specified start and end events and time target",
+    "No definition"
+   ],
+   "a": 2,
+   "w": "Comparable time measurement requires defined events."
+  }
+ ]
+};
